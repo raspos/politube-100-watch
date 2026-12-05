@@ -1,0 +1,2 @@
+# Optional one-time administrative encryption helper; not part of runtime collection.
+PyNaCl==1.6.2

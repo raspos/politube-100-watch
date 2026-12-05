@@ -7,7 +7,7 @@ import requests
 
 def main():
     p=argparse.ArgumentParser()
-    p.add_argument('action',choices=['check','create','pages','status'])
+    p.add_argument('action',choices=['check','create','pages','status','collect'])
     args=p.parse_args()
     env={**os.environ,'GIT_TERMINAL_PROMPT':'0','GCM_INTERACTIVE':'Never'}
     result=subprocess.run(['git','credential','fill'],input='protocol=https\nhost=github.com\n\n',text=True,capture_output=True,env=env,timeout=30)
@@ -35,11 +35,15 @@ def main():
         method=session.put if response.status_code==200 else session.post
         response=method(base+'/repos/'+repo+'/pages',json={'build_type':'workflow'},timeout=20)
         print(json.dumps({'status_code':response.status_code,'html_url':response.json().get('html_url'),'build_type':response.json().get('build_type')}))
+    elif args.action=='collect':
+        response=session.post(base+'/repos/'+repo+'/actions/workflows/update.yml/dispatches',json={'ref':'main','inputs':{'collect':True}},timeout=20)
+        print(json.dumps({'dispatch_accepted':response.status_code==204,'status_code':response.status_code}))
+        if response.status_code!=204:raise SystemExit(1)
     elif args.action=='status':
         response=session.get(base+'/repos/'+repo+'/pages',timeout=20)
         pages=response.json() if response.status_code==200 else {}
         response=session.get(base+'/repos/'+repo+'/actions/runs',params={'per_page':3},timeout=20)
         runs=response.json().get('workflow_runs',[])
-        print(json.dumps({'pages':{k:pages.get(k) for k in ['html_url','status','build_type','cname']},'runs':[{k:r.get(k) for k in ['id','status','conclusion','html_url','head_sha']} for r in runs]}))
+        print(json.dumps({'pages':{k:pages.get(k) for k in ['html_url','status','build_type','cname']},'runs':[{k:r.get(k) for k in ['id','event','status','conclusion','html_url','head_sha']} for r in runs]}))
 
 if __name__=='__main__':main()

@@ -1,6 +1,6 @@
-# POLITUBE 100 WATCH
+# 폴리튜브100 WATCH
 
-databrew 정치·시사 유튜브 현황판. 47개 매체 원본 레지스트리와 기존 WATCH 수집 모듈을 재사용한다. 채널 100개는 목표 표본이며 현재 채널 마스터는 미등록이다.
+databrew WATCHDOG 시리즈의 정치·시사 유튜브 현황판. 47개 매체 원본 레지스트리와 기존 WATCH 수집 모듈을 재사용한다. 채널 100개는 목표 표본이며 현재 채널 마스터는 미등록이다.
 
 ```powershell
 python -m pip install -r requirements.txt
