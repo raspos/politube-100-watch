@@ -30,5 +30,21 @@
     "calls": 0,
     "quota_units": 0,
     "cost_krw": 0
+  },
+  {
+    "at": "2026-12-05T18:17:06+09:00",
+    "component": "youtube",
+    "state": "waiting",
+    "calls": 0,
+    "quota_units": 0,
+    "cost_krw": 0
+  },
+  {
+    "at": "2026-12-05T18:17:06+09:00",
+    "component": "news",
+    "state": "waiting",
+    "calls": 0,
+    "quota_units": 0,
+    "cost_krw": 0
   }
 ]
