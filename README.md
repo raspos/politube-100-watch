@@ -17,4 +17,6 @@ node tools/serve.mjs
 
 입력·검토 절차: [docs/data-contract.md](docs/data-contract.md). 출처와 이식 버전: [docs/provenance.md](docs/provenance.md). 운영 및 비용: [docs/operations.md](docs/operations.md).
 
+초기 검토 자료: [공식 채널 ID를 확인한 10개 후보](docs/channel-candidates.md). 후보는 정치 성향·채널 유형·집계 포함 여부를 확정하지 않은 별도 검토 목록이며 정식 마스터에 포함하지 않는다.
+
 `python tests/browser_check.py`는 Playwright와 로컬 Chrome이 있을 때 데스크톱·모바일·메뉴·정렬·검색·상세를 검증한다. 테스트 가상 데이터는 메모리에서만 응답을 가로채며 배포 산출물에 기록하지 않는다.

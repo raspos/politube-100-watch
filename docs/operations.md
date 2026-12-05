@@ -12,6 +12,8 @@ DNS: Cloudflare CNAME politube → raspos.github.io, proxied=false(DNS only), tt
 
 기준: 2026-12-05 KST. 실제 수집 채널·기사·발언은 0건이다. 채널 마스터가 아직 없어 라이브 수치 대조·검색 오탐률·발언 추출 정확도는 측정하지 못했다. 자동화와 통계 규칙은 합성 테스트로 검증한다.
 
+사용자 요청에 따라 10개 검토 후보를 docs/channel-candidates.md와 data/review/channel_candidates.json에 정리했다. 공식 YouTube 메타데이터의 ID·표시 이름만 확인했으며 구독자·조회수는 추출하지 않았다. 후보의 정치 성향은 모두 unclassified, 채널 유형은 미확정(null), 활동 상태는 review다. data/channels.json과 공개 집계에는 추가하지 않았다.
+
 표시 제목은 폴리튜브100 WATCH. databrew 허브에서 이재명GPT·이재명 X 트래커와 함께 WATCHDOG 시리즈에 속한다. 기존 WATCH 시리즈와 별도이며 한글·영문 허브에 동일하게 적용한다.
 
 연결 점검: 기존 gaemi-index 수집 모듈로 뉴스 API HUB를 1회 호출해 정상 응답(5개 검색 결과)을 확인했다. 시험 결과는 배포 데이터에 저장하지 않았다. 채널 마스터가 없어 채널별 수집은 계속 대기 상태다.
