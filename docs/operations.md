@@ -1,5 +1,15 @@
 # 운영·배포
 
+공개 배포: https://politube.databrew.co.kr/ (GitHub Pages, HTTPS 강제).
+
+DNS: Cloudflare CNAME politube → raspos.github.io, proxied=false(DNS only), ttl=1(Auto). 기존 레코드 수정·삭제 없이 신규 등록했다. 2026-12-05 확인: HTTPS 200, HTTP 301 → HTTPS, dashboard.json 200. 인증서 approved. databrew 메인 허브의 서비스 링크도 전용 도메인으로 연결한다.
+
+저장소: https://github.com/raspos/politube-100-watch . 원래 GitHub Pages 주소는 전용 도메인으로 리다이렉트된다. 별도 Sites 미리보기는 소유자 전용으로 유지한다.
+
+검증: 데이터 규칙·수집기 단위 테스트 38개 통과. 브라우저 통합 검증 13개 통과, JavaScript 오류 0. 320·390·768·1920px에서 가로 넘침 없음. 내부 브라우저 연결 장애로 로컬 Chrome·Playwright를 사용했다. 합성 테스트 데이터는 메모리에서만 사용하고 배포 자료에 넣지 않았다.
+
+기존 gaemi-index의 네이버 키는 로컬에서 설정 여부만 확인했다. 새 저장소 Secrets로 이전하는 작업은 자격증명 전송에 대한 명시적 승인 부족으로 자동 승인 검토에서 거부되어 실행하지 않았다. YouTube 키도 미연결 상태다. 수집기와 일별 예약은 준비됐으나 실수집에는 채널 마스터·키 연결이 필요하다.
+
 기준: 2026-12-05 KST. 실제 수집 채널·기사·발언은 0건이다. 채널 마스터와 API 키가 없으므로 라이브 수치 대조·검색 오탐률·발언 추출 정확도는 측정하지 못했다. 자동화와 통계 규칙은 합성 테스트로 검증한다.
 
 100개 채널 기준 YouTube 기본 수집량: channels.list 2회 + playlistItems.list 100회 + videos.list 100회 = 약 202 quota units/일(한 채널당 최신 업로드 50개 표본, 페이징 없음). 통계만 수집하면 2회. 재시도·추가 페이지·별도 API는 증가한다. 사용량은 data/processed/usage.json에 기록하며 캐시 적중은 호출량에서 뺀다.
