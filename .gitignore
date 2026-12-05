@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.cache/
+dist/
+*.zip
+data/raw/youtube/
+data/raw/news_api/
+data/raw/quote_evidence/
+.openai/local*

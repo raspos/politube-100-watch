@@ -1,0 +1,14 @@
+{
+  "youtube": {
+    "state": "waiting",
+    "message": "채널 마스터 입력 대기",
+    "checked_at": "2026-12-05T11:05:35+09:00",
+    "last_success_at": null
+  },
+  "news": {
+    "state": "waiting",
+    "message": "채널 마스터 입력 대기 · 47개 매체 설정 완료",
+    "checked_at": "2026-12-05T11:05:35+09:00",
+    "last_success_at": null
+  }
+}

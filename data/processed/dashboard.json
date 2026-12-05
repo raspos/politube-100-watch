@@ -1,0 +1,354 @@
+{
+  "schema_version": 1,
+  "built_at": "2026-12-05T11:21:56+09:00",
+  "as_of": "2026-12-05",
+  "last_data_at": null,
+  "target_channels": 100,
+  "outlets_count": 47,
+  "registry_sha256": "7ced5b0af9041b28fe3f307f9d75230d92c80dac332b1aa96793ade79824323a",
+  "status": {
+    "youtube": {
+      "state": "waiting",
+      "message": "채널 마스터 입력 대기",
+      "checked_at": "2026-12-05T11:05:35+09:00",
+      "last_success_at": null
+    },
+    "news": {
+      "state": "waiting",
+      "message": "채널 마스터 입력 대기 · 47개 매체 설정 완료",
+      "checked_at": "2026-12-05T11:05:35+09:00",
+      "last_success_at": null
+    }
+  },
+  "channels": [],
+  "series": [],
+  "overview": {
+    "subscribers": null,
+    "subscriber_change": null,
+    "views30": null,
+    "views_change": null,
+    "superchat30": null,
+    "superchat_change": null,
+    "delta30": null,
+    "delta_change": null,
+    "nmi": null,
+    "nmi_change": null,
+    "quotes7": null,
+    "quotes_change": null,
+    "channels": 0,
+    "coverage": {
+      "subscribers": 0,
+      "views30": 0,
+      "superchat30": 0,
+      "nmi": 0
+    },
+    "growing": 0,
+    "declining": 0,
+    "top5_share": null,
+    "top10_share": null
+  },
+  "quotes": [],
+  "articles": [],
+  "events": [
+    {
+      "id": "martial-law",
+      "date": "2024-12-03",
+      "label": "비상계엄 선포",
+      "source_name": "헌법재판소 결정문",
+      "source_url": "https://law.go.kr/detcInfoP.do?detcSeq=197519",
+      "verified": true
+    },
+    {
+      "id": "impeachment-vote",
+      "date": "2024-12-14",
+      "label": "대통령 탄핵소추안 가결",
+      "source_name": "헌법재판소 결정문",
+      "source_url": "https://law.go.kr/detcInfoP.do?detcSeq=197519",
+      "verified": true
+    },
+    {
+      "id": "impeachment-ruling",
+      "date": "2025-04-04",
+      "label": "대통령 탄핵심판 인용",
+      "source_name": "헌법재판소",
+      "source_url": "https://www.ccourt.go.kr/site/kor/ex/bbs/View.do?bcIdx=4243345&cbIdx=1195",
+      "verified": true
+    },
+    {
+      "id": "presidential-election",
+      "date": "2025-06-03",
+      "label": "제21대 대통령선거",
+      "source_name": "행정안전부",
+      "source_url": "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=116942",
+      "verified": true
+    },
+    {
+      "id": "local-election",
+      "date": "2026-06-03",
+      "label": "제9회 전국동시지방선거",
+      "source_name": "행정안전부",
+      "source_url": "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=126515",
+      "verified": true
+    }
+  ],
+  "videos": [],
+  "baseline": null,
+  "news_complete": false,
+  "pending_articles": 0,
+  "pending_quotes": 0,
+  "outlets": [
+    {
+      "id": "chosun",
+      "name": "조선일보",
+      "type": "종합일간지"
+    },
+    {
+      "id": "donga",
+      "name": "동아일보",
+      "type": "종합일간지"
+    },
+    {
+      "id": "joongang",
+      "name": "중앙일보",
+      "type": "종합일간지"
+    },
+    {
+      "id": "seoul",
+      "name": "서울신문",
+      "type": "종합일간지"
+    },
+    {
+      "id": "segye",
+      "name": "세계일보",
+      "type": "종합일간지"
+    },
+    {
+      "id": "hankookilbo",
+      "name": "한국일보",
+      "type": "종합일간지"
+    },
+    {
+      "id": "kmib",
+      "name": "국민일보",
+      "type": "종합일간지"
+    },
+    {
+      "id": "kbs",
+      "name": "KBS",
+      "type": "지상파방송"
+    },
+    {
+      "id": "mbc",
+      "name": "MBC",
+      "type": "지상파방송"
+    },
+    {
+      "id": "sbs",
+      "name": "SBS",
+      "type": "지상파방송"
+    },
+    {
+      "id": "sedaily",
+      "name": "서울경제",
+      "type": "경제지"
+    },
+    {
+      "id": "mk",
+      "name": "매일경제",
+      "type": "경제지"
+    },
+    {
+      "id": "hankyung",
+      "name": "한국경제",
+      "type": "경제지"
+    },
+    {
+      "id": "edaily",
+      "name": "이데일리",
+      "type": "경제지"
+    },
+    {
+      "id": "etoday",
+      "name": "이투데이",
+      "type": "경제지"
+    },
+    {
+      "id": "asiae",
+      "name": "아시아경제",
+      "type": "경제지"
+    },
+    {
+      "id": "fnnews",
+      "name": "파이낸셜뉴스",
+      "type": "경제지"
+    },
+    {
+      "id": "heraldcorp",
+      "name": "헤럴드경제",
+      "type": "경제지"
+    },
+    {
+      "id": "ajunews",
+      "name": "아주경제",
+      "type": "경제지"
+    },
+    {
+      "id": "mt",
+      "name": "머니투데이",
+      "type": "경제지"
+    },
+    {
+      "id": "jtbc",
+      "name": "JTBC",
+      "type": "종합편성채널"
+    },
+    {
+      "id": "tvchosun",
+      "name": "TV조선",
+      "type": "종합편성채널"
+    },
+    {
+      "id": "channela",
+      "name": "채널A",
+      "type": "종합편성채널"
+    },
+    {
+      "id": "yna",
+      "name": "연합뉴스",
+      "type": "통신사"
+    },
+    {
+      "id": "newsis",
+      "name": "뉴시스",
+      "type": "통신사"
+    },
+    {
+      "id": "news1",
+      "name": "뉴스1",
+      "type": "통신사"
+    },
+    {
+      "id": "newspim",
+      "name": "뉴스핌",
+      "type": "통신사"
+    },
+    {
+      "id": "einfomax",
+      "name": "연합인포맥스",
+      "type": "경제정보"
+    },
+    {
+      "id": "etnews",
+      "name": "전자신문",
+      "type": "IT산업전문"
+    },
+    {
+      "id": "zdnet",
+      "name": "ZD넷코리아",
+      "type": "IT산업전문"
+    },
+    {
+      "id": "inews24",
+      "name": "아이뉴스24",
+      "type": "IT산업전문"
+    },
+    {
+      "id": "yonhapnewstv",
+      "name": "연합뉴스TV",
+      "type": "보도채널"
+    },
+    {
+      "id": "ytn",
+      "name": "YTN",
+      "type": "보도채널"
+    },
+    {
+      "id": "sbsbiz",
+      "name": "SBS비즈",
+      "type": "보도채널"
+    },
+    {
+      "id": "chosunbiz",
+      "name": "조선비즈",
+      "type": "경제전문"
+    },
+    {
+      "id": "econovill",
+      "name": "이코노믹리뷰",
+      "type": "경제전문"
+    },
+    {
+      "id": "joseilbo",
+      "name": "조세일보",
+      "type": "경제전문"
+    },
+    {
+      "id": "nocutnews",
+      "name": "노컷뉴스",
+      "type": "종합인터넷"
+    },
+    {
+      "id": "genews",
+      "name": "글로벌이코노믹",
+      "type": "경제지"
+    },
+    {
+      "id": "newstomato",
+      "name": "뉴스토마토",
+      "type": "경제전문"
+    },
+    {
+      "id": "dnews",
+      "name": "대한경제",
+      "type": "경제지"
+    },
+    {
+      "id": "ekn",
+      "name": "에너지경제",
+      "type": "경제전문"
+    },
+    {
+      "id": "viva100",
+      "name": "브릿지경제",
+      "type": "경제지"
+    },
+    {
+      "id": "bizwatch",
+      "name": "비즈워치",
+      "type": "경제전문"
+    },
+    {
+      "id": "sisajournale",
+      "name": "시사저널e",
+      "type": "경제전문"
+    },
+    {
+      "id": "newsprime",
+      "name": "프라임경제",
+      "type": "경제전문"
+    },
+    {
+      "id": "fntimes",
+      "name": "한국금융신문",
+      "type": "경제전문"
+    }
+  ],
+  "usage": [
+    {
+      "at": "2026-12-05T11:05:35+09:00",
+      "component": "youtube",
+      "state": "waiting",
+      "calls": 0,
+      "quota_units": 0,
+      "cost_krw": 0
+    },
+    {
+      "at": "2026-12-05T11:05:35+09:00",
+      "component": "news",
+      "state": "waiting",
+      "calls": 0,
+      "quota_units": 0,
+      "cost_krw": 0
+    }
+  ]
+}

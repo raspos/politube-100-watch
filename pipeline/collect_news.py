@@ -1,0 +1,101 @@
+"""Port gaemi-index's PressMatcher, API HUB request, cleaning and persistent merge.
+The upstream stock seeds and stock tagging are deliberately never executed.
+"""
+from __future__ import annotations
+import datetime as dt
+import importlib.util
+import os
+import sys
+from email.utils import parsedate_to_datetime
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from pipeline.common import DATA, ROOT, KST, channels, day, digest, load, now, save, status
+from pipeline.metrics import article_matches
+from bokwatch import dedupe
+
+def upstream():
+    spec = importlib.util.spec_from_file_location('gaemi_news', ROOT / 'vendor/gaemi/fetch_gaemi_news.py')
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    module.DATA_DIR = str(DATA)
+    return module
+
+def normalise(item, matcher, clean):
+    link = item.get('originallink') or item.get('link')
+    host = matcher.extract_domain(link)
+    # Require verified domain; upstream's alias fallback is insufficient for public attribution.
+    parts = host.split('.')
+    outlet = next((matcher.domain_to_outlet['.'.join(parts[i:])] for i in range(len(parts)-1) if '.'.join(parts[i:]) in matcher.domain_to_outlet), None)
+    if not outlet:
+        return None
+    raw = item.get('pubDate') or item.get('published')
+    if not raw:
+        return None
+    try:
+        try:
+            ts = parsedate_to_datetime(raw)
+        except (ValueError, TypeError):
+            ts = dt.datetime.fromisoformat(raw.replace('Z', '+00:00'))
+        if ts.tzinfo is None:
+            return None
+    except (ValueError, TypeError):
+        return None
+    return {'id': digest(link), 'title': clean(item.get('title', '')), 'summary': clean(item.get('description') or item.get('summary', ''))[:250],
+            'source_url': link, 'link': link, 'published': ts.astimezone(KST).isoformat(),
+            'press_id': outlet['id'], 'source_name': outlet['name'], 'channel_ids': [],
+            'candidate_channel_ids': [], 'verification_status': 'pending', 'collected_at': now()}
+
+def merge(old, new):
+    out = {a['id']: a for a in old}
+    for a in new:
+        if a['id'] not in out:
+            out[a['id']] = a
+    articles = list(out.values())
+    dedupe.mark(articles)
+    return sorted(articles, key=lambda a: a['published'], reverse=True)
+
+def collect():
+    selected = [c for c in channels() if c['active_status'] == 'active']
+    if not selected:
+        status('news', 'waiting', '채널 마스터 입력 대기 · 47개 매체 설정 완료')
+        return
+    mod = upstream()
+    matcher = mod.PressMatcher()
+    if len(matcher.outlets) != 47:
+        raise ValueError('47개 매체 원본 목록 불일치')
+    cid, sec = os.getenv('NAVER_CLIENT_ID'), os.getenv('NAVER_CLIENT_SECRET')
+    if not cid or not sec:
+        status('news', 'waiting', '네이버 API HUB 키 연결 대기')
+        return
+    queries = sorted({term for c in selected for term in [c['channel_name'], *c['host_names'], *c['aliases'], *c['search_keywords']] if term})
+    new, errors, calls = [], [], 0
+    for query in queries:
+        cache = ROOT / '.cache/news' / day(now()) / (digest(query) + '.json')
+        if cache.exists():
+            items = load(cache)
+        else:
+            calls += 1
+            items, error = mod.fetch_from_naver(cid, sec, query, display=100)
+            if error:
+                # Upstream exceptions may contain credential-bearing URLs; retain only a safe category.
+                errors.append({'query': query, 'reason': 'API HUB request failed'})
+                continue
+            save(cache, items)
+            save(DATA / 'raw/news_api' / day(now()) / (digest(query) + '.json'), items)
+        for item in items:
+            article = normalise(item, matcher, mod.clean_html)
+            if not article:
+                continue
+            text = article['title'] + ' ' + article['summary']
+            article['candidate_channel_ids'] = [c['channel_id'] for c in selected if article_matches(article, c) or any(n in text for n in c['host_names'])]
+            if article['candidate_channel_ids']:
+                new.append(article)
+    # Empty/error responses retain every previously valid article and success timestamp.
+    if new:
+        save(DATA / 'raw/articles.json', merge(load(DATA / 'raw/articles.json', []), new))
+    state = 'partial' if new and errors else 'ok' if new else 'failed' if errors else 'empty'
+    status('news', state, f'검색 {len(queries)}개 · 수집 {len({a["id"] for a in new})}건 · 검토 대기 · 오류 {len(errors)}건', calls)
+    save(DATA / 'review/news_errors.json', {'at': now(), 'errors': errors})
+
+if __name__ == '__main__':
+    collect()

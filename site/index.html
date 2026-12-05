@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>폴리튜브100 WATCH | databrew</title>
+<meta name="description" content="대한민국 정치·시사 유튜브 채널의 구독자, 조회수, 슈퍼챗, 뉴스언급지수와 검증된 주요 발언을 추적하는 databrew 현황판.">
+<link rel="canonical" href="https://politube.databrew.co.kr/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="databrew">
+<meta property="og:title" content="POLITUBE 100 WATCH">
+<meta property="og:description" content="숫자로 보는 대한민국 정치 유튜브">
+<meta property="og:url" content="https://politube.databrew.co.kr/">
+<meta property="og:image" content="https://politube.databrew.co.kr/og.svg">
+<meta property="og:locale" content="ko_KR">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+<script defer src="analytics.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="top"><div class="top-inner"><a class="brand" href="https://databrew.co.kr/">databrew</a><span class="series">WATCH SERIES</span><div class="top-right"><span>POLITICS / YOUTUBE</span><a href="#method">집계 기준</a></div></div></header>
+<main id="main">
+<div class="masthead"><div><h1>POLITUBE <span>100</span> WATCH</h1><p>숫자로 보는 대한민국 정치 유튜브</p></div><div class="stamp"><span id="collection-state" class="state">데이터 확인 중</span><span id="updated">최근 수집 N/A · KST</span></div></div>
+<section class="kpis" id="kpis" aria-label="핵심 지표"></section>
+<div class="coverage"><span>등록 <b id="registered">0</b> / 100 채널</span><span>수집률 <b id="coverage">N/A</b></span><span>언론사 <b>47</b></span><span class="coverage-note">구독자 수는 채널별 합계 · 중복 구독 포함</span></div>
+<nav class="tabs" aria-label="화면 선택" id="nav"></nav>
+<div id="content" aria-live="polite"><p class="load-message">현황판을 불러오는 중입니다.</p></div>
+<section id="method" class="method"><div class="section-title"><h2>집계 기준</h2><button id="method-toggle" aria-expanded="false" aria-controls="method-body">산식·출처 보기</button></div><div id="method-body" hidden>
+<div class="method-grid"><div><h3>YouTube</h3><p>공개 API 일별 스냅샷. 구독자 수는 유효숫자 3자리 절삭값이며 비공개 값은 N/A. 누적 조회수 차이는 삭제·공개 전환의 영향을 받습니다. 음수 조회수 차이는 N/A로 처리합니다.</p><a href="https://developers.google.com/youtube/data/reference/rest/v3/channels" target="_blank" rel="noopener">YouTube API 기준</a></div>
+<div><h3>뉴스언급지수 · NMI</h3><p>기간 언급 비중 ÷ 기준 기간 언급 비중 × 100. 언급 비중은 중복 제거 관련 기사 수 ÷ 47개 매체 전체 수집 기사 수. 같은 수집 범위·방식이 확인된 기간만 비교합니다. 기준값 0 또는 분모 미확보 시 N/A.</p><p id="baseline-note">기준 기간 미설정 · 2025년 연속성 검증 대기</p></div>
+<div><h3>슈퍼챗·인용</h3><p>슈퍼챗은 전체 수익·순수익과 다릅니다. 재이용 권한, 통화, 집계 시간대가 확인된 자료만 집계합니다. 발언은 기사에서 확인한 최소 인용문만 공개하며, 요약과 구분합니다.</p><a href="https://playboard.co/policies/terms" target="_blank" rel="noopener">플레이보드 이용약관</a></div>
+<div><h3>분류·표본</h3><p>검토자와 분류 근거가 없는 채널은 분류 유보. 정당·정치인·언론사 공식 채널은 본 집계에서 분리합니다. 그룹 합계는 채널 수와 누락값에 영향을 받습니다. 순위는 선택한 객관적 통계에만 근거합니다.</p><button id="outlets-toggle">47개 매체 목록</button></div></div><div id="outlets" hidden></div></div></section>
+<footer><a class="brand" href="https://databrew.co.kr/">databrew</a><span>폴리튜브100 WATCH</span><span>일별 수집 · Asia/Seoul</span><a href="downloads/channels.csv" download>CSV</a><a href="downloads/channels.json" download>JSON</a><span id="build-date"></span></footer>
+</main>
+<noscript><p>현황판을 표시하려면 JavaScript를 켜주세요. <a href="downloads/channels.json">채널 데이터 내려받기</a></p></noscript>
+</body></html>

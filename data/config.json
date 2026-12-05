@@ -1,0 +1,11 @@
+{
+  "target_channels": 100,
+  "target_groups": {"progressive": 50, "conservative": 50},
+  "outlets_expected": 47,
+  "nmi_baseline": null,
+  "news_corpus": null,
+  "historical_start_goal": "2024-01-01",
+  "collection_timezone": "Asia/Seoul",
+  "site_url": "https://politube.databrew.co.kr/",
+  "playboard_permission": null
+}

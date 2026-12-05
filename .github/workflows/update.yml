@@ -1,0 +1,57 @@
+name: politube-daily
+on:
+  schedule:
+    - cron: '17 0 * * *' # 09:17 KST, best effort
+  workflow_dispatch:
+    inputs:
+      collect:
+        type: boolean
+        default: true
+        description: 실제 API 수집 실행
+  push:
+    branches: [main]
+    paths: ['pipeline/**','site/**','data/channels.json','data/config.json','data/events.json','tests/**','requirements.txt','.github/workflows/update.yml']
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: politube-daily
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      TZ: Asia/Seoul
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python -m unittest discover -s tests -v
+      - name: 수집 또는 빌드
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}
+          NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}
+          DO_COLLECT: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.collect) }}
+        run: |
+          if [ "$DO_COLLECT" = "true" ]; then python pipeline/update.py --collect; else python pipeline/update.py; fi
+      - name: 원본·검토·가공 자료 보존
+        run: |
+          git config user.name "politube-watch-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data
+          if ! git diff --cached --quiet; then
+            git commit -m "data(politube): daily KST snapshot"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - uses: actions/deploy-pages@v4

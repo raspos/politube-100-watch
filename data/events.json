@@ -1,0 +1,7 @@
+[
+  {"id":"martial-law","date":"2024-12-03","label":"비상계엄 선포","source_name":"헌법재판소 결정문","source_url":"https://law.go.kr/detcInfoP.do?detcSeq=197519","verified":true},
+  {"id":"impeachment-vote","date":"2024-12-14","label":"대통령 탄핵소추안 가결","source_name":"헌법재판소 결정문","source_url":"https://law.go.kr/detcInfoP.do?detcSeq=197519","verified":true},
+  {"id":"impeachment-ruling","date":"2025-04-04","label":"대통령 탄핵심판 인용","source_name":"헌법재판소","source_url":"https://www.ccourt.go.kr/site/kor/ex/bbs/View.do?bcIdx=4243345&cbIdx=1195","verified":true},
+  {"id":"presidential-election","date":"2025-06-03","label":"제21대 대통령선거","source_name":"행정안전부","source_url":"https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=116942","verified":true},
+  {"id":"local-election","date":"2026-06-03","label":"제9회 전국동시지방선거","source_name":"행정안전부","source_url":"https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=126515","verified":true}
+]

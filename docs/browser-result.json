@@ -1,0 +1,19 @@
+{
+  "passed": 13,
+  "checks": [
+    "navigation:channels",
+    "navigation:trends",
+    "navigation:money",
+    "navigation:media",
+    "navigation:quotes",
+    "navigation:events",
+    "navigation:overview",
+    "periods,methods,47-outlet-list",
+    "mobile:390px,no-overflow,kpis-first-screen",
+    "responsive:320",
+    "responsive:768",
+    "responsive:1920",
+    "synthetic:sort,search,detail,orientation-filter"
+  ],
+  "page_errors": []
+}

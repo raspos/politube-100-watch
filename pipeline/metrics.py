@@ -1,0 +1,121 @@
+"""Strict missing-data arithmetic. Search results never supply the NMI denominator."""
+from __future__ import annotations
+import datetime as dt
+from .common import channels, complete_sum, day, digest, pct
+
+def offset(date, days):
+    return (dt.date.fromisoformat(date) + dt.timedelta(days=days)).isoformat()
+
+def snapshot_at(snapshots, cid, date):
+    values = [s for s in snapshots if s['channel_id'] == cid and s['date'] == date and s.get('source_url')]
+    return max(values, key=lambda s: s['collected_at']) if values else None
+
+def change(snapshots, cid, date, days, key):
+    a, b = snapshot_at(snapshots, cid, date), snapshot_at(snapshots, cid, offset(date, -days))
+    if not a or not b or a.get(key) is None or b.get(key) is None:
+        return None
+    value = a[key] - b[key]
+    # Cumulative view totals can fall after deletions; those deltas are not negative views.
+    return value if key != 'views' or value >= 0 else None
+
+def window_dates(start, end):
+    return [offset(start, n) for n in range((dt.date.fromisoformat(end) - dt.date.fromisoformat(start)).days + 1)]
+
+def article_matches(article, channel):
+    text = article.get('title', '') + ' ' + article.get('summary', '')
+    compact = ''.join(text.split()).lower()
+    if any(''.join(k.split()).lower() in compact for k in channel['exclusion_keywords'] if k):
+        return False
+    # A host's name alone is ambiguous: it enters the review queue, not published metrics.
+    terms = [channel['channel_name'], *channel['aliases'], *channel['search_keywords']]
+    return any(len(''.join(k.split())) >= 3 and ''.join(k.split()).lower() in compact for k in terms if k)
+
+def unique_articles(articles, ids=None):
+    eligible = [a for a in articles if not a.get('dup_of') and a.get('verification_status') == 'verified']
+    if ids is not None:
+        eligible = [a for a in eligible if set(a.get('channel_ids', [])) & set(ids)]
+    return list({a['id']: a for a in eligible}.values())
+
+def nmi(articles, corpus, ids, start, end, baseline):
+    if not corpus or not baseline or not baseline.get('verified') or not corpus.get('continuity_verified'):
+        return None
+    fingerprint = corpus.get('registry_sha256')
+    if not fingerprint or fingerprint != baseline.get('registry_sha256') or fingerprint != corpus.get('current_registry_sha256'):
+        return None
+    if corpus.get('method_id') != baseline.get('method_id'):
+        return None
+    daily = {r['date']: r for r in corpus.get('daily', [])}
+    def share(a, b):
+        dates = window_dates(a, b)
+        if not dates or any(d not in daily or not daily[d].get('complete') or daily[d].get('outlets_count') != 47 or daily[d].get('total_unique_articles', 0) <= 0 for d in dates):
+            return None
+        # Article IDs in the corpus must use the same deduplication method as numerator.
+        universe = set().union(*(set(daily[d].get('article_ids', [])) for d in dates))
+        if any(len(set(daily[d].get('article_ids', []))) != daily[d]['total_unique_articles'] for d in dates):
+            return None
+        related = {r['id'] for r in unique_articles(articles, ids) if a <= day(r['published']) <= b}
+        if not related <= universe:
+            return None
+        return len(related) / len(universe) if universe else None
+    current = share(start, end)
+    base = share(baseline['start'], baseline['end'])
+    return current / base * 100 if current is not None and base is not None and base > 0 else None
+
+def period_news(articles, ids, start, end, available=False):
+    if not available:
+        return None
+    return len([a for a in unique_articles(articles, ids) if start <= day(a['published']) <= end])
+
+def money_total(records, cid, start, end):
+    rows = {r['date']: r for r in records if r['channel_id'] == cid and r.get('verified') and r.get('permission_reference') and r.get('source_url') and r.get('currency') == 'KRW' and r.get('period_timezone') == 'Asia/Seoul'}
+    dates = window_dates(start, end)
+    if any(d not in rows or not rows[d].get('complete') or rows[d].get('amount') is None for d in dates):
+        return None
+    return sum(rows[d]['amount'] for d in dates)
+
+def channel_metrics(c, snapshots, articles, quotes, money, corpus, baseline, date, news_available):
+    cid = c['channel_id']
+    latest = snapshot_at(snapshots, cid, date) or {}
+    subs = latest.get('subscribers')
+    v30 = change(snapshots, cid, date, 30, 'views')
+    prev30 = change(snapshots, cid, offset(date, -30), 30, 'views')
+    prior = snapshot_at(snapshots, cid, offset(date, -30)) or {}
+    # An observed maximum is not an all-time maximum.
+    peak = c.get('verified_all_time_peak')
+    peak = peak if peak and peak.get('verified') and peak.get('source_url') and peak.get('value', -1) >= (subs or 0) else None
+    start = offset(date, -29)
+    q30 = [q for q in quotes if q['channel_id'] == cid and q.get('verification_status') == 'verified' and q.get('spoken_at') and start <= day(q['spoken_at']) <= date]
+    return {**c, 'subscribers': subs, 'delta7': change(snapshots, cid, date, 7, 'subscribers'),
+            'delta30': change(snapshots, cid, date, 30, 'subscribers'), 'subscriber_growth': pct(subs, prior.get('subscribers')),
+            'peak': peak['value'] if peak else None, 'drawdown': pct(subs, peak['value']) if peak else None,
+            'observed_peak': max([s['subscribers'] for s in snapshots if s['channel_id'] == cid and s.get('subscribers') is not None], default=None),
+            'views30': v30, 'views_growth': pct(v30, prev30), 'superchat30': money_total(money, cid, start, date),
+            'news30': period_news(articles, [cid], start, date, news_available),
+            'news_growth': pct(period_news(articles, [cid], start, date, news_available), period_news(articles, [cid], offset(date, -59), offset(date, -30), news_available)),
+            'nmi': nmi(articles, corpus, [cid], start, date, baseline), 'quotes30': len(q30) if news_available else None,
+            'views_per_subscriber': v30 / subs if v30 is not None and subs else None,
+            'source_url': latest.get('source_url'), 'collected_at': latest.get('collected_at'),
+            'history': sorted([s for s in snapshots if s['channel_id'] == cid], key=lambda s: s['date'])}
+
+def overview(rows, snapshots, articles, quotes, corpus, baseline, date, news_available, money=None):
+    selected = [r for r in rows if r['included']]
+    ids = [r['channel_id'] for r in selected]
+    subscribers = complete_sum(r['subscribers'] for r in selected)
+    old_subs = complete_sum((snapshot_at(snapshots, cid, offset(date, -30)) or {}).get('subscribers') for cid in ids)
+    views = complete_sum(r['views30'] for r in selected)
+    old_views = complete_sum(change(snapshots, cid, offset(date, -30), 30, 'views') for cid in ids)
+    delta = complete_sum(r['delta30'] for r in selected)
+    old_delta = complete_sum(change(snapshots, cid, offset(date, -30), 30, 'subscribers') for cid in ids)
+    sc = complete_sum(r['superchat30'] for r in selected)
+    old_sc = complete_sum(money_total(money or [], cid, offset(date, -59), offset(date, -30)) for cid in ids)
+    nmi_value = nmi(articles, corpus, ids, offset(date, -29), date, baseline) if ids else None
+    old_nmi = nmi(articles, corpus, ids, offset(date, -59), offset(date, -30), baseline) if ids else None
+    q7 = [q for q in quotes if q['channel_id'] in ids and q.get('spoken_at') and offset(date, -6) <= day(q['spoken_at']) <= date]
+    pq7 = [q for q in quotes if q['channel_id'] in ids and q.get('spoken_at') and offset(date, -13) <= day(q['spoken_at']) <= offset(date, -7)]
+    return {'subscribers': subscribers, 'subscriber_change': pct(subscribers, old_subs), 'views30': views, 'views_change': pct(views, old_views),
+            'superchat30': sc, 'superchat_change': pct(sc, old_sc), 'delta30': delta, 'delta_change': pct(delta, old_delta), 'nmi': nmi_value, 'nmi_change': pct(nmi_value, old_nmi),
+            'quotes7': len(q7) if news_available and ids else None, 'quotes_change': pct(len(q7), len(pq7)) if news_available else None,
+            'channels': len(selected), 'coverage': {k: sum(r[k] is not None for r in selected) for k in ['subscribers','views30','superchat30','nmi']},
+            'growing': sum((r['delta30'] or 0) > 0 for r in selected), 'declining': sum((r['delta30'] or 0) < 0 for r in selected),
+            'top5_share': sum(sorted([r['views30'] for r in selected], reverse=True)[:5]) / views * 100 if views else None,
+            'top10_share': sum(sorted([r['views30'] for r in selected], reverse=True)[:10]) / views * 100 if views else None}
