@@ -6,7 +6,9 @@ DNS: Cloudflare CNAME politube → raspos.github.io, proxied=false(DNS only), tt
 
 저장소: https://github.com/raspos/politube-100-watch . 원래 GitHub Pages 주소는 전용 도메인으로 리다이렉트된다. 별도 Sites 미리보기는 소유자 전용으로 유지한다.
 
-검증: 데이터 규칙·수집기 단위 테스트 38개 통과. 브라우저 통합 검증 13개 통과, JavaScript 오류 0. 320·390·768·1920px에서 가로 넘침 없음. 내부 브라우저 연결 장애로 로컬 Chrome·Playwright를 사용했다. 합성 테스트 데이터는 메모리에서만 사용하고 배포 자료에 넣지 않았다.
+검증: 데이터 규칙·수집기·뉴스 시험 수집 회귀 테스트 48개 통과. 브라우저 통합 검증 13개 통과, JavaScript 오류 0. 320·390·768·1920px에서 가로 넘침 없음. 내부 브라우저 연결 장애로 로컬 Chrome·Playwright를 사용했다. 합성 테스트 데이터는 메모리에서만 사용하고 배포 자료에 넣지 않았다.
+
+2026-12-05 뉴스 시험 수집 변경 게시 후 Pages 갱신은 실패했다. 실행 47503060138(최초·재시도)과 새 실행 47503436938 모두 테스트·빌드·자료 저장·아티팩트 업로드는 성공했으나 deploy-pages에서 실패했다. API 상태는 deployment_failed, 상세 error/message는 null이었다. 마지막 정상 사이트는 HTTPS 200이며 DNS·HTTPS 설정은 유지했다. 원인 미확인 상태로 설정을 임의 변경하거나 실패를 성공으로 표시하지 않는다. 공개 검수 보고서와 소스 게시에는 영향이 없으며 사이트 갱신은 다음 정상 배포가 필요하다.
 
 사용자의 후속 진행 지시에 따라 기존 gaemi-index의 NAVER_CLIENT_ID·NAVER_CLIENT_SECRET을 암호화해 이 저장소의 Actions Secrets로 연결했다. 키 값은 로그·소스·파일에 남기지 않았다. YouTube 키는 미연결 상태이며, 실수집에는 채널 마스터가 필요하다.
 
