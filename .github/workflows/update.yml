@@ -26,6 +26,10 @@ jobs:
       TZ: Asia/Seoul
     steps:
       - uses: actions/checkout@v4
+        with:
+          # A queued dispatch must include data committed by the preceding run.
+          # The event SHA can predate that commit and conflict on generated JSON.
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'

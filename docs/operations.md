@@ -16,6 +16,8 @@ DNS: Cloudflare CNAME politube → raspos.github.io, proxied=false(DNS only), tt
 
 연결 점검: 기존 gaemi-index 수집 모듈로 뉴스 API HUB를 1회 호출해 정상 응답(5개 검색 결과)을 확인했다. 시험 결과는 배포 데이터에 저장하지 않았다. 채널 마스터가 없어 채널별 수집은 계속 대기 상태다.
 
+예약·수동 실행은 시작 시 최신 main을 체크아웃한다. 앞선 실행이 저장한 가공 자료를 대기 중인 실행이 누락해 JSON rebase 충돌을 일으키는 문제를 방지한다.
+
 100개 채널 기준 YouTube 기본 수집량: channels.list 2회 + playlistItems.list 100회 + videos.list 100회 = 약 202 quota units/일(한 채널당 최신 업로드 50개 표본, 페이징 없음). 통계만 수집하면 2회. 재시도·추가 페이지·별도 API는 증가한다. 사용량은 data/processed/usage.json에 기록하며 캐시 적중은 호출량에서 뺀다.
 
 네이버 API HUB 호출 수는 마스터에서 중복 제거한 채널명·진행자·별칭·검색어 개수에 따른다. 쿼리당 최신 100건 검색만 하므로 전체 기사량·완전한 과거 뉴스 아카이브가 아니다. 47개 매체 전체 기사량은 기존 전체 수집 코퍼스를 별도로 입력해야 한다.
