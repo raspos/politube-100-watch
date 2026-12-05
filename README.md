@@ -19,4 +19,6 @@ node tools/serve.mjs
 
 초기 검토 자료: [공식 채널 ID를 확인한 10개 후보](docs/channel-candidates.md). 후보는 정치 성향·채널 유형·집계 포함 여부를 확정하지 않은 별도 검토 목록이며 정식 마스터에 포함하지 않는다.
 
+뉴스 시험 수집: [검수 보고서](docs/news-pilot.md). `python pipeline/pilot_news.py --display 20`은 환경변수의 뉴스 키를 사용해 최대 10개 후보의 채널명·진행자를 검색한다. 미검증 제목·요약·인용문은 Git에서 제외한 `data/review/news_pilot_private/`에만 저장하며, 공개 자료에는 요약 건수만 포함한다. 본 수집 자료와 NMI에 합산하지 않는다.
+
 `python tests/browser_check.py`는 Playwright와 로컬 Chrome이 있을 때 데스크톱·모바일·메뉴·정렬·검색·상세를 검증한다. 테스트 가상 데이터는 메모리에서만 응답을 가로채며 배포 산출물에 기록하지 않는다.

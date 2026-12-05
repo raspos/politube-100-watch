@@ -20,12 +20,15 @@ def upstream():
     module.DATA_DIR = str(DATA)
     return module
 
+def verified_outlet(link, matcher):
+    # A parent can host several publications (e.g. a daily paper and a weekly).
+    # Use verified hosts only; never inherit a publication name from a parent domain.
+    hosts={matcher.extract_domain('https://'+domain):outlet for domain,outlet in matcher.domain_to_outlet.items()}
+    return hosts.get(matcher.extract_domain(link))
+
 def normalise(item, matcher, clean):
     link = item.get('originallink') or item.get('link')
-    host = matcher.extract_domain(link)
-    # Require verified domain; upstream's alias fallback is insufficient for public attribution.
-    parts = host.split('.')
-    outlet = next((matcher.domain_to_outlet['.'.join(parts[i:])] for i in range(len(parts)-1) if '.'.join(parts[i:]) in matcher.domain_to_outlet), None)
+    outlet = verified_outlet(link,matcher)
     if not outlet:
         return None
     raw = item.get('pubDate') or item.get('published')

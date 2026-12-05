@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "pilot_only": true,
+  "collected_at": "2026-12-05T18:11:06+09:00",
+  "last_success_at": "2026-12-05T18:11:06+09:00",
+  "outlets_registry_count": 47,
+  "candidate_channels": 10,
+  "planned_queries": 20,
+  "api_calls": 0,
+  "cache_hits": 20,
+  "api_errors": 0,
+  "raw_items_returned": 400,
+  "accepted_items_before_url_dedupe": 129,
+  "rejected_items_before_url_dedupe": 271,
+  "stored_unique_urls": 90,
+  "duplicate_articles": 1,
+  "deduplicated_articles": 89,
+  "quote_candidates": 71,
+  "verified_quotes": 0,
+  "manual_reviewed_articles": 3,
+  "precision": null,
+  "full_article_reviewed_articles": 0,
+  "nmi": null,
+  "nmi_denominator_available": false,
+  "published_articles": 0,
+  "published_quotes": 0,
+  "estimated_api_cost_krw": null,
+  "by_channel": [
+    {
+      "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+      "channel_name": "김어준의 겸손은힘들다 뉴스공장",
+      "lexical_candidates": 12,
+      "host_only_candidates": 12,
+      "ambiguous_short_name_candidates": 0,
+      "excluded_keyword_candidates": 0
+    },
+    {
+      "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+      "channel_name": "김용민TV",
+      "lexical_candidates": 0,
+      "host_only_candidates": 12,
+      "ambiguous_short_name_candidates": 0,
+      "excluded_keyword_candidates": 0
+    },
+    {
+      "channel_id": "UCIMv9bOOGWGIfg6wPcRLItQ",
+      "channel_name": "박시영TV",
+      "lexical_candidates": 7,
+      "host_only_candidates": 1,
+      "ambiguous_short_name_candidates": 0,
+      "excluded_keyword_candidates": 0
+    },
+    {
+      "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+      "channel_name": "이동형TV",
+      "lexical_candidates": 5,
+      "host_only_candidates": 9,
+      "ambiguous_short_name_candidates": 0,
+      "excluded_keyword_candidates": 0
+    },
+    {
+      "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+      "channel_name": "[공식] 새날",
+      "lexical_candidates": 0,
+      "host_only_candidates": 2,
+      "ambiguous_short_name_candidates": 8,
+      "excluded_keyword_candidates": 0
+    },
+    {
+      "channel_id": "UCFWIofVBqseX6Bmd9Dn7kgg",
+      "channel_name": "성창경TV",
+      "lexical_candidates": 0,
+      "host_only_candidates": 1,
+      "ambiguous_short_name_candidates": 0,
+      "excluded_keyword_candidates": 0
+    },
+    {
+      "channel_id": "UCM8BcGB6BWKq3utIMhGKnUA",
+      "channel_name": "고성국TV",
+      "lexical_candidates": 15,
+      "host_only_candidates": 4,
+      "ambiguous_short_name_candidates": 0,
+      "excluded_keyword_candidates": 0
+    },
+    {
+      "channel_id": "UC8SZ88GQa9XWwZxLNibO3ug",
+      "channel_name": "배승희 변호사",
+      "lexical_candidates": 13,
+      "host_only_candidates": 1,
+      "ambiguous_short_name_candidates": 0,
+      "excluded_keyword_candidates": 0
+    },
+    {
+      "channel_id": "UCbgqDFODvh-q38ouzoKKkVA",
+      "channel_name": "신인균의 국방TV",
+      "lexical_candidates": 1,
+      "host_only_candidates": 3,
+      "ambiguous_short_name_candidates": 0,
+      "excluded_keyword_candidates": 0
+    },
+    {
+      "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+      "channel_name": "[팟빵] 최욱의 매불쇼",
+      "lexical_candidates": 6,
+      "host_only_candidates": 7,
+      "ambiguous_short_name_candidates": 0,
+      "excluded_keyword_candidates": 0
+    }
+  ],
+  "by_outlet": {
+    "세계일보": 4,
+    "TV조선": 9,
+    "이데일리": 3,
+    "뉴스1": 3,
+    "브릿지경제": 4,
+    "조세일보": 2,
+    "한국경제": 3,
+    "ZD넷코리아": 1,
+    "조선일보": 4,
+    "전자신문": 1,
+    "이투데이": 1,
+    "YTN": 4,
+    "중앙일보": 6,
+    "뉴시스": 2,
+    "동아일보": 3,
+    "연합뉴스": 1,
+    "연합뉴스TV": 3,
+    "채널A": 1,
+    "한국금융신문": 2,
+    "이코노믹리뷰": 1,
+    "대한경제": 1,
+    "머니투데이": 2,
+    "서울경제": 1,
+    "노컷뉴스": 9,
+    "한국일보": 13,
+    "국민일보": 1,
+    "매일경제": 2,
+    "에너지경제": 1,
+    "아주경제": 1
+  },
+  "publication_range": {
+    "earliest": "2024-03-10T11:40:00+09:00",
+    "latest": "2026-12-05T17:42:00+09:00"
+  },
+  "candidate_scope": {
+    "lexical_candidate_articles": 40,
+    "host_only_review_articles": 43,
+    "short_name_review_articles": 6,
+    "unmatched_review_articles": 0
+  },
+  "state": "ok",
+  "quarantined_prior_articles": 16,
+  "total_api_calls": 20
+}

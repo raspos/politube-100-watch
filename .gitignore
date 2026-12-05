@@ -8,4 +8,5 @@ dist/
 data/raw/youtube/
 data/raw/news_api/
 data/raw/quote_evidence/
+data/review/news_pilot_private/
 .openai/local*

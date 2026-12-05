@@ -10,7 +10,9 @@ DNS: Cloudflare CNAME politube → raspos.github.io, proxied=false(DNS only), tt
 
 사용자의 후속 진행 지시에 따라 기존 gaemi-index의 NAVER_CLIENT_ID·NAVER_CLIENT_SECRET을 암호화해 이 저장소의 Actions Secrets로 연결했다. 키 값은 로그·소스·파일에 남기지 않았다. YouTube 키는 미연결 상태이며, 실수집에는 채널 마스터가 필요하다.
 
-기준: 2026-12-05 KST. 실제 수집 채널·기사·발언은 0건이다. 채널 마스터가 아직 없어 라이브 수치 대조·검색 오탐률·발언 추출 정확도는 측정하지 못했다. 자동화와 통계 규칙은 합성 테스트로 검증한다.
+기준: 2026-12-05 KST. 공개 집계에 승인된 채널·기사·발언은 0건이다. 채널 마스터가 아직 없어 YouTube 수치 대조는 진행하지 못했다. 제한된 뉴스 시험 표본은 별도로 확보했으며 원문 본문 검증 전 검색 오탐률·발언 추출 정확도는 측정하지 않았다.
+
+뉴스 시험 수집은 API 20회, 검색 결과 400건(검색어 간 중복 포함), 검증된 호스트 기준 고유 URL 90건, 중복 제거 후 검토 표본 89건을 확보했다. 인용문 후보는 71건이며 공개 승인은 0건이다. 제목·요약 3건의 검토를 기록했고 원문 본문 검토는 미완료다. 시험 자료는 로컬 전용 폴더에 보관하고 집계 요약만 버전 관리한다. 상세 범위와 한계는 docs/news-pilot.md를 참조한다.
 
 사용자 요청에 따라 10개 검토 후보를 docs/channel-candidates.md와 data/review/channel_candidates.json에 정리했다. 공식 YouTube 메타데이터의 ID·표시 이름만 확인했으며 구독자·조회수는 추출하지 않았다. 후보의 정치 성향은 모두 unclassified, 채널 유형은 미확정(null), 활동 상태는 review다. data/channels.json과 공개 집계에는 추가하지 않았다.
 
