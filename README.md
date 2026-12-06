@@ -1,6 +1,6 @@
 # 폴리튜브100 WATCH
 
-databrew WATCHDOG 시리즈의 정치·시사 유튜브 현황판. 47개 매체 원본 레지스트리와 기존 WATCH 수집 모듈을 재사용한다. 공식 채널명·ID를 대조한 100개를 등록했다. 외부 명시적 분류는 진보 21·보수 42·분류 유보 37개다. 선정 자료의 구독자 관측값과 YouTube API 실측은 분리한다.
+databrew WATCHDOG 시리즈의 정치·시사 유튜브 현황판. 47개 매체 원본 레지스트리와 기존 WATCH 수집 모듈을 재사용한다. 공식 채널명·ID를 대조한 100개를 등록했다. 외부 명시적 분류는 진보 27·보수 49·분류 유보 24개다. 선정 자료의 구독자 관측값과 YouTube API 실측은 분리한다.
 
 ```powershell
 python -m pip install -r requirements.txt

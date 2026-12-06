@@ -3100,11 +3100,22 @@
       "전옥현"
     ],
     "aliases": [],
-    "political_orientation": "unclassified",
-    "classification_sources": [],
-    "classification_date": null,
-    "classification_verified": false,
-    "classification_reviewed_by": null,
+    "political_orientation": "conservative",
+    "classification_sources": [
+      {
+        "title": "시사저널 · 원문 도표의 보수 채널 분류",
+        "url": "https://v.daum.net/v/20250926140147085",
+        "orientation": "conservative",
+        "published_at": "2025-09-26",
+        "observed_at": "2026-12-06T18:46:49+09:00",
+        "source_scope": "channel",
+        "figure_url": "https://t1.daumcdn.net/news/202509/26/sisapress/20250926140154088evew.jpg",
+        "figure_row": 7
+      }
+    ],
+    "classification_date": "2026-12-06",
+    "classification_verified": true,
+    "classification_reviewed_by": "databrew/source-crosscheck-2026-12-06",
     "channel_type": "independent",
     "search_keywords": [
       "전옥현 안보정론TV"
@@ -3132,7 +3143,9 @@
       "reason": "공개 정치·시사 목록과 공식 채널 신원 대조"
     },
     "host_search_enabled": false,
-    "host_evidence": []
+    "host_evidence": [],
+    "classification_review_note": "기사 원문·표 또는 인터뷰와 공식 채널 신원을 대조. 원문 전체·이미지·기사의 구독자 및 수익 수치는 재배포하지 않음.",
+    "classification_last_reviewed_at": "2026-12-06T18:46:49+09:00"
   },
   {
     "channel_id": "UCuCECsh_wb-C4loI4xboWVw",
@@ -3140,11 +3153,22 @@
     "channel_url": "https://www.youtube.com/channel/UCuCECsh_wb-C4loI4xboWVw",
     "host_names": [],
     "aliases": [],
-    "political_orientation": "unclassified",
-    "classification_sources": [],
-    "classification_date": null,
-    "classification_verified": false,
-    "classification_reviewed_by": null,
+    "political_orientation": "conservative",
+    "classification_sources": [
+      {
+        "title": "시사저널 · 원문 도표의 보수 채널 분류",
+        "url": "https://v.daum.net/v/20250926140147085",
+        "orientation": "conservative",
+        "published_at": "2025-09-26",
+        "observed_at": "2026-12-06T18:46:49+09:00",
+        "source_scope": "channel",
+        "figure_url": "https://t1.daumcdn.net/news/202509/26/sisapress/20250926140154088evew.jpg",
+        "figure_row": 10
+      }
+    ],
+    "classification_date": "2026-12-06",
+    "classification_verified": true,
+    "classification_reviewed_by": "databrew/source-crosscheck-2026-12-06",
     "channel_type": "independent",
     "search_keywords": [
       "젊은시각"
@@ -3172,7 +3196,9 @@
       "reason": "공개 정치·시사 목록과 공식 채널 신원 대조"
     },
     "host_search_enabled": false,
-    "host_evidence": []
+    "host_evidence": [],
+    "classification_review_note": "기사 원문·표 또는 인터뷰와 공식 채널 신원을 대조. 원문 전체·이미지·기사의 구독자 및 수익 수치는 재배포하지 않음.",
+    "classification_last_reviewed_at": "2026-12-06T18:46:49+09:00"
   },
   {
     "channel_id": "UCnj0yVadEmXKcUN5ztUY4uw",
@@ -3182,11 +3208,22 @@
       "백운기"
     ],
     "aliases": [],
-    "political_orientation": "unclassified",
-    "classification_sources": [],
-    "classification_date": null,
-    "classification_verified": false,
-    "classification_reviewed_by": null,
+    "political_orientation": "progressive",
+    "classification_sources": [
+      {
+        "title": "시사저널 · 원문 도표의 진보 채널 분류",
+        "url": "https://v.daum.net/v/20250926140147085",
+        "orientation": "progressive",
+        "published_at": "2025-09-26",
+        "observed_at": "2026-12-06T18:46:49+09:00",
+        "source_scope": "channel",
+        "figure_url": "https://t1.daumcdn.net/news/202509/26/sisapress/20250926140154088evew.jpg",
+        "figure_row": 9
+      }
+    ],
+    "classification_date": "2026-12-06",
+    "classification_verified": true,
+    "classification_reviewed_by": "databrew/source-crosscheck-2026-12-06",
     "channel_type": "independent",
     "search_keywords": [
       "백운기의 정어리TV"
@@ -3214,7 +3251,9 @@
       "reason": "공개 정치·시사 목록과 공식 채널 신원 대조"
     },
     "host_search_enabled": false,
-    "host_evidence": []
+    "host_evidence": [],
+    "classification_review_note": "기사 원문·표 또는 인터뷰와 공식 채널 신원을 대조. 원문 전체·이미지·기사의 구독자 및 수익 수치는 재배포하지 않음.",
+    "classification_last_reviewed_at": "2026-12-06T18:46:49+09:00"
   },
   {
     "channel_id": "UCMNGwNS4yCEsCCyu2soQDrQ",
@@ -3282,11 +3321,20 @@
       "강신업"
     ],
     "aliases": [],
-    "political_orientation": "unclassified",
-    "classification_sources": [],
-    "classification_date": null,
-    "classification_verified": false,
-    "classification_reviewed_by": null,
+    "political_orientation": "conservative",
+    "classification_sources": [
+      {
+        "title": "머니투데이 · 강신업TV 운영자 보수성향 유튜버 명시",
+        "url": "https://www.mt.co.kr/politics/2023/02/06/2023020608153927551",
+        "orientation": "conservative",
+        "published_at": "2023-02-06",
+        "observed_at": "2026-12-06T18:46:49+09:00",
+        "source_scope": "channel"
+      }
+    ],
+    "classification_date": "2026-12-06",
+    "classification_verified": true,
+    "classification_reviewed_by": "databrew/source-crosscheck-2026-12-06",
     "channel_type": "independent",
     "search_keywords": [
       "강신업TV"
@@ -3314,7 +3362,9 @@
       "reason": "공개 정치·시사 목록과 공식 채널 신원 대조"
     },
     "host_search_enabled": false,
-    "host_evidence": []
+    "host_evidence": [],
+    "classification_review_note": "기사 원문·표 또는 인터뷰와 공식 채널 신원을 대조. 원문 전체·이미지·기사의 구독자 및 수익 수치는 재배포하지 않음.",
+    "classification_last_reviewed_at": "2026-12-06T18:46:49+09:00"
   },
   {
     "channel_id": "UCvm91pJsxBES2xBpvVPyeyg",
@@ -3322,11 +3372,22 @@
     "channel_url": "https://www.youtube.com/channel/UCvm91pJsxBES2xBpvVPyeyg",
     "host_names": [],
     "aliases": [],
-    "political_orientation": "unclassified",
-    "classification_sources": [],
-    "classification_date": null,
-    "classification_verified": false,
-    "classification_reviewed_by": null,
+    "political_orientation": "progressive",
+    "classification_sources": [
+      {
+        "title": "시사저널 · 원문 도표의 진보 채널 분류",
+        "url": "https://v.daum.net/v/20250926140147085",
+        "orientation": "progressive",
+        "published_at": "2025-09-26",
+        "observed_at": "2026-12-06T18:46:49+09:00",
+        "source_scope": "channel",
+        "figure_url": "https://t1.daumcdn.net/news/202509/26/sisapress/20250926140154088evew.jpg",
+        "figure_row": 20
+      }
+    ],
+    "classification_date": "2026-12-06",
+    "classification_verified": true,
+    "classification_reviewed_by": "databrew/source-crosscheck-2026-12-06",
     "channel_type": "independent",
     "search_keywords": [
       "황기자"
@@ -3354,7 +3415,9 @@
       "reason": "공개 정치·시사 목록과 공식 채널 신원 대조"
     },
     "host_search_enabled": false,
-    "host_evidence": []
+    "host_evidence": [],
+    "classification_review_note": "기사 원문·표 또는 인터뷰와 공식 채널 신원을 대조. 원문 전체·이미지·기사의 구독자 및 수익 수치는 재배포하지 않음.",
+    "classification_last_reviewed_at": "2026-12-06T18:46:49+09:00"
   },
   {
     "channel_id": "UC9Hlfu1tksuFbo2peL1ohnA",
@@ -3364,11 +3427,20 @@
       "최병묵"
     ],
     "aliases": [],
-    "political_orientation": "unclassified",
-    "classification_sources": [],
-    "classification_date": null,
-    "classification_verified": false,
-    "classification_reviewed_by": null,
+    "political_orientation": "conservative",
+    "classification_sources": [
+      {
+        "title": "미디어오늘 · 보수 성향 친한계 채널 명시",
+        "url": "https://v.daum.net/v/uPypdzKplH",
+        "orientation": "conservative",
+        "published_at": "2026-05-13",
+        "observed_at": "2026-12-06T18:46:49+09:00",
+        "source_scope": "channel"
+      }
+    ],
+    "classification_date": "2026-12-06",
+    "classification_verified": true,
+    "classification_reviewed_by": "databrew/source-crosscheck-2026-12-06",
     "channel_type": "independent",
     "search_keywords": [
       "최병묵의 FACT"
@@ -3396,7 +3468,9 @@
       "reason": "공개 정치·시사 목록과 공식 채널 신원 대조"
     },
     "host_search_enabled": false,
-    "host_evidence": []
+    "host_evidence": [],
+    "classification_review_note": "기사 원문·표 또는 인터뷰와 공식 채널 신원을 대조. 원문 전체·이미지·기사의 구독자 및 수익 수치는 재배포하지 않음.",
+    "classification_last_reviewed_at": "2026-12-06T18:46:49+09:00"
   },
   {
     "channel_id": "UCUFpe4kv7GRPEddLfCJOIzQ",
@@ -3404,11 +3478,22 @@
     "channel_url": "https://www.youtube.com/channel/UCUFpe4kv7GRPEddLfCJOIzQ",
     "host_names": [],
     "aliases": [],
-    "political_orientation": "unclassified",
-    "classification_sources": [],
-    "classification_date": null,
-    "classification_verified": false,
-    "classification_reviewed_by": null,
+    "political_orientation": "progressive",
+    "classification_sources": [
+      {
+        "title": "시사저널 · 원문 도표의 진보 채널 분류",
+        "url": "https://v.daum.net/v/20250926140147085",
+        "orientation": "progressive",
+        "published_at": "2025-09-26",
+        "observed_at": "2026-12-06T18:46:49+09:00",
+        "source_scope": "channel",
+        "figure_url": "https://t1.daumcdn.net/news/202509/26/sisapress/20250926140154088evew.jpg",
+        "figure_row": 16
+      }
+    ],
+    "classification_date": "2026-12-06",
+    "classification_verified": true,
+    "classification_reviewed_by": "databrew/source-crosscheck-2026-12-06",
     "channel_type": "independent",
     "search_keywords": [
       "사장남천동"
@@ -3436,7 +3521,9 @@
       "reason": "공개 정치·시사 목록과 공식 채널 신원 대조"
     },
     "host_search_enabled": false,
-    "host_evidence": []
+    "host_evidence": [],
+    "classification_review_note": "기사 원문·표 또는 인터뷰와 공식 채널 신원을 대조. 원문 전체·이미지·기사의 구독자 및 수익 수치는 재배포하지 않음.",
+    "classification_last_reviewed_at": "2026-12-06T18:46:49+09:00"
   },
   {
     "channel_id": "UCsjGfJ_ei96DWUFjdp7AKqA",
@@ -3478,7 +3565,9 @@
       "reason": "공개 정치·시사 목록과 공식 채널 신원 대조"
     },
     "host_search_enabled": false,
-    "host_evidence": []
+    "host_evidence": [],
+    "classification_last_reviewed_at": "2026-12-06T18:46:49+09:00",
+    "classification_review_note": "국민의힘 경선 캠프 참여와 채널 운영 보도는 확인했으나 채널 자체의 명시적 분류는 추가 확인 필요."
   },
   {
     "channel_id": "UCbCjcJ2G5zqZ5TBeN6DriPQ",
@@ -3488,11 +3577,20 @@
       "이춘근"
     ],
     "aliases": [],
-    "political_orientation": "unclassified",
-    "classification_sources": [],
-    "classification_date": null,
-    "classification_verified": false,
-    "classification_reviewed_by": null,
+    "political_orientation": "conservative",
+    "classification_sources": [
+      {
+        "title": "자유일보 · 이춘근TV 보수 유튜버 명시",
+        "url": "https://www.jayupress.com/news/articleView.html?idxno=12007",
+        "orientation": "conservative",
+        "published_at": "2022-12-08",
+        "observed_at": "2026-12-06T18:46:49+09:00",
+        "source_scope": "channel"
+      }
+    ],
+    "classification_date": "2026-12-06",
+    "classification_verified": true,
+    "classification_reviewed_by": "databrew/source-crosscheck-2026-12-06",
     "channel_type": "independent",
     "search_keywords": [
       "이춘근TV"
@@ -3520,7 +3618,9 @@
       "reason": "공개 정치·시사 목록과 공식 채널 신원 대조"
     },
     "host_search_enabled": false,
-    "host_evidence": []
+    "host_evidence": [],
+    "classification_review_note": "기사 원문·표 또는 인터뷰와 공식 채널 신원을 대조. 원문 전체·이미지·기사의 구독자 및 수익 수치는 재배포하지 않음.",
+    "classification_last_reviewed_at": "2026-12-06T18:46:49+09:00"
   },
   {
     "channel_id": "UCepZn-yku0hP4WGp1htXg-g",
@@ -3530,11 +3630,20 @@
       "전원책"
     ],
     "aliases": [],
-    "political_orientation": "unclassified",
-    "classification_sources": [],
-    "classification_date": null,
-    "classification_verified": false,
-    "classification_reviewed_by": null,
+    "political_orientation": "conservative",
+    "classification_sources": [
+      {
+        "title": "세계일보 · 보수논객 전원책의 망명방송 운영 명시",
+        "url": "https://www.segye.com/newsView/20191107513318",
+        "orientation": "conservative",
+        "published_at": "2019-11-07",
+        "observed_at": "2026-12-06T18:46:49+09:00",
+        "source_scope": "channel_operator"
+      }
+    ],
+    "classification_date": "2026-12-06",
+    "classification_verified": true,
+    "classification_reviewed_by": "databrew/source-crosscheck-2026-12-06",
     "channel_type": "independent",
     "search_keywords": [
       "전원책TV망명방송"
@@ -3562,7 +3671,9 @@
       "reason": "공개 정치·시사 목록과 공식 채널 신원 대조"
     },
     "host_search_enabled": false,
-    "host_evidence": []
+    "host_evidence": [],
+    "classification_review_note": "기사 원문·표 또는 인터뷰와 공식 채널 신원을 대조. 원문 전체·이미지·기사의 구독자 및 수익 수치는 재배포하지 않음.",
+    "classification_last_reviewed_at": "2026-12-06T18:46:49+09:00"
   },
   {
     "channel_id": "UCxUsi0J_s1jX_v_gGi4UAGw",
@@ -3570,11 +3681,20 @@
     "channel_url": "https://www.youtube.com/channel/UCxUsi0J_s1jX_v_gGi4UAGw",
     "host_names": [],
     "aliases": [],
-    "political_orientation": "unclassified",
-    "classification_sources": [],
-    "classification_date": null,
-    "classification_verified": false,
-    "classification_reviewed_by": null,
+    "political_orientation": "progressive",
+    "classification_sources": [
+      {
+        "title": "시사저널 · 진보 성향 촛불행동과 공식 채널 연결",
+        "url": "https://v.daum.net/v/20260923143248610",
+        "orientation": "progressive",
+        "published_at": "2026-09-23",
+        "observed_at": "2026-12-06T18:46:49+09:00",
+        "source_scope": "channel_operator"
+      }
+    ],
+    "classification_date": "2026-12-06",
+    "classification_verified": true,
+    "classification_reviewed_by": "databrew/source-crosscheck-2026-12-06",
     "channel_type": "independent",
     "search_keywords": [
       "촛불행동tv"
@@ -3602,7 +3722,9 @@
       "reason": "공개 정치·시사 목록과 공식 채널 신원 대조"
     },
     "host_search_enabled": false,
-    "host_evidence": []
+    "host_evidence": [],
+    "classification_review_note": "기사 원문·표 또는 인터뷰와 공식 채널 신원을 대조. 원문 전체·이미지·기사의 구독자 및 수익 수치는 재배포하지 않음.",
+    "classification_last_reviewed_at": "2026-12-06T18:46:49+09:00"
   },
   {
     "channel_id": "UC9mEeE55q4PCfGERt_PNYbg",
@@ -3644,7 +3766,9 @@
       "reason": "공개 정치·시사 목록과 공식 채널 신원 대조"
     },
     "host_search_enabled": false,
-    "host_evidence": []
+    "host_evidence": [],
+    "classification_last_reviewed_at": "2026-12-06T18:46:49+09:00",
+    "classification_review_note": "다른 채널 출연 보도와 커뮤니티 목록은 신규 독립 채널의 명시적 분류를 확인하기에 부족."
   },
   {
     "channel_id": "UCE-94tymU-LjuglJ_wqzhHA",
@@ -3686,7 +3810,9 @@
       "reason": "공개 정치·시사 목록과 공식 채널 신원 대조"
     },
     "host_search_enabled": false,
-    "host_evidence": []
+    "host_evidence": [],
+    "classification_last_reviewed_at": "2026-12-06T18:46:49+09:00",
+    "classification_review_note": "KISDI 검색 색인에 진보 분류가 있으나 원문은 보안문자 확인이 필요. 원문 확인 전 적용 유보."
   },
   {
     "channel_id": "UCIqOY_dX7GsGLtUVzqNrWIg",
@@ -3728,7 +3854,9 @@
       "reason": "공개 정치·시사 목록과 공식 채널 신원 대조"
     },
     "host_search_enabled": false,
-    "host_evidence": []
+    "host_evidence": [],
+    "classification_last_reviewed_at": "2026-12-06T18:46:49+09:00",
+    "classification_review_note": "개인 블로그와 커뮤니티 목록만 발견. 언론·학술 원문 분류 추가 확인 필요."
   },
   {
     "channel_id": "UCgIZumwc5-IJ09tK-7YS4-Q",
@@ -3768,7 +3896,9 @@
       "reason": "공개 정치·시사 목록과 공식 채널 신원 대조"
     },
     "host_search_enabled": false,
-    "host_evidence": []
+    "host_evidence": [],
+    "classification_last_reviewed_at": "2026-12-06T18:46:49+09:00",
+    "classification_review_note": "동명 인물과 구분되는 명시적 채널 분류 근거 미확보."
   },
   {
     "channel_id": "UClgTJWXTyDDBVWr0g5LjR8w",
@@ -3808,7 +3938,9 @@
       "reason": "공개 정치·시사 목록과 공식 채널 신원 대조"
     },
     "host_search_enabled": false,
-    "host_evidence": []
+    "host_evidence": [],
+    "classification_last_reviewed_at": "2026-12-06T18:46:49+09:00",
+    "classification_review_note": "탄핵 찬반 집단 분석은 확인했으나 해당 찬반을 진보·보수 분류로 치환하지 않음."
   },
   {
     "channel_id": "UCAmko1lU7UpU8mv_xezC7zg",
@@ -3848,7 +3980,9 @@
       "reason": "공개 정치·시사 목록과 공식 채널 신원 대조"
     },
     "host_search_enabled": false,
-    "host_evidence": []
+    "host_evidence": [],
+    "classification_last_reviewed_at": "2026-12-06T18:46:49+09:00",
+    "classification_review_note": "다른 채널 제목에서의 언급만으로 대상 채널의 성향을 분류하지 않음."
   },
   {
     "channel_id": "UC1mySWSKdHfheY5rM9zu-Vg",
@@ -3890,7 +4024,9 @@
       "reason": "공개 정치·시사 목록과 공식 채널 신원 대조"
     },
     "host_search_enabled": false,
-    "host_evidence": []
+    "host_evidence": [],
+    "classification_last_reviewed_at": "2026-12-06T18:46:49+09:00",
+    "classification_review_note": "개인 블로그의 진보 목록만 발견. 채널 ID를 연결한 언론·학술 분류 추가 확인 필요."
   },
   {
     "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
@@ -3930,7 +4066,9 @@
       "reason": "공개 정치·시사 목록과 공식 채널 신원 대조"
     },
     "host_search_enabled": false,
-    "host_evidence": []
+    "host_evidence": [],
+    "classification_last_reviewed_at": "2026-12-06T18:46:49+09:00",
+    "classification_review_note": "이낙연 지지와 캠프 문건의 평가 표현을 진보·보수 분류로 치환하지 않음."
   },
   {
     "channel_id": "UC9QDYCITVyVxj_JWZ7a9zEg",
@@ -3940,11 +4078,20 @@
       "백자"
     ],
     "aliases": [],
-    "political_orientation": "unclassified",
-    "classification_sources": [],
-    "classification_date": null,
-    "classification_verified": false,
-    "classification_reviewed_by": null,
+    "political_orientation": "progressive",
+    "classification_sources": [
+      {
+        "title": "셜록 인터뷰 · 가수 백자의 진보 유튜버 자기 식별",
+        "url": "https://www.neosherlock.com/archives/27963",
+        "orientation": "progressive",
+        "published_at": "2024-07-30",
+        "observed_at": "2026-12-06T18:46:49+09:00",
+        "source_scope": "operator_self_identification_in_press_interview"
+      }
+    ],
+    "classification_date": "2026-12-06",
+    "classification_verified": true,
+    "classification_reviewed_by": "databrew/source-crosscheck-2026-12-06",
     "channel_type": "independent",
     "search_keywords": [
       "가수 백자tv"
@@ -3972,7 +4119,9 @@
       "reason": "공개 정치·시사 목록과 공식 채널 신원 대조"
     },
     "host_search_enabled": false,
-    "host_evidence": []
+    "host_evidence": [],
+    "classification_review_note": "기사 원문·표 또는 인터뷰와 공식 채널 신원을 대조. 원문 전체·이미지·기사의 구독자 및 수익 수치는 재배포하지 않음.",
+    "classification_last_reviewed_at": "2026-12-06T18:46:49+09:00"
   },
   {
     "channel_id": "UCfOOXJ19YkLbegZIepsIR6g",
@@ -4014,7 +4163,9 @@
       "reason": "공개 정치·시사 목록과 공식 채널 신원 대조"
     },
     "host_search_enabled": false,
-    "host_evidence": []
+    "host_evidence": [],
+    "classification_last_reviewed_at": "2026-12-06T18:46:49+09:00",
+    "classification_review_note": "노영희의 타 방송 진보 패널 표기는 확인. 독립 채널에 대한 분류로 확대하지 않음."
   },
   {
     "channel_id": "UCwmtZ-f1XCppZ1zYR8RenHg",
@@ -4056,7 +4207,9 @@
       "reason": "공개 정치·시사 목록과 공식 채널 신원 대조"
     },
     "host_search_enabled": false,
-    "host_evidence": []
+    "host_evidence": [],
+    "classification_last_reviewed_at": "2026-12-06T18:46:49+09:00",
+    "classification_review_note": "운영자에 대한 민주·진보 진영 활동 서술은 확인했으나 채널 단위 분류는 추가 대조 필요."
   },
   {
     "channel_id": "UC5_Wn3QxXcFhxxhJ9kyiqLQ",
@@ -4098,7 +4251,9 @@
       "reason": "공개 정치·시사 목록과 공식 채널 신원 대조"
     },
     "host_search_enabled": false,
-    "host_evidence": []
+    "host_evidence": [],
+    "classification_last_reviewed_at": "2026-12-06T18:46:49+09:00",
+    "classification_review_note": "커뮤니티 목록과 정치 영상 제목 외에 명시적 분류 원문 미확보."
   },
   {
     "channel_id": "UCZcKfUzxlBXNyAX_mVRTTlQ",
@@ -4138,7 +4293,9 @@
       "reason": "공개 정치·시사 목록과 공식 채널 신원 대조"
     },
     "host_search_enabled": false,
-    "host_evidence": []
+    "host_evidence": [],
+    "classification_last_reviewed_at": "2026-12-06T18:46:49+09:00",
+    "classification_review_note": "탄핵 찬성 집단 소속과 정당 관련 영상 소개만으로 진보 분류를 확정하지 않음."
   },
   {
     "channel_id": "UCavKamt3zRQ0hyoj9ClbnKw",
@@ -4178,7 +4335,9 @@
       "reason": "공개 정치·시사 목록과 공식 채널 신원 대조"
     },
     "host_search_enabled": false,
-    "host_evidence": []
+    "host_evidence": [],
+    "classification_last_reviewed_at": "2026-12-06T18:46:49+09:00",
+    "classification_review_note": "팟빵 시사 토론 채널은 확인. 출연자 구성과 자매 프로그램 성향을 채널 분류로 전이하지 않음."
   },
   {
     "channel_id": "UC3cxhquPL-anKgzqj0ndzoA",
@@ -4218,7 +4377,9 @@
       "reason": "공개 정치·시사 목록과 공식 채널 신원 대조"
     },
     "host_search_enabled": false,
-    "host_evidence": []
+    "host_evidence": [],
+    "classification_last_reviewed_at": "2026-12-06T18:46:49+09:00",
+    "classification_review_note": "타 방송 진행자와의 협업이나 영상 내용만으로 성향을 추정하지 않음."
   },
   {
     "channel_id": "UCOJMPxYvOS0Zud-gWMNw6eA",
@@ -4260,7 +4421,9 @@
       "reason": "공개 정치·시사 목록과 공식 채널 신원 대조"
     },
     "host_search_enabled": false,
-    "host_evidence": []
+    "host_evidence": [],
+    "classification_last_reviewed_at": "2026-12-06T18:46:49+09:00",
+    "classification_review_note": "과거 운영자 진보 논객 보도와 위키 분류는 발견. 현재 채널에 대한 신뢰 가능한 명시적 분류 추가 확인 필요."
   },
   {
     "channel_id": "UC9V_EGoxpG97PDlCyioosnQ",
@@ -4270,11 +4433,20 @@
       "정규재"
     ],
     "aliases": [],
-    "political_orientation": "unclassified",
-    "classification_sources": [],
-    "classification_date": null,
-    "classification_verified": false,
-    "classification_reviewed_by": null,
+    "political_orientation": "conservative",
+    "classification_sources": [
+      {
+        "title": "연합뉴스 · 정규재TV 보수 성향 채널 명시",
+        "url": "https://www.yna.co.kr/view/AKR20250311081100001",
+        "orientation": "conservative",
+        "published_at": "2025-03-11",
+        "observed_at": "2026-12-06T18:46:49+09:00",
+        "source_scope": "channel"
+      }
+    ],
+    "classification_date": "2026-12-06",
+    "classification_verified": true,
+    "classification_reviewed_by": "databrew/source-crosscheck-2026-12-06",
     "channel_type": "independent",
     "search_keywords": [
       "정규재tv 시즌3"
@@ -4302,7 +4474,9 @@
       "reason": "공개 정치·시사 목록과 공식 채널 신원 대조"
     },
     "host_search_enabled": false,
-    "host_evidence": []
+    "host_evidence": [],
+    "classification_review_note": "기사 원문·표 또는 인터뷰와 공식 채널 신원을 대조. 원문 전체·이미지·기사의 구독자 및 수익 수치는 재배포하지 않음.",
+    "classification_last_reviewed_at": "2026-12-06T18:46:49+09:00"
   },
   {
     "channel_id": "UCv-Y1O4TrE4KUsDBB85ZLzQ",
@@ -4342,7 +4516,9 @@
       "reason": "공개 정치·시사 목록과 공식 채널 신원 대조"
     },
     "host_search_enabled": false,
-    "host_evidence": []
+    "host_evidence": [],
+    "classification_last_reviewed_at": "2026-12-06T18:46:49+09:00",
+    "classification_review_note": "동명·유사명 시사 프로그램과 구분되는 명시적 채널 분류 근거 미확보."
   },
   {
     "channel_id": "UCJSBiDmF_rSCYHEBceMFU_A",
@@ -4382,7 +4558,9 @@
       "reason": "공개 정치·시사 목록과 공식 채널 신원 대조"
     },
     "host_search_enabled": false,
-    "host_evidence": []
+    "host_evidence": [],
+    "classification_last_reviewed_at": "2026-12-06T18:46:49+09:00",
+    "classification_review_note": "명시적 채널 분류 원문 미확보."
   },
   {
     "channel_id": "UCIvwdx6nCpysQto1gzVm4Rw",
@@ -4424,7 +4602,9 @@
       "reason": "공개 정치·시사 목록과 공식 채널 신원 대조"
     },
     "host_search_enabled": false,
-    "host_evidence": []
+    "host_evidence": [],
+    "classification_last_reviewed_at": "2026-12-06T18:46:49+09:00",
+    "classification_review_note": "CBS 취재 프로그램 출처는 확인. 게스트 발언과 개별 기사 내용으로 채널 성향을 추정하지 않음."
   },
   {
     "channel_id": "UC0Xj4-lQz5j247mAdX2mgoA",
@@ -4464,7 +4644,9 @@
       "reason": "공개 정치·시사 목록과 공식 채널 신원 대조"
     },
     "host_search_enabled": false,
-    "host_evidence": []
+    "host_evidence": [],
+    "classification_last_reviewed_at": "2026-12-06T18:46:49+09:00",
+    "classification_review_note": "명시적 채널 분류 원문 미확보."
   },
   {
     "channel_id": "UC-NEg5q83gIpDVQS94NIKMg",
@@ -4504,7 +4686,9 @@
       "reason": "공개 정치·시사 목록과 공식 채널 신원 대조"
     },
     "host_search_enabled": false,
-    "host_evidence": []
+    "host_evidence": [],
+    "classification_last_reviewed_at": "2026-12-06T18:46:49+09:00",
+    "classification_review_note": "진행자 경력이나 타 방송 출연으로 공동 채널 성향을 확정하지 않음."
   },
   {
     "channel_id": "UCD2yA1RixDksXBYflv0QyZA",
@@ -4544,7 +4728,9 @@
       "reason": "공개 정치·시사 목록과 공식 채널 신원 대조"
     },
     "host_search_enabled": false,
-    "host_evidence": []
+    "host_evidence": [],
+    "classification_last_reviewed_at": "2026-12-06T18:46:49+09:00",
+    "classification_review_note": "진보 성향 게스트를 소개한 공식 영상은 채널 자체 분류 근거로 사용하지 않음."
   },
   {
     "channel_id": "UCHowyQv3AQhKBBaSOZt8EYQ",
@@ -4584,7 +4770,9 @@
       "reason": "공개 정치·시사 목록과 공식 채널 신원 대조"
     },
     "host_search_enabled": false,
-    "host_evidence": []
+    "host_evidence": [],
+    "classification_last_reviewed_at": "2026-12-06T18:46:49+09:00",
+    "classification_review_note": "블로그·커뮤니티 목록만 발견. 채널 ID를 연결한 언론·학술 분류 추가 확인 필요."
   },
   {
     "channel_id": "UC8rMw0Si9hXsyB0HZ62Kgiw",
@@ -4624,6 +4812,8 @@
       "reason": "공개 정치·시사 목록과 공식 채널 신원 대조"
     },
     "host_search_enabled": false,
-    "host_evidence": []
+    "host_evidence": [],
+    "classification_last_reviewed_at": "2026-12-06T18:46:49+09:00",
+    "classification_review_note": "친명 유튜버 명시는 확인했으나 계파 표기를 진보·보수 분류로 자동 치환하지 않음."
   }
 ]

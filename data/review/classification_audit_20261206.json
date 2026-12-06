@@ -1,0 +1,597 @@
+{
+  "checked_at": "2026-12-06T18:46:49+09:00",
+  "scope": "previously_unclassified_36",
+  "reviewed": 36,
+  "classified": 12,
+  "deferred": 24,
+  "method": "공식 신원을 대조한 기존 채널만 검토. 원문 본문·도표·인터뷰 근거를 명시하며 댓글·제목·검색 미리보기로 분류하지 않음.",
+  "blocked_source": {
+    "url": "https://www.kisdi.re.kr/report/view.do?arrMasterId=3934580&artId=1949096&key=m2101113024770&masterId=3934580",
+    "reason": "보고서 원문 보안문자 확인 필요",
+    "applied": false
+  },
+  "decisions": [
+    {
+      "channel_id": "UC45hk7RSPPS_tezwn5rcL0A",
+      "channel_name": "전옥현 안보정론TV",
+      "before": "unclassified",
+      "after": "conservative",
+      "decision": "classified",
+      "reason": "명시적 외부 분류와 공식 신원 대조 완료",
+      "sources": [
+        {
+          "title": "시사저널 · 원문 도표의 보수 채널 분류",
+          "url": "https://v.daum.net/v/20250926140147085",
+          "orientation": "conservative",
+          "published_at": "2025-09-26",
+          "observed_at": "2026-12-06T18:46:49+09:00",
+          "source_scope": "channel",
+          "figure_url": "https://t1.daumcdn.net/news/202509/26/sisapress/20250926140154088evew.jpg",
+          "figure_row": 7
+        }
+      ],
+      "leads": [],
+      "checked_at": "2026-12-06T18:46:49+09:00",
+      "search_terms": "전옥현 안보정론TV 성향 진보 보수"
+    },
+    {
+      "channel_id": "UCuCECsh_wb-C4loI4xboWVw",
+      "channel_name": "젊은시각",
+      "before": "unclassified",
+      "after": "conservative",
+      "decision": "classified",
+      "reason": "명시적 외부 분류와 공식 신원 대조 완료",
+      "sources": [
+        {
+          "title": "시사저널 · 원문 도표의 보수 채널 분류",
+          "url": "https://v.daum.net/v/20250926140147085",
+          "orientation": "conservative",
+          "published_at": "2025-09-26",
+          "observed_at": "2026-12-06T18:46:49+09:00",
+          "source_scope": "channel",
+          "figure_url": "https://t1.daumcdn.net/news/202509/26/sisapress/20250926140154088evew.jpg",
+          "figure_row": 10
+        }
+      ],
+      "leads": [],
+      "checked_at": "2026-12-06T18:46:49+09:00",
+      "search_terms": "젊은시각 성향 진보 보수"
+    },
+    {
+      "channel_id": "UCnj0yVadEmXKcUN5ztUY4uw",
+      "channel_name": "백운기의 정어리TV",
+      "before": "unclassified",
+      "after": "progressive",
+      "decision": "classified",
+      "reason": "명시적 외부 분류와 공식 신원 대조 완료",
+      "sources": [
+        {
+          "title": "시사저널 · 원문 도표의 진보 채널 분류",
+          "url": "https://v.daum.net/v/20250926140147085",
+          "orientation": "progressive",
+          "published_at": "2025-09-26",
+          "observed_at": "2026-12-06T18:46:49+09:00",
+          "source_scope": "channel",
+          "figure_url": "https://t1.daumcdn.net/news/202509/26/sisapress/20250926140154088evew.jpg",
+          "figure_row": 9
+        }
+      ],
+      "leads": [],
+      "checked_at": "2026-12-06T18:46:49+09:00",
+      "search_terms": "백운기의 정어리TV 성향 진보 보수"
+    },
+    {
+      "channel_id": "UCLXQlPDLHcTOYWVtj5N6fOg",
+      "channel_name": "강신업TV",
+      "before": "unclassified",
+      "after": "conservative",
+      "decision": "classified",
+      "reason": "명시적 외부 분류와 공식 신원 대조 완료",
+      "sources": [
+        {
+          "title": "머니투데이 · 강신업TV 운영자 보수성향 유튜버 명시",
+          "url": "https://www.mt.co.kr/politics/2023/02/06/2023020608153927551",
+          "orientation": "conservative",
+          "published_at": "2023-02-06",
+          "observed_at": "2026-12-06T18:46:49+09:00",
+          "source_scope": "channel"
+        }
+      ],
+      "leads": [],
+      "checked_at": "2026-12-06T18:46:49+09:00",
+      "search_terms": "강신업TV 성향 진보 보수"
+    },
+    {
+      "channel_id": "UCvm91pJsxBES2xBpvVPyeyg",
+      "channel_name": "황기자",
+      "before": "unclassified",
+      "after": "progressive",
+      "decision": "classified",
+      "reason": "명시적 외부 분류와 공식 신원 대조 완료",
+      "sources": [
+        {
+          "title": "시사저널 · 원문 도표의 진보 채널 분류",
+          "url": "https://v.daum.net/v/20250926140147085",
+          "orientation": "progressive",
+          "published_at": "2025-09-26",
+          "observed_at": "2026-12-06T18:46:49+09:00",
+          "source_scope": "channel",
+          "figure_url": "https://t1.daumcdn.net/news/202509/26/sisapress/20250926140154088evew.jpg",
+          "figure_row": 20
+        }
+      ],
+      "leads": [],
+      "checked_at": "2026-12-06T18:46:49+09:00",
+      "search_terms": "황기자 성향 진보 보수"
+    },
+    {
+      "channel_id": "UC9Hlfu1tksuFbo2peL1ohnA",
+      "channel_name": "최병묵의 FACT",
+      "before": "unclassified",
+      "after": "conservative",
+      "decision": "classified",
+      "reason": "명시적 외부 분류와 공식 신원 대조 완료",
+      "sources": [
+        {
+          "title": "미디어오늘 · 보수 성향 친한계 채널 명시",
+          "url": "https://v.daum.net/v/uPypdzKplH",
+          "orientation": "conservative",
+          "published_at": "2026-05-13",
+          "observed_at": "2026-12-06T18:46:49+09:00",
+          "source_scope": "channel"
+        }
+      ],
+      "leads": [],
+      "checked_at": "2026-12-06T18:46:49+09:00",
+      "search_terms": "최병묵의 FACT 성향 진보 보수"
+    },
+    {
+      "channel_id": "UCUFpe4kv7GRPEddLfCJOIzQ",
+      "channel_name": "사장남천동",
+      "before": "unclassified",
+      "after": "progressive",
+      "decision": "classified",
+      "reason": "명시적 외부 분류와 공식 신원 대조 완료",
+      "sources": [
+        {
+          "title": "시사저널 · 원문 도표의 진보 채널 분류",
+          "url": "https://v.daum.net/v/20250926140147085",
+          "orientation": "progressive",
+          "published_at": "2025-09-26",
+          "observed_at": "2026-12-06T18:46:49+09:00",
+          "source_scope": "channel",
+          "figure_url": "https://t1.daumcdn.net/news/202509/26/sisapress/20250926140154088evew.jpg",
+          "figure_row": 16
+        }
+      ],
+      "leads": [],
+      "checked_at": "2026-12-06T18:46:49+09:00",
+      "search_terms": "사장남천동 성향 진보 보수"
+    },
+    {
+      "channel_id": "UCsjGfJ_ei96DWUFjdp7AKqA",
+      "channel_name": "신지호의 쿨톡",
+      "before": "unclassified",
+      "after": "unclassified",
+      "decision": "deferred",
+      "reason": "국민의힘 경선 캠프 참여와 채널 운영 보도는 확인했으나 채널 자체의 명시적 분류는 추가 확인 필요.",
+      "sources": [],
+      "leads": [
+        "https://m.news.nate.com/view/20211019n39553?mid=m01"
+      ],
+      "checked_at": "2026-12-06T18:46:49+09:00",
+      "search_terms": "신지호의 쿨톡 성향 진보 보수"
+    },
+    {
+      "channel_id": "UCbCjcJ2G5zqZ5TBeN6DriPQ",
+      "channel_name": "이춘근TV",
+      "before": "unclassified",
+      "after": "conservative",
+      "decision": "classified",
+      "reason": "명시적 외부 분류와 공식 신원 대조 완료",
+      "sources": [
+        {
+          "title": "자유일보 · 이춘근TV 보수 유튜버 명시",
+          "url": "https://www.jayupress.com/news/articleView.html?idxno=12007",
+          "orientation": "conservative",
+          "published_at": "2022-12-08",
+          "observed_at": "2026-12-06T18:46:49+09:00",
+          "source_scope": "channel"
+        }
+      ],
+      "leads": [],
+      "checked_at": "2026-12-06T18:46:49+09:00",
+      "search_terms": "이춘근TV 성향 진보 보수"
+    },
+    {
+      "channel_id": "UCepZn-yku0hP4WGp1htXg-g",
+      "channel_name": "전원책TV망명방송",
+      "before": "unclassified",
+      "after": "conservative",
+      "decision": "classified",
+      "reason": "명시적 외부 분류와 공식 신원 대조 완료",
+      "sources": [
+        {
+          "title": "세계일보 · 보수논객 전원책의 망명방송 운영 명시",
+          "url": "https://www.segye.com/newsView/20191107513318",
+          "orientation": "conservative",
+          "published_at": "2019-11-07",
+          "observed_at": "2026-12-06T18:46:49+09:00",
+          "source_scope": "channel_operator"
+        }
+      ],
+      "leads": [],
+      "checked_at": "2026-12-06T18:46:49+09:00",
+      "search_terms": "전원책TV망명방송 성향 진보 보수"
+    },
+    {
+      "channel_id": "UCxUsi0J_s1jX_v_gGi4UAGw",
+      "channel_name": "촛불행동tv",
+      "before": "unclassified",
+      "after": "progressive",
+      "decision": "classified",
+      "reason": "명시적 외부 분류와 공식 신원 대조 완료",
+      "sources": [
+        {
+          "title": "시사저널 · 진보 성향 촛불행동과 공식 채널 연결",
+          "url": "https://v.daum.net/v/20260923143248610",
+          "orientation": "progressive",
+          "published_at": "2026-09-23",
+          "observed_at": "2026-12-06T18:46:49+09:00",
+          "source_scope": "channel_operator"
+        }
+      ],
+      "leads": [],
+      "checked_at": "2026-12-06T18:46:49+09:00",
+      "search_terms": "촛불행동tv 성향 진보 보수"
+    },
+    {
+      "channel_id": "UC9mEeE55q4PCfGERt_PNYbg",
+      "channel_name": "봉지욱의 오프더레코드",
+      "before": "unclassified",
+      "after": "unclassified",
+      "decision": "deferred",
+      "reason": "다른 채널 출연 보도와 커뮤니티 목록은 신규 독립 채널의 명시적 분류를 확인하기에 부족.",
+      "sources": [],
+      "leads": [
+        "https://www.factfinder.tv/news/view.php?idx=1607&key_idx=75"
+      ],
+      "checked_at": "2026-12-06T18:46:49+09:00",
+      "search_terms": "봉지욱의 오프더레코드 성향 진보 보수"
+    },
+    {
+      "channel_id": "UCE-94tymU-LjuglJ_wqzhHA",
+      "channel_name": "최경영TV",
+      "before": "unclassified",
+      "after": "unclassified",
+      "decision": "deferred",
+      "reason": "KISDI 검색 색인에 진보 분류가 있으나 원문은 보안문자 확인이 필요. 원문 확인 전 적용 유보.",
+      "sources": [],
+      "leads": [
+        "https://www.kisdi.re.kr/report/view.do?arrMasterId=3934580&artId=1949096&key=m2101113024770&masterId=3934580"
+      ],
+      "checked_at": "2026-12-06T18:46:49+09:00",
+      "search_terms": "최경영TV 성향 진보 보수"
+    },
+    {
+      "channel_id": "UCIqOY_dX7GsGLtUVzqNrWIg",
+      "channel_name": "최현준TV",
+      "before": "unclassified",
+      "after": "unclassified",
+      "decision": "deferred",
+      "reason": "개인 블로그와 커뮤니티 목록만 발견. 언론·학술 원문 분류 추가 확인 필요.",
+      "sources": [],
+      "leads": [
+        "https://open1kakao.tistory.com/324"
+      ],
+      "checked_at": "2026-12-06T18:46:49+09:00",
+      "search_terms": "최현준TV 성향 진보 보수"
+    },
+    {
+      "channel_id": "UCgIZumwc5-IJ09tK-7YS4-Q",
+      "channel_name": "종로 김교수",
+      "before": "unclassified",
+      "after": "unclassified",
+      "decision": "deferred",
+      "reason": "동명 인물과 구분되는 명시적 채널 분류 근거 미확보.",
+      "sources": [],
+      "leads": [],
+      "checked_at": "2026-12-06T18:46:49+09:00",
+      "search_terms": "종로 김교수 성향 진보 보수"
+    },
+    {
+      "channel_id": "UClgTJWXTyDDBVWr0g5LjR8w",
+      "channel_name": "대안뉴스",
+      "before": "unclassified",
+      "after": "unclassified",
+      "decision": "deferred",
+      "reason": "탄핵 찬반 집단 분석은 확인했으나 해당 찬반을 진보·보수 분류로 치환하지 않음.",
+      "sources": [],
+      "leads": [
+        "https://v.daum.net/v/20250715180532566"
+      ],
+      "checked_at": "2026-12-06T18:46:49+09:00",
+      "search_terms": "대안뉴스 성향 진보 보수"
+    },
+    {
+      "channel_id": "UCAmko1lU7UpU8mv_xezC7zg",
+      "channel_name": "정나두",
+      "before": "unclassified",
+      "after": "unclassified",
+      "decision": "deferred",
+      "reason": "다른 채널 제목에서의 언급만으로 대상 채널의 성향을 분류하지 않음.",
+      "sources": [],
+      "leads": [],
+      "checked_at": "2026-12-06T18:46:49+09:00",
+      "search_terms": "정나두 성향 진보 보수"
+    },
+    {
+      "channel_id": "UC1mySWSKdHfheY5rM9zu-Vg",
+      "channel_name": "최배근TV",
+      "before": "unclassified",
+      "after": "unclassified",
+      "decision": "deferred",
+      "reason": "개인 블로그의 진보 목록만 발견. 채널 ID를 연결한 언론·학술 분류 추가 확인 필요.",
+      "sources": [],
+      "leads": [
+        "https://open1kakao.tistory.com/324"
+      ],
+      "checked_at": "2026-12-06T18:46:49+09:00",
+      "search_terms": "최배근TV 성향 진보 보수"
+    },
+    {
+      "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+      "channel_name": "백브리핑",
+      "before": "unclassified",
+      "after": "unclassified",
+      "decision": "deferred",
+      "reason": "이낙연 지지와 캠프 문건의 평가 표현을 진보·보수 분류로 치환하지 않음.",
+      "sources": [],
+      "leads": [
+        "https://www.newdaily.co.kr/svc/article_print.html?no=2023081900021"
+      ],
+      "checked_at": "2026-12-06T18:46:49+09:00",
+      "search_terms": "백브리핑 성향 진보 보수"
+    },
+    {
+      "channel_id": "UC9QDYCITVyVxj_JWZ7a9zEg",
+      "channel_name": "가수 백자tv",
+      "before": "unclassified",
+      "after": "progressive",
+      "decision": "classified",
+      "reason": "명시적 외부 분류와 공식 신원 대조 완료",
+      "sources": [
+        {
+          "title": "셜록 인터뷰 · 가수 백자의 진보 유튜버 자기 식별",
+          "url": "https://www.neosherlock.com/archives/27963",
+          "orientation": "progressive",
+          "published_at": "2024-07-30",
+          "observed_at": "2026-12-06T18:46:49+09:00",
+          "source_scope": "operator_self_identification_in_press_interview"
+        }
+      ],
+      "leads": [],
+      "checked_at": "2026-12-06T18:46:49+09:00",
+      "search_terms": "가수 백자tv 성향 진보 보수"
+    },
+    {
+      "channel_id": "UCfOOXJ19YkLbegZIepsIR6g",
+      "channel_name": "노영희티비(영친이들)",
+      "before": "unclassified",
+      "after": "unclassified",
+      "decision": "deferred",
+      "reason": "노영희의 타 방송 진보 패널 표기는 확인. 독립 채널에 대한 분류로 확대하지 않음.",
+      "sources": [],
+      "leads": [
+        "https://v.daum.net/v/20260202043217744"
+      ],
+      "checked_at": "2026-12-06T18:46:49+09:00",
+      "search_terms": "노영희티비(영친이들) 성향 진보 보수"
+    },
+    {
+      "channel_id": "UCwmtZ-f1XCppZ1zYR8RenHg",
+      "channel_name": "안진걸TV",
+      "before": "unclassified",
+      "after": "unclassified",
+      "decision": "deferred",
+      "reason": "운영자에 대한 민주·진보 진영 활동 서술은 확인했으나 채널 단위 분류는 추가 대조 필요.",
+      "sources": [],
+      "leads": [
+        "https://www.sgilbo.kr/ko-kr/articles/53011"
+      ],
+      "checked_at": "2026-12-06T18:46:49+09:00",
+      "search_terms": "안진걸TV 성향 진보 보수"
+    },
+    {
+      "channel_id": "UC5_Wn3QxXcFhxxhJ9kyiqLQ",
+      "channel_name": "이명수휴먼스토리tv",
+      "before": "unclassified",
+      "after": "unclassified",
+      "decision": "deferred",
+      "reason": "커뮤니티 목록과 정치 영상 제목 외에 명시적 분류 원문 미확보.",
+      "sources": [],
+      "leads": [
+        "https://damoang.net/free/4672212"
+      ],
+      "checked_at": "2026-12-06T18:46:49+09:00",
+      "search_terms": "이명수휴먼스토리tv 성향 진보 보수"
+    },
+    {
+      "channel_id": "UCZcKfUzxlBXNyAX_mVRTTlQ",
+      "channel_name": "제이컴퍼니_정치시사",
+      "before": "unclassified",
+      "after": "unclassified",
+      "decision": "deferred",
+      "reason": "탄핵 찬성 집단 소속과 정당 관련 영상 소개만으로 진보 분류를 확정하지 않음.",
+      "sources": [],
+      "leads": [
+        "https://v.daum.net/v/20250715180532566"
+      ],
+      "checked_at": "2026-12-06T18:46:49+09:00",
+      "search_terms": "제이컴퍼니_정치시사 성향 진보 보수"
+    },
+    {
+      "channel_id": "UCavKamt3zRQ0hyoj9ClbnKw",
+      "channel_name": "아고라",
+      "before": "unclassified",
+      "after": "unclassified",
+      "decision": "deferred",
+      "reason": "팟빵 시사 토론 채널은 확인. 출연자 구성과 자매 프로그램 성향을 채널 분류로 전이하지 않음.",
+      "sources": [],
+      "leads": [
+        "https://www.lazytube.kr/channel/UCavKamt3zRQ0hyoj9ClbnKw"
+      ],
+      "checked_at": "2026-12-06T18:46:49+09:00",
+      "search_terms": "아고라 성향 진보 보수"
+    },
+    {
+      "channel_id": "UC3cxhquPL-anKgzqj0ndzoA",
+      "channel_name": "여의도 옆 문래동",
+      "before": "unclassified",
+      "after": "unclassified",
+      "decision": "deferred",
+      "reason": "타 방송 진행자와의 협업이나 영상 내용만으로 성향을 추정하지 않음.",
+      "sources": [],
+      "leads": [],
+      "checked_at": "2026-12-06T18:46:49+09:00",
+      "search_terms": "여의도 옆 문래동 성향 진보 보수"
+    },
+    {
+      "channel_id": "UCOJMPxYvOS0Zud-gWMNw6eA",
+      "channel_name": "곽동수TV",
+      "before": "unclassified",
+      "after": "unclassified",
+      "decision": "deferred",
+      "reason": "과거 운영자 진보 논객 보도와 위키 분류는 발견. 현재 채널에 대한 신뢰 가능한 명시적 분류 추가 확인 필요.",
+      "sources": [],
+      "leads": [
+        "https://www.fnnews.com/news/201311221454257264"
+      ],
+      "checked_at": "2026-12-06T18:46:49+09:00",
+      "search_terms": "곽동수TV 성향 진보 보수"
+    },
+    {
+      "channel_id": "UC9V_EGoxpG97PDlCyioosnQ",
+      "channel_name": "정규재tv 시즌3",
+      "before": "unclassified",
+      "after": "conservative",
+      "decision": "classified",
+      "reason": "명시적 외부 분류와 공식 신원 대조 완료",
+      "sources": [
+        {
+          "title": "연합뉴스 · 정규재TV 보수 성향 채널 명시",
+          "url": "https://www.yna.co.kr/view/AKR20250311081100001",
+          "orientation": "conservative",
+          "published_at": "2025-03-11",
+          "observed_at": "2026-12-06T18:46:49+09:00",
+          "source_scope": "channel"
+        }
+      ],
+      "leads": [],
+      "checked_at": "2026-12-06T18:46:49+09:00",
+      "search_terms": "정규재tv 시즌3 성향 진보 보수"
+    },
+    {
+      "channel_id": "UCv-Y1O4TrE4KUsDBB85ZLzQ",
+      "channel_name": "시사반장TV",
+      "before": "unclassified",
+      "after": "unclassified",
+      "decision": "deferred",
+      "reason": "동명·유사명 시사 프로그램과 구분되는 명시적 채널 분류 근거 미확보.",
+      "sources": [],
+      "leads": [],
+      "checked_at": "2026-12-06T18:46:49+09:00",
+      "search_terms": "시사반장TV 성향 진보 보수"
+    },
+    {
+      "channel_id": "UCJSBiDmF_rSCYHEBceMFU_A",
+      "channel_name": "깡녀tv",
+      "before": "unclassified",
+      "after": "unclassified",
+      "decision": "deferred",
+      "reason": "명시적 채널 분류 원문 미확보.",
+      "sources": [],
+      "leads": [],
+      "checked_at": "2026-12-06T18:46:49+09:00",
+      "search_terms": "깡녀tv 성향 진보 보수"
+    },
+    {
+      "channel_id": "UCIvwdx6nCpysQto1gzVm4Rw",
+      "channel_name": "이정주의 질문하는 기자",
+      "before": "unclassified",
+      "after": "unclassified",
+      "decision": "deferred",
+      "reason": "CBS 취재 프로그램 출처는 확인. 게스트 발언과 개별 기사 내용으로 채널 성향을 추정하지 않음.",
+      "sources": [],
+      "leads": [],
+      "checked_at": "2026-12-06T18:46:49+09:00",
+      "search_terms": "이정주의 질문하는 기자 성향 진보 보수"
+    },
+    {
+      "channel_id": "UC0Xj4-lQz5j247mAdX2mgoA",
+      "channel_name": "1일0식",
+      "before": "unclassified",
+      "after": "unclassified",
+      "decision": "deferred",
+      "reason": "명시적 채널 분류 원문 미확보.",
+      "sources": [],
+      "leads": [],
+      "checked_at": "2026-12-06T18:46:49+09:00",
+      "search_terms": "1일0식 성향 진보 보수"
+    },
+    {
+      "channel_id": "UC-NEg5q83gIpDVQS94NIKMg",
+      "channel_name": "신인규 박영식의 시방쇼",
+      "before": "unclassified",
+      "after": "unclassified",
+      "decision": "deferred",
+      "reason": "진행자 경력이나 타 방송 출연으로 공동 채널 성향을 확정하지 않음.",
+      "sources": [],
+      "leads": [],
+      "checked_at": "2026-12-06T18:46:49+09:00",
+      "search_terms": "신인규 박영식의 시방쇼 성향 진보 보수"
+    },
+    {
+      "channel_id": "UCD2yA1RixDksXBYflv0QyZA",
+      "channel_name": "굿모닝TV",
+      "before": "unclassified",
+      "after": "unclassified",
+      "decision": "deferred",
+      "reason": "진보 성향 게스트를 소개한 공식 영상은 채널 자체 분류 근거로 사용하지 않음.",
+      "sources": [],
+      "leads": [
+        "https://www.youtube.com/watch?v=GnD3imIT_qo"
+      ],
+      "checked_at": "2026-12-06T18:46:49+09:00",
+      "search_terms": "굿모닝TV 성향 진보 보수"
+    },
+    {
+      "channel_id": "UCHowyQv3AQhKBBaSOZt8EYQ",
+      "channel_name": "기운내자",
+      "before": "unclassified",
+      "after": "unclassified",
+      "decision": "deferred",
+      "reason": "블로그·커뮤니티 목록만 발견. 채널 ID를 연결한 언론·학술 분류 추가 확인 필요.",
+      "sources": [],
+      "leads": [
+        "https://urio.tistory.com/entry/진보-좌파-유튜브-채널-48개"
+      ],
+      "checked_at": "2026-12-06T18:46:49+09:00",
+      "search_terms": "기운내자 성향 진보 보수"
+    },
+    {
+      "channel_id": "UC8rMw0Si9hXsyB0HZ62Kgiw",
+      "channel_name": "김두일tv",
+      "before": "unclassified",
+      "after": "unclassified",
+      "decision": "deferred",
+      "reason": "친명 유튜버 명시는 확인했으나 계파 표기를 진보·보수 분류로 자동 치환하지 않음.",
+      "sources": [],
+      "leads": [
+        "https://m.pressian.com/m/pages/articles/2026031611275300641"
+      ],
+      "checked_at": "2026-12-06T18:46:49+09:00",
+      "search_terms": "김두일tv 성향 진보 보수"
+    }
+  ]
+}

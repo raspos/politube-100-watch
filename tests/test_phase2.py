@@ -25,6 +25,28 @@ class SourcedMasterTests(unittest.TestCase):
         self.assertEqual(channels([c])[0]['political_orientation'],'unclassified')
     def test_unclassified_identity_enters_whole_market(self):
         self.assertTrue(channels([channel()])[0]['included'])
+    def test_orientation_audit_matches_the_published_master_without_losing_deferred_channels(self):
+        audit=load(DATA/'review/classification_audit_20261206.json')
+        master={c['channel_id']:c for c in channels()}
+        decisions=audit['decisions']
+        self.assertEqual(len(decisions),audit['reviewed'])
+        self.assertEqual(len({r['channel_id'] for r in decisions}),audit['reviewed'])
+        self.assertEqual(sum(r['decision']=='classified' for r in decisions),audit['classified'])
+        self.assertEqual(sum(r['decision']=='deferred' for r in decisions),audit['deferred'])
+        for decision in decisions:
+            c=master[decision['channel_id']]
+            self.assertTrue(c['included'])
+            self.assertEqual(c['political_orientation'],decision['after'])
+            self.assertTrue(decision['reason'])
+            if decision['decision']=='classified':
+                self.assertTrue(c['classification_verified'])
+                self.assertEqual(c['classification_sources'],decision['sources'])
+                for proof in decision['sources']:
+                    self.assertEqual(proof['orientation'],decision['after'])
+                    self.assertLessEqual(proof['published_at'],decision['checked_at'][:10])
+            else:
+                self.assertEqual(c['political_orientation'],'unclassified')
+        self.assertFalse(audit['blocked_source']['applied'])
 
 class ObservedNewsTests(unittest.TestCase):
     def test_partial_search_counts_do_not_require_nmi_denominator(self):
