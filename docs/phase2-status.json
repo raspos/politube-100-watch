@@ -1,7 +1,7 @@
 {
   "as_of": "2026-12-06",
   "youtube_as_of": "2026-12-06",
-  "built_at": "2026-12-06T23:12:39+09:00",
+  "built_at": "2026-12-06T23:21:11+09:00",
   "channels": 100,
   "target": 100,
   "orientations": {
@@ -15,35 +15,35 @@
   "youtube_api_view_channels": 100,
   "news_records": 1782,
   "news_unique_after_dedupe": 1643,
-  "verified_articles": 76,
+  "verified_articles": 80,
   "verified_quotes": 21,
-  "pending_articles": 1565,
+  "pending_articles": 1561,
   "news": {
     "daily": 4,
-    "days7": 55,
-    "days30": 71,
+    "days7": 59,
+    "days30": 75,
     "change30": null,
-    "outlets30": 21,
+    "outlets30": 23,
     "direct_citations30": 13,
     "comparison_verified": false,
     "scope": "reviewed_keyword_search_sample",
     "groups": {
       "progressive": {
         "daily": 3,
-        "days7": 43,
-        "days30": 59,
+        "days7": 46,
+        "days30": 62,
         "change30": null,
-        "outlets30": 19,
+        "outlets30": 21,
         "direct_citations30": 10,
         "comparison_verified": false,
         "scope": "reviewed_keyword_search_sample"
       },
       "conservative": {
         "daily": 1,
-        "days7": 14,
-        "days30": 15,
+        "days7": 15,
+        "days30": 16,
         "change30": null,
-        "outlets30": 9,
+        "outlets30": 10,
         "direct_citations30": 3,
         "comparison_verified": false,
         "scope": "reviewed_keyword_search_sample"
@@ -154,17 +154,19 @@
     "name": "수집 뉴스언급량 지수 1.0",
     "cohort_id": "a02839bf3b1f07c728bfbc0723cf5f6a0d9288ed2ace42357bf1c7c7fa4a1b3e",
     "baseline": null,
-    "baseline_days": 0,
-    "normal_days": 0,
-    "normal_dates": [],
+    "baseline_days": 1,
+    "normal_days": 1,
+    "normal_dates": [
+      "2026-12-05"
+    ],
     "selection": "검색 제목·요약에 채널명 또는 검토된 별칭이 있고 기사 원문에서도 확인된 기사",
     "latest_sample": {
       "date": "2026-12-05",
       "collection_ok": true,
       "candidates": 15,
-      "verified": 9,
-      "resolved": 10,
-      "pending": 5
+      "verified": 14,
+      "resolved": 15,
+      "pending": 0
     },
     "complete_recent30": false,
     "complete_recent14": false,
@@ -195,8 +197,8 @@
     "quotes": {
       "state": "ok",
       "message": "검증 21건 · 후보 1293건 비공개 검토 대기",
-      "checked_at": "2026-12-06T23:12:39+09:00",
-      "last_success_at": "2026-12-06T23:12:39+09:00"
+      "checked_at": "2026-12-06T23:21:11+09:00",
+      "last_success_at": "2026-12-06T23:21:11+09:00"
     },
     "news_review": {
       "state": "partial",
@@ -213,8 +215,8 @@
   },
   "site_url": "https://politube.databrew.co.kr/",
   "history_since_2024_available": false,
-  "source_commit": "87ac4c78d6daf4f7a60d8177e2756375da2e0432",
-  "workflow_run_url": "https://github.com/raspos/politube-100-watch/actions/runs/47658813812",
+  "source_commit": "5c7128372eadc6322ffbab038656ba04d8fb19bb",
+  "workflow_run_url": "https://github.com/raspos/politube-100-watch/actions/runs/47660293059",
   "youtube_collection": {
     "checked_at": "2026-12-06T23:06:15+09:00",
     "authentication_verified": true,
