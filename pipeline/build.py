@@ -5,13 +5,17 @@ import io
 import os
 import shutil
 import sys
+from collections import defaultdict
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from pipeline.common import DATA, ROOT, channels, day, load, now, save, safe_url
-from pipeline.metrics import channel_metrics, overview, offset, window_dates, complete_sum, change, snapshot_at, nmi, money_total, unique_articles, news_summary, period_news
+from pipeline.metrics import channel_metrics, overview, offset, window_dates, complete_sum, change, snapshot_at, nmi, money_total, unique_articles, news_summary
 from pipeline.quotes import consolidate, verified
 from pipeline.youtube_policy import prune, publication, aggregation_enabled, derived_enabled
 from bokwatch.press import load_outlets, validate_config
+from pipeline.phase3_metrics import (
+    cohort_id, enrich_rows, issues, market, news_days, news_volume, refresh_news_review, relations,
+)
 
 def build():
     prune()
@@ -36,7 +40,7 @@ def build():
     valid_articles = [a for a in articles if not a.get('dup_of') and a.get('verification_status') == 'verified' and a.get('reviewed_by') and a.get('reviewed_at') and safe_url(a.get('source_url'))]
     article_index = {a['id']: a for a in valid_articles}
     channel_hosts = {c['channel_id']: c['host_names'] for c in master}
-    quotes = consolidate([q for q in load(DATA / 'review/quotes.json', []) if verified(q, article_index, channel_hosts) and q.get('channel_id') in known])
+    quotes = consolidate([q for q in load(DATA / 'review/quotes.json', []) if verified(q, article_index, channel_hosts) and q.get('channel_id') in known],article_index)
     money = load(DATA / 'raw/superchat.json', [])
     from pipeline.import_data import validate_money
     validate_money(money)
@@ -46,12 +50,18 @@ def build():
     logs = load(DATA / 'processed/status.json', {})
     # Targeted keyword results are a sample. No claims of full-period coverage from a single successful call.
     coverage = load(DATA / 'raw/news_coverage.json', {})
+    ledger = refresh_news_review(load(DATA / 'processed/news_volume_daily.json', []), articles)
+    volume = news_volume(ledger, cohort_id(master, fingerprint, coverage), master, date)
+    news_normal_dates = set(volume['normal_dates'])
     comparable = all(d in coverage.get('complete_dates', []) for d in window_dates(offset(date, -59), date))
     news_available = bool(valid_articles or coverage.get('observed_at'))
-    rows = [channel_metrics(c, snapshots, valid_articles, quotes, money, corpus, config['nmi_baseline'], date, news_available) for c in master]
+    by_channel = defaultdict(list)
+    for sample in snapshots:
+        by_channel[sample['channel_id']].append(sample)
+    rows = [channel_metrics(c, by_channel[c['channel_id']], valid_articles, quotes, money, corpus, config['nmi_baseline'], date, news_available) for c in master]
     aggregate=aggregation_enabled();derived=derived_enabled()
     for row in rows:
-        latest=snapshot_at(snapshots,row['channel_id'],date) or {}
+        latest = snapshot_at(by_channel[row['channel_id']], row['channel_id'], date) or {}
         row['total_views']=latest.get('views')
         row['video_count']=latest.get('videos')
         row['master_channel_name']=row['channel_name']
@@ -69,19 +79,25 @@ def build():
         row['recent_video_sample_size'] = len(sample)
         cited_ids = {aid for q in quotes if q['channel_id'] == row['channel_id'] for aid in q['related_articles']}
         row['direct_citation_articles30'] = len([a for a in unique_articles(valid_articles, [row['channel_id']]) if a['id'] in cited_ids and offset(date,-29) <= day(a['published']) <= date]) if news_available else None
+    enrich_rows(rows, snapshots, valid_articles, quotes, date, aggregate and derived, volume)
     series = []
-    dates = sorted({s['date'] for s in snapshots} | {r['date'] for r in money} | {r['date'] for r in corpus.get('daily', [])} | {day(a['published']) for a in valid_articles})
+    dates = sorted({s['date'] for s in snapshots} | {r['date'] for r in money} | {r['date'] for r in corpus.get('daily', [])} | {day(a['published']) for a in valid_articles} | news_normal_dates)
+    article_days = news_days(valid_articles)
     ids = [c['channel_id'] for c in included]
+    groups = {group: [c['channel_id'] for c in included if c['political_orientation'] == group]
+              for group in ['progressive', 'conservative', 'unclassified']}
     for d in dates:
-        item = {'date': d, 'subscribers': complete_sum((snapshot_at(snapshots,cid,d) or {}).get('subscribers') for cid in ids) if aggregate else None,
-                'total_views':complete_sum((snapshot_at(snapshots,cid,d) or {}).get('views') for cid in ids) if aggregate else None,
-                'views': complete_sum(change(snapshots,cid,d,1,'views') for cid in ids) if aggregate and derived else None,
+        latest = {cid: snapshot_at(by_channel[cid], cid, d) or {} for cid in ids}
+        view_deltas = {cid: change(by_channel[cid], cid, d, 1, 'views') for cid in ids} if aggregate and derived else {}
+        daily_article_ids = set().union(*(article_days[cid].get(d, set()) for cid in ids))
+        item = {'date': d, 'subscribers': complete_sum(latest[cid].get('subscribers') for cid in ids) if aggregate else None,
+                'total_views': complete_sum(latest[cid].get('views') for cid in ids) if aggregate else None,
+                'views': complete_sum(view_deltas.get(cid) for cid in ids),
                 'superchat': complete_sum(money_total(money, cid, d, d) for cid in ids),
                 'nmi': nmi(valid_articles, corpus, ids, d, d, config['nmi_baseline']) if ids else None,
-                'news': period_news(valid_articles, ids, d, d, news_available)}
-        for group in ['progressive', 'conservative', 'unclassified']:
-            members = [c['channel_id'] for c in included if c['political_orientation'] == group]
-            item[group] = complete_sum(change(snapshots,cid,d,1,'views') for cid in members) if aggregate and derived else None
+                'news': len(daily_article_ids) if daily_article_ids or d in news_normal_dates else None}
+        for group, members in groups.items():
+            item[group] = complete_sum(view_deltas.get(cid) for cid in members)
         series.append(item)
     for row in rows:
         by_date = {s['date']: s for s in row['history']}
@@ -90,8 +106,9 @@ def build():
         row['history'] = sorted(by_date.values(), key=lambda s: s['date'])
         for item in row['history']:
             item['superchat'] = money_total(money, row['channel_id'], item['date'], item['date'])
-            item['news'] = period_news(valid_articles, [row['channel_id']], item['date'], item['date'], news_available)
-    public_quotes = [{k: v for k, v in q.items() if k not in ['evidence_excerpt', 'reviewed_by']} for q in quotes]
+            daily_matches = article_days[row['channel_id']].get(item['date'], set())
+            item['news'] = len(daily_matches) if daily_matches or item['date'] in news_normal_dates else None
+    public_quotes = [{k: v for k, v in q.items() if k not in ['evidence_excerpt','venue_evidence', 'reviewed_by']} for q in quotes]
     latest_success = max([s['collected_at'] for s in snapshots] + [a['reviewed_at'] for a in valid_articles], default=None)
     news = news_summary(valid_articles, quotes, ids, date, news_available, comparable)
     for row in rows:
@@ -113,6 +130,17 @@ def build():
                'usage': load(DATA / 'processed/usage.json', [])[-90:]}
     payload['selection'] = {'subscribers': complete_sum(c.get('selection_observation', {}).get('subscribers') for c in included), 'date': '2026-12-06', 'source': '이슈타운·lazytube 공개 순위', 'api_measured': False}
     payload['groups']={g:overview([r for r in rows if r['political_orientation']==g],snapshots,valid_articles,quotes,corpus,config['nmi_baseline'],date,news_available,money) for g in ['progressive','conservative','unclassified']}
+    payload['market']=market(rows,snapshots,aggregate and derived)
+    payload['relations'] = relations(rows, volume, valid_articles, quotes, date, aggregate and derived)
+    payload['issues'] = issues(valid_articles, quotes, date, volume)
+    payload['news_volume'] = {key: value for key, value in volume.items() if not key.startswith('comparison_')}
+    row_by_id = {row['channel_id']: row for row in rows}
+    for item in payload['relations']['details']:
+        channel = row_by_id[item['channel_id']]
+        for metric in ['news_per_million_views30', 'citations_per_million_views30']:
+            channel[metric] = item[metric]
+    payload['quote_evaluation']=load(DATA/'review/ai_quote_evaluation.json',{'sample_size':0,'automatic_publication_enabled':False})
+    for row in rows:row['news_volume_index7']=payload['news_volume']['channels'].get(row['channel_id'],{}).get('index7')
     publication(payload)
     payload['youtube_collection']=load(DATA/'processed/youtube_collection.json',{})
     payload['youtube_collection']['cross_owner_statistic_totals_published']=payload['overview'].get('subscribers') is not None
@@ -126,29 +154,33 @@ def build():
                  'api_subscribers':r['subscribers'],'api_collected_at':r['collected_at']} for r in rows if r.get('collected_at')]
     save(target/'data/youtube-comparison.json',comparison)
     usage=load(DATA/'processed/usage.json',[])
+    ai_usage = load(DATA / 'processed/ai_usage.json', [])
     report={'as_of':date,'built_at':payload['built_at'],'channels':len(included),'target':100,
             'orientations':{g:sum(c['political_orientation']==g for c in included) for g in ['progressive','conservative','unclassified']},
             'identity_verified':sum(c.get('identity_verification',{}).get('verified') is True for c in included),
             'external_subscriber_observations':sum(c.get('selection_observation',{}).get('subscribers') is not None for c in included),
             'youtube_api_subscriber_channels':sum(r['subscribers'] is not None for r in rows if r['included']),
-            'youtube_api_view_channels':len({s['channel_id'] for s in snapshots if s.get('views') is not None}),
+            'youtube_api_view_channels':sum(r['total_views'] is not None for r in rows if r['included']),
             'news_records':len(articles),'news_unique_after_dedupe':sum(not a.get('dup_of') for a in articles),
             'verified_articles':len(valid_articles),'verified_quotes':len(quotes),'pending_articles':payload['pending_articles'],
             'news':news,'collection_period':{'start':min([a.get('collected_at') for a in articles if a.get('collected_at')],default=None),'end':max([a.get('collected_at') for a in articles if a.get('collected_at')],default=None)},
             'verified_news_publication_period':{'start':min([a['published'] for a in valid_articles],default=None),'end':max([a['published'] for a in valid_articles],default=None)},
-            'api_calls_today':{k:sum(r.get('calls',0) for r in usage if r['component']==k and day(r['at'])==date) for k in ['youtube','news','news_review']},
+            'api_calls_today':{k:sum(r.get('calls',0) for r in usage if r['component']==k and day(r['at'])==date) for k in ['youtube','news','news_review','ai_quotes']},
             'monthly_requests_projection':{'news':coverage.get('query_count',0)*30,'youtube_when_enabled':202*30},
-            'monthly_cost_krw':{'additional_fixed_server_runner':0,'llm':0,'news_contract':None,'historical_data_contract':None,'total':None},
+            'monthly_cost_krw':{'additional_fixed_server_runner':0,'llm':None,'news_contract':None,'historical_data_contract':None,'total':None},
+            'ai_usage':{'calls':len(ai_usage),'actual_usd':sum(r.get('actual_usd') or 0 for r in ai_usage),'unknown_cost_calls':sum(r.get('actual_usd') is None for r in ai_usage)},
+            'quote_evaluation':payload['quote_evaluation'],'news_volume':{k:v for k,v in payload['news_volume'].items() if k not in ['channels','groups']},
+            'youtube_observation_period':payload['market']['observations'],
             'schedule_kst':'09:17','status':logs,'site_url':config['site_url'],'history_since_2024_available':False,
             'source_commit':os.getenv('GITHUB_SHA'),'workflow_run_url':('https://github.com/'+os.environ['GITHUB_REPOSITORY']+'/actions/runs/'+os.environ['GITHUB_RUN_ID']) if os.getenv('GITHUB_RUN_ID') else None,
             'youtube_collection':payload['youtube_collection'],'youtube_policy':payload['youtube_policy'],
             'youtube_totals':{k:payload['overview'].get(k) for k in ['subscribers','total_views','video_count']},
-            'unresolved':([] if payload['youtube_collection'].get('authentication_verified') else ['YouTube API 인증 미확인'])+([] if aggregate and derived and payload['youtube_policy']['long_term_authorization'] else ['API 예외 승인 범위 확인'])+['진보·보수 각 50개 분류 목표 미충족','Playboard 과거 자료·재이용 권한','직전 기간 완전성·NMI 분모와 기준 기간']}
+            'unresolved':([] if payload['youtube_collection'].get('authentication_verified') else ['YouTube API 인증 미확인'])+([] if aggregate and derived and payload['youtube_policy']['long_term_authorization'] else ['API 예외 승인 범위 확인'])+['Playboard 과거 자료·재이용 권한','정식 NMI 분모와 기준 기간']+([] if volume['baseline'] else ['뉴스언급량 지수 기준일 30일 확보'])+([] if payload['relations']['enabled'] else ['같은 30일의 조회수·뉴스 비교 기간 확보'])}
     # Aggregates share the approved finite lifetime; do not freeze them in Git history.
     save(ROOT/'docs/phase2-status.json',{k:v for k,v in report.items() if k!='youtube_totals'})
     save(target/'data/operating-status.json',report)
     save(target / 'downloads/channels.json', rows)
-    fields = ['channel_id','channel_name','political_orientation','subscribers','total_views','video_count','selection_subscribers','selection_source_url','selection_date','delta7','delta30','peak','drawdown','views30','views_growth','superchat30','news30','nmi','quotes30','source_url','collected_at']
+    fields = ['channel_id','channel_name','political_orientation','subscribers','total_views','video_count','selection_subscribers','selection_source_url','selection_date','views24h','views7','views30','delta7','delta30','observed_peak','observed_drawdown','peak','drawdown','views_growth','superchat30','news7','news30','news_outlets30','news_volume_index7','nmi','quotes30','verified_quotes','total_views_per_subscriber','average_video_views','source_url','collected_at']
     stream = io.StringIO()
     writer = csv.DictWriter(stream, fieldnames=fields, extrasaction='ignore')
     writer.writeheader()

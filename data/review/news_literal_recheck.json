@@ -1,0 +1,698 @@
+[
+  {
+    "article_id": "be1d7f99a31c542dba41fa3b",
+    "source_url": "https://www.fnnews.com/news/202612061502262779",
+    "previous_channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
+    "channel_ids": [],
+    "state": "pending",
+    "source_available": true,
+    "checked_at": "2026-12-06T20:43:34+09:00"
+  },
+  {
+    "article_id": "72582804cf1252638ed8522f",
+    "source_url": "https://www.newsis.com/view/NISX20261206_0003897579",
+    "previous_channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
+    "channel_ids": [],
+    "state": "pending",
+    "source_available": true,
+    "checked_at": "2026-12-06T20:43:34+09:00"
+  },
+  {
+    "article_id": "06063129e782f0b8f3c63784",
+    "source_url": "https://www.newsis.com/view/NISX20261206_0003897480",
+    "previous_channel_ids": [
+      "UCIMv9bOOGWGIfg6wPcRLItQ"
+    ],
+    "channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w",
+      "UCIMv9bOOGWGIfg6wPcRLItQ"
+    ],
+    "state": "verified",
+    "source_available": true,
+    "checked_at": "2026-12-06T20:43:35+09:00"
+  },
+  {
+    "article_id": "374ae6315459347dc2dcde25",
+    "source_url": "https://www.edaily.co.kr/News/Read?newsId=01449766645675896&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "previous_channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
+    "channel_ids": [],
+    "state": "pending",
+    "source_available": true,
+    "checked_at": "2026-12-06T20:43:35+09:00"
+  },
+  {
+    "article_id": "fb63c85b0cf879c30554a29d",
+    "source_url": "https://www.edaily.co.kr/News/Read?newsId=01302166645675896&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "previous_channel_ids": [
+      "UCzQJmmpZjqzJe96CwlrwlHQ"
+    ],
+    "channel_ids": [
+      "UCzQJmmpZjqzJe96CwlrwlHQ"
+    ],
+    "state": "verified",
+    "source_available": true,
+    "checked_at": "2026-12-06T20:43:35+09:00"
+  },
+  {
+    "article_id": "37afb68f3312a28da1a6579b",
+    "source_url": "https://www.kmib.co.kr/article/20261206500032",
+    "previous_channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
+    "channel_ids": [],
+    "state": "pending",
+    "source_available": true,
+    "checked_at": "2026-12-06T20:43:35+09:00"
+  },
+  {
+    "article_id": "df4c89d84de3c3fccfbc4ac5",
+    "source_url": "https://www.yna.co.kr/view/AKR20261205037800004?input=1195m",
+    "previous_channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
+    "channel_ids": [],
+    "state": "pending",
+    "source_available": true,
+    "checked_at": "2026-12-06T20:43:35+09:00"
+  },
+  {
+    "article_id": "e4b93bfd61454cdb74e419b0",
+    "source_url": "https://www.mt.co.kr/entertainment/2026/12/06/2026120522414851818",
+    "previous_channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "state": "verified",
+    "source_available": true,
+    "checked_at": "2026-12-06T20:43:35+09:00"
+  },
+  {
+    "article_id": "8441bff42463ab50363c6a61",
+    "source_url": "https://www.etoday.co.kr/news/view/2657136",
+    "previous_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "state": "verified",
+    "source_available": true,
+    "checked_at": "2026-12-06T20:43:36+09:00"
+  },
+  {
+    "article_id": "718bc2915f8cb7c0aec3b661",
+    "source_url": "https://www.newsis.com/view/NISX20261204_0003896480",
+    "previous_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "state": "verified",
+    "source_available": true,
+    "checked_at": "2026-12-06T20:43:36+09:00"
+  },
+  {
+    "article_id": "90ba5d1d001a4683b19b1c9b",
+    "source_url": "https://news.tvchosun.com/site/data/html_dir/2026/12/04/2026120490297.html",
+    "previous_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "state": "verified",
+    "source_available": true,
+    "checked_at": "2026-12-06T20:43:36+09:00"
+  },
+  {
+    "article_id": "ccb73e60e7f7f58e4299026c",
+    "source_url": "https://www.hankyung.com/article/2026120405461",
+    "previous_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "state": "verified",
+    "source_available": true,
+    "checked_at": "2026-12-06T20:43:36+09:00"
+  },
+  {
+    "article_id": "61a26621f3db16c54b3c4908",
+    "source_url": "https://www.sedaily.com/article/20122951?ref=naver",
+    "previous_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "state": "verified",
+    "source_available": true,
+    "checked_at": "2026-12-06T20:43:36+09:00"
+  },
+  {
+    "article_id": "3d9fbe4d068b6268da604dbd",
+    "source_url": "https://www.edaily.co.kr/News/Read?newsId=03234086645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "previous_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "state": "verified",
+    "source_available": true,
+    "checked_at": "2026-12-06T20:43:36+09:00"
+  },
+  {
+    "article_id": "a66593f6229bf2c6e3345afc",
+    "source_url": "https://www.kmib.co.kr/article/20261204500366",
+    "previous_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "state": "verified",
+    "source_available": true,
+    "checked_at": "2026-12-06T20:43:36+09:00"
+  },
+  {
+    "article_id": "24f05d1de0d2f2fce5a6c7a5",
+    "source_url": "https://www.mt.co.kr/society/2026/12/04/2026120413523375416",
+    "previous_channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "state": "verified",
+    "source_available": true,
+    "checked_at": "2026-12-06T20:43:36+09:00"
+  },
+  {
+    "article_id": "601e21e015c080dffe0d4a9b",
+    "source_url": "https://www.edaily.co.kr/News/Read?newsId=03047126645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "previous_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "state": "verified",
+    "source_available": true,
+    "checked_at": "2026-12-06T20:43:36+09:00"
+  },
+  {
+    "article_id": "f92f93620fd02e4a7d5317fb",
+    "source_url": "https://www.hankyung.com/article/202612049700H",
+    "previous_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "state": "verified",
+    "source_available": true,
+    "checked_at": "2026-12-06T20:43:36+09:00"
+  },
+  {
+    "article_id": "f516492078ac7f07ebe5e4dc",
+    "source_url": "https://www.etoday.co.kr/news/view/2656997",
+    "previous_channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "state": "verified",
+    "source_available": true,
+    "checked_at": "2026-12-06T20:43:36+09:00"
+  },
+  {
+    "article_id": "1c4ea78a35ed87866c98839e",
+    "source_url": "https://www.segye.com/newsView/20261204507771?OutUrl=naver",
+    "previous_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "state": "verified",
+    "source_available": true,
+    "checked_at": "2026-12-06T20:43:36+09:00"
+  },
+  {
+    "article_id": "5e412542a4f1a3af71a9e4cd",
+    "source_url": "https://www.yna.co.kr/view/AKR20261204082900001?input=1195m",
+    "previous_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "state": "verified",
+    "source_available": true,
+    "checked_at": "2026-12-06T20:43:36+09:00"
+  },
+  {
+    "article_id": "100c61a3f24cd269f3784382",
+    "source_url": "https://www.mt.co.kr/entertainment/2026/12/04/2026120411015442888",
+    "previous_channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "state": "verified",
+    "source_available": true,
+    "checked_at": "2026-12-06T20:43:36+09:00"
+  },
+  {
+    "article_id": "3b5cfc5726157eb25713ce91",
+    "source_url": "https://biz.chosun.com/policy/politics/assembly/2026/12/04/TQ4S2TSOTZAWXHMPY45K34L5YE/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+    "previous_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "state": "verified",
+    "source_available": true,
+    "checked_at": "2026-12-06T20:43:36+09:00"
+  },
+  {
+    "article_id": "b8bd801beb0cdb9ab5869ee3",
+    "source_url": "https://www.edaily.co.kr/News/Read?newsId=02633846645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "previous_channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "state": "verified",
+    "source_available": true,
+    "checked_at": "2026-12-06T20:43:36+09:00"
+  },
+  {
+    "article_id": "b9ff7b44b211ac2bd5fb9b26",
+    "source_url": "https://news.tvchosun.com/site/data/html_dir/2026/12/04/2026120490111.html",
+    "previous_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "state": "verified",
+    "source_available": true,
+    "checked_at": "2026-12-06T20:43:36+09:00"
+  },
+  {
+    "article_id": "58c21490db2e126a4caee283",
+    "source_url": "https://www.newsis.com/view/NISX20261204_0003895483",
+    "previous_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "state": "verified",
+    "source_available": true,
+    "checked_at": "2026-12-06T20:43:36+09:00"
+  },
+  {
+    "article_id": "669efb752218f3407e72e41e",
+    "source_url": "https://news.tvchosun.com/site/data/html_dir/2026/12/04/2026120490091.html",
+    "previous_channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "state": "verified",
+    "source_available": true,
+    "checked_at": "2026-12-06T20:43:36+09:00"
+  },
+  {
+    "article_id": "44f9b29b9e472fa8c929512d",
+    "source_url": "https://news.tvchosun.com/site/data/html_dir/2026/12/04/2026120490045.html",
+    "previous_channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "state": "verified",
+    "source_available": true,
+    "checked_at": "2026-12-06T20:43:36+09:00"
+  },
+  {
+    "article_id": "0c5313c2c53169d44a8e4cbf",
+    "source_url": "https://www.seoul.co.kr/news/society/accident/2026/12/03/20261203500224?wlog_tag3=naver",
+    "previous_channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "state": "verified",
+    "source_available": true,
+    "checked_at": "2026-12-06T20:43:36+09:00"
+  },
+  {
+    "article_id": "99e3bc4c290d5769553174a4",
+    "source_url": "https://imnews.imbc.com/replay/2026/nwtoday/article/6870871_37012.html",
+    "previous_channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "state": "verified",
+    "source_available": true,
+    "checked_at": "2026-12-06T20:43:36+09:00"
+  },
+  {
+    "article_id": "99440083250f857b82b613ea",
+    "source_url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8729884&ref=A",
+    "previous_channel_ids": [
+      "UCuCECsh_wb-C4loI4xboWVw"
+    ],
+    "channel_ids": [
+      "UCuCECsh_wb-C4loI4xboWVw"
+    ],
+    "state": "verified",
+    "source_available": true,
+    "checked_at": "2026-12-06T20:43:36+09:00"
+  },
+  {
+    "article_id": "a58400365ec425111d8918d4",
+    "source_url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8729535&ref=A",
+    "previous_channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "state": "verified",
+    "source_available": true,
+    "checked_at": "2026-12-06T20:43:36+09:00"
+  },
+  {
+    "article_id": "986e7d53f8089f35e8f7e908",
+    "source_url": "https://biz.chosun.com/topics/law_firm/2026/12/03/KFY5YZZTGBGAXC2JI2N2JIKR5Y/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+    "previous_channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "state": "verified",
+    "source_available": true,
+    "checked_at": "2026-12-06T20:43:36+09:00"
+  },
+  {
+    "article_id": "86bdb77f935e0223cefe1129",
+    "source_url": "https://www.fnnews.com/news/202612031505026153",
+    "previous_channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
+    "channel_ids": [],
+    "state": "pending",
+    "source_available": true,
+    "checked_at": "2026-12-06T20:43:37+09:00"
+  },
+  {
+    "article_id": "f94f1498f46d4ebe4025bc44",
+    "source_url": "https://www.yna.co.kr/view/AKR20261203106000030?input=1195m",
+    "previous_channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
+    "channel_ids": [],
+    "state": "pending",
+    "source_available": true,
+    "checked_at": "2026-12-06T20:43:37+09:00"
+  },
+  {
+    "article_id": "d6646d31ae98c44c4a8f7623",
+    "source_url": "https://www.newspim.com/news/view/20261203000897",
+    "previous_channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
+    "channel_ids": [],
+    "state": "pending",
+    "source_available": true,
+    "checked_at": "2026-12-06T20:43:37+09:00"
+  },
+  {
+    "article_id": "225aab58182a9f9858dc8b93",
+    "source_url": "https://www.etnews.com/20261203000185",
+    "previous_channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
+    "channel_ids": [],
+    "state": "pending",
+    "source_available": true,
+    "checked_at": "2026-12-06T20:43:37+09:00"
+  },
+  {
+    "article_id": "da4ec3b7bc20915939ef7ce4",
+    "source_url": "https://www.newsis.com/view/NISX20261203_0003893804",
+    "previous_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "state": "verified",
+    "source_available": true,
+    "checked_at": "2026-12-06T20:43:37+09:00"
+  },
+  {
+    "article_id": "02384f9ebfe5ab2919f7ef35",
+    "source_url": "https://news.tvchosun.com/site/data/html_dir/2026/12/03/2026120390022.html",
+    "previous_channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
+    "channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
+    "state": "verified",
+    "source_available": true,
+    "checked_at": "2026-12-06T20:43:37+09:00"
+  },
+  {
+    "article_id": "3549eaac26b350ebf2efaec9",
+    "source_url": "https://www.etoday.co.kr/news/view/2655896",
+    "previous_channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
+    "channel_ids": [],
+    "state": "pending",
+    "source_available": true,
+    "checked_at": "2026-12-06T20:43:37+09:00"
+  },
+  {
+    "article_id": "ebd4f3309e976aaf3bfe77ee",
+    "source_url": "https://imnews.imbc.com/replay/2026/nw1400/article/6870340_36974.html",
+    "previous_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw",
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw",
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "state": "verified",
+    "source_available": true,
+    "checked_at": "2026-12-06T20:43:37+09:00"
+  },
+  {
+    "article_id": "d06d9db91641fc1e054581d8",
+    "source_url": "https://www.hankyung.com/article/202612024518H",
+    "previous_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "state": "verified",
+    "source_available": true,
+    "checked_at": "2026-12-06T20:43:37+09:00"
+  },
+  {
+    "article_id": "df62a664b07f6f8dcb025e08",
+    "source_url": "https://www.segye.com/newsView/20261202510568?OutUrl=naver",
+    "previous_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "state": "verified",
+    "source_available": true,
+    "checked_at": "2026-12-06T20:43:37+09:00"
+  },
+  {
+    "article_id": "53046abceec103b00e31b117",
+    "source_url": "https://www.yna.co.kr/view/AKR20261202097100001?input=1195m",
+    "previous_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "state": "verified",
+    "source_available": true,
+    "checked_at": "2026-12-06T20:43:37+09:00"
+  },
+  {
+    "article_id": "646c92636dc75d19200a4612",
+    "source_url": "https://news.tvchosun.com/site/data/html_dir/2026/12/02/2026120290122.html",
+    "previous_channel_ids": [
+      "UCIMv9bOOGWGIfg6wPcRLItQ"
+    ],
+    "channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w",
+      "UCIMv9bOOGWGIfg6wPcRLItQ"
+    ],
+    "state": "verified",
+    "source_available": true,
+    "checked_at": "2026-12-06T20:43:37+09:00"
+  },
+  {
+    "article_id": "d25e7ef887c4a7e393fef68f",
+    "source_url": "https://zdnet.co.kr/view/?no=20261201153000",
+    "previous_channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
+    "channel_ids": [],
+    "state": "pending",
+    "source_available": true,
+    "checked_at": "2026-12-06T20:43:37+09:00"
+  },
+  {
+    "article_id": "914843278054cc8570e6c043",
+    "source_url": "https://news.tvchosun.com/site/data/html_dir/2026/12/02/2026120290070.html",
+    "previous_channel_ids": [
+      "UCIMv9bOOGWGIfg6wPcRLItQ"
+    ],
+    "channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w",
+      "UCIMv9bOOGWGIfg6wPcRLItQ"
+    ],
+    "state": "verified",
+    "source_available": true,
+    "checked_at": "2026-12-06T20:43:37+09:00"
+  },
+  {
+    "article_id": "5ed1d9a0a4a918b1b7b22304",
+    "source_url": "https://www.mt.co.kr/politics/2026/12/02/2026120208284690393",
+    "previous_channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
+    "channel_ids": [],
+    "state": "pending",
+    "source_available": true,
+    "checked_at": "2026-12-06T20:43:38+09:00"
+  },
+  {
+    "article_id": "465b92c5498bc25a61d41d88",
+    "source_url": "https://www.etoday.co.kr/news/view/2655138",
+    "previous_channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
+    "channel_ids": [],
+    "state": "pending",
+    "source_available": true,
+    "checked_at": "2026-12-06T20:43:38+09:00"
+  },
+  {
+    "article_id": "a97b303d432510c5d653d109",
+    "source_url": "https://www.fnnews.com/news/202612011830129892",
+    "previous_channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
+    "channel_ids": [],
+    "state": "pending",
+    "source_available": true,
+    "checked_at": "2026-12-06T20:43:38+09:00"
+  },
+  {
+    "article_id": "00e9101bf074d8e41fa33d0b",
+    "source_url": "https://www.fnnews.com/news/202612011512083057",
+    "previous_channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
+    "channel_ids": [],
+    "state": "pending",
+    "source_available": true,
+    "checked_at": "2026-12-06T20:43:38+09:00"
+  },
+  {
+    "article_id": "871903809858d022d9e71ef9",
+    "source_url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8727075&ref=A",
+    "previous_channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
+    "channel_ids": [],
+    "state": "pending",
+    "source_available": true,
+    "checked_at": "2026-12-06T20:43:38+09:00"
+  },
+  {
+    "article_id": "1b730c7c4570b809c8122fdf",
+    "source_url": "https://www.etnews.com/20261201000305",
+    "previous_channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
+    "channel_ids": [],
+    "state": "pending",
+    "source_available": true,
+    "checked_at": "2026-12-06T20:43:38+09:00"
+  },
+  {
+    "article_id": "22905147dcc34c00170389fd",
+    "source_url": "https://www.etoday.co.kr/news/view/2655271",
+    "previous_channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
+    "channel_ids": [],
+    "state": "pending",
+    "source_available": true,
+    "checked_at": "2026-12-06T20:43:38+09:00"
+  },
+  {
+    "article_id": "8a49cde6dd77c13b7f916941",
+    "source_url": "https://www.hankyung.com/article/202612011696i",
+    "previous_channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
+    "channel_ids": [],
+    "state": "pending",
+    "source_available": true,
+    "checked_at": "2026-12-06T20:43:38+09:00"
+  },
+  {
+    "article_id": "3c1097e78d1b3d574ac1748d",
+    "source_url": "https://news.tvchosun.com/site/data/html_dir/2026/12/01/2026120190151.html",
+    "previous_channel_ids": [
+      "UCIMv9bOOGWGIfg6wPcRLItQ"
+    ],
+    "channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w",
+      "UCIMv9bOOGWGIfg6wPcRLItQ"
+    ],
+    "state": "verified",
+    "source_available": true,
+    "checked_at": "2026-12-06T20:43:38+09:00"
+  }
+]

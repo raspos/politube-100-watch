@@ -19,3 +19,36 @@
  .chart-wrap svg circle[fill='#252b33']{fill:var(--ink)}
  .state{color:#F2C4A0}
 }
+
+.volume-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.market .split>div{min-width:0}
+.market-shares{white-space:normal}
+.market-shares th,.market-shares td,.plain-table th,.plain-table td{padding:7px 10px}
+.market-shares th:nth-child(2),.market-shares td:nth-child(2),
+.plain-table th:nth-child(2),.plain-table td:nth-child(2){position:static;min-width:0;text-align:right;font-family:var(--mono);z-index:auto}
+.market-shares tr>*:first-child,.plain-table tr>*:first-child{text-align:left;font-family:var(--sans)}
+.market-shares th[scope=row],.plain-table th[scope=row]{position:static;background:transparent;color:var(--ink);font-size:13px;font-weight:500}
+.plain-table thead th:nth-child(2){position:sticky;top:0;z-index:1}
+.scatter-wrap{overflow:auto;margin-top:12px}
+.scatter{display:block;width:100%;min-width:510px;height:auto;max-height:460px;font:12px var(--mono);color:var(--muted)}
+.scatter text{fill:currentColor}
+.issue-table{max-height:360px}
+.today-quotes .quote-item{padding:12px 0}
+.today-quotes blockquote{font-size:18px}
+.today-quotes .flat-empty{padding:12px 0}
+.today-quotes .filter-set{align-items:center;margin-bottom:6px}
+.today-quotes .filter-set .meta{margin-left:8px}
+.quote-day h3{margin:18px 0 0;padding:6px 0;border-bottom:1px solid var(--line);font:12px var(--mono);color:var(--muted)}
+.quote-reports{margin-top:8px;font-size:12px;color:var(--muted)}
+.quote-reports summary{cursor:pointer}
+.quote-reports a{display:block;margin-top:5px}
+.stat-row{min-width:0}
+.stat-row b{overflow-wrap:anywhere;text-align:right}
+.table-scroll.section{margin-top:20px;padding-top:0}
+.spark{color:var(--muted)}
+@media(max-width:700px){
+ .volume-grid{grid-template-columns:1fr 1fr;gap:0 16px}
+ .today-quotes .quote-meta{font-size:11px}
+ .market .split{gap:10px}
+ .market-shares th,.market-shares td{padding:6px}
+}

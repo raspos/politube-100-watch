@@ -1,6 +1,5 @@
 """Conservative original-body relevance review. Never infer a speaker from a channel."""
 from __future__ import annotations
-import hashlib
 import json
 import re
 from html.parser import HTMLParser
@@ -31,7 +30,19 @@ class BodyParser(HTMLParser):
         if self.stack and self.stack[-1][0] and not self.stack[-1][1]:self.chunks.append(text)
 
 def original_body(html):
-    parser=BodyParser();parser.feed(html)
+    from bs4 import BeautifulSoup
+    soup=BeautifulSoup(html,'html.parser')
+    # Prefer a publisher's explicit article body; the outer article can contain ads
+    # and recommended stories. JSON-LD is handled below for compatible publishers.
+    for node in soup(['script','style','nav','aside','header','footer']):
+        if node.name!='script' or node.get('type')!='application/ld+json':node.decompose()
+    for node in list(soup.find_all(True)):
+        if node.attrs is not None and re.search(r'(?:^|[\s_-])(?:related|recommend\w*|popular|ranking|advert\w*|ad|best|copyright|reporter)(?:$|[\s_-])',str(node.get('id',''))+' '+' '.join(node.get('class',[])),re.I):node.decompose()
+    explicit=[n for n in soup.find_all(True) if BODY.search(str(n.get('id',''))+' '+' '.join(n.get('class',[])))]
+    if explicit:
+        text=max((n.get_text(' ',strip=True) for n in explicit),key=len)
+        if len(text)>=100:return text,'explicit_article_body_v2'
+    parser=BodyParser();parser.feed(str(soup))
     def bodies(value):
         if isinstance(value,dict):
             if isinstance(value.get('articleBody'),str):yield value['articleBody']
@@ -48,10 +59,17 @@ def original_body(html):
 
 def literal_channel_ids(body, master):
     compact=re.sub(r'\s+','',body).casefold()
-    return [c['channel_id'] for c in master if c.get('included') and any(len(term)>=4 and re.sub(r'\s+','',term).casefold() in compact for term in [c['channel_name'],*c['aliases']])]
+    ambiguous={'백브리핑','기운내자','아고라','새날'}
+    def matches(term):
+        term=re.sub(r'\s+','',term).casefold()
+        if term not in compact:return False
+        if term in ambiguous:return bool(re.search(r'(?:유튜브|유튜버|채널)[^。.!?]{0,35}'+re.escape(term)+r'|'+re.escape(term)+r'[^。.!?]{0,25}(?:유튜브|채널|백광현)',compact))
+        return len(term)>=4
+    return [c['channel_id'] for c in master if c.get('included') and any(matches(t) for t in [c['channel_name'],*c['aliases']])]
 
 def run(limit=20):
     import requests
+    from .ai_quotes import fetch_body
     records=load(DATA/'raw/articles.json',[]); master=channels();matcher=upstream().PressMatcher()
     fetched=0;verified=0;failed=0
     for article in records:
@@ -64,18 +82,17 @@ def run(limit=20):
         fetched+=1
         article['original_review']={'checked_at':now(),'state':'not_verified'}
         try:
-            response=requests.get(article['source_url'],timeout=15)
-            outlet=verified_outlet(response.url,matcher)
-            if response.status_code!=200 or not safe_url(response.url) or not outlet or outlet['id']!=article['press_id']:continue
-            body,method=original_body(response.text)
+            source_body=fetch_body(article)
+            if not source_body:continue
+            body=source_body['body']
             ids=literal_channel_ids(body,master)
             if not ids:continue
-            article.update(channel_ids=ids,verification_status='verified',reviewed_by='pipeline/original-body-channel-literal-v1',reviewed_at=now(),review_method=method,
-                           original_body_sha256=hashlib.sha256(body.encode()).hexdigest(),mention_kind='channel_name',review_note='기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개')
+            article.update(channel_ids=ids,verification_status='verified',reviewed_by='pipeline/original-body-channel-literal-v2',reviewed_at=now(),review_method=source_body['method'],
+                           original_body_sha256=source_body['sha256'],mention_kind='channel_name',review_note='기사 본문에서 공식 채널명·검토된 별칭 직접 대조')
             article['original_review']['state']='verified'
             verified+=1
         except requests.RequestException:failed+=1
     save(DATA/'raw/articles.json',records)
-    save(DATA/'processed/news_verification.json',{'checked_at':now(),'requests':fetched,'verified_articles':verified,'network_errors':failed,'method':'original-body-channel-literal-v1','quotes_auto_published':0})
+    save(DATA/'processed/news_verification.json',{'checked_at':now(),'requests':fetched,'verified_articles':verified,'network_errors':failed,'method':'original-body-channel-literal-v2','quotes_auto_published':0})
     status('news_review','ok' if not failed else 'partial',f'원문 요청 {fetched}건 · 관련성 확인 {verified}건 · 통신 오류 {failed}건',calls=fetched)
     return fetched,verified

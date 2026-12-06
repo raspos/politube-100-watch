@@ -51,6 +51,9 @@ jobs:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}
           NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          POLITUBE_AI_LIVE_ENABLED: ${{ vars.POLITUBE_AI_LIVE_ENABLED }}
           DO_COLLECT: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.collect) }}
           REPAIR_YOUTUBE: ${{ github.event_name == 'workflow_dispatch' && inputs.repair_youtube }}
         run: |

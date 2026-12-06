@@ -1,0 +1,40 @@
+{
+  "evaluated_at": "2026-12-06T20:44:51+09:00",
+  "sample_size": 100,
+  "source_articles": 17,
+  "positive_cases": 54,
+  "negative_cases": 46,
+  "sampling": "최초 접근 가능한 기존 기사에서 기사당 최대 8개 인용 후보 목적 표집 · 모집단 정확도 또는 독립 표본 100개 기사로 해석하지 않음",
+  "reviewer": "codex 원문 문맥 수동 대조 · 외부 인간 검수 미수행",
+  "metric_definition": "관련성: 후보가 고정 채널 진행자 또는 그 방송 출연자의 공개 대상 발언인지. 발언자: 공개 대상 정답 표본의 이름 일치. 원문 일치: 공개 게이트 통과 인용의 원문 문자열 일치.",
+  "extractor_version": "literal-news-quote-v3",
+  "models": {
+    "gemini": {
+      "cases": 100,
+      "related_accuracy": 0.92,
+      "speaker_accuracy": 1.0,
+      "speaker_denominator": 54,
+      "publication_candidates": 38,
+      "publication_precision": 1.0,
+      "literal_match_rate": 1.0
+    },
+    "openai": {
+      "cases": 100,
+      "related_accuracy": 0.75,
+      "speaker_accuracy": 0.8518518518518519,
+      "speaker_denominator": 54,
+      "publication_candidates": 32,
+      "publication_precision": 0.9375,
+      "literal_match_rate": 1.0
+    }
+  },
+  "consensus": {
+    "accepted": 30,
+    "correct": 30,
+    "precision": 1.0,
+    "literal_match_rate": 1.0,
+    "recall": 0.5555555555555556
+  },
+  "automatic_publication_enabled": true,
+  "limits": "제목 인용 방지 규칙을 같은 100건 표본에서 보정하고 다시 측정했다. 별도 검증 표본의 성능은 미확인. 이름·직접 인용·방송 맥락·원문 검증 불충족은 비공개."
+}

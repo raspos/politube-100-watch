@@ -3,7 +3,9 @@ The upstream stock seeds and stock tagging are deliberately never executed.
 """
 from __future__ import annotations
 import datetime as dt
+import hashlib
 import importlib.util
+import json
 import os
 import sys
 from email.utils import parsedate_to_datetime
@@ -105,7 +107,14 @@ def collect():
     state = 'partial' if new and errors else 'ok' if new else 'failed' if errors else 'empty'
     status('news', state, f'검색 {len(queries)}개 · 수집 {len({a["id"] for a in new})}건 · 검토 대기 · 오류 {len(errors)}건', calls)
     save(DATA / 'review/news_errors.json', {'at': now(), 'errors': errors})
-    save(DATA / 'raw/news_coverage.json', {'observed_at': now(), 'method': 'NAVER API HUB · 채널명/별칭/검토된 진행자명 검색 · 최신 최대 100건/검색어', 'query_count': len(queries), 'channel_count': len(selected), 'complete_dates': [], 'full_corpus': False, 'limitations': ['검색 색인·최신 결과 제한', '관련성·원문 검토 대기 제외', '과거 기간 완전성 미확인', '언론사 전체 생산량 아님']})
+    query_hash = hashlib.sha256(json.dumps(plan, ensure_ascii=False, sort_keys=True).encode()).hexdigest()
+    coverage = {'observed_at': now(), 'method': 'NAVER API HUB · 채널명/별칭/검토된 진행자명 검색 · 최신 최대 100건/검색어',
+                'query_count': len(queries), 'channel_count': len(selected), 'outlet_count': len(matcher.outlets),
+                'failed_queries': len(errors), 'query_plan_sha256': query_hash, 'query_limit': 100,
+                'verification_method': 'original-body-channel-literal-v2+ai-quotes-v3', 'complete_dates': [],
+                'full_corpus': False, 'limitations': ['검색 색인·최신 결과 제한', '관련성·원문 검토 대기 제외', '과거 기간 완전성 미확인', '언론사 전체 생산량 아님']}
+    save(DATA / 'raw/news_coverage.json', coverage)
+    return coverage, {a['id'] for a in new}
 
 if __name__ == '__main__':
     collect()

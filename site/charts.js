@@ -22,4 +22,22 @@ export function drawChart(container,series,keys,events,{start,end,unit='명',eve
   container.append(svg);
   if(!values.length){const message=document.createElement('div');message.className='chart-empty';const strong=document.createElement('strong');strong.textContent='N/A';const sub=document.createElement('span');sub.textContent=empty;message.append(strong,sub);container.append(message)}
 }
-export function spark(values){const valid=values.filter(finite);if(valid.length<2)return 'N/A';const min=Math.min(...valid),range=Math.max(...valid)-min||1;let path='';values.forEach((v,i)=>{if(finite(v))path+=(i&&finite(values[i-1])?'L':'M')+`${(i/(values.length-1)*82+1).toFixed(1)},${(21-(v-min)/range*18).toFixed(1)}`});return `<svg class="spark" viewBox="0 0 85 23" role="img" aria-label="관측 구독자 추이"><path d="${path}" fill="none" stroke="#626b77" stroke-width="1.4"/></svg>`}
+export function spark(values, label = '관측 구독자 추이') {
+  const valid = values.filter(finite);
+  if (valid.length < 2) return 'N/A';
+  const min = Math.min(...valid), span = Math.max(...valid) - min || 1;
+  const points = values.map((value, index) => finite(value) ? [
+    (index / (values.length - 1) * 82 + 1).toFixed(1),
+    (21 - (value - min) / span * 18).toFixed(1),
+  ] : null);
+  // Set the label via the DOM so an attribute never contains unescaped text.
+  const graph = el('svg', {class:'spark', viewBox:'0 0 85 23', role:'img', 'aria-label':label});
+  const path = points.map((point, index) => point ? (points[index - 1] ? 'L' : 'M') + point.join(',') : '').join('');
+  graph.append(el('path', {d:path, fill:'none', stroke:'currentColor', 'stroke-width':1.4}));
+  for (const [index, point] of points.entries()) {
+    if (point && !points[index - 1] && !points[index + 1]) {
+      graph.append(el('circle', {cx:point[0], cy:point[1], r:1.5, fill:'currentColor'}));
+    }
+  }
+  return graph.outerHTML;
+}

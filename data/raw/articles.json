@@ -119,13 +119,11 @@
     "published": "2026-12-06T15:06:00+09:00",
     "press_id": "fnnews",
     "source_name": "파이낸셜뉴스",
-    "channel_ids": [
-      "UCjwnrb7cwSnTBmIxK9EpLyQ"
-    ],
+    "channel_ids": [],
     "candidate_channel_ids": [
       "UCjwnrb7cwSnTBmIxK9EpLyQ"
     ],
-    "verification_status": "verified",
+    "verification_status": "pending",
     "collected_at": "2026-12-06T16:44:25+09:00",
     "candidate_matches": {
       "UCjwnrb7cwSnTBmIxK9EpLyQ": {
@@ -152,12 +150,12 @@
       "checked_at": "2026-12-06T16:45:42+09:00",
       "state": "verified"
     },
-    "reviewed_by": "pipeline/original-body-channel-literal-v1",
-    "reviewed_at": "2026-12-06T16:45:43+09:00",
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T20:43:34+09:00",
     "review_method": "semantic_article_body",
     "original_body_sha256": "cfc5ad02b48069e2d23ba1504429df1fe875b33e94510c2202d1abc342f18812",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
+    "review_note": "채널 직접 대조 보류 · 기사 발언/진행자 관련성은 별도 검토"
   },
   {
     "id": "dd5033b36e74a28398256e4a",
@@ -200,13 +198,11 @@
     "published": "2026-12-06T14:54:00+09:00",
     "press_id": "newsis",
     "source_name": "뉴시스",
-    "channel_ids": [
-      "UCjwnrb7cwSnTBmIxK9EpLyQ"
-    ],
+    "channel_ids": [],
     "candidate_channel_ids": [
       "UCjwnrb7cwSnTBmIxK9EpLyQ"
     ],
-    "verification_status": "verified",
+    "verification_status": "pending",
     "collected_at": "2026-12-06T16:44:25+09:00",
     "candidate_matches": {
       "UCjwnrb7cwSnTBmIxK9EpLyQ": {
@@ -233,12 +229,12 @@
       "checked_at": "2026-12-06T16:45:43+09:00",
       "state": "verified"
     },
-    "reviewed_by": "pipeline/original-body-channel-literal-v1",
-    "reviewed_at": "2026-12-06T16:45:44+09:00",
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T20:43:34+09:00",
     "review_method": "semantic_article_body",
     "original_body_sha256": "39f992b6c0afcdfded0db847d2e93e9e5e0b06bc9d2333b7eab39bcac0607957",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
+    "review_note": "채널 직접 대조 보류 · 기사 발언/진행자 관련성은 별도 검토"
   },
   {
     "id": "34b4cdb3a31e5d1c8367f3d1",
@@ -288,6 +284,7 @@
     "press_id": "newsis",
     "source_name": "뉴시스",
     "channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w",
       "UCIMv9bOOGWGIfg6wPcRLItQ"
     ],
     "candidate_channel_ids": [
@@ -315,12 +312,12 @@
       "checked_at": "2026-12-06T16:45:44+09:00",
       "state": "verified"
     },
-    "reviewed_by": "pipeline/original-body-channel-literal-v1",
-    "reviewed_at": "2026-12-06T16:45:44+09:00",
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T20:43:35+09:00",
     "review_method": "semantic_article_body",
-    "original_body_sha256": "5a4d536970c70294a1aae3957c0b7507dd5b5d4e9a5c8be142edba6f499760bf",
+    "original_body_sha256": "c2a83d14b0d30b70aa3f05b548dba349ee6b2bb194ae0ebeaca53d65a6d9728b",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
+    "review_note": "채널명 재대조 통과"
   },
   {
     "id": "3ba85d9008ffdf1925076f25",
@@ -427,13 +424,11 @@
     "published": "2026-12-06T12:30:00+09:00",
     "press_id": "edaily",
     "source_name": "이데일리",
-    "channel_ids": [
-      "UCjwnrb7cwSnTBmIxK9EpLyQ"
-    ],
+    "channel_ids": [],
     "candidate_channel_ids": [
       "UCjwnrb7cwSnTBmIxK9EpLyQ"
     ],
-    "verification_status": "verified",
+    "verification_status": "pending",
     "collected_at": "2026-12-06T12:37:29+09:00",
     "candidate_matches": {
       "UCjwnrb7cwSnTBmIxK9EpLyQ": {
@@ -460,12 +455,12 @@
       "checked_at": "2026-12-06T12:38:42+09:00",
       "state": "verified"
     },
-    "reviewed_by": "pipeline/original-body-channel-literal-v1",
-    "reviewed_at": "2026-12-06T12:38:44+09:00",
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T20:43:35+09:00",
     "review_method": "semantic_article_body",
     "original_body_sha256": "adf5df6fb84c00c4aee1e237c8a2358debe5b7cc6a3263c71d16d012270639a2",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
+    "review_note": "채널 직접 대조 보류 · 기사 발언/진행자 관련성은 별도 검토"
   },
   {
     "id": "6a6a942f1dc4b9e74e1da876",
@@ -745,12 +740,12 @@
       }
     ],
     "dup_type": "같은 사건",
-    "reviewed_by": "pipeline/original-body-channel-literal-v1",
-    "reviewed_at": "2026-12-06T11:24:55+09:00",
-    "review_method": "semantic_article_body",
-    "original_body_sha256": "68d90615647f81d310bfa2daf8f9f020c347acb5b9e1cac9fe82b291bbdebb8b",
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T20:43:35+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "695755899681f77a7daafa4d27ebe571cb376bf6f871d92743d36c5e46d01c23",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
+    "review_note": "채널명 재대조 통과"
   },
   {
     "id": "74ef4460ae89a94f990dfe48",
@@ -1022,13 +1017,11 @@
     "published": "2026-12-06T07:33:00+09:00",
     "press_id": "kmib",
     "source_name": "국민일보",
-    "channel_ids": [
-      "UCjwnrb7cwSnTBmIxK9EpLyQ"
-    ],
+    "channel_ids": [],
     "candidate_channel_ids": [
       "UCjwnrb7cwSnTBmIxK9EpLyQ"
     ],
-    "verification_status": "verified",
+    "verification_status": "pending",
     "collected_at": "2026-12-06T11:24:06+09:00",
     "candidate_matches": {
       "UCjwnrb7cwSnTBmIxK9EpLyQ": {
@@ -1051,12 +1044,12 @@
       }
     ],
     "dup_type": "독립 보도",
-    "reviewed_by": "pipeline/original-body-channel-literal-v1",
-    "reviewed_at": "2026-12-06T11:24:56+09:00",
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T20:43:35+09:00",
     "review_method": "semantic_article_body",
     "original_body_sha256": "0f2d5d751f1ad95bf077316e0e5f89b0b61a847a174503fbdf69aad9738fcb00",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
+    "review_note": "채널 직접 대조 보류 · 기사 발언/진행자 관련성은 별도 검토"
   },
   {
     "id": "df4c89d84de3c3fccfbc4ac5",
@@ -1067,13 +1060,11 @@
     "published": "2026-12-06T07:00:00+09:00",
     "press_id": "yna",
     "source_name": "연합뉴스",
-    "channel_ids": [
-      "UCjwnrb7cwSnTBmIxK9EpLyQ"
-    ],
+    "channel_ids": [],
     "candidate_channel_ids": [
       "UCjwnrb7cwSnTBmIxK9EpLyQ"
     ],
-    "verification_status": "verified",
+    "verification_status": "pending",
     "collected_at": "2026-12-06T11:24:06+09:00",
     "candidate_matches": {
       "UCjwnrb7cwSnTBmIxK9EpLyQ": {
@@ -1096,12 +1087,12 @@
       }
     ],
     "dup_type": "독립 보도",
-    "reviewed_by": "pipeline/original-body-channel-literal-v1",
-    "reviewed_at": "2026-12-06T11:24:56+09:00",
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T20:43:35+09:00",
     "review_method": "semantic_article_body",
     "original_body_sha256": "35e19f2f39865b8c84cf56e6557b3abe6950cb669eaefc8649ebae4d83cba87d",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
+    "review_note": "채널 직접 대조 보류 · 기사 발언/진행자 관련성은 별도 검토"
   },
   {
     "id": "d33ddea4bb005f0f721bbef8",
@@ -1237,12 +1228,12 @@
       }
     ],
     "dup_type": "독립 보도",
-    "reviewed_by": "pipeline/original-body-channel-literal-v1",
-    "reviewed_at": "2026-12-06T11:24:56+09:00",
-    "review_method": "semantic_article_body",
-    "original_body_sha256": "22f40731ee480313e95464bc08f5dc144548fe7e9cf1fc650e3ca3592049c99f",
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T20:43:35+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "e2b3637572c271d76b168ec8de72a371fd875ddde798a6b052b551cd112bcab1",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
+    "review_note": "채널명 재대조 통과"
   },
   {
     "id": "392ea1e62ed175221ff11246",
@@ -2421,12 +2412,12 @@
     "pilot_only": true,
     "dup_type": "독립 보도",
     "summary": "탄핵소추추진단 부단장인 전용기 민주당 최고위원은 전날 유튜브 채널 ‘김어준의 겸손은 힘들다 뉴스공장’에 출연해 “이것을 기각시키면 헌법재판소도 문 닫아야 한다”며 “(탄핵이) 된다고 느낌이 온다”고 말했다....",
-    "reviewed_by": "pipeline/original-body-channel-literal-v1",
-    "reviewed_at": "2026-12-06T11:24:58+09:00",
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T20:43:36+09:00",
     "review_method": "semantic_article_body",
-    "original_body_sha256": "d825d19c78daea05aedcc8e2f827d75de50a8c78c13fc0c82f213167961dac26",
+    "original_body_sha256": "481fdd8a7442e0038215468875de57402770d01e2385aa8cad360147a5e7aec8",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
+    "review_note": "채널명 재대조 통과"
   },
   {
     "id": "1bb15cd96afc249ce4ac496b",
@@ -2651,12 +2642,12 @@
     "pilot_only": true,
     "dup_type": "독립 보도",
     "summary": "조희대 대법원장 탄핵소추 추진단 부단장인 전용기 민주당 최고위원은 4일 유튜브 채널 '김어준의 겸손은 힘들다 뉴스공장'에 출연해 당이 준비한 탄핵소추안을 두고 \"이것을 기각시키면 헌법재판소도 문 닫아야 한다\"고...",
-    "reviewed_by": "pipeline/original-body-channel-literal-v1",
-    "reviewed_at": "2026-12-06T11:24:59+09:00",
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T20:43:36+09:00",
     "review_method": "semantic_article_body",
-    "original_body_sha256": "18618f5942f55a03370632764775600ab20a3d191eb1802f9902a3bc04213237",
+    "original_body_sha256": "dd5ca8fa396aaa45e55c1da6e8200d74353e9b71bf7650a4261b9f68ca0aa4dc",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
+    "review_note": "채널명 재대조 통과"
   },
   {
     "id": "80ed3acae18d45978e03758d",
@@ -3136,12 +3127,12 @@
     "pilot_only": true,
     "dup_type": "독립 보도",
     "summary": "전용기 / 더불어민주당 최고위원 (유튜브 '김어준의 겸손은힘들다 뉴스공장') \"이거를 기각시킨다? 그거는 헌법재판소도 문 닫아야 된다, 저희는 그렇게 보고 있습니다.\" 민주당은 오는 9일 의원총회에서 탄핵소추안을...",
-    "reviewed_by": "pipeline/original-body-channel-literal-v1",
-    "reviewed_at": "2026-12-06T11:24:59+09:00",
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T20:43:36+09:00",
     "review_method": "semantic_article_body",
-    "original_body_sha256": "a6ce98f71891b85d6c92ccf24ad62b4a1d8634530723fe689797167aa367c62b",
+    "original_body_sha256": "23ac8f621a0a25d3ea43677e373e6c129f8ee097aa12971db1368ca655070868",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
+    "review_note": "채널명 재대조 통과"
   },
   {
     "id": "31ce1e3ae866d9b78300f304",
@@ -3743,12 +3734,12 @@
     "pilot_only": true,
     "dup_type": "같은 사건",
     "summary": "전 최고위원은 이날 유튜브 채널 ‘김어준의 겸손은 힘들다 뉴스공장’에 출연해 “율사 출신 의원들과 당에서 활동하는 변호사들이 여러 차례, 하나하나 다 뜯어보고 (소추안) 초안을 만들었다”며 이같이 말했다....",
-    "reviewed_by": "pipeline/original-body-channel-literal-v1",
-    "reviewed_at": "2026-12-06T11:25:00+09:00",
-    "review_method": "semantic_article_body",
-    "original_body_sha256": "9070af959449b9fbfe15f566598f95c7f9a573879b0d2cfb3b7b5f1c18986d7f",
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T20:43:36+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "7c454a3a3a48afbd31f5d195fdc1cd7c6dfe375498f0942f5a21727d4bf44833",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
+    "review_note": "채널명 재대조 통과"
   },
   {
     "id": "1ae0d71e2ec54b6d305d5a17",
@@ -4080,12 +4071,12 @@
     "pilot_only": true,
     "dup_type": "독립 보도",
     "summary": "민주당 탄핵소추추진단 수석부단장인 전용기 최고위원은 4일 유튜브 방송 ‘김어준의 겸손은힘들다 뉴스공장’에 출연해 “처음에는 걱정도 많았지만 탄핵소추를 당론으로 결정하고 하나씩 뜯어보니 탄핵을 안 할 수가...",
-    "reviewed_by": "pipeline/original-body-channel-literal-v1",
-    "reviewed_at": "2026-12-06T11:25:00+09:00",
-    "review_method": "semantic_article_body",
-    "original_body_sha256": "059271ed73fcdb6f5d434f682bc9dad4624bb39097c2ccd9a3336ba001445fe7",
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T20:43:36+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "e9f991d973a30ee07e5f5e75c1a38971382448307f8c2bdbd0308a08a3c21602",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
+    "review_note": "채널명 재대조 통과"
   },
   {
     "id": "743df50d708114f990e162e8",
@@ -4289,12 +4280,12 @@
       }
     ],
     "dup_type": "독립 보도",
-    "reviewed_by": "pipeline/original-body-channel-literal-v1",
-    "reviewed_at": "2026-12-06T11:25:00+09:00",
-    "review_method": "semantic_article_body",
-    "original_body_sha256": "97a697f780de7f791632b1debcd189a4f2ecfefd991d3886ac4eb864a03c45fb",
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T20:43:36+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "f0f1385ba04d0dd4d97a0237402500b91f6eb3d94631bfce167b865f059b06de",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
+    "review_note": "채널명 재대조 통과"
   },
   {
     "id": "a66593f6229bf2c6e3345afc",
@@ -4330,12 +4321,12 @@
       }
     ],
     "dup_type": "같은 사건",
-    "reviewed_by": "pipeline/original-body-channel-literal-v1",
-    "reviewed_at": "2026-12-06T11:25:01+09:00",
-    "review_method": "semantic_article_body",
-    "original_body_sha256": "485a54442fb618bfeee760b9608d62601d5b06fd7196bf68e9fc587545704be8",
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T20:43:36+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "b6b55e488f5ab7980c5a0e1cf672fe4473fb0b9a9be7737cb0ebf4b58cd2dcc6",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
+    "review_note": "채널명 재대조 통과"
   },
   {
     "id": "ca974911f565923a2643ed67",
@@ -4485,12 +4476,12 @@
       }
     ],
     "dup_type": "독립 보도",
-    "reviewed_by": "pipeline/original-body-channel-literal-v1",
-    "reviewed_at": "2026-12-06T11:25:01+09:00",
-    "review_method": "semantic_article_body",
-    "original_body_sha256": "66119fdffa76da2a1b5716a1a5a8d3b814f554f6a61ce99d4cb385520af9e4c4",
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T20:43:36+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "91f248ff52f2d6b0b6b15fcc16970991c52cbe55a138f68dcc0274c620bc2d36",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
+    "review_note": "채널명 재대조 통과"
   },
   {
     "id": "601e21e015c080dffe0d4a9b",
@@ -4530,12 +4521,12 @@
       "checked_at": "2026-12-06T11:45:28+09:00",
       "state": "verified"
     },
-    "reviewed_by": "pipeline/original-body-channel-literal-v1",
-    "reviewed_at": "2026-12-06T11:45:30+09:00",
-    "review_method": "semantic_article_body",
-    "original_body_sha256": "eb82cd5fd4fe5ff8c01fb5a18ec34e5f4fa8df92797a1b9a7ef2626077cc5144",
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T20:43:36+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "eedafeae48e09a2feb5532d57b719406b36badae9b262886fdf362253e6703ec",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
+    "review_note": "채널명 재대조 통과"
   },
   {
     "id": "f92f93620fd02e4a7d5317fb",
@@ -4575,12 +4566,12 @@
       "checked_at": "2026-12-06T11:45:30+09:00",
       "state": "verified"
     },
-    "reviewed_by": "pipeline/original-body-channel-literal-v1",
-    "reviewed_at": "2026-12-06T11:45:30+09:00",
-    "review_method": "semantic_article_body",
-    "original_body_sha256": "bcfd4350af0107e6a92e420c29ae045f3b0212b0ad96b0711f729fdd2387ddee",
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T20:43:36+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "9fba065464b9202d5354bf39028447397b6d440484ba123c9ca29ff8c32839a0",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
+    "review_note": "채널명 재대조 통과"
   },
   {
     "id": "24c966fdcc10a445e8a53f0c",
@@ -4800,12 +4791,12 @@
       "checked_at": "2026-12-06T11:45:31+09:00",
       "state": "verified"
     },
-    "reviewed_by": "pipeline/original-body-channel-literal-v1",
-    "reviewed_at": "2026-12-06T11:45:32+09:00",
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T20:43:36+09:00",
     "review_method": "semantic_article_body",
-    "original_body_sha256": "b19a89f268bede67e885e4c2513789ab91f293cabacf463388992d99d3ed593d",
+    "original_body_sha256": "a4d119d8fc2f11d030a4273c0787411619b60dcc7d53eb0c441b770990a9c696",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
+    "review_note": "채널명 재대조 통과"
   },
   {
     "id": "863f516897c2c3c65dc68ca7",
@@ -4918,12 +4909,12 @@
       "checked_at": "2026-12-06T11:45:38+09:00",
       "state": "verified"
     },
-    "reviewed_by": "pipeline/original-body-channel-literal-v1",
-    "reviewed_at": "2026-12-06T11:45:39+09:00",
-    "review_method": "semantic_article_body",
-    "original_body_sha256": "9ad919c9fd3aadd8a60626a90a15024d8c1c11554e2d4820eede4f1740786a14",
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T20:43:36+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "2517305fb9cb65f882c287476c528f285a253c4223462eaba1f6ae851b6ac022",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
+    "review_note": "채널명 재대조 통과"
   },
   {
     "id": "5e412542a4f1a3af71a9e4cd",
@@ -4963,12 +4954,12 @@
       "checked_at": "2026-12-06T11:45:39+09:00",
       "state": "verified"
     },
-    "reviewed_by": "pipeline/original-body-channel-literal-v1",
-    "reviewed_at": "2026-12-06T11:45:40+09:00",
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T20:43:36+09:00",
     "review_method": "semantic_article_body",
-    "original_body_sha256": "1566a71824aec676e6745c00bde2ee6efcfb7f9d2a52eed1674a412f09c85c1a",
+    "original_body_sha256": "2071a215c2efcc4249ffe9aa57f0e3ebf6bee3de017c42e98fc5dcdf004ad116",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
+    "review_note": "채널명 재대조 통과"
   },
   {
     "id": "3742f734bdc660bcbbfe72d7",
@@ -5045,12 +5036,12 @@
       "checked_at": "2026-12-06T11:45:40+09:00",
       "state": "verified"
     },
-    "reviewed_by": "pipeline/original-body-channel-literal-v1",
-    "reviewed_at": "2026-12-06T11:45:40+09:00",
-    "review_method": "semantic_article_body",
-    "original_body_sha256": "9eacc99914f594e1fccc2746a0dd10440e801873e1d3dd4ceea5c6c7e62d691c",
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T20:43:36+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "5a5063e4d1f7f057ecdcd115e2b5ac64842421f1000faad799b0da62123548fb",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
+    "review_note": "채널명 재대조 통과"
   },
   {
     "id": "3b5cfc5726157eb25713ce91",
@@ -5090,12 +5081,12 @@
       "checked_at": "2026-12-06T11:45:40+09:00",
       "state": "verified"
     },
-    "reviewed_by": "pipeline/original-body-channel-literal-v1",
-    "reviewed_at": "2026-12-06T11:45:41+09:00",
-    "review_method": "semantic_article_body",
-    "original_body_sha256": "f7265c9e84bb1866f6d89b590b369fd64948e6839fd5a3313fc1a6b3c41edd92",
+    "reviewed_by": "codex/original-context-review",
+    "reviewed_at": "2026-12-06T20:44:51+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "89ac6bb6ed1e65e1cb6458797f206ec7bf0ad6353bad28d1dca20ddbf088cedc",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
+    "review_note": "채널명 재대조 통과"
   },
   {
     "id": "c361de2024d77faadf5a4c12",
@@ -5171,12 +5162,12 @@
       "checked_at": "2026-12-06T11:45:41+09:00",
       "state": "verified"
     },
-    "reviewed_by": "pipeline/original-body-channel-literal-v1",
-    "reviewed_at": "2026-12-06T11:45:43+09:00",
-    "review_method": "semantic_article_body",
-    "original_body_sha256": "837341ad82f41f68b98e75d506b1083c8b2c91548aa225d3b0ba39a336a66848",
+    "reviewed_by": "codex/original-context-review",
+    "reviewed_at": "2026-12-06T20:44:51+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "1413a9b981576b433c5b1e275c90c13d438f4ddcd49c4a2164135dd344b66db9",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
+    "review_note": "채널명 재대조 통과"
   },
   {
     "id": "66661fd9e3bcb4edde3ba667",
@@ -5710,12 +5701,12 @@
       "checked_at": "2026-12-06T12:27:33+09:00",
       "state": "verified"
     },
-    "reviewed_by": "pipeline/original-body-channel-literal-v1",
-    "reviewed_at": "2026-12-06T12:27:33+09:00",
+    "reviewed_by": "codex/original-context-review",
+    "reviewed_at": "2026-12-06T20:44:51+09:00",
     "review_method": "semantic_article_body",
-    "original_body_sha256": "4b1d79a76bc6d7bfe00ba94a61c7f3411375b06783cd1c6e4555949bde94fda6",
+    "original_body_sha256": "974b4ba86d747ae7774e1f30e9bdd120ab863344ae9126da11de3a996672afd5",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
+    "review_note": "채널명 재대조 통과"
   },
   {
     "id": "7c6af09176e0a9a50cd806fc",
@@ -5819,12 +5810,12 @@
       "checked_at": "2026-12-06T12:27:33+09:00",
       "state": "verified"
     },
-    "reviewed_by": "pipeline/original-body-channel-literal-v1",
-    "reviewed_at": "2026-12-06T12:27:34+09:00",
+    "reviewed_by": "codex/original-context-review",
+    "reviewed_at": "2026-12-06T20:44:51+09:00",
     "review_method": "semantic_article_body",
-    "original_body_sha256": "89dadb1219cc8425cd88c897d7944d24377b3353b6200bdb34712e508e715373",
+    "original_body_sha256": "a1b3b0d83a8095872c56cb24081aeded658e587fc288db0cbb97613e52b1d7a7",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
+    "review_note": "채널명 재대조 통과"
   },
   {
     "id": "8f348f1b76ec0329738cd667",
@@ -5900,12 +5891,12 @@
       "checked_at": "2026-12-06T12:27:34+09:00",
       "state": "verified"
     },
-    "reviewed_by": "pipeline/original-body-channel-literal-v1",
-    "reviewed_at": "2026-12-06T12:27:34+09:00",
+    "reviewed_by": "codex/original-context-review",
+    "reviewed_at": "2026-12-06T20:44:51+09:00",
     "review_method": "semantic_article_body",
-    "original_body_sha256": "514bb87e7af47c0706e036c93e6d19ec5a8c075014c652cfbfe46a9ff86e420f",
+    "original_body_sha256": "1b8d90bb6c7b91c124a85e9947aba8b6214ebc9383547246691e1eff16f03ebd",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
+    "review_note": "채널명 재대조 통과"
   },
   {
     "id": "44f9b29b9e472fa8c929512d",
@@ -5949,12 +5940,12 @@
       "checked_at": "2026-12-06T12:27:34+09:00",
       "state": "verified"
     },
-    "reviewed_by": "pipeline/original-body-channel-literal-v1",
-    "reviewed_at": "2026-12-06T12:27:35+09:00",
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T20:43:36+09:00",
     "review_method": "semantic_article_body",
-    "original_body_sha256": "3b2b8093afc19732a48d39def54f94b186448b42256f56930d313ffc8b83251d",
+    "original_body_sha256": "bda19f0b46db06ec547c83f5efe6bddd836127eff01864229d8e699a9734a78d",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
+    "review_note": "채널명 재대조 통과"
   },
   {
     "id": "0c5313c2c53169d44a8e4cbf",
@@ -5998,12 +5989,12 @@
       "checked_at": "2026-12-06T12:27:35+09:00",
       "state": "verified"
     },
-    "reviewed_by": "pipeline/original-body-channel-literal-v1",
-    "reviewed_at": "2026-12-06T12:27:36+09:00",
-    "review_method": "semantic_article_body",
-    "original_body_sha256": "db2083ba559232d10d6bec37d86cc6a727c14d8d8d7d6109082c913655132a4a",
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T20:43:36+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "6d66a3727caed313f730c8f5b7a6e743bdf507f67b8b912f2298cc76de035402",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
+    "review_note": "채널명 재대조 통과"
   },
   {
     "id": "97934dad8b40fb320475df8d",
@@ -6079,12 +6070,12 @@
       "checked_at": "2026-12-06T12:27:36+09:00",
       "state": "verified"
     },
-    "reviewed_by": "pipeline/original-body-channel-literal-v1",
-    "reviewed_at": "2026-12-06T12:27:37+09:00",
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T20:43:36+09:00",
     "review_method": "semantic_article_body",
-    "original_body_sha256": "643612a76cb1ebc32be32eb4fc8983dec1a5ec64430390bebdcec54f0bd53cbc",
+    "original_body_sha256": "590452b625823b2bf6baccc15104e1c0ed23c60378bdf7b855146b340f92d55c",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
+    "review_note": "채널명 재대조 통과"
   },
   {
     "id": "99440083250f857b82b613ea",
@@ -6128,12 +6119,12 @@
       "checked_at": "2026-12-06T12:27:37+09:00",
       "state": "verified"
     },
-    "reviewed_by": "pipeline/original-body-channel-literal-v1",
-    "reviewed_at": "2026-12-06T12:27:38+09:00",
-    "review_method": "semantic_article_body",
-    "original_body_sha256": "600107e6ce453736b55a08e272508c16a7c6ec070cf999539aeb10e1cdd3ed88",
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T20:43:36+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "6c77fa99ca413ccaaf69e1a6e8e04d15771ea3c80c2705a59f8c9eaac8893cd7",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
+    "review_note": "채널명 재대조 통과"
   },
   {
     "id": "b4f8d535df255b56cd0336a9",
@@ -6707,12 +6698,12 @@
       "checked_at": "2026-12-06T12:27:41+09:00",
       "state": "verified"
     },
-    "reviewed_by": "pipeline/original-body-channel-literal-v1",
-    "reviewed_at": "2026-12-06T12:27:41+09:00",
-    "review_method": "semantic_article_body",
-    "original_body_sha256": "766fb85cfe08d4eda3cb4bbc0ff117ec6115f92465616396a66335cd171856cf",
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T20:43:36+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "fc6efaf474abdde36615ddcb63a59ddfdd0049983dcc616b9cd9b40df9be6f11",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
+    "review_note": "채널명 재대조 통과"
   },
   {
     "id": "986e7d53f8089f35e8f7e908",
@@ -6756,12 +6747,12 @@
       "checked_at": "2026-12-06T12:27:41+09:00",
       "state": "verified"
     },
-    "reviewed_by": "pipeline/original-body-channel-literal-v1",
-    "reviewed_at": "2026-12-06T12:27:45+09:00",
-    "review_method": "semantic_article_body",
-    "original_body_sha256": "6847870556ff56a686ff968a0f1d6e42510d398e6464ed9e511a0c619ed1aebd",
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T20:43:36+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "9e52b041d37310b87825aceaac40cb341de28a8d8b71dedc736389ae17426f1a",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
+    "review_note": "채널명 재대조 통과"
   },
   {
     "id": "5ad5837bedc595b22ad7d938",
@@ -6850,13 +6841,11 @@
     "published": "2026-12-03T16:12:00+09:00",
     "press_id": "fnnews",
     "source_name": "파이낸셜뉴스",
-    "channel_ids": [
-      "UCjwnrb7cwSnTBmIxK9EpLyQ"
-    ],
+    "channel_ids": [],
     "candidate_channel_ids": [
       "UCjwnrb7cwSnTBmIxK9EpLyQ"
     ],
-    "verification_status": "verified",
+    "verification_status": "pending",
     "collected_at": "2026-12-06T11:24:06+09:00",
     "candidate_matches": {
       "UCjwnrb7cwSnTBmIxK9EpLyQ": {
@@ -6883,12 +6872,12 @@
       "checked_at": "2026-12-06T12:27:46+09:00",
       "state": "verified"
     },
-    "reviewed_by": "pipeline/original-body-channel-literal-v1",
-    "reviewed_at": "2026-12-06T12:27:46+09:00",
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T20:43:37+09:00",
     "review_method": "semantic_article_body",
     "original_body_sha256": "67eb836f0ed30f82c493ff86883798718a3c576b9353575f352045195c081cdd",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
+    "review_note": "채널 직접 대조 보류 · 기사 발언/진행자 관련성은 별도 검토"
   },
   {
     "id": "5a4b553121aff09bdf6fe0fc",
@@ -6981,13 +6970,11 @@
     "published": "2026-12-03T13:43:00+09:00",
     "press_id": "yna",
     "source_name": "연합뉴스",
-    "channel_ids": [
-      "UCjwnrb7cwSnTBmIxK9EpLyQ"
-    ],
+    "channel_ids": [],
     "candidate_channel_ids": [
       "UCjwnrb7cwSnTBmIxK9EpLyQ"
     ],
-    "verification_status": "verified",
+    "verification_status": "pending",
     "collected_at": "2026-12-06T11:24:06+09:00",
     "candidate_matches": {
       "UCjwnrb7cwSnTBmIxK9EpLyQ": {
@@ -7014,12 +7001,12 @@
       "checked_at": "2026-12-06T12:27:48+09:00",
       "state": "verified"
     },
-    "reviewed_by": "pipeline/original-body-channel-literal-v1",
-    "reviewed_at": "2026-12-06T12:27:49+09:00",
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T20:43:37+09:00",
     "review_method": "semantic_article_body",
     "original_body_sha256": "b0011da0eeb8abc34cdff0bae81fb50eae38e359fb448fcee49ba59cbbf76897",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
+    "review_note": "채널 직접 대조 보류 · 기사 발언/진행자 관련성은 별도 검토"
   },
   {
     "id": "d6646d31ae98c44c4a8f7623",
@@ -7030,13 +7017,11 @@
     "published": "2026-12-03T13:36:00+09:00",
     "press_id": "newspim",
     "source_name": "뉴스핌",
-    "channel_ids": [
-      "UCjwnrb7cwSnTBmIxK9EpLyQ"
-    ],
+    "channel_ids": [],
     "candidate_channel_ids": [
       "UCjwnrb7cwSnTBmIxK9EpLyQ"
     ],
-    "verification_status": "verified",
+    "verification_status": "pending",
     "collected_at": "2026-12-06T11:24:06+09:00",
     "candidate_matches": {
       "UCjwnrb7cwSnTBmIxK9EpLyQ": {
@@ -7063,12 +7048,12 @@
       "checked_at": "2026-12-06T12:27:49+09:00",
       "state": "verified"
     },
-    "reviewed_by": "pipeline/original-body-channel-literal-v1",
-    "reviewed_at": "2026-12-06T12:27:51+09:00",
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T20:43:37+09:00",
     "review_method": "semantic_article_body",
     "original_body_sha256": "d0b5e76f3340e815b20f773eff10721d775a10bf41930ca700009ec770a69821",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
+    "review_note": "채널 직접 대조 보류 · 기사 발언/진행자 관련성은 별도 검토"
   },
   {
     "id": "225aab58182a9f9858dc8b93",
@@ -7079,13 +7064,11 @@
     "published": "2026-12-03T11:28:00+09:00",
     "press_id": "etnews",
     "source_name": "전자신문",
-    "channel_ids": [
-      "UCjwnrb7cwSnTBmIxK9EpLyQ"
-    ],
+    "channel_ids": [],
     "candidate_channel_ids": [
       "UCjwnrb7cwSnTBmIxK9EpLyQ"
     ],
-    "verification_status": "verified",
+    "verification_status": "pending",
     "collected_at": "2026-12-06T11:24:06+09:00",
     "candidate_matches": {
       "UCjwnrb7cwSnTBmIxK9EpLyQ": {
@@ -7112,12 +7095,12 @@
       "checked_at": "2026-12-06T12:38:44+09:00",
       "state": "verified"
     },
-    "reviewed_by": "pipeline/original-body-channel-literal-v1",
-    "reviewed_at": "2026-12-06T12:38:45+09:00",
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T20:43:37+09:00",
     "review_method": "semantic_article_body",
     "original_body_sha256": "05774df2ba6781cce2f0f6d19389bc97391163dc2c99d8b492979f5329734efe",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
+    "review_note": "채널 직접 대조 보류 · 기사 발언/진행자 관련성은 별도 검토"
   },
   {
     "id": "61ec328018983d5f16979eca",
@@ -7189,12 +7172,12 @@
       "checked_at": "2026-12-06T12:38:45+09:00",
       "state": "verified"
     },
-    "reviewed_by": "pipeline/original-body-channel-literal-v1",
-    "reviewed_at": "2026-12-06T12:38:45+09:00",
+    "reviewed_by": "codex/original-context-review",
+    "reviewed_at": "2026-12-06T20:44:51+09:00",
     "review_method": "semantic_article_body",
-    "original_body_sha256": "da6e80241ad27a4c1ec28c917c4fbace150e66a8c47a49795a0735e93e50aedb",
+    "original_body_sha256": "04af6fc848e801ef58dd57636c0a1f3dd11e85393616eee2f1a1ea5bf8aebfb5",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
+    "review_note": "채널명 재대조 통과"
   },
   {
     "id": "b7e632f4fa4f126deee1fbde",
@@ -7401,12 +7384,12 @@
       "checked_at": "2026-12-06T12:38:47+09:00",
       "state": "verified"
     },
-    "reviewed_by": "pipeline/original-body-channel-literal-v1",
-    "reviewed_at": "2026-12-06T12:38:47+09:00",
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T20:43:37+09:00",
     "review_method": "semantic_article_body",
-    "original_body_sha256": "be8b7fd634b64df061277b300abf3b202c516be51eba2db504fee1bed2923dc6",
+    "original_body_sha256": "384c60a0db8666c4ab129d3501e2877c425b27049d7c8fac5e36cb91b96921f0",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
+    "review_note": "채널명 재대조 통과"
   },
   {
     "id": "898c91cb87c9216dab4b27c1",
@@ -7870,13 +7853,11 @@
     "published": "2026-12-02T15:06:00+09:00",
     "press_id": "etoday",
     "source_name": "이투데이",
-    "channel_ids": [
-      "UCjwnrb7cwSnTBmIxK9EpLyQ"
-    ],
+    "channel_ids": [],
     "candidate_channel_ids": [
       "UCjwnrb7cwSnTBmIxK9EpLyQ"
     ],
-    "verification_status": "verified",
+    "verification_status": "pending",
     "collected_at": "2026-12-06T11:24:06+09:00",
     "candidate_matches": {
       "UCjwnrb7cwSnTBmIxK9EpLyQ": {
@@ -7903,12 +7884,12 @@
       "checked_at": "2026-12-06T12:38:51+09:00",
       "state": "verified"
     },
-    "reviewed_by": "pipeline/original-body-channel-literal-v1",
-    "reviewed_at": "2026-12-06T12:38:52+09:00",
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T20:43:37+09:00",
     "review_method": "semantic_article_body",
     "original_body_sha256": "2abd1957b76102038be3e46afe82f689f33bd020339d861c6f0c9562e50c541a",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
+    "review_note": "채널 직접 대조 보류 · 기사 발언/진행자 관련성은 별도 검토"
   },
   {
     "id": "ebd4f3309e976aaf3bfe77ee",
@@ -7953,12 +7934,12 @@
       "checked_at": "2026-12-06T12:38:52+09:00",
       "state": "verified"
     },
-    "reviewed_by": "pipeline/original-body-channel-literal-v1",
-    "reviewed_at": "2026-12-06T12:38:53+09:00",
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T20:43:37+09:00",
     "review_method": "semantic_article_body",
-    "original_body_sha256": "bf137ad569c68418a3adad5ec380e2ac6928e46b59eac5b4cf8304789ce70c60",
+    "original_body_sha256": "b034fae8df60e431ade7e6dde2263ad5d9215ba8cea56c1493f197ff273369e7",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
+    "review_note": "채널명 재대조 통과"
   },
   {
     "id": "d06d9db91641fc1e054581d8",
@@ -7998,12 +7979,12 @@
       "checked_at": "2026-12-06T12:38:53+09:00",
       "state": "verified"
     },
-    "reviewed_by": "pipeline/original-body-channel-literal-v1",
-    "reviewed_at": "2026-12-06T12:38:53+09:00",
-    "review_method": "semantic_article_body",
-    "original_body_sha256": "18a598ef3ed49309aef381bcfcaa628e3516a806988ea6ed8f104e974bbd5469",
+    "reviewed_by": "codex/original-context-review",
+    "reviewed_at": "2026-12-06T20:44:51+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "2b1d33f8de6011e5dbdeec9b26dcfc0bb1daa76fa0ab915c0ee783c1a4fe1409",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
+    "review_note": "채널명 재대조 통과"
   },
   {
     "id": "adeefc4b0f85713545122bf6",
@@ -8149,12 +8130,12 @@
       "checked_at": "2026-12-06T12:38:54+09:00",
       "state": "verified"
     },
-    "reviewed_by": "pipeline/original-body-channel-literal-v1",
-    "reviewed_at": "2026-12-06T12:38:55+09:00",
-    "review_method": "semantic_article_body",
-    "original_body_sha256": "c8617009492a54328002dde36802cdfa92e12a2fef63f89d2f7a64e6e3f1dd21",
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T20:43:37+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "b7426ff8e67750ab4c682546bacfbc33283b847c176bc694c2dbe72e104c4f9f",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
+    "review_note": "채널명 재대조 통과"
   },
   {
     "id": "53046abceec103b00e31b117",
@@ -8194,12 +8175,12 @@
       "checked_at": "2026-12-06T12:38:55+09:00",
       "state": "verified"
     },
-    "reviewed_by": "pipeline/original-body-channel-literal-v1",
-    "reviewed_at": "2026-12-06T12:38:55+09:00",
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T20:43:37+09:00",
     "review_method": "semantic_article_body",
-    "original_body_sha256": "36ca57ac0bb48c4f3360a1520c5232b53e8d119c9579ccbce8b2b1eb2c4d2b79",
+    "original_body_sha256": "602d05fdf815c19edd44202cc6c3ba9444f37fe1420dd29583307a30610a998b",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
+    "review_note": "채널명 재대조 통과"
   },
   {
     "id": "646c92636dc75d19200a4612",
@@ -8210,6 +8191,7 @@
     "press_id": "tvchosun",
     "source_name": "TV조선",
     "channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w",
       "UCIMv9bOOGWGIfg6wPcRLItQ"
     ],
     "candidate_channel_ids": [
@@ -8272,12 +8254,12 @@
       "checked_at": "2026-12-06T12:38:55+09:00",
       "state": "verified"
     },
-    "reviewed_by": "pipeline/original-body-channel-literal-v1",
-    "reviewed_at": "2026-12-06T12:38:56+09:00",
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T20:43:37+09:00",
     "review_method": "semantic_article_body",
-    "original_body_sha256": "4b7470a4ddabd1685b199964a0260774e89e9df9d62230a9760148b5daf183e7",
+    "original_body_sha256": "1db7ef9cf7a38abec11033aeec03e951ac5b05745d691a400f4dab9383e48f39",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
+    "review_note": "채널명 재대조 통과"
   },
   {
     "id": "887ef0ba4370ca61757395f9",
@@ -8325,13 +8307,11 @@
     "published": "2026-12-02T09:38:00+09:00",
     "press_id": "zdnet",
     "source_name": "ZD넷코리아",
-    "channel_ids": [
-      "UCjwnrb7cwSnTBmIxK9EpLyQ"
-    ],
+    "channel_ids": [],
     "candidate_channel_ids": [
       "UCjwnrb7cwSnTBmIxK9EpLyQ"
     ],
-    "verification_status": "verified",
+    "verification_status": "pending",
     "collected_at": "2026-12-06T11:24:06+09:00",
     "candidate_matches": {
       "UCjwnrb7cwSnTBmIxK9EpLyQ": {
@@ -8358,12 +8338,12 @@
       "checked_at": "2026-12-06T12:38:57+09:00",
       "state": "verified"
     },
-    "reviewed_by": "pipeline/original-body-channel-literal-v1",
-    "reviewed_at": "2026-12-06T12:38:59+09:00",
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T20:43:37+09:00",
     "review_method": "semantic_article_body",
     "original_body_sha256": "20a4fffe9f0e64d5baabbe007cca9a55631baf155845cfa4e2e6f8350b4cf4d8",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
+    "review_note": "채널 직접 대조 보류 · 기사 발언/진행자 관련성은 별도 검토"
   },
   {
     "id": "914843278054cc8570e6c043",
@@ -8374,7 +8354,8 @@
     "press_id": "tvchosun",
     "source_name": "TV조선",
     "channel_ids": [
-      "UCIMv9bOOGWGIfg6wPcRLItQ"
+      "UCIMv9bOOGWGIfg6wPcRLItQ",
+      "UCu1FzjrHosuKGvgIx8oBi8w"
     ],
     "candidate_channel_ids": [
       "UCIMv9bOOGWGIfg6wPcRLItQ"
@@ -8436,12 +8417,12 @@
       "checked_at": "2026-12-06T12:38:59+09:00",
       "state": "verified"
     },
-    "reviewed_by": "pipeline/original-body-channel-literal-v1",
-    "reviewed_at": "2026-12-06T12:39:00+09:00",
+    "reviewed_by": "codex/original-context-review",
+    "reviewed_at": "2026-12-06T20:44:51+09:00",
     "review_method": "semantic_article_body",
-    "original_body_sha256": "1df1d9432148df5e692d845eec7e12c915d925292f4a260ce9e45c76f0959eb0",
+    "original_body_sha256": "79b8136b91c007675daeb8f8bf75d567bcc57f0657ddd25b0b99e36c58a89b35",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
+    "review_note": "채널명 재대조 통과"
   },
   {
     "id": "5ed1d9a0a4a918b1b7b22304",
@@ -8452,13 +8433,11 @@
     "published": "2026-12-02T08:30:00+09:00",
     "press_id": "mt",
     "source_name": "머니투데이",
-    "channel_ids": [
-      "UCjwnrb7cwSnTBmIxK9EpLyQ"
-    ],
+    "channel_ids": [],
     "candidate_channel_ids": [
       "UCjwnrb7cwSnTBmIxK9EpLyQ"
     ],
-    "verification_status": "verified",
+    "verification_status": "pending",
     "collected_at": "2026-12-06T11:24:06+09:00",
     "candidate_matches": {
       "UCjwnrb7cwSnTBmIxK9EpLyQ": {
@@ -8485,12 +8464,12 @@
       "checked_at": "2026-12-06T12:39:00+09:00",
       "state": "verified"
     },
-    "reviewed_by": "pipeline/original-body-channel-literal-v1",
-    "reviewed_at": "2026-12-06T12:39:00+09:00",
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T20:43:38+09:00",
     "review_method": "semantic_article_body",
     "original_body_sha256": "048d850677ed7abbcb05de1d5bf289b3f504b30cc60a3bf3dd79bd464c9a19e0",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
+    "review_note": "채널 직접 대조 보류 · 기사 발언/진행자 관련성은 별도 검토"
   },
   {
     "id": "9f0cf2d1a66e4835e5ba8990",
@@ -8640,13 +8619,11 @@
     "published": "2026-12-02T05:34:00+09:00",
     "press_id": "etoday",
     "source_name": "이투데이",
-    "channel_ids": [
-      "UCjwnrb7cwSnTBmIxK9EpLyQ"
-    ],
+    "channel_ids": [],
     "candidate_channel_ids": [
       "UCjwnrb7cwSnTBmIxK9EpLyQ"
     ],
-    "verification_status": "verified",
+    "verification_status": "pending",
     "collected_at": "2026-12-06T11:24:06+09:00",
     "candidate_matches": {
       "UCjwnrb7cwSnTBmIxK9EpLyQ": {
@@ -8673,12 +8650,12 @@
       "checked_at": "2026-12-06T16:45:44+09:00",
       "state": "verified"
     },
-    "reviewed_by": "pipeline/original-body-channel-literal-v1",
-    "reviewed_at": "2026-12-06T16:45:45+09:00",
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T20:43:38+09:00",
     "review_method": "semantic_article_body",
     "original_body_sha256": "14bcd905388a2e147497b775ec1a7b2fddad3df0f60446b92dc4ab61b6d6ce97",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
+    "review_note": "채널 직접 대조 보류 · 기사 발언/진행자 관련성은 별도 검토"
   },
   {
     "id": "75874881c15131e6b6df2e64",
@@ -8947,13 +8924,11 @@
     "published": "2026-12-01T18:31:00+09:00",
     "press_id": "fnnews",
     "source_name": "파이낸셜뉴스",
-    "channel_ids": [
-      "UCjwnrb7cwSnTBmIxK9EpLyQ"
-    ],
+    "channel_ids": [],
     "candidate_channel_ids": [
       "UCjwnrb7cwSnTBmIxK9EpLyQ"
     ],
-    "verification_status": "verified",
+    "verification_status": "pending",
     "collected_at": "2026-12-06T11:24:06+09:00",
     "candidate_matches": {
       "UCjwnrb7cwSnTBmIxK9EpLyQ": {
@@ -8980,12 +8955,12 @@
       "checked_at": "2026-12-06T16:45:47+09:00",
       "state": "verified"
     },
-    "reviewed_by": "pipeline/original-body-channel-literal-v1",
-    "reviewed_at": "2026-12-06T16:45:48+09:00",
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T20:43:38+09:00",
     "review_method": "semantic_article_body",
     "original_body_sha256": "a34068ffd4afb2989b220ba5dd4db331e1e7c29dc5f99e220a222088210d673d",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
+    "review_note": "채널 직접 대조 보류 · 기사 발언/진행자 관련성은 별도 검토"
   },
   {
     "id": "00e9101bf074d8e41fa33d0b",
@@ -8996,13 +8971,11 @@
     "published": "2026-12-01T18:19:00+09:00",
     "press_id": "fnnews",
     "source_name": "파이낸셜뉴스",
-    "channel_ids": [
-      "UCjwnrb7cwSnTBmIxK9EpLyQ"
-    ],
+    "channel_ids": [],
     "candidate_channel_ids": [
       "UCjwnrb7cwSnTBmIxK9EpLyQ"
     ],
-    "verification_status": "verified",
+    "verification_status": "pending",
     "collected_at": "2026-12-06T11:24:06+09:00",
     "candidate_matches": {
       "UCjwnrb7cwSnTBmIxK9EpLyQ": {
@@ -9029,12 +9002,12 @@
       "checked_at": "2026-12-06T16:45:48+09:00",
       "state": "verified"
     },
-    "reviewed_by": "pipeline/original-body-channel-literal-v1",
-    "reviewed_at": "2026-12-06T16:45:48+09:00",
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T20:43:38+09:00",
     "review_method": "semantic_article_body",
     "original_body_sha256": "ebe039eb95c15043a0e17eb8fc9ef8a86fbcbaf837ab7f3595edb96ad7bdaac6",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
+    "review_note": "채널 직접 대조 보류 · 기사 발언/진행자 관련성은 별도 검토"
   },
   {
     "id": "24f125ec157cfb896bed531c",
@@ -9345,13 +9318,11 @@
     "published": "2026-12-01T15:00:00+09:00",
     "press_id": "kbs",
     "source_name": "KBS",
-    "channel_ids": [
-      "UCjwnrb7cwSnTBmIxK9EpLyQ"
-    ],
+    "channel_ids": [],
     "candidate_channel_ids": [
       "UCjwnrb7cwSnTBmIxK9EpLyQ"
     ],
-    "verification_status": "verified",
+    "verification_status": "pending",
     "collected_at": "2026-12-06T11:24:06+09:00",
     "candidate_matches": {
       "UCjwnrb7cwSnTBmIxK9EpLyQ": {
@@ -9378,12 +9349,12 @@
       "checked_at": "2026-12-06T16:45:54+09:00",
       "state": "verified"
     },
-    "reviewed_by": "pipeline/original-body-channel-literal-v1",
-    "reviewed_at": "2026-12-06T16:45:55+09:00",
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T20:43:38+09:00",
     "review_method": "semantic_article_body",
     "original_body_sha256": "267dcc5254a2ce1621211c9db307a7b9b70772b3537c04cf6fbc8bd3c97dd101",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
+    "review_note": "채널 직접 대조 보류 · 기사 발언/진행자 관련성은 별도 검토"
   },
   {
     "id": "1b730c7c4570b809c8122fdf",
@@ -9394,13 +9365,11 @@
     "published": "2026-12-01T14:31:00+09:00",
     "press_id": "etnews",
     "source_name": "전자신문",
-    "channel_ids": [
-      "UCjwnrb7cwSnTBmIxK9EpLyQ"
-    ],
+    "channel_ids": [],
     "candidate_channel_ids": [
       "UCjwnrb7cwSnTBmIxK9EpLyQ"
     ],
-    "verification_status": "verified",
+    "verification_status": "pending",
     "collected_at": "2026-12-06T11:24:06+09:00",
     "candidate_matches": {
       "UCjwnrb7cwSnTBmIxK9EpLyQ": {
@@ -9427,12 +9396,12 @@
       "checked_at": "2026-12-06T16:45:55+09:00",
       "state": "verified"
     },
-    "reviewed_by": "pipeline/original-body-channel-literal-v1",
-    "reviewed_at": "2026-12-06T16:45:56+09:00",
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T20:43:38+09:00",
     "review_method": "semantic_article_body",
     "original_body_sha256": "e13c38a4a30e78f3e7a59c9857b32be5d3966bfe09fe9eb3d485482b70c84ad1",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
+    "review_note": "채널 직접 대조 보류 · 기사 발언/진행자 관련성은 별도 검토"
   },
   {
     "id": "22905147dcc34c00170389fd",
@@ -9443,13 +9412,11 @@
     "published": "2026-12-01T14:28:00+09:00",
     "press_id": "etoday",
     "source_name": "이투데이",
-    "channel_ids": [
-      "UCjwnrb7cwSnTBmIxK9EpLyQ"
-    ],
+    "channel_ids": [],
     "candidate_channel_ids": [
       "UCjwnrb7cwSnTBmIxK9EpLyQ"
     ],
-    "verification_status": "verified",
+    "verification_status": "pending",
     "collected_at": "2026-12-06T11:24:06+09:00",
     "candidate_matches": {
       "UCjwnrb7cwSnTBmIxK9EpLyQ": {
@@ -9476,12 +9443,12 @@
       "checked_at": "2026-12-06T16:45:56+09:00",
       "state": "verified"
     },
-    "reviewed_by": "pipeline/original-body-channel-literal-v1",
-    "reviewed_at": "2026-12-06T16:45:57+09:00",
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T20:43:38+09:00",
     "review_method": "semantic_article_body",
     "original_body_sha256": "76672fe4fdf1fd9cf74f4de042735023c7d6d642f9c8d5df6dd6e89c83b93167",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
+    "review_note": "채널 직접 대조 보류 · 기사 발언/진행자 관련성은 별도 검토"
   },
   {
     "id": "8a49cde6dd77c13b7f916941",
@@ -9492,13 +9459,11 @@
     "published": "2026-12-01T14:26:00+09:00",
     "press_id": "hankyung",
     "source_name": "한국경제",
-    "channel_ids": [
-      "UCjwnrb7cwSnTBmIxK9EpLyQ"
-    ],
+    "channel_ids": [],
     "candidate_channel_ids": [
       "UCjwnrb7cwSnTBmIxK9EpLyQ"
     ],
-    "verification_status": "verified",
+    "verification_status": "pending",
     "collected_at": "2026-12-06T11:24:06+09:00",
     "candidate_matches": {
       "UCjwnrb7cwSnTBmIxK9EpLyQ": {
@@ -9525,12 +9490,12 @@
       "checked_at": "2026-12-06T16:45:57+09:00",
       "state": "verified"
     },
-    "reviewed_by": "pipeline/original-body-channel-literal-v1",
-    "reviewed_at": "2026-12-06T16:45:57+09:00",
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T20:43:38+09:00",
     "review_method": "semantic_article_body",
     "original_body_sha256": "b506a802facd7a9199fb938eccf674e8134be9ec699827bf47d01dd64354e907",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
+    "review_note": "채널 직접 대조 보류 · 기사 발언/진행자 관련성은 별도 검토"
   },
   {
     "id": "3c1097e78d1b3d574ac1748d",
@@ -9541,6 +9506,7 @@
     "press_id": "tvchosun",
     "source_name": "TV조선",
     "channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w",
       "UCIMv9bOOGWGIfg6wPcRLItQ"
     ],
     "candidate_channel_ids": [
@@ -9603,12 +9569,12 @@
       "checked_at": "2026-12-06T16:45:57+09:00",
       "state": "verified"
     },
-    "reviewed_by": "pipeline/original-body-channel-literal-v1",
-    "reviewed_at": "2026-12-06T16:45:58+09:00",
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T20:43:38+09:00",
     "review_method": "semantic_article_body",
-    "original_body_sha256": "bb9b66e69f134b7908fc455df8b287a0615dfbff6303a2bebecd0b2be398a7b9",
+    "original_body_sha256": "fbbc43d4695d7a4be0b76f2c6e88552fb6ad5f4634989ac585ccec21281801f6",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
+    "review_note": "채널명 재대조 통과"
   },
   {
     "id": "64ee7e8e2551cbd05a39cd2a",

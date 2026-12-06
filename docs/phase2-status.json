@@ -1,12 +1,12 @@
 {
   "as_of": "2026-12-06",
-  "built_at": "2026-12-06T18:50:52+09:00",
+  "built_at": "2026-12-06T20:50:42+09:00",
   "channels": 100,
   "target": 100,
   "orientations": {
-    "progressive": 27,
-    "conservative": 49,
-    "unclassified": 24
+    "progressive": 29,
+    "conservative": 50,
+    "unclassified": 21
   },
   "identity_verified": 100,
   "external_subscriber_observations": 100,
@@ -14,16 +14,16 @@
   "youtube_api_view_channels": 100,
   "news_records": 1706,
   "news_unique_after_dedupe": 1577,
-  "verified_articles": 67,
-  "verified_quotes": 3,
-  "pending_articles": 1507,
+  "verified_articles": 48,
+  "verified_quotes": 19,
+  "pending_articles": 1526,
   "news": {
-    "daily": 8,
-    "days7": 62,
-    "days30": 62,
+    "daily": 3,
+    "days7": 43,
+    "days30": 43,
     "change30": null,
-    "outlets30": 20,
-    "direct_citations30": 2,
+    "outlets30": 16,
+    "direct_citations30": 10,
     "comparison_verified": false,
     "scope": "reviewed_keyword_search_sample",
     "groups": {
@@ -33,7 +33,7 @@
         "days30": 31,
         "change30": null,
         "outlets30": 13,
-        "direct_citations30": 1,
+        "direct_citations30": 7,
         "comparison_verified": false,
         "scope": "reviewed_keyword_search_sample"
       },
@@ -43,16 +43,16 @@
         "days30": 13,
         "change30": null,
         "outlets30": 9,
-        "direct_citations30": 1,
+        "direct_citations30": 3,
         "comparison_verified": false,
         "scope": "reviewed_keyword_search_sample"
       },
       "unclassified": {
-        "daily": 5,
-        "days7": 20,
-        "days30": 20,
+        "daily": 0,
+        "days7": 1,
+        "days30": 1,
         "change30": null,
-        "outlets30": 13,
+        "outlets30": 1,
         "direct_citations30": 1,
         "comparison_verified": false,
         "scope": "reviewed_keyword_search_sample"
@@ -79,12 +79,13 @@
   },
   "verified_news_publication_period": {
     "start": "2026-09-24T04:31:00+09:00",
-    "end": "2026-12-06T15:06:00+09:00"
+    "end": "2026-12-06T13:39:00+09:00"
   },
   "api_calls_today": {
     "youtube": 611,
     "news": 560,
-    "news_review": 80
+    "news_review": 80,
+    "ai_quotes": 0
   },
   "monthly_requests_projection": {
     "news": 3360,
@@ -92,10 +93,74 @@
   },
   "monthly_cost_krw": {
     "additional_fixed_server_runner": 0,
-    "llm": 0,
+    "llm": null,
     "news_contract": null,
     "historical_data_contract": null,
     "total": null
+  },
+  "ai_usage": {
+    "calls": 20,
+    "actual_usd": 0.1207964,
+    "unknown_cost_calls": 0
+  },
+  "quote_evaluation": {
+    "evaluated_at": "2026-12-06T20:44:51+09:00",
+    "sample_size": 100,
+    "source_articles": 17,
+    "positive_cases": 54,
+    "negative_cases": 46,
+    "sampling": "최초 접근 가능한 기존 기사에서 기사당 최대 8개 인용 후보 목적 표집 · 모집단 정확도 또는 독립 표본 100개 기사로 해석하지 않음",
+    "reviewer": "codex 원문 문맥 수동 대조 · 외부 인간 검수 미수행",
+    "metric_definition": "관련성: 후보가 고정 채널 진행자 또는 그 방송 출연자의 공개 대상 발언인지. 발언자: 공개 대상 정답 표본의 이름 일치. 원문 일치: 공개 게이트 통과 인용의 원문 문자열 일치.",
+    "extractor_version": "literal-news-quote-v3",
+    "models": {
+      "gemini": {
+        "cases": 100,
+        "related_accuracy": 0.92,
+        "speaker_accuracy": 1.0,
+        "speaker_denominator": 54,
+        "publication_candidates": 38,
+        "publication_precision": 1.0,
+        "literal_match_rate": 1.0
+      },
+      "openai": {
+        "cases": 100,
+        "related_accuracy": 0.75,
+        "speaker_accuracy": 0.8518518518518519,
+        "speaker_denominator": 54,
+        "publication_candidates": 32,
+        "publication_precision": 0.9375,
+        "literal_match_rate": 1.0
+      }
+    },
+    "consensus": {
+      "accepted": 30,
+      "correct": 30,
+      "precision": 1.0,
+      "literal_match_rate": 1.0,
+      "recall": 0.5555555555555556
+    },
+    "automatic_publication_enabled": true,
+    "limits": "제목 인용 방지 규칙을 같은 100건 표본에서 보정하고 다시 측정했다. 별도 검증 표본의 성능은 미확인. 이름·직접 인용·방송 맥락·원문 검증 불충족은 비공개."
+  },
+  "news_volume": {
+    "name": "수집 뉴스언급량 지수 1.0",
+    "cohort_id": "03d78258639bbeddbe395e1daa96ab0454cec56de7ecac24603a219f219c1bf0",
+    "baseline": null,
+    "baseline_days": 0,
+    "normal_days": 0,
+    "normal_dates": [],
+    "complete_recent30": false,
+    "complete_recent14": false,
+    "recent_start": "2026-11-29",
+    "recent_end": "2026-12-05",
+    "method": "최근 종료 7일 검증 기사 일평균 / 최초 정상 수집 30일 일평균 × 100",
+    "missing_policy": "실패·미검증일 제외 · 수집 범위 변경 시 새 기준 기간 축적"
+  },
+  "youtube_observation_period": {
+    "start": "2026-12-06",
+    "end": "2026-12-06",
+    "dates": 1
   },
   "schedule_kst": "09:17",
   "status": {
@@ -113,9 +178,9 @@
     },
     "quotes": {
       "state": "ok",
-      "message": "검증 3건 · 후보 1206건 비공개 검토 대기",
-      "checked_at": "2026-12-06T18:50:52+09:00",
-      "last_success_at": "2026-12-06T18:50:52+09:00"
+      "message": "검증 19건 · 후보 1206건 비공개 검토 대기",
+      "checked_at": "2026-12-06T20:50:38+09:00",
+      "last_success_at": "2026-12-06T20:50:38+09:00"
     },
     "news_review": {
       "state": "ok",
@@ -126,8 +191,8 @@
   },
   "site_url": "https://politube.databrew.co.kr/",
   "history_since_2024_available": false,
-  "source_commit": "da3de35e89d87da849661b046bc487c3fe0aec52",
-  "workflow_run_url": "https://github.com/raspos/politube-100-watch/actions/runs/47635259426",
+  "source_commit": null,
+  "workflow_run_url": null,
   "youtube_collection": {
     "checked_at": "2026-12-06T16:42:07+09:00",
     "authentication_verified": true,
@@ -181,8 +246,9 @@
     "reason": "운영자가 확인한 예외 승인 범위 적용"
   },
   "unresolved": [
-    "진보·보수 각 50개 분류 목표 미충족",
     "Playboard 과거 자료·재이용 권한",
-    "직전 기간 완전성·NMI 분모와 기준 기간"
+    "정식 NMI 분모와 기준 기간",
+    "뉴스언급량 지수 기준일 30일 확보",
+    "같은 30일의 조회수·뉴스 비교 기간 확보"
   ]
 }
