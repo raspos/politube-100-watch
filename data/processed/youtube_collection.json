@@ -1,0 +1,23 @@
+{
+  "checked_at": "2026-12-06T12:23:50+09:00",
+  "authentication_verified": true,
+  "channels_requested": 100,
+  "channels_returned": 100,
+  "subscribers_observed": 100,
+  "views_observed": 100,
+  "video_counts_observed": 100,
+  "latest_video_records": 4895,
+  "latest_video_channels": 100,
+  "requests": 202,
+  "quota_units": 202,
+  "requests_by_resource": {
+    "channels": 2,
+    "playlistItems": 100,
+    "videos": 100
+  },
+  "error_count": 0,
+  "default_daily_quota_reference": 10000,
+  "project_remaining_quota": null,
+  "quota_note": "응답으로 남은 프로젝트 할당량은 확인할 수 없음. Cloud Console에서 별도 확인.",
+  "cross_owner_statistic_totals_published": false
+}

@@ -1,5 +1,70 @@
 [
   {
+    "id": "6a6a942f1dc4b9e74e1da876",
+    "title": "[서울형 R&D, 기술에서 시장으로] 〈8〉휴로틱스, 옷처럼 입는 로봇으로...",
+    "summary": "또 착탈이 간편해 준비 시간 부담이 적고 부피가 작아 이동형 하네스와 결합해 사용하며 트레드밀 훈련뿐 아니라 실내외 지상 보행 훈련에도 활용할 수 있다. 훈련 과정에서 수집하는 데이터는 치료사가 환자의 변화를...",
+    "source_url": "https://www.etnews.com/20261204000216",
+    "link": "https://www.etnews.com/20261204000216",
+    "published": "2026-12-06T12:01:00+09:00",
+    "press_id": "etnews",
+    "source_name": "전자신문",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T12:26:49+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "d357a9c789b7170f959ba175",
+    "title": "LG유플러스, 관중 1만명 몰린 야구장서 5G SA 기술 실증",
+    "summary": "이동형 카메라인 ‘로닌캠’도 5G 단독모드망에 연결해 경기장 모습을 생중계했다. LG유플러스는 이날 1만명 이상의 관중이 몰려 데이터 사용량이 급증한 상황에서도 고화질 영상을 생중계하며 안정적인 통신 품질을...",
+    "source_url": "https://biz.chosun.com/it-science/ict/2026/12/06/MAAI3WOBH5B7VLQRM4WM5DFTS4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+    "link": "https://biz.chosun.com/it-science/ict/2026/12/06/MAAI3WOBH5B7VLQRM4WM5DFTS4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+    "published": "2026-12-06T11:44:00+09:00",
+    "press_id": "chosunbiz",
+    "source_name": "조선비즈",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T12:26:49+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "통신사 전재",
+    "dup_of": "92609f75509d1f995b6ba00c"
+  },
+  {
     "id": "479cde2be3337e36cde1cb48",
     "title": "경기장 트래픽 몰려도 중계는 따로…LGU+, 5G 슬라이싱 검증",
     "summary": "주심 헬멧의 '엄파이어 캠'은 포수 뒤에서 바라본 타석을 담았고, 이동형 '로닌캠'은 그라운드를 오가며... 기존에도 엄파이어 캠이나 이동형 카메라를 활용한 무선 중계는 가능했다. 다만 주로 5GHz 비면허 대역을 이용해...",
@@ -4954,7 +5019,11 @@
         "query": "가로세로연구소"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T12:27:27+09:00",
+      "state": "not_verified"
+    }
   },
   {
     "id": "4f24039f81580285c4a4ed58",
@@ -4991,7 +5060,11 @@
         "query": "서정욱TV"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T12:27:29+09:00",
+      "state": "not_verified"
+    }
   },
   {
     "id": "ef7d29bf321d0ae9c82ad796",
@@ -5056,7 +5129,11 @@
         "query": "겸손은힘들다 뉴스공장"
       }
     ],
-    "dup_type": "같은 사건"
+    "dup_type": "같은 사건",
+    "original_review": {
+      "checked_at": "2026-12-06T12:27:30+09:00",
+      "state": "not_verified"
+    }
   },
   {
     "id": "2b8e806a0fc98e4a986590fc",
@@ -5136,11 +5213,13 @@
     "published": "2026-12-04T09:54:00+09:00",
     "press_id": "tvchosun",
     "source_name": "TV조선",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
     "candidate_channel_ids": [
       "UCAAvO0ehWox1bbym3rXKBZw"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-06T11:23:44+09:00",
     "candidate_matches": {
       "UCAAvO0ehWox1bbym3rXKBZw": {
@@ -5158,7 +5237,17 @@
         "query": "겸손은힘들다 뉴스공장"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T12:27:33+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v1",
+    "reviewed_at": "2026-12-06T12:27:33+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "4b1d79a76bc6d7bfe00ba94a61c7f3411375b06783cd1c6e4555949bde94fda6",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
   },
   {
     "id": "7c6af09176e0a9a50cd806fc",
@@ -5233,11 +5322,13 @@
     "published": "2026-12-04T09:18:00+09:00",
     "press_id": "newsis",
     "source_name": "뉴시스",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
     "candidate_channel_ids": [
       "UCAAvO0ehWox1bbym3rXKBZw"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-06T11:23:44+09:00",
     "candidate_matches": {
       "UCAAvO0ehWox1bbym3rXKBZw": {
@@ -5255,7 +5346,17 @@
         "query": "겸손은힘들다 뉴스공장"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T12:27:33+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v1",
+    "reviewed_at": "2026-12-06T12:27:34+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "89dadb1219cc8425cd88c897d7944d24377b3353b6200bdb34712e508e715373",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
   },
   {
     "id": "8f348f1b76ec0329738cd667",
@@ -5298,11 +5399,13 @@
     "published": "2026-12-04T08:37:00+09:00",
     "press_id": "tvchosun",
     "source_name": "TV조선",
-    "channel_ids": [],
+    "channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
     "candidate_channel_ids": [
       "UC0M-_02RJqMlGTKUjF1WhJg"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-06T11:23:41+09:00",
     "candidate_matches": {
       "UC0M-_02RJqMlGTKUjF1WhJg": {
@@ -5324,7 +5427,17 @@
         "query": "가로세로연구소"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T12:27:34+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v1",
+    "reviewed_at": "2026-12-06T12:27:34+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "514bb87e7af47c0706e036c93e6d19ec5a8c075014c652cfbfe46a9ff86e420f",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
   },
   {
     "id": "44f9b29b9e472fa8c929512d",
@@ -5335,11 +5448,13 @@
     "published": "2026-12-04T08:13:00+09:00",
     "press_id": "tvchosun",
     "source_name": "TV조선",
-    "channel_ids": [],
+    "channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
     "candidate_channel_ids": [
       "UC0M-_02RJqMlGTKUjF1WhJg"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-06T11:23:41+09:00",
     "candidate_matches": {
       "UC0M-_02RJqMlGTKUjF1WhJg": {
@@ -5361,7 +5476,17 @@
         "query": "가로세로연구소"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T12:27:34+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v1",
+    "reviewed_at": "2026-12-06T12:27:35+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "3b2b8093afc19732a48d39def54f94b186448b42256f56930d313ffc8b83251d",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
   },
   {
     "id": "0c5313c2c53169d44a8e4cbf",
@@ -5372,11 +5497,13 @@
     "published": "2026-12-04T07:00:00+09:00",
     "press_id": "seoul",
     "source_name": "서울신문",
-    "channel_ids": [],
+    "channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
     "candidate_channel_ids": [
       "UC0M-_02RJqMlGTKUjF1WhJg"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-06T11:23:41+09:00",
     "candidate_matches": {
       "UC0M-_02RJqMlGTKUjF1WhJg": {
@@ -5398,7 +5525,17 @@
         "query": "가로세로연구소"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T12:27:35+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v1",
+    "reviewed_at": "2026-12-06T12:27:36+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "db2083ba559232d10d6bec37d86cc6a727c14d8d8d7d6109082c913655132a4a",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
   },
   {
     "id": "97934dad8b40fb320475df8d",
@@ -5441,11 +5578,13 @@
     "published": "2026-12-04T06:47:00+09:00",
     "press_id": "mbc",
     "source_name": "MBC",
-    "channel_ids": [],
+    "channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
     "candidate_channel_ids": [
       "UC0M-_02RJqMlGTKUjF1WhJg"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-06T11:23:41+09:00",
     "candidate_matches": {
       "UC0M-_02RJqMlGTKUjF1WhJg": {
@@ -5467,7 +5606,17 @@
         "query": "가로세로연구소"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T12:27:36+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v1",
+    "reviewed_at": "2026-12-06T12:27:37+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "643612a76cb1ebc32be32eb4fc8983dec1a5ec64430390bebdcec54f0bd53cbc",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
   },
   {
     "id": "99440083250f857b82b613ea",
@@ -5478,11 +5627,13 @@
     "published": "2026-12-04T06:37:00+09:00",
     "press_id": "kbs",
     "source_name": "KBS",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCuCECsh_wb-C4loI4xboWVw"
+    ],
     "candidate_channel_ids": [
       "UCuCECsh_wb-C4loI4xboWVw"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-06T11:24:37+09:00",
     "candidate_matches": {
       "UCuCECsh_wb-C4loI4xboWVw": {
@@ -5504,7 +5655,17 @@
         "query": "젊은시각"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T12:27:37+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v1",
+    "reviewed_at": "2026-12-06T12:27:38+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "600107e6ce453736b55a08e272508c16a7c6ec070cf999539aeb10e1cdd3ed88",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
   },
   {
     "id": "b4f8d535df255b56cd0336a9",
@@ -5882,7 +6043,11 @@
         "query": "[공식] 새날"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T12:27:38+09:00",
+      "state": "not_verified"
+    }
   },
   {
     "id": "ba46ae8c91cbb8edeef57129",
@@ -6026,7 +6191,11 @@
         "query": "장윤선의 취재편의점"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T12:27:40+09:00",
+      "state": "not_verified"
+    }
   },
   {
     "id": "a58400365ec425111d8918d4",
@@ -6037,11 +6206,13 @@
     "published": "2026-12-03T18:07:00+09:00",
     "press_id": "kbs",
     "source_name": "KBS",
-    "channel_ids": [],
+    "channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
     "candidate_channel_ids": [
       "UC0M-_02RJqMlGTKUjF1WhJg"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-06T11:23:41+09:00",
     "candidate_matches": {
       "UC0M-_02RJqMlGTKUjF1WhJg": {
@@ -6063,7 +6234,17 @@
         "query": "가로세로연구소"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T12:27:41+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v1",
+    "reviewed_at": "2026-12-06T12:27:41+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "766fb85cfe08d4eda3cb4bbc0ff117ec6115f92465616396a66335cd171856cf",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
   },
   {
     "id": "986e7d53f8089f35e8f7e908",
@@ -6074,11 +6255,13 @@
     "published": "2026-12-03T17:24:00+09:00",
     "press_id": "chosunbiz",
     "source_name": "조선비즈",
-    "channel_ids": [],
+    "channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
     "candidate_channel_ids": [
       "UC0M-_02RJqMlGTKUjF1WhJg"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-06T11:23:41+09:00",
     "candidate_matches": {
       "UC0M-_02RJqMlGTKUjF1WhJg": {
@@ -6100,7 +6283,17 @@
         "query": "가로세로연구소"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T12:27:41+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v1",
+    "reviewed_at": "2026-12-06T12:27:45+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "6847870556ff56a686ff968a0f1d6e42510d398e6464ed9e511a0c619ed1aebd",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
   },
   {
     "id": "5ad5837bedc595b22ad7d938",
@@ -6137,7 +6330,11 @@
         "query": "백브리핑"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T12:27:45+09:00",
+      "state": "not_verified"
+    }
   },
   {
     "id": "61af5175bfe698db257c92a6",
@@ -6185,11 +6382,13 @@
     "published": "2026-12-03T16:12:00+09:00",
     "press_id": "fnnews",
     "source_name": "파이낸셜뉴스",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
     "candidate_channel_ids": [
       "UCjwnrb7cwSnTBmIxK9EpLyQ"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-06T11:24:06+09:00",
     "candidate_matches": {
       "UCjwnrb7cwSnTBmIxK9EpLyQ": {
@@ -6211,7 +6410,17 @@
         "query": "백브리핑"
       }
     ],
-    "dup_type": "같은 사건"
+    "dup_type": "같은 사건",
+    "original_review": {
+      "checked_at": "2026-12-06T12:27:46+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v1",
+    "reviewed_at": "2026-12-06T12:27:46+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "67eb836f0ed30f82c493ff86883798718a3c576b9353575f352045195c081cdd",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
   },
   {
     "id": "5a4b553121aff09bdf6fe0fc",
@@ -6248,7 +6457,11 @@
         "query": "백브리핑"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T12:27:46+09:00",
+      "state": "not_verified"
+    }
   },
   {
     "id": "a649dbea2bba25894f3b0d74",
@@ -6285,7 +6498,11 @@
         "query": "백브리핑"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T12:27:47+09:00",
+      "state": "not_verified"
+    }
   },
   {
     "id": "f94f1498f46d4ebe4025bc44",
@@ -6296,11 +6513,13 @@
     "published": "2026-12-03T13:43:00+09:00",
     "press_id": "yna",
     "source_name": "연합뉴스",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
     "candidate_channel_ids": [
       "UCjwnrb7cwSnTBmIxK9EpLyQ"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-06T11:24:06+09:00",
     "candidate_matches": {
       "UCjwnrb7cwSnTBmIxK9EpLyQ": {
@@ -6322,7 +6541,17 @@
         "query": "백브리핑"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T12:27:48+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v1",
+    "reviewed_at": "2026-12-06T12:27:49+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "b0011da0eeb8abc34cdff0bae81fb50eae38e359fb448fcee49ba59cbbf76897",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
   },
   {
     "id": "d6646d31ae98c44c4a8f7623",
@@ -6333,11 +6562,13 @@
     "published": "2026-12-03T13:36:00+09:00",
     "press_id": "newspim",
     "source_name": "뉴스핌",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
     "candidate_channel_ids": [
       "UCjwnrb7cwSnTBmIxK9EpLyQ"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-06T11:24:06+09:00",
     "candidate_matches": {
       "UCjwnrb7cwSnTBmIxK9EpLyQ": {
@@ -6359,7 +6590,17 @@
         "query": "백브리핑"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T12:27:49+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v1",
+    "reviewed_at": "2026-12-06T12:27:51+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "d0b5e76f3340e815b20f773eff10721d775a10bf41930ca700009ec770a69821",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
   },
   {
     "id": "225aab58182a9f9858dc8b93",
