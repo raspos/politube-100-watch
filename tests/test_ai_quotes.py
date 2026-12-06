@@ -5,7 +5,7 @@ import unittest
 from unittest.mock import patch
 
 from pipeline.ai_quotes import (
-    VERSION, agreement, broadcast_date, call_model, candidate_articles, candidates,
+    VERSION, agreement, automatic_publication_allowed, broadcast_date, call_model, candidate_articles, candidates,
     ground_decision, publication_budget, quote_record, run, validate_decision,
 )
 from pipeline.common import load, save
@@ -31,6 +31,14 @@ def article(article_id, title, date='2026-12-06', **fields):
 
 
 class ExtractorTest(unittest.TestCase):
+    def test_failed_independent_quality_gate_holds_publication(self):
+        measured={'publication_precision':{'rate':.5},'publication_recall':{'rate':1/6},
+                  'speaker_accuracy':{'rate':1/6},'published_original_exact':{'rate':1}}
+        self.assertFalse(automatic_publication_allowed({'reviewable_articles':79,'results':{'consensus':measured}}))
+        self.assertFalse(automatic_publication_allowed({'reviewable_articles':100,'results':{'consensus':measured}}))
+        perfect={k:{'rate':1} for k in measured}
+        self.assertTrue(automatic_publication_allowed({'reviewable_articles':100,'results':{'consensus':perfect}}))
+
     def test_explicit_program_date_requires_two_original_evidence_windows(self):
         first = '2026년 12월 4일 유튜브 정치 현장 방송에 출연'
         second = '2026-12-04 정치 현장 방송 인터뷰'

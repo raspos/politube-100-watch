@@ -27,6 +27,8 @@ class SourcedMasterTests(unittest.TestCase):
         self.assertTrue(channels([channel()])[0]['included'])
     def test_orientation_audit_matches_the_published_master_without_losing_deferred_channels(self):
         audit=load(DATA/'review/classification_audit_20261206.json')
+        next_audit=load(DATA/'review/classification_audit_20261207.json')
+        rechecked={r['channel_id']:r for r in next_audit['decisions']}
         master={c['channel_id']:c for c in channels()}
         decisions=audit['decisions']
         self.assertEqual(len(decisions),audit['reviewed'])
@@ -35,18 +37,32 @@ class SourcedMasterTests(unittest.TestCase):
         self.assertEqual(sum(r['decision']=='deferred' for r in decisions),audit['deferred'])
         for decision in decisions:
             c=master[decision['channel_id']]
+            reviewed=rechecked[decision['channel_id']]
             self.assertTrue(c['included'])
-            self.assertEqual(c['political_orientation'],decision['after'])
+            self.assertEqual(decision['after'],reviewed['previous_orientation'])
+            self.assertEqual(c['political_orientation'],reviewed['orientation'])
             self.assertTrue(decision['reason'])
-            if decision['decision']=='classified':
+            if decision['decision']=='classified' and reviewed['decision']=='retained':
                 self.assertTrue(c['classification_verified'])
                 self.assertEqual(c['classification_sources'],decision['sources'])
                 for proof in decision['sources']:
                     self.assertEqual(proof['orientation'],decision['after'])
                     self.assertLessEqual(proof['published_at'],decision['checked_at'][:10])
-            else:
+            elif reviewed['decision']=='deferred':
                 self.assertEqual(c['political_orientation'],'unclassified')
         self.assertFalse(audit['blocked_source']['applied'])
+        self.assertEqual(next_audit['previously_unclassified_reviewed'],21)
+        self.assertEqual(set(rechecked),set(master))
+        for identity, review in rechecked.items():
+            self.assertEqual(master[identity]['political_orientation'],review['orientation'])
+            if review['decision']=='source_conflict':
+                self.assertFalse(master[identity]['classification_verified'])
+                self.assertTrue(master[identity]['classification_conflict'])
+        cohort=next_audit['news_index_cohort_change']
+        self.assertNotEqual(cohort['before'],cohort['after'])
+        self.assertEqual(set(cohort['previous_complete_days_preserved']) - {
+            row['date'] for row in load(DATA/'processed/news_volume_daily.json') if row['cohort_id']==cohort['before']
+        },set())
 
 class ObservedNewsTests(unittest.TestCase):
     def test_partial_search_counts_do_not_require_nmi_denominator(self):

@@ -9,6 +9,7 @@ import threading
 from datetime import date, datetime, timedelta
 from pathlib import Path
 from urllib.parse import urlsplit
+from xml.etree import ElementTree as ET
 from playwright.sync_api import expect, sync_playwright
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -122,6 +123,7 @@ with sync_playwright() as p:
     fixture['quotes']=[
         {**common_quote,'speaker_name':'가상 진행자','speaker_role':'host','quote_text':'오늘의 확인된 발언',
          'published_at':'2026-12-06T00:10:00+09:00','source_url':'https://example.org/today',
+         'spoken_at':'2026-12-04','spoken_date_verified':True,'spoken_time_precision':'date',
          'related_articles':['a'],'outlet_count':1},
         {**common_quote,'speaker_name':'가상 출연자','speaker_role':'guest','quote_text':'어제의 확인된 발언',
          'published_at':'2026-12-04T12:00:00+09:00','latest_published_at':'2026-12-05T23:00:00+09:00',
@@ -158,6 +160,16 @@ with sync_playwright() as p:
     test.locator('#quote-from').fill('2026-12-06')
     assert test.locator('#quote-results .quote-item').count()==1
     checks.append('synthetic:today,24h,7d,timeline,sort,reports,person,date')
+    test.locator('#quote-reset').click()
+    test.locator('#quote-outlet').select_option('두 번째 매체')
+    assert test.locator('#quote-results .quote-item').count()==1
+    test.locator('#quote-from').fill('2026-12-06')
+    assert test.locator('#quote-results .quote-item').count()==0
+    test.locator('#quote-reset').click()
+    test.locator('#quote-spokenFrom').fill('2026-12-04')
+    assert test.locator('#quote-results .quote-item').count()==1
+    assert '오늘의' in test.locator('#quote-results blockquote').inner_text()
+    checks.append('synthetic:outlet-at-report-date,verified-spoken-date')
 
     fixture['news']={'days7':12,'groups':{'progressive':{'days7':5},
                        'conservative':{'days7':0},'unclassified':{'days7':None}}}
@@ -276,6 +288,47 @@ with sync_playwright() as p:
         assert len(analytic_requests)==count
         private.close()
     checks.append('synthetic:aggregate-events,revisit-KST,no-identifiers,DNT,GPC')
+
+    if public_data.get('quote_tracker') and public_data['quote_tracker']['people']:
+        featured=next(quote for quote in public_data['quotes'] if quote.get('page_path'))
+        channel=next(channel for channel in public_data['channels'] if channel['channel_id']==featured['channel_id'])
+        quote_path=featured['page_path']
+        # Indexable content and source links must remain available with JS off.
+        static_context=browser.new_context(java_script_enabled=False,viewport={'width':390,'height':844})
+        reader=static_context.new_page()
+        reader.goto(base+quote_path)
+        assert reader.locator('blockquote').inner_text()=='“'+featured['quote_text']+'”'
+        assert reader.locator('link[rel=canonical]').get_attribute('href').endswith(quote_path)
+        assert reader.locator('meta[property="og:url"]').get_attribute('content').endswith(quote_path)
+        assert reader.locator('svg[aria-label*="누적 기사"]').count()==1
+        assert reader.locator('.diffusion-reports tbody tr').count()==featured['diffusion']['articles']
+        assert '수집 범위 내 최초 보도' in reader.locator('main').inner_text()
+        reader.goto(base+featured['person_path'])
+        assert featured['speaker_name'] in reader.locator('h1').inner_text()
+        assert reader.locator('a[href="'+quote_path+'"]').count()>=1
+        reader.goto(base+channel['page_path'])
+        assert reader.locator('h1').inner_text()==channel['channel_name']
+        assert reader.locator('a[href="'+quote_path+'"]').count()>=1
+        static_context.close()
+        checks.append('static:quote,person,channel,no-js,canonical,og,timeline')
+
+        feed=ET.parse(FIXTURE_DIR/'rss.xml')
+        sitemap=ET.parse(FIXTURE_DIR/'sitemap.xml')
+        indexed=[loc.text for loc in sitemap.findall('.//{http://www.sitemaps.org/schemas/sitemap/0.9}loc')]
+        assert len(indexed)==len(set(indexed)) and all('?' not in url for url in indexed)
+        for item in feed.findall('channel/item'):
+            assert item.findtext('link') in indexed
+        checks.append('static:rss-canonical,sitemap-no-duplicates')
+
+        page.goto(base+'/?channel='+channel['channel_id'])
+        page.wait_for_url(base+channel['page_path'])
+        page.wait_for_selector('.detail-title h1')
+        assert page.locator('.detail-title h1').inner_text()==channel['channel_name']
+        assert page.locator('.chart-wrap').count()>=2
+        mobile.goto(base+quote_path)
+        mobile.set_viewport_size({'width':320,'height':844})
+        assert mobile.evaluate('document.documentElement.scrollWidth<=window.innerWidth')
+        checks.append('static:legacy-redirect,interactive-channel,mobile-diffusion')
     page.emulate_media(color_scheme='dark');page.goto(base);page.wait_for_selector('#nav a')
     assert page.evaluate('getComputedStyle(document.body).backgroundColor')=='rgb(25, 36, 42)'
     assert page.locator('th:has([data-sort])').first.evaluate('(el)=>getComputedStyle(el).backgroundColor')=='rgb(18, 25, 30)'

@@ -14,6 +14,7 @@ from .news_volume_scope import SELECTION_ID, SELECTION_LABEL
 GROUPS = ("progressive", "conservative", "unclassified")
 
 VOLUME_METHOD = "verified-news-volume-v2"
+DEFAULT_DEDUPLICATION = "bokwatch-deduplication-v1"
 EXPECTED_CHANNELS = 100
 EXPECTED_OUTLETS = 47
 
@@ -158,7 +159,19 @@ def cohort_id(master, registry_hash, coverage=None):
         "verification": SELECTION_ID,
         "method": VOLUME_METHOD,
     }
+    # The Phase 3 cohort already used this baseline method. Keep its accumulated
+    # days when only the method label is added. A changed rule starts a new scope.
+    deduplication = coverage.get("deduplication_method") or DEFAULT_DEDUPLICATION
+    if deduplication != DEFAULT_DEDUPLICATION:
+        scope["deduplication"] = deduplication
     return hashlib.sha256(json.dumps(scope, sort_keys=True).encode()).hexdigest()
+
+
+def classification_sha256(master):
+    groups = sorted(
+        (row["channel_id"], row["political_orientation"]) for row in master if row["included"]
+    )
+    return hashlib.sha256(json.dumps(groups).encode()).hexdigest()
 
 
 def news_volume(ledger, scope, master, date):
@@ -268,9 +281,11 @@ def record_news_day(ledger, coverage, master, registry_hash, articles, stamp, ob
         "cohort_id": scope,
         "collection_ok": normal,
         "registry_sha256": registry_hash,
+        "channel_classification_sha256": classification_sha256(master),
         "query_plan_sha256": coverage.get("query_plan_sha256"),
         "verification_method": SELECTION_ID,
         "volume_selection": coverage.get("volume_selection"),
+        "deduplication_method": coverage.get("deduplication_method") or DEFAULT_DEDUPLICATION,
         "query_count": coverage.get("query_count") if current_run else None,
         "failed_queries": coverage.get("failed_queries") if current_run else None,
         "outlet_count": coverage.get("outlet_count") if current_run else None,
@@ -333,6 +348,142 @@ def pending_volume_review(ledger, scope):
         if row.get("cohort_id") == scope and row.get("collection_ok") and not row.get("review_complete")
         for aid in row.get("candidate_article_ids", ())
     ))
+
+
+def volume_health(ledger, scope, articles, date, *, coverage=None, review=None, master=None, registry_hash=None):
+    """Show why closed days failed to enter the existing news-volume baseline."""
+    coverage = coverage or {}
+    review = review or {}
+    recorded = sorted(
+        (row for row in ledger if row["date"] < date),
+        key=lambda row: (row["date"], row.get("collected_at") or ""),
+    )
+    active = {row["date"]: row for row in recorded if row.get("cohort_id") == scope}
+    latest = active[max(active)] if active else {}
+
+    def verified_ids(row):
+        return set().union(*row.get("channel_article_ids", {}).values())
+
+    closed = []
+    for recorded_date in window_dates(offset(date, -7), offset(date, -1)):
+        row = active.get(recorded_date)
+        if row and row.get("collection_ok"):
+            state = "normal" if row.get("review_complete") else "review_pending"
+            known = len(verified_ids(row))
+            candidates = row.get("candidate_article_ids")
+        else:
+            state = "collection_failed" if row else "missing"
+            candidates = None
+            known = None
+        closed.append({
+            "date": recorded_date,
+            "state": state,
+            "candidates": len(candidates) if candidates is not None else None,
+            "pending": row.get("pending_articles") if state in ("normal", "review_pending") else None,
+            "verified": known if known or state == "normal" else None,
+        })
+
+    waiting_rows = [row for row in active.values() if row.get("collection_ok") and not row.get("review_complete")]
+    indexed = {
+        article["id"]: article.get("volume_original_review", {})
+        for article in articles
+    }
+    pending_candidates = set()
+    for row in waiting_rows:
+        pending_candidates.update(set(row.get("candidate_article_ids", ())) - verified_ids(row))
+    pending_candidates = {
+        aid for aid in pending_candidates
+        if not (indexed.get(aid, {}).get("state") == "no_match"
+                and indexed[aid].get("method") == SELECTION_ID
+                and indexed[aid].get("original_body_sha256"))
+    }
+    pending_original_access = sum(
+        indexed.get(aid, {}).get("method") == SELECTION_ID
+        and indexed[aid].get("state") == "unavailable"
+        for aid in pending_candidates
+    )
+
+    complete_by_weekday = defaultdict(list)
+    for recorded_date, row in active.items():
+        if row.get("collection_ok") and row.get("review_complete"):
+            weekday = dt.date.fromisoformat(recorded_date).weekday()
+            complete_by_weekday[weekday].append(len(verified_ids(row)))
+    weekdays = []
+    for weekday, label in enumerate("월화수목금토일"):
+        values = complete_by_weekday[weekday]
+        weekdays.append({
+            "weekday": weekday, "label": label, "days": len(values),
+            "average_verified_articles": sum(values) / len(values) if values else None,
+        })
+
+    scope_records = {}
+    for row in recorded:
+        cohort = row["cohort_id"]
+        scope_records.setdefault(cohort, {"first_date": row["date"]})
+        scope_records[cohort]["last_date"] = row["date"]
+        scope_records[cohort]["record"] = row
+    fields = (
+        "registry_sha256", "query_plan_sha256", "query_limit",
+        "verification_method", "deduplication_method", "method", "member_ids",
+        "channel_classification_sha256",
+    )
+    current = {
+        "registry_sha256": registry_hash or latest.get("registry_sha256"),
+        "query_plan_sha256": coverage.get("query_plan_sha256") or latest.get("query_plan_sha256"),
+        "query_limit": coverage.get("query_limit", latest.get("query_limit")),
+        "verification_method": SELECTION_ID,
+        "deduplication_method": coverage.get("deduplication_method") or DEFAULT_DEDUPLICATION,
+        "method": VOLUME_METHOD,
+        "member_ids": sorted(row["channel_id"] for row in master if row["included"])
+        if master is not None else latest.get("member_ids"),
+        "channel_classification_sha256": classification_sha256(master)
+        if master is not None else latest.get("channel_classification_sha256"),
+    }
+    scope_changes = []
+    for old_scope, sample in reversed(scope_records.items()):
+        if old_scope == scope:
+            continue
+        record = {"deduplication_method": DEFAULT_DEDUPLICATION, **sample["record"]}
+        changes = [
+            field for field in fields
+            if current[field] is not None and record.get(field) is not None and current[field] != record[field]
+        ]
+        scope_changes.append({
+            "cohort_id": old_scope, "first_date": sample["first_date"], "last_date": sample["last_date"],
+            "changes": changes or ["classification_or_older_scope_version"],
+        })
+        if len(scope_changes) == 5:
+            break
+
+    requests = review.get("requests")
+    failures = None
+    if review.get("network_errors") is not None and review.get("body_unavailable") is not None:
+        failures = review["network_errors"] + review["body_unavailable"]
+    return {
+        "cohort": {
+            **{key: value for key, value in current.items() if key != "member_ids"},
+            "id": scope,
+            "channel_count": len(current["member_ids"]) if current["member_ids"] else coverage.get("channel_count"),
+            "outlet_count": coverage.get("outlet_count", latest.get("outlet_count")),
+            "query_count": coverage.get("query_count", latest.get("query_count")),
+            "first_sample_date": min(active, default=None),
+        },
+        "scope_changes": scope_changes,
+        "recent_days": closed,
+        "pending_days": len(waiting_rows),
+        "pending_articles": sum(row.get("pending_articles") or 0 for row in waiting_rows),
+        "pending_original_access": pending_original_access,
+        "oldest_pending_date": min((row["date"] for row in waiting_rows), default=None),
+        "last_normal_date": max((row["date"] for row in active.values()
+                                 if row.get("collection_ok") and row.get("review_complete")), default=None),
+        "original_access_latest": {
+            "checked_at": review.get("checked_at"), "requests": requests, "failures": failures,
+            "failure_rate": failures / requests if requests and failures is not None else None,
+        },
+        "weekday_breakdown": weekdays,
+        "calendar_note": "요일별 정상일의 표본 평균 · 별도 공휴일 조정 없음",
+        "deduplication_note": "동일 기사·재수집·전재·기사 수정 중복 제거 후 표본 확정",
+    }
 
 
 def pearson(pairs):

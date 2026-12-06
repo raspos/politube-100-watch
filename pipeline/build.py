@@ -14,8 +14,11 @@ from pipeline.quotes import consolidate, verified
 from pipeline.youtube_policy import prune, publication, aggregation_enabled, derived_enabled
 from bokwatch.press import load_outlets, validate_config
 from pipeline.phase3_metrics import (
-    cohort_id, enrich_rows, issues, market, news_days, news_volume, refresh_news_review, relations,
+    cohort_id, enrich_rows, issues, market, news_days, news_volume, refresh_news_review, relations, volume_health,
 )
+from pipeline.quote_pages import prepare_quote_pages, write_quote_pages
+from pipeline.weekly import weekly_report, write_weekly_exports
+from pipeline.ai_quotes import automatic_publication_allowed
 
 def build():
     prune()
@@ -52,7 +55,10 @@ def build():
     # Targeted keyword results are a sample. No claims of full-period coverage from a single successful call.
     coverage = load(DATA / 'raw/news_coverage.json', {})
     ledger = refresh_news_review(load(DATA / 'processed/news_volume_daily.json', []), articles)
-    volume = news_volume(ledger, cohort_id(master, fingerprint, coverage), master, date)
+    scope = cohort_id(master, fingerprint, coverage)
+    volume = news_volume(ledger, scope, master, date)
+    volume['health'] = volume_health(ledger, scope, articles, date, coverage=coverage,
+        review=load(DATA/'processed/news_verification.json', {}), master=master, registry_hash=fingerprint)
     comparable = all(d in coverage.get('complete_dates', []) for d in window_dates(offset(date, -59), date))
     news_available = bool(valid_articles or coverage.get('observed_at'))
     by_channel = defaultdict(list)
@@ -146,6 +152,11 @@ def build():
         for metric in ['news_per_million_views30', 'citations_per_million_views30']:
             channel[metric] = item[metric]
     payload['quote_evaluation']=load(DATA/'review/ai_quote_evaluation.json',{'sample_size':0,'automatic_publication_enabled':False})
+    payload['quote_holdout']=load(DATA/'review/phase4_holdout_results.json')
+    payload['quote_auto_publication']=automatic_publication_allowed(payload['quote_holdout'])
+    payload['quote_backlog']=load(DATA/'processed/quote_review_counts.json',{})
+    payload['quote_operations']=load(DATA/'processed/quote_operations.json',[])[-30:]
+    payload['weekly']=weekly_report(master,snapshots,ledger,scope,articles,quotes,date,youtube_enabled=aggregate and derived)
     for row in rows:row['news_volume_index7']=payload['news_volume']['channels'].get(row['channel_id'],{}).get('index7')
     publication(payload)
     payload['youtube_collection']=load(DATA/'processed/youtube_collection.json',{})
@@ -153,6 +164,9 @@ def build():
     target = ROOT / 'dist'
     target.mkdir(exist_ok=True)
     shutil.copytree(ROOT / 'site', target, dirs_exist_ok=True)
+    page_index = prepare_quote_pages(payload,article_index)
+    page_counts = write_quote_pages(target,payload,page_index,config['site_url'])
+    write_weekly_exports(target,payload['weekly'])
     save(target / 'data/dashboard.json', payload)
     save(DATA / 'processed/dashboard.json', payload)
     comparison=[{'channel_id':r['channel_id'],'master_name':r['master_channel_name'],'api_name':r['channel_name'],
@@ -169,6 +183,13 @@ def build():
             'youtube_api_view_channels':sum(r['total_views'] is not None for r in rows if r['included']),
             'news_records':len(articles),'news_unique_after_dedupe':sum(not a.get('dup_of') for a in articles),
             'verified_articles':len(valid_articles),'verified_quotes':len(quotes),'pending_articles':payload['pending_articles'],
+            'quote_backlog':payload['quote_backlog'],'quote_holdout':payload['quote_holdout'],
+            'quote_auto_publication':payload['quote_auto_publication'],
+            'quote_operations':payload['quote_operations'],
+            'archive_quotes':{'count':sum(q.get('collection_lane')=='historical' for q in quotes),
+                              'start':min((q['published_at'] for q in quotes if q.get('collection_lane')=='historical'),default=None),
+                              'end':max((q['published_at'] for q in quotes if q.get('collection_lane')=='historical'),default=None)},
+            'search_pages':page_counts,'weekly':{k:payload['weekly'][k] for k in ('status','period','coverage')},
             'news':news,'collection_period':{'start':min([a.get('collected_at') for a in articles if a.get('collected_at')],default=None),'end':max([a.get('collected_at') for a in articles if a.get('collected_at')],default=None)},
             'verified_news_publication_period':{'start':min([a['published'] for a in valid_articles],default=None),'end':max([a['published'] for a in valid_articles],default=None)},
             'api_calls_today':{k:sum(r.get('calls',0) for r in usage if r['component']==k and day(r['at'])==date) for k in ['youtube','news','news_review','ai_quotes']},
@@ -193,10 +214,6 @@ def build():
     for r in rows:
         writer.writerow({k: 'N/A' if r.get(k) is None else r.get(k) for k in fields})
     (target / 'downloads/channels.csv').write_text('\ufeff' + stream.getvalue(), encoding='utf-8')
-    origin = config['site_url']
-    urls = [origin] + [origin + '?channel=' + c['channel_id'] for c in master]
-    (target / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join('<url><loc>' + u + '</loc></url>' for u in urls) + '</urlset>', encoding='utf-8')
-    (target / 'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: ' + origin + 'sitemap.xml\n', encoding='utf-8')
     print(f'Build OK: {len(rows)} channels, {len(valid_articles)} verified articles, {len(quotes)} verified quotes, 47 outlets')
 
 if __name__ == '__main__':

@@ -15,6 +15,8 @@ const countRequestOptions = {
   function pageKey(path) {
     var p = String(path || location.pathname).replace(/^\/databrew\//, '').replace(/index\.html$/, '').replace(/\/+$/, '').replace(/^\/+/, '');
     if (!p) return 'politube';
+    var section = p.match(/^(channels|people|quotes)(?:\/|$)/);
+    if (section) return 'politube_' + section[1];
     return 'politube_' + p.replace(/[^a-z0-9]+/gi, '_').toLowerCase().replace(/^_|_$/g, '');
   }
   var me = document.currentScript;
@@ -56,6 +58,7 @@ const countRequestOptions = {
   analytics.returnDefinition='재방문 브라우저 일수 / 관측 브라우저 일수 · 이용자 식별 없음';
   window.DatabrewAnalytics=analytics;
   if(!enabled)return;
+  if(document.body.dataset.analyticsPage==='channel_detail')analytics.track('channel_detail');
   try{
     var today=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Seoul',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
     var last=localStorage.getItem('databrew_politube_last_day');

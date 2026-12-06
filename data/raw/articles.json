@@ -45601,11 +45601,13 @@
     "published": "2026-01-26T16:27:00+09:00",
     "press_id": "yna",
     "source_name": "연합뉴스",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCnj0yVadEmXKcUN5ztUY4uw"
+    ],
     "candidate_channel_ids": [
       "UCnj0yVadEmXKcUN5ztUY4uw"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-06T11:24:07+09:00",
     "candidate_matches": {
       "UCnj0yVadEmXKcUN5ztUY4uw": {
@@ -45627,7 +45629,10 @@
         "query": "백운기의 정어리TV"
       }
     ],
-    "dup_type": "같은 사건"
+    "dup_type": "같은 사건",
+    "reviewed_by": "pipeline/literal-news-quote-v3",
+    "reviewed_at": "2026-12-07T00:40:39+09:00",
+    "original_body_sha256": "a22a6474659ec5e5600384c648f9d8fec4c9c81cdbdb013c1a4ccbd9f251d0af"
   },
   {
     "id": "86dda33160bb71cd1952b668",

@@ -1,0 +1,186 @@
+{
+  "evaluated_at": "2026-12-07T00:38:58+09:00",
+  "article_count": 100,
+  "reviewable_articles": 79,
+  "positive_cases": 6,
+  "model_cases": 60,
+  "press_count": 22,
+  "holdout_start": "2024-01-02T15:01:00+09:00",
+  "holdout_end": "2026-11-24T16:00:00+09:00",
+  "sampling": "article-v1-pre-phase3-events-4-periods-program-vs-name",
+  "reference": "GPT-6.2 Sol separate AI review; no human review",
+  "rule_version": "literal-news-quote-v3",
+  "models": {
+    "gemini": "gemini-3.5-flash-lite",
+    "openai": "gpt-5.4-nano"
+  },
+  "results": {
+    "gemini": {
+      "publication_precision": {
+        "numerator": 6,
+        "denominator": 10,
+        "rate": 0.6,
+        "wilson_95": [
+          0.31267376973365824,
+          0.8318196702937638
+        ]
+      },
+      "publication_recall": {
+        "numerator": 6,
+        "denominator": 6,
+        "rate": 1.0,
+        "wilson_95": [
+          0.6096657120978346,
+          1
+        ]
+      },
+      "speaker_accuracy": {
+        "numerator": 6,
+        "denominator": 6,
+        "rate": 1.0,
+        "wilson_95": [
+          0.6096657120978346,
+          1
+        ]
+      },
+      "published_original_exact": {
+        "numerator": 10,
+        "denominator": 10,
+        "rate": 1.0,
+        "wilson_95": [
+          0.7224672001371107,
+          0.9999999999999999
+        ]
+      },
+      "relevance_precision": {
+        "numerator": 18,
+        "denominator": 18,
+        "rate": 1.0,
+        "wilson_95": [
+          0.8241207763533425,
+          1
+        ]
+      },
+      "relevance_recall": {
+        "numerator": 18,
+        "denominator": 55,
+        "rate": 0.32727272727272727,
+        "wilson_95": [
+          0.21813065595168937,
+          0.45896776443421317
+        ]
+      }
+    },
+    "openai": {
+      "publication_precision": {
+        "numerator": 1,
+        "denominator": 7,
+        "rate": 0.14285714285714285,
+        "wilson_95": [
+          0.02567962434474355,
+          0.5131278292743189
+        ]
+      },
+      "publication_recall": {
+        "numerator": 1,
+        "denominator": 6,
+        "rate": 0.16666666666666666,
+        "wilson_95": [
+          0.030053369748306635,
+          0.5635028221864702
+        ]
+      },
+      "speaker_accuracy": {
+        "numerator": 1,
+        "denominator": 6,
+        "rate": 0.16666666666666666,
+        "wilson_95": [
+          0.030053369748306635,
+          0.5635028221864702
+        ]
+      },
+      "published_original_exact": {
+        "numerator": 7,
+        "denominator": 7,
+        "rate": 1.0,
+        "wilson_95": [
+          0.6456695649333126,
+          1
+        ]
+      },
+      "relevance_precision": {
+        "numerator": 10,
+        "denominator": 12,
+        "rate": 0.8333333333333334,
+        "wilson_95": [
+          0.5519691377470266,
+          0.9530348578161463
+        ]
+      },
+      "relevance_recall": {
+        "numerator": 10,
+        "denominator": 55,
+        "rate": 0.18181818181818182,
+        "wilson_95": [
+          0.10187670434449676,
+          0.3033045963663764
+        ]
+      }
+    },
+    "consensus": {
+      "publication_precision": {
+        "numerator": 1,
+        "denominator": 2,
+        "rate": 0.5,
+        "wilson_95": [
+          0.09453120573423074,
+          0.9054687942657693
+        ]
+      },
+      "publication_recall": {
+        "numerator": 1,
+        "denominator": 6,
+        "rate": 0.16666666666666666,
+        "wilson_95": [
+          0.030053369748306635,
+          0.5635028221864702
+        ]
+      },
+      "speaker_accuracy": {
+        "numerator": 1,
+        "denominator": 6,
+        "rate": 0.16666666666666666,
+        "wilson_95": [
+          0.030053369748306635,
+          0.5635028221864702
+        ]
+      },
+      "published_original_exact": {
+        "numerator": 2,
+        "denominator": 2,
+        "rate": 1.0,
+        "wilson_95": [
+          0.34238022750665303,
+          1
+        ]
+      }
+    }
+  },
+  "explicit_spoken_date_accuracy": {
+    "numerator": 0,
+    "denominator": 6,
+    "rate": 0.0,
+    "wilson_95": [
+      2.7755575615628914e-17,
+      0.3903342879021653
+    ]
+  },
+  "duplicate_merge_accuracy": null,
+  "duplicate_evaluation_limitation": "One reference utterance per stratified article; positive repeat-event pairs were not separately annotated.",
+  "estimated_usage_usd": 0.4381236,
+  "measured_models_usd": 0.0770456,
+  "measured_models_usd_per_correct_public_quote": 0.0770456,
+  "uncertain_usage_calls": 0,
+  "limitations": "One sampled quotation per article. Counts/accuracy are conditional on accessible originals and AI reference. The 95% Wilson intervals are descriptive for this sample.",
+  "publication_threshold_changed": false
+}

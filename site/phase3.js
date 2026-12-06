@@ -96,11 +96,12 @@ function scatter(points) {
   </svg></div><div class="legend">${Object.entries(groups).map(([key, label]) => `<span class="${key}"><i></i>${label}</span>`).join('')}</div>`;
 }
 
-export function relationScreen({relations = {}}) {
+export function relationScreen({relations = {}, channels = []}) {
   const {enabled, details = [], points = [], period} = relations;
   const chart = enabled && points.length ? scatter(points)
     : '<div class="flat-empty">N/A · 100개 채널의 30일 조회수와 동일 범위 뉴스 검증 기간 확보 대기</div>';
-  const rows = details.map(channel => `<tr><th scope="row"><a href="?channel=${encodeURIComponent(channel.channel_id)}">${esc(channel.name)}</a></th>
+  const paths = new Map(channels.map(channel => [channel.channel_id, channel.page_path]));
+  const rows = details.map(channel => `<tr><th scope="row"><a href="${esc(paths.get(channel.channel_id) ?? `?channel=${encodeURIComponent(channel.channel_id)}`)}">${esc(channel.name)}</a></th>
     <td>${num(channel.news30)}</td><td>${num(channel.news_per_million_views30, 2)}</td>
     <td>${num(channel.citations_per_million_views30, 2)}</td><td>${num(channel.news_outlets30)}</td>
     <td>${esc(channel.topics?.map(item => typeof item === 'string' ? item : item.topic).filter(Boolean).join(' · ') || 'N/A')}</td></tr>`).join('');

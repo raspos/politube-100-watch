@@ -1,0 +1,169 @@
+{
+  "checked_at": "2026-12-07T00:36:55+09:00",
+  "source": "공개 YouTube 시청 페이지의 동일 채널 ID·영상 길이·재생 가능 여부를 점검했다.",
+  "sample_limit": 20,
+  "sample_count": 12,
+  "channel_count": 10,
+  "sampling": "기존 채널의 대표 방송, 클립 및 대조 사례를 목적 표집했다. 짧음 5분 미만, 중간 5~20분 미만, 장시간 20분 이상.",
+  "article_reference_policy": "영상에 해당 방송·보도일이 확인된 경우만 기사와 문구를 대조한다. 보도 인용은 영상 정답 자막 또는 검증된 시각으로 간주하지 않는다.",
+  "videos": [
+    {
+      "video_id": "8PD1I_4cVDU",
+      "channel_id": "UCMNGwNS4yCEsCCyu2soQDrQ",
+      "duration_seconds": 41,
+      "sample_start": 0,
+      "sample_end": 41,
+      "band": "short",
+      "focus": "대화 중 화자가 바뀌는 짧은 구간",
+      "pilot": true,
+      "reference_quote_ids": [],
+      "balanced": true
+    },
+    {
+      "video_id": "dJpAnY7ZjFg",
+      "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+      "duration_seconds": 1707,
+      "sample_start": 0,
+      "sample_end": 1707,
+      "band": "long",
+      "focus": "김세의가 보석 뒤 첫 인사 또는 사건을 언급한 문장",
+      "pilot": true,
+      "reference_quote_ids": [
+        "3c7372bb44853498e9d44966"
+      ],
+      "balanced": true
+    },
+    {
+      "video_id": "O-_oO5Wr75U",
+      "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+      "duration_seconds": 86,
+      "sample_start": 0,
+      "sample_end": 86,
+      "band": "short",
+      "focus": "서로 다른 두 목소리가 직접 발언하는 구간",
+      "pilot": false,
+      "reference_quote_ids": [],
+      "balanced": true
+    },
+    {
+      "video_id": "LjfHCHH8hVY",
+      "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+      "duration_seconds": 548,
+      "sample_start": 0,
+      "sample_end": 548,
+      "band": "medium",
+      "focus": "진행자와 패널의 발언 전환",
+      "pilot": false,
+      "reference_quote_ids": [],
+      "balanced": true,
+      "balanced_end": 240
+    },
+    {
+      "video_id": "URVRv1wrIcI",
+      "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+      "duration_seconds": 32,
+      "sample_start": 0,
+      "sample_end": 32,
+      "band": "short",
+      "focus": "진행자와 게스트의 목소리 구분",
+      "pilot": false,
+      "reference_quote_ids": [],
+      "balanced": true
+    },
+    {
+      "video_id": "q0jDQ7zPuxU",
+      "channel_id": "UC8SZ88GQa9XWwZxLNibO3ug",
+      "duration_seconds": 50,
+      "sample_start": 0,
+      "sample_end": 50,
+      "band": "short",
+      "focus": "화자가 직접 말한 짧은 문장",
+      "pilot": false,
+      "reference_quote_ids": [],
+      "balanced": true
+    },
+    {
+      "video_id": "Lrrtm4qUAAI",
+      "channel_id": "UCgOLQwRv1r2m9mhE1tfsn3Q",
+      "duration_seconds": 34,
+      "sample_start": 0,
+      "sample_end": 34,
+      "band": "short",
+      "focus": "화자가 직접 말한 짧은 문장",
+      "pilot": false,
+      "reference_quote_ids": [],
+      "balanced": true
+    },
+    {
+      "video_id": "pGW0Ij2t6GE",
+      "channel_id": "UCM8BcGB6BWKq3utIMhGKnUA",
+      "duration_seconds": 78,
+      "sample_start": 0,
+      "sample_end": 78,
+      "band": "short",
+      "focus": "화자가 직접 말한 짧은 문장",
+      "pilot": false,
+      "reference_quote_ids": [],
+      "balanced": true
+    },
+    {
+      "video_id": "AJEpVqHxptE",
+      "channel_id": "UCFWIofVBqseX6Bmd9Dn7kgg",
+      "duration_seconds": 592,
+      "sample_start": 0,
+      "sample_end": 592,
+      "band": "medium",
+      "focus": "해설자 발언과 읽어 준 문장의 구분",
+      "pilot": false,
+      "reference_quote_ids": [],
+      "balanced": true,
+      "balanced_end": 240
+    },
+    {
+      "video_id": "2NeBXyY7reU",
+      "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+      "duration_seconds": 30,
+      "sample_start": 0,
+      "sample_end": 30,
+      "band": "short",
+      "focus": "음악·인트로만 있을 가능성이 있는 대조 영상",
+      "pilot": false,
+      "reference_quote_ids": []
+    },
+    {
+      "video_id": "bbdEQjW7sS0",
+      "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+      "duration_seconds": 11141,
+      "sample_start": 0,
+      "sample_end": 900,
+      "band": "long",
+      "focus": "전용기 출연 코너에서 조희대 탄핵소추안에 대한 발언",
+      "pilot": false,
+      "reference_quote_ids": [
+        "91509fe30a163d310936192e",
+        "0ce1af51bdf59fce687f49a3",
+        "686780119f6993760d342f31",
+        "4fbd6c066549abb29e930e0d",
+        "93c567a6b61c452604152a10",
+        "b408d723a73892e86028a44e",
+        "59a936b09aad27dd4f75af14"
+      ],
+      "balanced": true,
+      "balanced_end": 240
+    },
+    {
+      "video_id": "saqID66EBFI",
+      "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+      "duration_seconds": 9836,
+      "sample_start": 0,
+      "sample_end": 900,
+      "band": "long",
+      "focus": "유시민 인터뷰 중 권력 중독과 이재명 대통령에 대한 발언",
+      "pilot": false,
+      "reference_quote_ids": [
+        "a03a11f0e21176cc08075cf5"
+      ]
+    }
+  ],
+  "balanced_sampling": "10개 채널 10개 영상. 28분 전체 방송 1개와 최대 4분 음성 표본 9개. 긴 원본의 부분 구간은 원영상 전체 정확도를 대표하지 않는다."
+}

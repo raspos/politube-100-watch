@@ -684,5 +684,38 @@
     "original_body_sha256": "43751c247320583af06c2d97d195bfea25ccade4ecf5f88370296334d6845683",
     "speech_event_id": null,
     "speech_venue": "방송 출연 원문 대조"
+  },
+  {
+    "quote_id": "9bc0318c1094086e2f84d38a",
+    "speaker_name": "이규연",
+    "speaker_role": "guest",
+    "channel_id": "UCnj0yVadEmXKcUN5ztUY4uw",
+    "quote_text": "'일본의 잃어버린 30년의 모양새로 우리가 가는 것 같다, 부동산 때문에 나라가 휘청거리면서 뒤로 갈 수 있는 것 아니냐'고 걱정하시는 것을 들었다",
+    "context_summary": "이규연 청와대 홍보소통수석이 정어리TV에 출연해 이재명 대통령의 부동산 망국론 우려 발언을 전했다.",
+    "topic": "다주택자 양도세 중과 유예 종료 방침",
+    "spoken_at": null,
+    "spoken_time_precision": null,
+    "spoken_date_verified": false,
+    "published_at": "2026-01-26T16:27:00+09:00",
+    "source_name": "연합뉴스",
+    "source_url": "https://www.yna.co.kr/view/AKR20260126121300001?input=1195m",
+    "related_articles": [
+      "8e867df06bf3b3f48353f911"
+    ],
+    "evidence_article_id": "8e867df06bf3b3f48353f911",
+    "speaker_evidence_sha256": "028680abd6363afcf437fc164784bf04d98fa9911025846b7b0f480b6075aacf",
+    "venue_evidence_sha256": "028680abd6363afcf437fc164784bf04d98fa9911025846b7b0f480b6075aacf",
+    "venue_verified": true,
+    "attribution_verified": true,
+    "verification_status": "verified",
+    "reviewed_by": "pipeline/literal-news-quote-v3",
+    "reviewed_at": "2026-12-07T00:40:39+09:00",
+    "source_type": "news",
+    "verification_method": "two_model_consensus_literal_original",
+    "original_body_sha256": "a22a6474659ec5e5600384c648f9d8fec4c9c81cdbdb013c1a4ccbd9f251d0af",
+    "speech_event_id": null,
+    "speech_venue": "방송 출연 원문 대조",
+    "collection_lane": "historical",
+    "review_protocol": "frozen_holdout_plus_original"
   }
 ]

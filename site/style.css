@@ -48,9 +48,34 @@
 .stat-row b{overflow-wrap:anywhere;text-align:right}
 .table-scroll.section{margin-top:20px;padding-top:0}
 .spark{color:var(--muted)}
+.archive-nav{display:flex;flex-wrap:wrap;gap:10px 20px;padding:14px 0;border-bottom:1px solid var(--line);font-size:13px}
+.archive-title{padding:18px 0 13px}
+.archive-title h1,.archive-page .detail-title h1{margin:0;font-size:clamp(22px,4vw,30px);line-height:1.22;overflow-wrap:anywhere}
+.archive-title p{margin:8px 0 0;font-size:13px;color:var(--muted)}
+.archive-page .detail-title h1{margin:5px 0}
+.archive-page .subheading,.subheading{margin:12px 0 8px;font-size:14px}
+.archive-page li{font-size:13px;padding-bottom:6px}
+.archive-page .quote-item blockquote{overflow-wrap:anywhere}
+.diffusion-plot{margin:15px 0;max-width:700px;color:var(--ink)}
+.diffusion-plot svg{display:block;width:100%;height:auto}
+.diffusion-plot text{font:13px var(--mono);fill:var(--muted)}
+.diffusion-axis{stroke:var(--line)}
+.quote-periods{display:flex;flex-wrap:wrap;gap:8px;align-items:end;width:100%}
+.quote-dates{display:flex;gap:6px;margin:0;padding:5px 8px 7px;border:1px solid var(--line);min-inline-size:0}
+.quote-dates legend{padding:0 5px;font-size:12px;color:var(--muted)}
+.quote-dates label{min-width:0}
+.quote-dates input{width:130px}
+.weekly-rankings{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.weekly-ranking{padding:0;margin:0;list-style:decimal inside;font-variant-numeric:tabular-nums}
+.weekly-ranking li{font-size:13px;padding:6px 0;border-bottom:1px solid var(--line)}
+.weekly-ranking b{float:right;font-family:var(--mono);font-weight:500}
 @media(max-width:700px){
  .volume-grid{grid-template-columns:1fr 1fr;gap:0 16px}
  .today-quotes .quote-meta{font-size:11px}
  .market .split{gap:10px}
  .market-shares th,.market-shares td{padding:6px}
+ .quote-dates{width:100%}
+ .quote-dates input{min-width:0;width:100%}
+ .archive-nav{gap:8px 12px;font-size:12px}
+ .weekly-rankings{grid-template-columns:1fr;gap:8px}
 }
