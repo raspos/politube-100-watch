@@ -230,5 +230,21 @@
     "calls": 0,
     "quota_units": 0,
     "cost_krw": 0
+  },
+  {
+    "at": "2026-12-06T12:48:15+09:00",
+    "component": "youtube",
+    "state": "ok",
+    "calls": 4,
+    "quota_units": 4,
+    "cost_krw": 0
+  },
+  {
+    "at": "2026-12-06T12:48:15+09:00",
+    "component": "quotes",
+    "state": "ok",
+    "calls": 0,
+    "quota_units": 0,
+    "cost_krw": 0
   }
 ]
