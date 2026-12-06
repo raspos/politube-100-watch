@@ -20,7 +20,7 @@
 4. [저장소 Actions Secrets](https://github.com/raspos/politube-100-watch/settings/secrets/actions) → New repository secret → 이름 `YOUTUBE_API_KEY`로 저장한다. 키 값을 이슈·커밋·채팅에 넣지 않는다.
 5. Actions → politube-daily → Run workflow → collect=true. 첫날부터 최근 21일의 일별 snapshots와 채널별 최신 50개 영상 표본을 축적한다. 합산·파생 지표·장기 보존은 별도 승인 전 보류한다.
 
-[공식 인증 안내](https://developers.google.com/youtube/data/guides/authentication), [현재 할당량 안내](https://developers.google.com/youtube/data/guides/quota_and_compliance_audits). 100개 기준 channels.list 2 + playlistItems.list 100 + videos.list 100 = 기본 약 202회·202 units/일. search.list는 사용하지 않는다. 누락 채널·실패·캐시·업로드 보충 페이지에 따라 실제 호출 수는 달라진다. 공개되지 않은 영상은 건너뛰고 다음 업로드 페이지에서 최대 50개 공개 영상을 확보한다.
+[공식 인증 안내](https://developers.google.com/youtube/data/guides/authentication), [현재 할당량 안내](https://developers.google.com/youtube/data/guides/quota_and_compliance_audits). 100개 기준 channels.list 2 + playlistItems.list 100 + videos.list 100 = 기본 약 202회·202 units/일. 업로드 목록이 채널 영상 수보다 부족한 경우에만 해당 채널의 공개 search.list로 대조한다. search는 별도 기본 100회/일 버킷이며 일반 API 기본 10,000 units/일과 구분한다. 누락 채널·실패·캐시·업로드 보충 페이지에 따라 실제 호출 수는 달라진다. 공개되지 않은 영상은 건너뛰고 다음 업로드 페이지에서 최대 50개 공개 영상을 확보한다.
 
 ## 자동 갱신과 Pages 오류 수정
 
@@ -40,7 +40,7 @@ Cloudflare의 기존 CNAME politube → raspos.github.io, DNS only, TTL Auto 및
 
 ## 검증·비용·미확보 구간
 
-단위·회귀 테스트 67개, Chrome 브라우저 통합 검증 17개. 공식 ID·이름 100개, 성향 충돌, 분류 유보 전체 포함, 중복·동명이인·표본 뉴스와 NMI 분리, 원문 영역·발언자·인용 경계·결측/0, 실제 발언 검색, 다크 모드, 320·375·390·768·1440·1920px 화면을 점검한다. 가상 데이터는 메모리 테스트에만 사용한다.
+단위·회귀 테스트 68개, Chrome 브라우저 통합 검증 17개. 공식 ID·이름 100개, 성향 충돌, 분류 유보 전체 포함, 중복·동명이인·표본 뉴스와 NMI 분리, 원문 영역·발언자·인용 경계·결측/0, 실제 발언 검색, 다크 모드, 320·375·390·768·1440·1920px 화면을 점검한다. 가상 데이터는 메모리 테스트에만 사용한다.
 
 | 비용 | 월 예상·조건 |
 | --- | --- |

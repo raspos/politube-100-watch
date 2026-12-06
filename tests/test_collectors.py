@@ -9,6 +9,32 @@ from pipeline import collect_youtube as yt
 from pipeline.common import save,load
 
 class CollectorTests(unittest.TestCase):
+    def test_repair_only_preserves_other_channels_and_confirms_exhausted_uploads_by_search(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root=Path(temp);data=root/'data';cid='UC'+'x'*22;other='UC'+'y'*22;stamp=yt.now()
+            save(data/'raw/snapshots.json',[{'channel_id':c,'date':stamp[:10],'collected_at':stamp,'subscribers':100,'views':1000,'videos':n} for c,n in [(cid,50),(other,1)]])
+            save(data/'raw/videos.json',[{'video_id':'v'+str(i),'channel_id':cid} for i in range(1,50)]+[{'video_id':'cached','channel_id':other}])
+            def answer(endpoint,params,timeout):
+                response=Mock(status_code=200)
+                if endpoint.endswith('/channels'):
+                    self.assertEqual(params['id'],cid)
+                    payload={'items':[{'id':cid,'statistics':{'subscriberCount':'100','viewCount':'1000','videoCount':'50'},'contentDetails':{'relatedPlaylists':{'uploads':'UU-test'}}}]}
+                elif endpoint.endswith('/playlistItems'):
+                    payload={'items':[{'contentDetails':{'videoId':'v'+str(i)}} for i in range(1,50)]}
+                elif endpoint.endswith('/search'):
+                    payload={'items':[{'id':{'videoId':'v50'}}]}
+                else:
+                    payload={'items':[{'id':v,'snippet':{'title':'Test','channelId':cid,'publishedAt':'2026-12-06T00:00:00Z'},'statistics':{'viewCount':'10'}} for v in params['id'].split(',')]}
+                response.json.return_value=payload;return response
+            selected=[{'channel_id':c,'active_status':'active'} for c in [cid,other]]
+            with patch.object(yt,'now',return_value=stamp),patch.object(yt,'DATA',data),patch.object(yt,'ROOT',root),patch.object(yt,'channels',return_value=selected),patch.dict(os.environ,{'YOUTUBE_API_KEY':'SYNTHETIC_TEST_KEY'}),patch('requests.Session.get',side_effect=answer),patch.object(yt,'status'):
+                yt.collect(repair_only=True)
+            videos=load(data/'raw/videos.json');meta=load(data/'processed/youtube_collection.json')
+            self.assertEqual(sum(v['channel_id']==cid for v in videos),50)
+            self.assertTrue(any(v['video_id']=='cached' for v in videos))
+            self.assertEqual(meta['channels_requested_this_run'],1)
+            self.assertEqual(meta['channels_returned'],2)
+            self.assertEqual(meta['quota_buckets_requested'],{'general':4,'search':1})
     def test_unavailable_upload_is_replaced_from_next_page(self):
         with tempfile.TemporaryDirectory() as temp:
             root=Path(temp);data=root/'data';cid='UC'+'x'*22

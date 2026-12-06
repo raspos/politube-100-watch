@@ -21,15 +21,23 @@ def merge_snapshots(old, new):
     out.update({(r['date'], r['channel_id']): r for r in new})
     return sorted(out.values(), key=lambda r: (r['date'], r['channel_id']))
 
-def collect():
-    selected = [c for c in channels() if c['active_status'] == 'active' and c.get('included', True)]
+def collect(repair_only=False):
+    all_selected = [c for c in channels() if c['active_status'] == 'active' and c.get('included', True)]
+    selected=all_selected
+    if repair_only:
+        current={r['channel_id']:r for r in load(DATA/'raw/snapshots.json',[]) if r['date']==day(now())}
+        counts={c['channel_id']:sum(v['channel_id']==c['channel_id'] for v in load(DATA/'raw/videos.json',[])) for c in all_selected}
+        selected=[c for c in all_selected if c['channel_id'] not in current or counts[c['channel_id']]<min(50,current[c['channel_id']].get('videos') or 0)]
     key = os.getenv('YOUTUBE_API_KEY')
+    if repair_only and not selected:
+        status('youtube','ok','보충 대상 없음 · 기존 관측 유지')
+        return
     if not selected or not key:
         status('youtube', 'waiting', '채널 마스터 입력 대기' if not selected else 'YouTube API 키 연결 대기')
         return
     import requests
     calls, units, new, videos, errors = 0, 0, [], [], []
-    resources = {'channels': 0, 'playlistItems': 0, 'videos': 0}
+    resources = {'channels': 0, 'playlistItems': 0, 'videos': 0, 'search': 0}
     refreshed_samples=set()
     unavailable_items=0
     sample_shortfalls=[]
@@ -94,6 +102,24 @@ def collect():
                         token=page.get('nextPageToken')
                         if len(sample)>=50 or not token or token in seen_tokens:break
                         seen_tokens.add(token)
+                    inventory=new[-1]['videos']
+                    if inventory is not None and len(sample)<min(50,inventory):
+                        # Upload playlists can be incomplete even when the channel counter is >=50.
+                        # Confirm remaining public uploads using the documented channel search.
+                        result=api('search',{'channelId':item['id'],'type':'video','order':'date','part':'snippet','maxResults':50})
+                        present={v['video_id'] for v in sample}
+                        extra=list(dict.fromkeys(r.get('id',{}).get('videoId') for r in result.get('items',[]) if r.get('id',{}).get('videoId') not in present))
+                        extra=[v for v in extra if v]
+                        if extra:
+                            vdata=api('videos',{'id':','.join(extra),'part':'snippet,statistics','maxResults':50})
+                            for v in sorted(vdata.get('items',[]),key=lambda v:v['snippet']['publishedAt'],reverse=True):
+                                if v['snippet'].get('channelId',item['id'])!=item['id']:continue
+                                sample.append({'video_id':v['id'],'channel_id':item['id'],'title':v['snippet']['title'],
+                                    'published_at':v['snippet']['publishedAt'],'views':int(v['statistics']['viewCount']) if 'viewCount' in v.get('statistics',{}) else None,
+                                    'likes':int(v['statistics']['likeCount']) if 'likeCount' in v.get('statistics',{}) else None,
+                                    'comments':int(v['statistics']['commentCount']) if 'commentCount' in v.get('statistics',{}) else None,
+                                    'collected_at':stamp,'source_url':'https://www.youtube.com/watch?v='+v['id']})
+                            sample=sorted(sample,key=lambda v:v['published_at'],reverse=True)[:50]
                 except ValueError as e:
                     errors.append(str(e))
                 if page_received:
@@ -122,12 +148,17 @@ def collect():
             'external_date':external.get('source_date'),'external_source_url':external.get('source_url'),
             'api_subscribers':row.get('subscribers'),'api_collected_at':stamp})
     save(DATA / 'processed/youtube_comparison.json',comparison)
+    current=[r for r in load(DATA/'raw/snapshots.json',[]) if r['date']==day(stamp) and r['channel_id'] in master] if not repair_only else [r for r in load(DATA/'raw/snapshots.json',[]) if r['date']==day(stamp) and r['channel_id'] in {c['channel_id'] for c in all_selected}]
+    current_videos=load(DATA/'raw/videos.json',[])
     save(DATA / 'processed/youtube_collection.json',{'checked_at':stamp,'authentication_verified':bool(new),
-        'channels_requested':len(selected),'channels_returned':len(new),'subscribers_observed':sum(r['subscribers'] is not None for r in new),
-        'views_observed':sum(r['views'] is not None for r in new),'video_counts_observed':sum(r['videos'] is not None for r in new),
-        'latest_video_records':len(videos),'latest_video_channels':len({r['channel_id'] for r in videos}),
+        'scope':'repair_incomplete_samples' if repair_only else 'full_collection','channels_requested':len(all_selected),'channels_requested_this_run':len(selected),
+        'channels_returned':len(current),'channels_returned_this_run':len(new),'subscribers_observed':sum(r['subscribers'] is not None for r in current),
+        'views_observed':sum(r['views'] is not None for r in current),'video_counts_observed':sum(r['videos'] is not None for r in current),
+        'latest_video_records':len(current_videos),'latest_video_channels':len({r['channel_id'] for r in current_videos}),
         'unavailable_video_items':unavailable_items,'unfilled_sample_channels':sample_shortfalls,
         'requests':calls,'quota_units':units,'requests_by_resource':resources,'error_count':len(errors),
+        'quota_buckets_requested':{'general':calls-resources['search'],'search':resources['search']},
+        'default_daily_quota_buckets':{'general':10000,'search':100},
         'default_daily_quota_reference':10000,'project_remaining_quota':None,
         'quota_note':'응답으로 남은 프로젝트 할당량은 확인할 수 없음. Cloud Console에서 별도 확인.',
         'cross_owner_statistic_totals_published':False})

@@ -8,6 +8,10 @@ on:
         type: boolean
         default: true
         description: 실제 API 수집 실행
+      repair_youtube:
+        type: boolean
+        default: false
+        description: 부족한 공개 영상 표본만 보충
   push:
     branches: [main]
     paths: ['pipeline/**','site/**','data/channels.json','data/config.json','data/events.json','tests/**','tools/youtube_state.py','requirements.txt','.github/workflows/update.yml']
@@ -48,8 +52,15 @@ jobs:
           NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}
           NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}
           DO_COLLECT: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.collect) }}
+          REPAIR_YOUTUBE: ${{ github.event_name == 'workflow_dispatch' && inputs.repair_youtube }}
         run: |
-          if [ "$DO_COLLECT" = "true" ]; then python pipeline/update.py --collect; else python pipeline/update.py; fi
+          if [ "$REPAIR_YOUTUBE" = "true" ]; then
+            python pipeline/update.py --repair-youtube-samples
+          elif [ "$DO_COLLECT" = "true" ]; then
+            python pipeline/update.py --collect
+          else
+            python pipeline/update.py
+          fi
       - name: 단기 관측 자료 보존
         uses: actions/upload-artifact@v4
         with:
