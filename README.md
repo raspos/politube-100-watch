@@ -24,3 +24,5 @@ node tools/serve.mjs
 `python tests/browser_check.py`는 Playwright와 로컬 Chrome이 있을 때 데스크톱·모바일·메뉴·정렬·검색·상세를 검증한다. 테스트 가상 데이터는 메모리에서만 응답을 가로채며 배포 산출물에 기록하지 않는다.
 
 Phase 2: [운영 현황·키 설정](docs/operations.md), [경쟁 서비스·과거 데이터 접근 조사](docs/research.md), [공통 디자인 적용](DESIGN.md).
+
+YouTube API 실측은 최근 21일의 원수치만 보관하고 만료형 Actions 자료로 복원한다. 공개 Git에는 API 통계·대조 값·실측 화면 캡처를 보존하지 않는다. [보존·합산 정책](docs/youtube-policy.md).

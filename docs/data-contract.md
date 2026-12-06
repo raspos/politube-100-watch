@@ -65,3 +65,5 @@ registry_sha256은 press.yaml + press_verified.json 원본 바이트의 SHA-256.
 뉴스 일·7일·30일 건수, 매체 수, 직접 인용 기사 수, 채널 점유율과 그룹 합계는 원문 관련성 검토를 마친 고유 기사 표본에서 계산한다. 전체 생산량 분모 없이도 표시하되 정식 NMI와 분리한다. 동일 범위의 직전 기간이 검증되지 않으면 증감률은 null.
 
 selection_observation={subscribers,source_url,source_date,collected_at,precision,used_for:selection_only}. 외부 순위 수치는 API snapshots에 넣지 않는다. 최초 선정 기준일은 2026-12-06. 같은 날짜라도 출처별 갱신 시각·반올림 차이가 있으며 전체 시장의 완전 표본을 뜻하지 않는다.
+
+YouTube snapshots/videos는 공개 Git 원본이 아니라 최근 21일의 단기 상태다. dashboard.json·API/외부 대조 값도 Git에서 제외한다. CI는 7일 만료 관측 자료를 복원하고 만료값을 먼저 제거한다. public row의 total_views, video_count는 API 원수치이며, 소유자가 다른 채널의 합산·API 파생 지표는 승인 전 null이다.

@@ -14,8 +14,8 @@
   "quotes": {
     "state": "ok",
     "message": "검증 3건 · 후보 1194건 비공개 검토 대기",
-    "checked_at": "2026-12-06T11:46:14+09:00",
-    "last_success_at": "2026-12-06T11:46:14+09:00"
+    "checked_at": "2026-12-06T12:20:50+09:00",
+    "last_success_at": "2026-12-06T12:20:50+09:00"
   },
   "news_review": {
     "state": "ok",

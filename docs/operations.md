@@ -12,13 +12,13 @@
 
 ## YouTube API 키
 
-프로세스 환경변수, 기존 프로젝트의 `.env` 설정, 이 저장소의 Actions Secrets 이름을 점검했다. 사용할 수 있는 키는 확인하지 못했다. 다른 프로젝트의 YOUTUBE_API_KEY 항목 하나는 빈 값이었다. 키를 다른 저장소로 이전하지 않았다.
+사용자가 이 저장소의 Actions Secrets에 YOUTUBE_API_KEY를 등록했다. 인증·수집 결과는 data/processed/youtube_collection.json에서 확인한다. 키 값을 읽어 오거나 다른 저장소로 이전하지 않는다.
 
 1. [Google Cloud Console](https://console.cloud.google.com/)에서 이 서비스에 사용할 프로젝트를 선택하거나 생성한다.
 2. APIs & Services → Library → YouTube Data API v3 → Enable.
 3. APIs & Services → Credentials → Create credentials → API key. API restrictions에서 YouTube Data API v3만 허용한다. 서버에서 호출하는 Actions 키에 브라우저 HTTP referrer 제한을 적용하면 동작하지 않는다.
 4. [저장소 Actions Secrets](https://github.com/raspos/politube-100-watch/settings/secrets/actions) → New repository secret → 이름 `YOUTUBE_API_KEY`로 저장한다. 키 값을 이슈·커밋·채팅에 넣지 않는다.
-5. Actions → politube-daily → Run workflow → collect=true. 첫날부터 일별 snapshots와 최신 50개 영상 표본을 축적한다. 7·30일 기준일이 쌓이기 전 증감은 N/A다.
+5. Actions → politube-daily → Run workflow → collect=true. 첫날부터 최근 21일의 일별 snapshots와 채널별 최신 50개 영상 표본을 축적한다. 합산·파생 지표·장기 보존은 별도 승인 전 보류한다.
 
 [공식 인증 안내](https://developers.google.com/youtube/data/guides/authentication), [현재 할당량 안내](https://developers.google.com/youtube/data/guides/quota_and_compliance_audits). 100개 기준 channels.list 2 + playlistItems.list 100 + videos.list 100 = 최대 약 202회·202 units/일. search.list는 사용하지 않는다. 누락 채널·실패·캐시에 따라 실제 호출 수는 달라진다.
 
@@ -28,7 +28,7 @@
 
 실패 실행 47503060138·47503436938은 테스트·빌드·아티팩트 업로드 후 deploy-pages가 실패했다. 오류 상세는 null이었다. Pages 환경은 main 브랜치 배포를 허용했지만 워크플로의 배포 작업에 github-pages 환경이 선언되지 않았다. 공식 구성에 맞춰 빌드·업로드와 배포 작업을 분리하고 needs, environment, 배포 URL과 전용 concurrency를 선언했다. 수정 실행 [47596200208](https://github.com/raspos/politube-100-watch/actions/runs/47596200208)은 성공했다. 원인을 GitHub 내부 장애로 단정하지 않는다.
 
-권한은 contents:write, pages:write, id-token:write. 아티팩트 경로는 dist. 실행 시작 시 최신 main을 체크아웃해 앞선 자동 데이터 커밋을 포함한다. 데이터 커밋에는 일별 원본 메타데이터·가공 결과를 보존하되 키·API 원응답·기사 전문·미검증 발언 후보는 제외한다.
+권한은 contents:write, pages:write, id-token:write. 아티팩트 경로는 dist. 실행 시작 시 최신 main을 체크아웃해 앞선 자동 데이터 커밋을 포함한다. 데이터 커밋은 뉴스·검증 발언·수집 진단만 보존한다. YouTube 통계·대조 값·dashboard.json은 Git에서 제외하고, 최근 21일 관측만 7일 만료 Actions 자료로 복원한다. Pages 아티팩트는 1일 만료한다. 키·API 원응답·기사 전문·미검증 발언 후보도 Git에서 제외한다.
 
 Cloudflare의 기존 CNAME politube → raspos.github.io, DNS only, TTL Auto 및 GitHub Enforce HTTPS는 유지했다. databrew 허브의 WATCHDOG는 이재명GPT·이재명 X 트래커·폴리튜브100 WATCH로 연결한다. 별도 소유자 전용 Sites 미리보기는 본 공개 운영과 구분한다.
 
@@ -40,7 +40,7 @@ Cloudflare의 기존 CNAME politube → raspos.github.io, DNS only, TTL Auto 및
 
 ## 검증·비용·미확보 구간
 
-단위·회귀 테스트 61개, Chrome 브라우저 통합 검증 17개. 공식 ID·이름 100개, 성향 충돌, 분류 유보 전체 포함, 중복·동명이인·표본 뉴스와 NMI 분리, 원문 영역·발언자·인용 경계·결측/0, 실제 발언 검색, 다크 모드, 320·375·390·768·1440·1920px 화면을 점검한다. 가상 데이터는 메모리 테스트에만 사용한다.
+단위·회귀 테스트 66개, Chrome 브라우저 통합 검증 17개. 공식 ID·이름 100개, 성향 충돌, 분류 유보 전체 포함, 중복·동명이인·표본 뉴스와 NMI 분리, 원문 영역·발언자·인용 경계·결측/0, 실제 발언 검색, 다크 모드, 320·375·390·768·1440·1920px 화면을 점검한다. 가상 데이터는 메모리 테스트에만 사용한다.
 
 | 비용 | 월 예상·조건 |
 | --- | --- |
@@ -52,4 +52,4 @@ Cloudflare의 기존 CNAME politube → raspos.github.io, DNS only, TTL Auto 및
 
 확정 가능한 추가 서버·러너·LLM 비용은 월 0원이며 API 계약을 포함한 총액은 미정이다. usage.json의 호출 로그를 청구서로 해석하지 않는다. 재시도·수동 실행은 예상 호출량에 추가된다.
 
-2024-01 이후 Playboard 월별 구독자·조회수·슈퍼챗과 역대 최고값은 미확보다. [접근·경쟁 서비스 조사](research.md)를 참조한다. 역산·합성·인접일 보간을 하지 않는다. YouTube API의 장기 보존·갱신·삭제 정책 검토도 실측 연결과 함께 진행해야 한다.
+2024-01 이후 Playboard 월별 구독자·조회수·슈퍼챗과 역대 최고값은 미확보다. [접근·경쟁 서비스 조사](research.md)를 참조한다. 역산·합성·인접일 보간을 하지 않는다. API 키 관측의 30일 보관 제한과 합산·파생 지표 제한을 적용했다. 자세한 범위는 [YouTube 보존 정책](youtube-policy.md)을 참조한다.

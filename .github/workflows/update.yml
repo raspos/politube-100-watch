@@ -10,11 +10,12 @@ on:
         description: 실제 API 수집 실행
   push:
     branches: [main]
-    paths: ['pipeline/**','site/**','data/channels.json','data/config.json','data/events.json','tests/**','requirements.txt','.github/workflows/update.yml']
+    paths: ['pipeline/**','site/**','data/channels.json','data/config.json','data/events.json','tests/**','tools/youtube_state.py','requirements.txt','.github/workflows/update.yml']
 permissions:
   contents: write
   pages: write
   id-token: write
+  actions: read
 concurrency:
   group: politube-daily
   cancel-in-progress: false
@@ -35,6 +36,11 @@ jobs:
           python-version: '3.12'
           cache: pip
       - run: pip install -r requirements.txt
+      - name: 단기 YouTube 관측 자료 복원
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: python tools/youtube_state.py
       - run: python -m unittest discover -s tests -v
       - name: 수집 또는 빌드
         env:
@@ -44,6 +50,15 @@ jobs:
           DO_COLLECT: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.collect) }}
         run: |
           if [ "$DO_COLLECT" = "true" ]; then python pipeline/update.py --collect; else python pipeline/update.py; fi
+      - name: 단기 관측 자료 보존
+        uses: actions/upload-artifact@v4
+        with:
+          name: politube-youtube-state
+          path: |
+            data/raw/snapshots.json
+            data/raw/videos.json
+          if-no-files-found: ignore
+          retention-days: 7
       - name: 원본·검토·가공 자료 보존
         run: |
           git config user.name "politube-watch-bot"
@@ -58,6 +73,7 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
+          retention-days: 1
   deploy:
     needs: update
     runs-on: ubuntu-latest

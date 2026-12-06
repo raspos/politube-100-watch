@@ -1,5 +1,6 @@
 """Optional browser integration checks. Test fixtures are intercepted in memory only."""
 import copy
+import os
 import functools
 import http.server
 import json
@@ -13,7 +14,7 @@ class Handler(http.server.SimpleHTTPRequestHandler):
 server=http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Handler,directory=str(ROOT/'dist')))
 threading.Thread(target=server.serve_forever,daemon=True).start()
 base=f'http://127.0.0.1:{server.server_port}'
-out=ROOT/'docs/screenshots';out.mkdir(parents=True,exist_ok=True)
+out=ROOT/'.cache/qa/screenshots';out.mkdir(parents=True,exist_ok=True)
 checks=[]
 with sync_playwright() as p:
     browser=p.chromium.launch(channel='chrome',headless=True)

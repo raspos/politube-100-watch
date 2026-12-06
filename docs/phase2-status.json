@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-06",
-  "built_at": "2026-12-06T11:46:14+09:00",
+  "built_at": "2026-12-06T12:20:50+09:00",
   "channels": 100,
   "target": 100,
   "orientations": {
@@ -114,8 +114,8 @@
     "quotes": {
       "state": "ok",
       "message": "검증 3건 · 후보 1194건 비공개 검토 대기",
-      "checked_at": "2026-12-06T11:46:14+09:00",
-      "last_success_at": "2026-12-06T11:46:14+09:00"
+      "checked_at": "2026-12-06T12:20:50+09:00",
+      "last_success_at": "2026-12-06T12:20:50+09:00"
     },
     "news_review": {
       "state": "ok",
@@ -126,11 +126,22 @@
   },
   "site_url": "https://politube.databrew.co.kr/",
   "history_since_2024_available": false,
-  "source_commit": "898d7315e6132350bb21649e1ab69d8567e6c51d",
-  "workflow_run_url": "https://github.com/raspos/politube-100-watch/actions/runs/47599883375",
+  "source_commit": null,
+  "workflow_run_url": null,
+  "youtube_collection": {},
+  "youtube_policy": {
+    "observation_window_days": 21,
+    "state_artifact_retention_days": 7,
+    "cross_owner_aggregates_enabled": false,
+    "derived_metrics_enabled": false,
+    "long_term_authorization": false,
+    "source_url": "https://developers.google.com/youtube/terms/developer-policies#handling-youtube-data-and-content",
+    "reason": "채널별 API 원수치만 표시 · 소유자 승인 없는 장기 보존·합산·파생 지표 보류"
+  },
   "unresolved": [
-    "YOUTUBE_API_KEY 미등록",
+    "YouTube API 인증 미확인",
     "진보·보수 각 50개 분류 목표 미충족",
+    "API 장기보존·합산·파생 지표의 별도 승인",
     "Playboard 과거 자료·재이용 권한",
     "직전 기간 완전성·NMI 분모와 기준 기간"
   ]

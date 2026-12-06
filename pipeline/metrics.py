@@ -89,18 +89,19 @@ def channel_metrics(c, snapshots, articles, quotes, money, corpus, baseline, dat
     cid = c['channel_id']
     latest = snapshot_at(snapshots, cid, date) or {}
     subs = latest.get('subscribers')
-    v30 = change(snapshots, cid, date, 30, 'views')
-    prev30 = change(snapshots, cid, offset(date, -30), 30, 'views')
+    restricted=any(s.get('source')=='youtube_data_api_v3' for s in snapshots if s['channel_id']==cid)
+    v30 = None if restricted else change(snapshots, cid, date, 30, 'views')
+    prev30 = None if restricted else change(snapshots, cid, offset(date, -30), 30, 'views')
     prior = snapshot_at(snapshots, cid, offset(date, -30)) or {}
     # An observed maximum is not an all-time maximum.
     peak = c.get('verified_all_time_peak')
     peak = peak if peak and peak.get('verified') and peak.get('source_url') and peak.get('value', -1) >= (subs or 0) else None
     start = offset(date, -29)
     q30 = [q for q in quotes if q['channel_id'] == cid and q.get('verification_status') == 'verified' and start <= day(q['published_at']) <= date]
-    return {**c, 'subscribers': subs, 'delta7': change(snapshots, cid, date, 7, 'subscribers'),
-            'delta30': change(snapshots, cid, date, 30, 'subscribers'), 'subscriber_growth': pct(subs, prior.get('subscribers')),
-            'peak': peak['value'] if peak else None, 'drawdown': pct(subs, peak['value']) if peak else None,
-            'observed_peak': max([s['subscribers'] for s in snapshots if s['channel_id'] == cid and s.get('subscribers') is not None], default=None),
+    return {**c, 'subscribers': subs, 'api_restricted': restricted, 'delta7': None if restricted else change(snapshots, cid, date, 7, 'subscribers'),
+            'delta30': None if restricted else change(snapshots, cid, date, 30, 'subscribers'), 'subscriber_growth': None if restricted else pct(subs, prior.get('subscribers')),
+            'peak': peak['value'] if peak else None, 'drawdown': pct(subs, peak['value']) if peak and not restricted else None,
+            'observed_peak': None if restricted else max([s['subscribers'] for s in snapshots if s['channel_id'] == cid and s.get('subscribers') is not None], default=None),
             'views30': v30, 'views_growth': pct(v30, prev30), 'superchat30': money_total(money, cid, start, date),
             'news30': period_news(articles, [cid], start, date, news_available),
             'news_growth': None,
@@ -112,12 +113,13 @@ def channel_metrics(c, snapshots, articles, quotes, money, corpus, baseline, dat
 def overview(rows, snapshots, articles, quotes, corpus, baseline, date, news_available, money=None):
     selected = [r for r in rows if r['included']]
     ids = [r['channel_id'] for r in selected]
-    subscribers = complete_sum(r['subscribers'] for r in selected)
-    old_subs = complete_sum((snapshot_at(snapshots, cid, offset(date, -30)) or {}).get('subscribers') for cid in ids)
-    views = complete_sum(r['views30'] for r in selected)
-    old_views = complete_sum(change(snapshots, cid, offset(date, -30), 30, 'views') for cid in ids)
-    delta = complete_sum(r['delta30'] for r in selected)
-    old_delta = complete_sum(change(snapshots, cid, offset(date, -30), 30, 'subscribers') for cid in ids)
+    restricted=any(r.get('api_restricted') for r in selected)
+    subscribers = None if restricted else complete_sum(r['subscribers'] for r in selected)
+    old_subs = None if restricted else complete_sum((snapshot_at(snapshots, cid, offset(date, -30)) or {}).get('subscribers') for cid in ids)
+    views = None if restricted else complete_sum(r['views30'] for r in selected)
+    old_views = None if restricted else complete_sum(change(snapshots, cid, offset(date, -30), 30, 'views') for cid in ids)
+    delta = None if restricted else complete_sum(r['delta30'] for r in selected)
+    old_delta = None if restricted else complete_sum(change(snapshots, cid, offset(date, -30), 30, 'subscribers') for cid in ids)
     sc = complete_sum(r['superchat30'] for r in selected)
     old_sc = complete_sum(money_total(money or [], cid, offset(date, -59), offset(date, -30)) for cid in ids)
     nmi_value = nmi(articles, corpus, ids, offset(date, -29), date, baseline) if ids else None

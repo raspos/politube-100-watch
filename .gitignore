@@ -11,3 +11,7 @@ data/raw/quote_evidence/
 data/review/news_pilot_private/
 data/review/quote_candidates_private.json
 .openai/local*
+data/raw/snapshots.json
+data/raw/videos.json
+data/processed/dashboard.json
+data/processed/youtube_comparison.json

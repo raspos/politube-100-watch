@@ -9,6 +9,17 @@ from pipeline import collect_youtube as yt
 from pipeline.common import save,load
 
 class CollectorTests(unittest.TestCase):
+    def test_empty_successful_upload_sample_removes_previous_video(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root=Path(temp);data=root/'data';cid='UC'+'x'*22
+            save(data/'raw/videos.json',[{'video_id':'deleted','channel_id':cid}])
+            def answer(endpoint,params,timeout):
+                response=Mock(status_code=200)
+                response.json.return_value={'items':[{'id':cid,'statistics':{},'contentDetails':{'relatedPlaylists':{'uploads':'UU-test'}}}]} if endpoint.endswith('/channels') else {'items':[]}
+                return response
+            with patch.object(yt,'DATA',data),patch.object(yt,'ROOT',root),patch.object(yt,'channels',return_value=[{'channel_id':cid,'active_status':'active'}]),patch.dict(os.environ,{'YOUTUBE_API_KEY':'SYNTHETIC_TEST_KEY'}),patch('requests.get',side_effect=answer),patch.object(yt,'status'):
+                yt.collect()
+            self.assertEqual(load(data/'raw/videos.json'),[])
     def test_network_failure_preserves_last_snapshot(self):
         with tempfile.TemporaryDirectory() as temp:
             root=Path(temp);data=root/'data'

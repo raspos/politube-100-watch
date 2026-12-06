@@ -12,6 +12,7 @@ def parse_channel(item, stamp):
             'subscribers': None if stats.get('hiddenSubscriberCount') or 'subscriberCount' not in stats else int(stats['subscriberCount']),
             'views': int(stats['viewCount']) if 'viewCount' in stats else None,
             'videos': int(stats['videoCount']) if 'videoCount' in stats else None,
+            'observed_channel_name': item.get('snippet', {}).get('title'),
             'subscriber_precision': 'three_significant_figures', 'source': 'youtube_data_api_v3',
             'source_url': 'https://www.youtube.com/channel/' + item['id']}
 
@@ -28,6 +29,8 @@ def collect():
         return
     import requests
     calls, units, new, videos, errors = 0, 0, [], [], []
+    resources = {'channels': 0, 'playlistItems': 0, 'videos': 0}
+    refreshed_samples=set()
     stamp = now()
     def api(resource, params):
         nonlocal calls, units
@@ -36,10 +39,16 @@ def collect():
             return load(cache)
         calls += 1
         units += 1
+        resources[resource] += 1
         try:
             r = requests.get('https://www.googleapis.com/youtube/v3/' + resource, params={**params, 'key': key}, timeout=20)
             if r.status_code != 200:
-                raise ValueError('YouTube HTTP ' + str(r.status_code))
+                try:
+                    error=r.json().get('error',{});reasons=[e.get('reason') for e in error.get('errors',[])]+[e.get('reason') for e in error.get('details',[])]
+                except (ValueError,TypeError):reasons=[]
+                allowed={'quotaExceeded','dailyLimitExceeded','accessNotConfigured','keyInvalid','forbidden','ipRefererBlocked','API_KEY_INVALID','API_KEY_SERVICE_BLOCKED','API_KEY_HTTP_REFERRER_BLOCKED','SERVICE_DISABLED'}
+                reason=next((x for x in reasons if x in allowed),'http_error')
+                raise ValueError('YouTube HTTP ' + str(r.status_code) + ' ' + reason)
             payload = r.json()
         except requests.RequestException:
             raise ValueError('YouTube network error') from None
@@ -65,21 +74,41 @@ def collect():
                         for v in vdata.get('items', []):
                             videos.append({'video_id': v['id'], 'channel_id': item['id'], 'title': v['snippet']['title'],
                                            'published_at': v['snippet']['publishedAt'], 'views': int(v['statistics']['viewCount']) if 'viewCount' in v.get('statistics', {}) else None,
+                                           'likes': int(v['statistics']['likeCount']) if 'likeCount' in v.get('statistics', {}) else None,
+                                           'comments': int(v['statistics']['commentCount']) if 'commentCount' in v.get('statistics', {}) else None,
                                            'collected_at': stamp, 'source_url': 'https://www.youtube.com/watch?v=' + v['id']})
+                    refreshed_samples.add(item['id'])
                 except ValueError as e:
                     errors.append(str(e))
         except ValueError as e:
             errors.append(str(e))
     if new:
         save(DATA / 'raw/snapshots.json', merge_snapshots(load(DATA / 'raw/snapshots.json', []), new))
-    if videos:
-        existing = {r['video_id']: r for r in load(DATA / 'raw/videos.json', [])}
+    if refreshed_samples:
+        # Keep the current latest-upload sample for successfully refreshed channels.
+        existing = {r['video_id']: r for r in load(DATA / 'raw/videos.json', []) if r['channel_id'] not in refreshed_samples}
         existing.update({r['video_id']: r for r in videos})
         save(DATA / 'raw/videos.json', list(existing.values()))
     status('youtube', 'partial' if errors and new else 'failed' if errors else 'ok',
            f'{len(new)}/{len(selected)}개 채널 수집 · 오류 {len(errors)}건', calls, units)
-    if errors:
-        save(DATA / 'review/youtube_errors.json', {'at': stamp, 'errors': errors})
+    save(DATA / 'review/youtube_errors.json', {'at': stamp, 'errors': errors})
+    master={c['channel_id']:c for c in selected}
+    comparison=[]
+    for row in new:
+        expected=master[row['channel_id']];external=expected.get('selection_observation',{})
+        comparison.append({'channel_id':row['channel_id'],'master_name':expected.get('channel_name'),
+            'api_name':row.get('observed_channel_name'),'external_subscribers':external.get('subscribers'),
+            'external_date':external.get('source_date'),'external_source_url':external.get('source_url'),
+            'api_subscribers':row.get('subscribers'),'api_collected_at':stamp})
+    save(DATA / 'processed/youtube_comparison.json',comparison)
+    save(DATA / 'processed/youtube_collection.json',{'checked_at':stamp,'authentication_verified':bool(new),
+        'channels_requested':len(selected),'channels_returned':len(new),'subscribers_observed':sum(r['subscribers'] is not None for r in new),
+        'views_observed':sum(r['views'] is not None for r in new),'video_counts_observed':sum(r['videos'] is not None for r in new),
+        'latest_video_records':len(videos),'latest_video_channels':len({r['channel_id'] for r in videos}),
+        'requests':calls,'quota_units':units,'requests_by_resource':resources,'error_count':len(errors),
+        'default_daily_quota_reference':10000,'project_remaining_quota':None,
+        'quota_note':'응답으로 남은 프로젝트 할당량은 확인할 수 없음. Cloud Console에서 별도 확인.',
+        'cross_owner_statistic_totals_published':False})
 
 if __name__ == '__main__':
     collect()
