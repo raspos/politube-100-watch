@@ -9,6 +9,9 @@
 @media(prefers-color-scheme:dark){
  :root{--ink:#F1F3F3;--muted:#AAB7BE;--line:#36464D;--soft:#12191E;--blue:#8db8ff;--red:#f39b9b;--gray:#AAB7BE;--up:#7fc8b1;--down:#c5a4eb;color-scheme:dark}
  body,button,input,select,.skip:focus{background:#19242A;color:var(--ink)}
+ th,th:nth-child(2){background:#12191E}
+ td:nth-child(2){background:#19242A}
+ tbody tr:hover td,th button:hover{background:#26363F}
  button[aria-pressed=true]{background:var(--ink);color:#19242A}
  .chart-wrap svg text{fill:var(--muted)}
  .chart-wrap svg line:not([stroke-dasharray]){stroke:var(--line)}

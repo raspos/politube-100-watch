@@ -85,6 +85,8 @@ with sync_playwright() as p:
     checks.append('real:news-counts,verified-quote-search')
     page.emulate_media(color_scheme='dark');page.goto(base);page.wait_for_selector('#nav a')
     assert page.evaluate('getComputedStyle(document.body).backgroundColor')=='rgb(25, 36, 42)'
+    assert page.locator('th').first.evaluate('(el)=>getComputedStyle(el).backgroundColor')=='rgb(18, 25, 30)'
+    assert page.locator('tbody td:nth-child(2)').first.evaluate('(el)=>getComputedStyle(el).backgroundColor')=='rgb(25, 36, 42)'
     page.screenshot(path=str(out/'dark.png'),full_page=True)
     checks.append('dark-mode:tokens,no-script-error')
     assert not errors,errors
