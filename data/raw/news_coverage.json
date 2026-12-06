@@ -1,5 +1,5 @@
 {
-  "observed_at": "2026-12-06T21:11:32+09:00",
+  "observed_at": "2026-12-06T23:10:23+09:00",
   "method": "NAVER API HUB · 채널명/별칭/검토된 진행자명 검색 · 최신 최대 100건/검색어",
   "query_count": 114,
   "channel_count": 100,
@@ -8,6 +8,7 @@
   "query_plan_sha256": "ab5624f7e65c98672e6d0161b2a8a8bbb033009c89aef286fd0379f166ad2f0a",
   "query_limit": 100,
   "verification_method": "original-body-channel-literal-v2+ai-quotes-v3",
+  "volume_selection": "search-literal-program-original-v1",
   "complete_dates": [],
   "full_corpus": false,
   "limitations": [

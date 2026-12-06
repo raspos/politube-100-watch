@@ -8,5 +8,19 @@
     "state": "attempted"
   },
   "82e64b2fad6e16401752965f": "literal-news-quote-v3",
-  "b4c91b993d73ccae61255f9d": "literal-news-quote-v3"
+  "b4c91b993d73ccae61255f9d": "literal-news-quote-v3",
+  "d823c60d3a8d36f968ad6c1b": {
+    "day": "2026-12-06",
+    "state": "source_unavailable"
+  },
+  "71334780d30f017c4418e69d": {
+    "day": "2026-12-06",
+    "state": "source_unavailable"
+  },
+  "06063129e782f0b8f3c63784": "literal-news-quote-v3",
+  "fb63c85b0cf879c30554a29d": "literal-news-quote-v3",
+  "c9591bf4ff70be2975314ea8": "literal-news-quote-v3",
+  "e4b93bfd61454cdb74e419b0": "literal-news-quote-v3",
+  "392ea1e62ed175221ff11246": "literal-news-quote-v3",
+  "2377024e7cb7ddbced822ba5": "literal-news-quote-v3"
 }

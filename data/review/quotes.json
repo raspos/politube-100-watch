@@ -622,5 +622,67 @@
         "verification_method": "same_broadcast_original_quote_review"
       }
     ]
+  },
+  {
+    "quote_id": "177db2e4f21214e4aadacb30",
+    "speaker_name": "유시민",
+    "speaker_role": "guest",
+    "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+    "quote_text": "이 대통령은 점점 더 윤석열과 닮아져 가고 있고 더불어민주당은 국민의힘과 닮아져 가고 있다",
+    "context_summary": "유시민 작가가 유튜브 채널 새날에 출연해 이 대통령과 민주당을 비판했다.",
+    "topic": "정치 현안 비판",
+    "spoken_at": null,
+    "spoken_time_precision": null,
+    "spoken_date_verified": false,
+    "published_at": "2026-12-05T22:43:00+09:00",
+    "source_name": "중앙일보",
+    "source_url": "https://www.joongang.co.kr/article/25484917",
+    "related_articles": [
+      "2377024e7cb7ddbced822ba5"
+    ],
+    "evidence_article_id": "2377024e7cb7ddbced822ba5",
+    "speaker_evidence_sha256": "be253153fdf3b6af0ef66639647056ac03b6e8acf9d302f5d3f28ecbcd0b4eba",
+    "venue_evidence_sha256": "be253153fdf3b6af0ef66639647056ac03b6e8acf9d302f5d3f28ecbcd0b4eba",
+    "venue_verified": true,
+    "attribution_verified": true,
+    "verification_status": "verified",
+    "reviewed_by": "pipeline/literal-news-quote-v3",
+    "reviewed_at": "2026-12-06T23:12:39+09:00",
+    "source_type": "news",
+    "verification_method": "two_model_consensus_literal_original",
+    "original_body_sha256": "43751c247320583af06c2d97d195bfea25ccade4ecf5f88370296334d6845683",
+    "speech_event_id": null,
+    "speech_venue": "방송 출연 원문 대조"
+  },
+  {
+    "quote_id": "90f189b4659d2987ddd11449",
+    "speaker_name": "유시민",
+    "speaker_role": "guest",
+    "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+    "quote_text": "권력에 굴종하고 자신의 이익을 위해 침묵하고 있다",
+    "context_summary": "유시민 작가가 민주당 현역 의원들이 권력에 굴종하고 침묵한다고 비판했다.",
+    "topic": "정치 현안 비판",
+    "spoken_at": null,
+    "spoken_time_precision": null,
+    "spoken_date_verified": false,
+    "published_at": "2026-12-05T22:43:00+09:00",
+    "source_name": "중앙일보",
+    "source_url": "https://www.joongang.co.kr/article/25484917",
+    "related_articles": [
+      "2377024e7cb7ddbced822ba5"
+    ],
+    "evidence_article_id": "2377024e7cb7ddbced822ba5",
+    "speaker_evidence_sha256": "aa5336ee98fd439d93acc7625d2a3f3bfbf3605452bcde2a45eaf71fddadc311",
+    "venue_evidence_sha256": "aa5336ee98fd439d93acc7625d2a3f3bfbf3605452bcde2a45eaf71fddadc311",
+    "venue_verified": true,
+    "attribution_verified": true,
+    "verification_status": "verified",
+    "reviewed_by": "pipeline/literal-news-quote-v3",
+    "reviewed_at": "2026-12-06T23:12:39+09:00",
+    "source_type": "news",
+    "verification_method": "two_model_consensus_literal_original",
+    "original_body_sha256": "43751c247320583af06c2d97d195bfea25ccade4ecf5f88370296334d6845683",
+    "speech_event_id": null,
+    "speech_venue": "방송 출연 원문 대조"
   }
 ]

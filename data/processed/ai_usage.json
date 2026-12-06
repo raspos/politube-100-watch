@@ -262,5 +262,71 @@
     "state": "completed",
     "input_tokens": 12634,
     "output_tokens": 3438
+  },
+  {
+    "at": "2026-12-06T23:11:32+09:00",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "cases": 14,
+    "reserved_usd": 0.028622199999999997,
+    "actual_usd": 0.011608299999999998,
+    "state": "completed",
+    "input_tokens": 11586,
+    "output_tokens": 3253
+  },
+  {
+    "at": "2026-12-06T23:11:39+09:00",
+    "provider": "openai",
+    "model": "gpt-5.4-nano",
+    "cases": 14,
+    "reserved_usd": 0.0161648,
+    "actual_usd": 0.005497149999999999,
+    "state": "completed",
+    "input_tokens": 11317,
+    "output_tokens": 2587
+  },
+  {
+    "at": "2026-12-06T23:12:02+09:00",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "cases": 3,
+    "reserved_usd": 0.006146100000000001,
+    "actual_usd": 0.0021504000000000002,
+    "state": "completed",
+    "input_tokens": 2343,
+    "output_tokens": 579
+  },
+  {
+    "at": "2026-12-06T23:12:04+09:00",
+    "provider": "openai",
+    "model": "gpt-5.4-nano",
+    "cases": 3,
+    "reserved_usd": 0.0034724,
+    "actual_usd": 0.0013809,
+    "state": "completed",
+    "input_tokens": 2417,
+    "output_tokens": 718
+  },
+  {
+    "at": "2026-12-06T23:12:13+09:00",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "cases": 16,
+    "reserved_usd": 0.0307703,
+    "actual_usd": 0.0131804,
+    "state": "completed",
+    "input_tokens": 9993,
+    "output_tokens": 4073
+  },
+  {
+    "at": "2026-12-06T23:12:21+09:00",
+    "provider": "openai",
+    "model": "gpt-5.4-nano",
+    "cases": 16,
+    "reserved_usd": 0.0171802,
+    "actual_usd": 0.00505395,
+    "state": "completed",
+    "input_tokens": 9976,
+    "output_tokens": 2447
   }
 ]

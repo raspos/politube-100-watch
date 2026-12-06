@@ -287,6 +287,50 @@
     }
   },
   {
+    "id": "d823c60d3a8d36f968ad6c1b",
+    "title": "만찬 하루 전 “무능·무기력·무책임”…反김민석 깃발 든 정청래",
+    "summary": "정 의원은 지난 4일 유튜브 ‘새날’에 출연했을 때도 “너무 부당하다”며 “김 대표의 반분신 3자 비밀연합이 끼친 해악은 당원권 정지 20년감”이라고 했다. 그러면서 당 대표 권한을 제약하는 어젠더를 열거했다. 정...",
+    "source_url": "https://www.joongang.co.kr/article/25485001",
+    "link": "https://www.joongang.co.kr/article/25485001",
+    "published": "2026-12-06T15:45:00+09:00",
+    "press_id": "joongang",
+    "source_name": "중앙일보",
+    "channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "candidate_channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "verification_status": "verified",
+    "collected_at": "2026-12-06T23:09:06+09:00",
+    "candidate_matches": {
+      "UCu1FzjrHosuKGvgIx8oBi8w": {
+        "kind": "short_name_ambiguous",
+        "terms": [
+          "새날"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "새날"
+      }
+    ],
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T23:11:00+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T23:11:00+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "3df44f3c52704cebb995e48932680ea2989f3459c7aea352e7fe9596defdcd03",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
+  },
+  {
     "id": "be1d7f99a31c542dba41fa3b",
     "title": "오세훈 측 \"편입 이력 이미 공개…물타기 말라\"",
     "summary": "대한 백브리핑 과정에서 오 시장의 편입 이력을 언급한 데 따른 것이다. 서울시는 \"간단한 기사 검색만으로도 확인할 수 있는 사실임에도 민주당 원내대변인이 백브리핑에서 사실과 다른 내용을 언급한 것은 매우 유감...",
@@ -332,6 +376,42 @@
     "original_body_sha256": "cfc5ad02b48069e2d23ba1504429df1fe875b33e94510c2202d1abc342f18812",
     "mention_kind": "channel_name",
     "review_note": "채널 직접 대조 보류 · 기사 발언/진행자 관련성은 별도 검토"
+  },
+  {
+    "id": "71334780d30f017c4418e69d",
+    "title": "정청래 \"할 말 하고, 갈 곳 가겠다\"…與 계파 갈등 전면전 양상",
+    "summary": "앞서 정 전 대표는 지난 4일에도 유튜브 채널 ‘새날’에 출연해 당내 계파 갈등과 관련해 “‘시끄러우니까, 많이 끌었으니까 이제 그냥 퉁치고 덮자’ 이렇게는 할 수 없다”고 하기도 했다. 김 대표는 이날 정 전 대표의...",
+    "source_url": "https://www.ajunews.com/view/20261206145849534",
+    "link": "https://www.ajunews.com/view/20261206145849534",
+    "published": "2026-12-06T15:04:00+09:00",
+    "press_id": "ajunews",
+    "source_name": "아주경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T23:09:06+09:00",
+    "candidate_matches": {
+      "UCu1FzjrHosuKGvgIx8oBi8w": {
+        "kind": "short_name_ambiguous",
+        "terms": [
+          "새날"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "새날"
+      }
+    ],
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T23:11:02+09:00",
+      "state": "not_verified"
+    }
   },
   {
     "id": "dd5033b36e74a28398256e4a",
@@ -1367,6 +1447,42 @@
     "dup_type": "독립 보도"
   },
   {
+    "id": "c9591bf4ff70be2975314ea8",
+    "title": "이번주 李만찬에 최민희 재심신청 마감까지…與 갈등 분기점",
+    "summary": "정 전 대표는 지난 4일 유튜브 방송 '새날'에 출연해 \"최 최고위원에게 당원 자격정지 2년을 내린다면 김 대표의 (반이재명·분열주의·신천지) 3자 비밀연합(의혹 제기)이 끼친 해악, 해당 행위는 당원 자격정지...",
+    "source_url": "https://www.news1.kr/politics/assembly/6376617",
+    "link": "https://www.news1.kr/politics/assembly/6376617",
+    "published": "2026-12-06T06:01:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T23:09:06+09:00",
+    "candidate_matches": {
+      "UCu1FzjrHosuKGvgIx8oBi8w": {
+        "kind": "short_name_ambiguous",
+        "terms": [
+          "새날"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "새날"
+      }
+    ],
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T23:11:03+09:00",
+      "state": "not_verified"
+    }
+  },
+  {
     "id": "e4b93bfd61454cdb74e419b0",
     "title": "\"좋은 연기로 보답\" 김수현, '넉오프' 공개되나…본격 복귀 행보",
     "summary": "그는 고인의 유족과 유튜브 채널 '가로세로연구소' 운영자 김세의를 명예훼손 등의 혐의로 고소하고, 기자회견을 연 뒤 의혹을 부인하며 억울함을 호소했으나 논란이 이어지면서 연예계 활동을 잠정 중단했다. 이후...",
@@ -1483,6 +1599,153 @@
       }
     ],
     "dup_type": "독립 보도"
+  },
+  {
+    "id": "2377024e7cb7ddbced822ba5",
+    "title": "‘친명’ 김영진, 유시민에 “약효 다 한 이월상품…독약됐다” 직격",
+    "summary": "앞서 유 작가는 지난 1일 유튜브 채널 ‘새날’에 출연해 “이 대통령은 점점 더 윤석열과 닮아져 가고 있고 더불어민주당은 국민의힘과 닮아져 가고 있다”고 주장했다. 민주당 현역 의원들을 향해서도 “권력에 굴종하고...",
+    "source_url": "https://www.joongang.co.kr/article/25484917",
+    "link": "https://www.joongang.co.kr/article/25484917",
+    "published": "2026-12-05T22:43:00+09:00",
+    "press_id": "joongang",
+    "source_name": "중앙일보",
+    "channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "candidate_channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "verification_status": "verified",
+    "collected_at": "2026-12-06T23:09:06+09:00",
+    "candidate_matches": {
+      "UCu1FzjrHosuKGvgIx8oBi8w": {
+        "kind": "short_name_ambiguous",
+        "terms": [
+          "새날"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "새날"
+      }
+    ],
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T23:10:26+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-06T23:10:26+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCu1FzjrHosuKGvgIx8oBi8w"
+      ],
+      "original_body_sha256": "43751c247320583af06c2d97d195bfea25ccade4ecf5f88370296334d6845683"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T23:10:26+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "43751c247320583af06c2d97d195bfea25ccade4ecf5f88370296334d6845683",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
+  },
+  {
+    "id": "17165a0f422acad3e66f07de",
+    "title": "퇴임 앞둔 윤호중, 유시민 직격… “진보적 지성의 몰락 안타깝다” [이...",
+    "summary": "행정안전부 제공 앞서 유 작가는 1일 유튜브 채널 ‘새날’에서 “이 대통령은 점점 더 윤석열과, 민주당은 국민의힘과 닮아 가고 있다”고 했다. 민주당 의원들을 향해서도 “권력에 굴종하고 자신의 이익을 위해...",
+    "source_url": "https://www.segye.com/newsView/20261204510190?OutUrl=naver",
+    "link": "https://www.segye.com/newsView/20261204510190?OutUrl=naver",
+    "published": "2026-12-05T22:17:00+09:00",
+    "press_id": "segye",
+    "source_name": "세계일보",
+    "channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "candidate_channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "verification_status": "verified",
+    "collected_at": "2026-12-06T23:09:06+09:00",
+    "candidate_matches": {
+      "UCu1FzjrHosuKGvgIx8oBi8w": {
+        "kind": "short_name_ambiguous",
+        "terms": [
+          "새날"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "새날"
+      }
+    ],
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T23:10:24+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-06T23:10:24+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCu1FzjrHosuKGvgIx8oBi8w"
+      ],
+      "original_body_sha256": "bcd0d5822e97c5af22a48e8fb4eecaa1af0e56b5b0698740753efd1b577df1e8"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T23:10:24+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "bcd0d5822e97c5af22a48e8fb4eecaa1af0e56b5b0698740753efd1b577df1e8",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
+  },
+  {
+    "id": "0235d6ae913028a5154e2acd",
+    "title": "'친명' 김영진, 유시민 향해 \"이제 절제하고 그만하실 때\" 일침",
+    "summary": "앞서 유 작가는 1일 유튜브 채널 '새날'에 출연해 \"이재명 대통령은 점점 더 윤석열과 닮아져 가고, 더불어민주당은 국민의힘과 닮아져 간다\"고 강도 높게 비판했다. 또한 그는 \"김(민석 더불어민주당) 대표와...",
+    "source_url": "https://www.hankookilbo.com/news/article/A2026120521070001692?did=NA",
+    "link": "https://www.hankookilbo.com/news/article/A2026120521070001692?did=NA",
+    "published": "2026-12-05T21:51:00+09:00",
+    "press_id": "hankookilbo",
+    "source_name": "한국일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T23:09:06+09:00",
+    "candidate_matches": {
+      "UCu1FzjrHosuKGvgIx8oBi8w": {
+        "kind": "short_name_ambiguous",
+        "terms": [
+          "새날"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "새날"
+      }
+    ],
+    "dup_type": "같은 사건",
+    "original_review": {
+      "checked_at": "2026-12-06T23:10:23+09:00",
+      "state": "not_verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-06T23:10:23+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "unavailable"
+    }
   },
   {
     "id": "9a0d48589d7b1d55f579dd93",
@@ -1661,7 +1924,20 @@
     "reviewed_by": "databrew/source-crosscheck-2026-12-06",
     "reviewed_at": "2026-12-06T11:04:52+09:00",
     "review_method": "original_article_text",
-    "review_note": "방송 출연 맥락 확인 · 발언자 유시민은 진행자 아님"
+    "review_note": "방송 출연 맥락 확인 · 발언자 유시민은 진행자 아님",
+    "original_review": {
+      "checked_at": "2026-12-06T23:10:58+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-06T23:10:58+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCu1FzjrHosuKGvgIx8oBi8w"
+      ],
+      "original_body_sha256": "3526b61f85363980a9fa9aee6214053db0fca1a55211fa3e17af73183be74d0c"
+    }
   },
   {
     "id": "13d31e57005a0985c871126d",
@@ -1798,7 +2074,20 @@
     "reviewed_by": "databrew/source-crosscheck-2026-12-06",
     "reviewed_at": "2026-12-06T11:04:52+09:00",
     "review_method": "original_article_text",
-    "review_note": "전용기 뉴스공장 출연 확인 · 진행자 발언 아님"
+    "review_note": "전용기 뉴스공장 출연 확인 · 진행자 발언 아님",
+    "original_review": {
+      "checked_at": "2026-12-06T23:10:35+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-06T23:10:35+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCAAvO0ehWox1bbym3rXKBZw"
+      ],
+      "original_body_sha256": "b9885588a3dfbd3f92c9e61951f61b56f83a8d35ace40cf44de8fce08a37d17d"
+    }
   },
   {
     "id": "403c6971bbfe9b216830def9",
@@ -1880,8 +2169,15 @@
     },
     "summary": "전용기 민주당 탄핵소추추진단 수석부단장은 전날(4일) 유튜브 '김어준의 겸손은힘들다 뉴스공장'에 출연해 \"처음에는 걱정도 많았지만 탄핵소추를 당론으로 결정하고 하나씩 뜯어보니까 (조 대법원장) 탄핵을 안 할 수...",
     "original_review": {
-      "checked_at": "2026-12-06T11:45:20+09:00",
+      "checked_at": "2026-12-06T23:10:32+09:00",
       "state": "not_verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-06T23:10:32+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "no_match",
+      "channel_ids": [],
+      "original_body_sha256": "9f7f01ccdcae5d62e83434e78040a9f7458647bcd7770109646dd11fdf3e4c89"
     }
   },
   {
@@ -2089,7 +2385,20 @@
     "reviewed_by": "databrew/source-crosscheck-2026-12-06",
     "reviewed_at": "2026-12-06T11:04:52+09:00",
     "review_method": "original_article_text",
-    "review_note": "정청래의 새날 출연 확인 · 출연자 인용"
+    "review_note": "정청래의 새날 출연 확인 · 출연자 인용",
+    "original_review": {
+      "checked_at": "2026-12-06T23:10:32+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-06T23:10:32+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCu1FzjrHosuKGvgIx8oBi8w"
+      ],
+      "original_body_sha256": "bfaa441ebfb6130a2acb501907e8fbdb80a07908915609a11be59da19d0024e3"
+    }
   },
   {
     "id": "649b38db56e9f1f7da20f062",
@@ -2153,7 +2462,8 @@
       }
     },
     "pilot_only": true,
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "summary": "정청래 전 민주당 대표는 4일 유튜브 채널 '새날'에 출연해 김민석 대표와의 갈등을 해소하기 위해서는 먼저 전당대회 과정에서 제기된 의혹에 대한 책임 있는 사과가 이뤄져야 한다고 주장했다. 정 전 대표는 고 노무현 전..."
   },
   {
     "id": "bae5fad567ec587181355342",
@@ -2192,8 +2502,13 @@
     ],
     "dup_type": "독립 보도",
     "original_review": {
-      "checked_at": "2026-12-06T11:45:23+09:00",
+      "checked_at": "2026-12-06T23:10:58+09:00",
       "state": "not_verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-06T23:10:58+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "unavailable"
     }
   },
   {
@@ -2464,11 +2779,13 @@
     "published": "2026-12-05T08:48:00+09:00",
     "press_id": "news1",
     "source_name": "뉴스1",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
     "candidate_channel_ids": [
       "UCu1FzjrHosuKGvgIx8oBi8w"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-05T18:05:17+09:00",
     "retrieved_queries": [
       "새날"
@@ -2518,7 +2835,27 @@
       }
     },
     "pilot_only": true,
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "summary": "송 의원은 4일 밤 MBC 라디오 '이정민의 뉴스 하이킥'과 인터뷰에서 정 전 대표가 이날 유튜브 채널 '새날'에서 \"당은 개혁적이어야 하고 정부는 안정적이어야 한다. 조만간 (김민석 지도부와 맞서 어떤 깃발을 들지)...",
+    "original_review": {
+      "checked_at": "2026-12-06T23:10:30+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-06T23:10:30+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCu1FzjrHosuKGvgIx8oBi8w"
+      ],
+      "original_body_sha256": "61f0dd0b6f9b1b7655ad415c21d1e04a09c78c84e7b01d31c9545ba7c9dc4d76"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T23:10:30+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "61f0dd0b6f9b1b7655ad415c21d1e04a09c78c84e7b01d31c9545ba7c9dc4d76",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
   },
   {
     "id": "8441bff42463ab50363c6a61",
@@ -2593,7 +2930,20 @@
     "review_method": "semantic_article_body",
     "original_body_sha256": "481fdd8a7442e0038215468875de57402770d01e2385aa8cad360147a5e7aec8",
     "mention_kind": "channel_name",
-    "review_note": "채널명 재대조 통과"
+    "review_note": "채널명 재대조 통과",
+    "original_review": {
+      "checked_at": "2026-12-06T23:10:34+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-06T23:10:34+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCAAvO0ehWox1bbym3rXKBZw"
+      ],
+      "original_body_sha256": "61aaf1a3c10c937f3b193fbdc4ee08adf02bd0bcf7a31c0fb8b66adc7077277a"
+    }
   },
   {
     "id": "1bb15cd96afc249ce4ac496b",
@@ -2663,8 +3013,13 @@
     "dup_type": "독립 보도",
     "summary": "[최민희 / 더불어민주당 최고위원(지난달 30일, 유튜브 채널 '김어준의 겸손은힘들다 뉴스공장') : 제가 그렇게 아끼고 사랑했던 민주당에서는 더 이상 출마할 수 없다는 사형 선고를 받은 상태입니다.] 친정청래계 탄압이다...",
     "original_review": {
-      "checked_at": "2026-12-06T11:45:24+09:00",
+      "checked_at": "2026-12-06T23:10:25+09:00",
       "state": "not_verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-06T23:10:25+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "unavailable"
     }
   },
   {
@@ -2748,7 +3103,16 @@
     "reviewed_by": "databrew/source-crosscheck-2026-12-06",
     "reviewed_at": "2026-12-06T11:04:52+09:00",
     "review_method": "original_article_text",
-    "review_note": "정치 유튜브 시장 기사 · 명시적 채널명 확인"
+    "review_note": "정치 유튜브 시장 기사 · 명시적 채널명 확인",
+    "original_review": {
+      "checked_at": "2026-12-06T23:10:38+09:00",
+      "state": "not_verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-06T23:10:38+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "unavailable"
+    }
   },
   {
     "id": "718bc2915f8cb7c0aec3b661",
@@ -2823,7 +3187,20 @@
     "review_method": "semantic_article_body",
     "original_body_sha256": "dd5ca8fa396aaa45e55c1da6e8200d74353e9b71bf7650a4261b9f68ca0aa4dc",
     "mention_kind": "channel_name",
-    "review_note": "채널명 재대조 통과"
+    "review_note": "채널명 재대조 통과",
+    "original_review": {
+      "checked_at": "2026-12-06T23:10:33+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-06T23:10:33+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCAAvO0ehWox1bbym3rXKBZw"
+      ],
+      "original_body_sha256": "0928ee47210c8db949b22609fcc19372e0f7581029c357b6c41906f632fddff8"
+    }
   },
   {
     "id": "80ed3acae18d45978e03758d",
@@ -2963,11 +3340,17 @@
     "published": "2026-12-05T01:15:00+09:00",
     "press_id": "joongang",
     "source_name": "중앙일보",
-    "channel_ids": [],
+    "channel_ids": [
+      "UC8SZ88GQa9XWwZxLNibO3ug",
+      "UCAAvO0ehWox1bbym3rXKBZw",
+      "UCMYhq9OyGI5UEz_NTAoHY7A",
+      "UCgOLQwRv1r2m9mhE1tfsn3Q",
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
     "candidate_channel_ids": [
       "UCAAvO0ehWox1bbym3rXKBZw"
     ],
-    "verification_status": "duplicate",
+    "verification_status": "verified",
     "collected_at": "2026-12-05T18:05:17+09:00",
     "retrieved_queries": [
       "김어준",
@@ -3026,7 +3409,30 @@
       }
     },
     "pilot_only": true,
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T23:10:28+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-06T23:10:28+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "UCAAvO0ehWox1bbym3rXKBZw",
+        "UCljnbFCt-4doBr7wtEIIbbw",
+        "UC8SZ88GQa9XWwZxLNibO3ug",
+        "UCgOLQwRv1r2m9mhE1tfsn3Q"
+      ],
+      "original_body_sha256": "2b656ccf2c542755b75ea2f86907f5663d2be0d26754f7aa9f968e3eaddb7898"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T23:10:28+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "2b656ccf2c542755b75ea2f86907f5663d2be0d26754f7aa9f968e3eaddb7898",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
   },
   {
     "id": "e4c027658dde5b2b70ca67e0",
@@ -3237,6 +3643,94 @@
     "dup_type": "독립 보도"
   },
   {
+    "id": "3babbde077a38550276cf201",
+    "title": "정청래 “사과는 피해자가 그만하라 할 때까지”…김민석 압박",
+    "summary": "4일 유튜브 방송 ‘새날’에 따르면 정 전 대표는 이날 방송에 출연해 “‘시끄러우니까, 많이 끌었으니까 이제 그냥 퉁치고 덮자’ 이렇게는 할 수 없다”고 말했다. 그는 고(故) 노무현 전 대통령이 탄핵 정국 당시 야권의...",
+    "source_url": "https://www.kmib.co.kr/article/20261204500738",
+    "link": "https://www.kmib.co.kr/article/20261204500738",
+    "published": "2026-12-04T22:31:00+09:00",
+    "press_id": "kmib",
+    "source_name": "국민일보",
+    "channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "candidate_channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "verification_status": "verified",
+    "collected_at": "2026-12-06T23:09:06+09:00",
+    "candidate_matches": {
+      "UCu1FzjrHosuKGvgIx8oBi8w": {
+        "kind": "short_name_ambiguous",
+        "terms": [
+          "새날"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "새날"
+      }
+    ],
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T23:11:04+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T23:11:04+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "69ab1f00000e80a4527a296ce866ccc112f21fe2e1f8c6084396e729b0f11c8c",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
+  },
+  {
+    "id": "b61a684585b51d249b7e95c9",
+    "title": "정청래, 김민석과 화해 요구에 “시끄러우니 퉁치자? 그건 안돼”",
+    "summary": "정 전 대표는 이날 유튜브 방송 ‘새날’에 출연해 고(故) 노무현 전 대통령이 2004년 탄핵 정국 당시 야권의 사과 요구를 받아들이지 않았던 일을 언급하며 “마찬가지로 저도 그런 심정”이라고 밝혔다. 정 전 대표는 지난...",
+    "source_url": "https://www.joongang.co.kr/article/25484759",
+    "link": "https://www.joongang.co.kr/article/25484759",
+    "published": "2026-12-04T21:31:00+09:00",
+    "press_id": "joongang",
+    "source_name": "중앙일보",
+    "channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "candidate_channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "verification_status": "verified",
+    "collected_at": "2026-12-06T23:09:06+09:00",
+    "candidate_matches": {
+      "UCu1FzjrHosuKGvgIx8oBi8w": {
+        "kind": "short_name_ambiguous",
+        "terms": [
+          "새날"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "새날"
+      }
+    ],
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T23:11:06+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T23:11:06+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "730401c9e554810ae0d4b1310f51d6288cf794f4f04600cde67c7b93bb214c03",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
+  },
+  {
     "id": "90ba5d1d001a4683b19b1c9b",
     "title": "탄핵 전부터 헌재 압박나선 與 \"기각시 문 닫아야\"…이기인, 닷새째 단...",
     "source_url": "https://news.tvchosun.com/site/data/html_dir/2026/12/04/2026120490297.html",
@@ -3309,6 +3803,82 @@
     "original_body_sha256": "23ac8f621a0a25d3ea43677e373e6c129f8ee097aa12971db1368ca655070868",
     "mention_kind": "channel_name",
     "review_note": "채널명 재대조 통과"
+  },
+  {
+    "id": "ca4494751d18b4712c718e07",
+    "title": "정청래, 당내 갈등에 \"그냥 덮을 수 없다\"…김민석 결자해지 촉구",
+    "summary": "외통위 청원심사소위원장 인사말하는 민주당 정청래 의원.(사진=연합뉴스) 정 전 대표는 4일 유튜브 방송 ‘새날’에 출연해 “‘시끄러우니까, 많이 끌었으니까 이제 퉁치고 덮자’ 이렇게는 할 수 없다”고 밝혔다. 고...",
+    "source_url": "https://www.edaily.co.kr/News/Read?newsId=04352566645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "link": "https://www.edaily.co.kr/News/Read?newsId=04352566645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "published": "2026-12-04T20:35:00+09:00",
+    "press_id": "edaily",
+    "source_name": "이데일리",
+    "channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "candidate_channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "verification_status": "verified",
+    "collected_at": "2026-12-06T23:09:06+09:00",
+    "candidate_matches": {
+      "UCu1FzjrHosuKGvgIx8oBi8w": {
+        "kind": "short_name_ambiguous",
+        "terms": [
+          "새날"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "새날"
+      }
+    ],
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T23:11:08+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T23:11:08+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "12cd3ba625eab7c7062f1a9ec89573019f191d1f5429294f7ab1a8ae496bb79c",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
+  },
+  {
+    "id": "e29db932022c16a56b3c80e7",
+    "title": "정청래 \"盧와 같은 심정…시끄러우니 덮자고 할 수는 없어\"",
+    "summary": "정 전 대표는 이날 유튜브 방송 '새날'에 출연해 고(故) 노무현 전 대통령이 탄핵 정국 당시 야권의 사과 요구를 받아들이지 않았던 일을 언급하며 \"마찬가지로 저도 그런 심정\"이라고 밝혔다. 정 전 대표는 친명(친이재명)...",
+    "source_url": "https://www.yna.co.kr/view/AKR20261204166600001?input=1195m",
+    "link": "https://www.yna.co.kr/view/AKR20261204166600001?input=1195m",
+    "published": "2026-12-04T20:07:00+09:00",
+    "press_id": "yna",
+    "source_name": "연합뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T23:09:06+09:00",
+    "candidate_matches": {
+      "UCu1FzjrHosuKGvgIx8oBi8w": {
+        "kind": "short_name_ambiguous",
+        "terms": [
+          "새날"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "새날"
+      }
+    ],
+    "dup_type": "독립 보도"
   },
   {
     "id": "31ce1e3ae866d9b78300f304",
@@ -3483,6 +4053,38 @@
     "summary": "겸손은 힘들다 뉴스공장)> \"탄핵소추단 입장에서는 빨리 발의해야 된다. 괜히 넘겨가지고 그 사람한테 면죄부 주는 그런 모습은 절대 바람직하지 않다.\" 당내 강경파의 사법개혁..."
   },
   {
+    "id": "c9b5839bc386a744a328d5ee",
+    "title": "정청래 “나는 깃발을 사랑한다”…전면전 예고",
+    "summary": "[기자] [정청래 / 전 더불어민주당 대표(유튜브 '새날')] \"(김민석 대표의) 해악, 해당 행위는 당원자격정지... [정청래 / 전 더불어민주당 대표(유튜브 '새날')] \"내가 당 대표라고 '슈퍼 강자다, 슈퍼 갑이다'라고 생각하는...",
+    "source_url": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000563052",
+    "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000563052",
+    "published": "2026-12-04T19:23:00+09:00",
+    "press_id": "channela",
+    "source_name": "채널A",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T23:09:06+09:00",
+    "candidate_matches": {
+      "UCu1FzjrHosuKGvgIx8oBi8w": {
+        "kind": "short_name_ambiguous",
+        "terms": [
+          "새날"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "새날"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
     "id": "f618bcc8d3a9261a9eae18a4",
     "title": "조희대 겨눈 토론회 ‘맞불’…‘판사도 해임’ 발의",
     "source_url": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000563045",
@@ -3548,6 +4150,102 @@
     "pilot_only": true,
     "dup_type": "독립 보도",
     "summary": "[김용민 / 더불어민주당 의원] \"법관 징계법 개정해서 별도의 독립된 (법관)조사위원회를 꾸려서 해야 한다.\" [민병덕 / 더불어민주당 의원] \"신성불가침의 사법부가 아니라 독립적으로 심판하는 일입니다.\" 비슷한 시각..."
+  },
+  {
+    "id": "2223b607d9d8b98ebae877e7",
+    "title": "정청래 \"'신천지 사과' 당원들 움직임 있어야 저도 뜻 받들어 해결\"",
+    "summary": "정 전 대표는 오늘(4일) 유튜브 '새날'에 출연해 \"김민석 대표가 가해자이고, 투표권을 가지고 있었던 당원들과 여론조사에 참여했거나 참여할 가능성이 있었던 국민들 모두 피해자\"라고 주장했습니다. 그러면서 \"김 대표가...",
+    "source_url": "http://www.yonhapnewstv.co.kr/news/AKR20261204190102dRi",
+    "link": "http://www.yonhapnewstv.co.kr/news/AKR20261204190102dRi",
+    "published": "2026-12-04T19:01:00+09:00",
+    "press_id": "yonhapnewstv",
+    "source_name": "연합뉴스TV",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T23:09:06+09:00",
+    "candidate_matches": {
+      "UCu1FzjrHosuKGvgIx8oBi8w": {
+        "kind": "short_name_ambiguous",
+        "terms": [
+          "새날"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "새날"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "a3b7e71981b1ab25d03b7df5",
+    "title": "대통령·중진 나섰지만 與 봉합 '난항'…정청래는 '마이웨이'",
+    "summary": "정 의원은 4일 유튜브 채널 새날에 출연해 김 대표를 향해 갈등 해소를 위한 구체적인 조건을 제시했다. 그는 사과의 3원칙으로 △잘못한 내용 명확히 인정 △피해 당사자 향한 사과 △구체적인 재발 방지책 제시를...",
+    "source_url": "http://www.inews24.com/view/2034199",
+    "link": "http://www.inews24.com/view/2034199",
+    "published": "2026-12-04T18:52:00+09:00",
+    "press_id": "inews24",
+    "source_name": "아이뉴스24",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T23:09:06+09:00",
+    "candidate_matches": {
+      "UCu1FzjrHosuKGvgIx8oBi8w": {
+        "kind": "short_name_ambiguous",
+        "terms": [
+          "새날"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "새날"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "86be51a235abd8a1bf0492a2",
+    "title": "정청래 \"김민석과 '퉁치고 덮자' 못해…곧 개혁의 깃발 입장 밝힌다\"",
+    "summary": "정 전 대표는 이날 유튜브 '새날'에 출연해 \"(노 대통령이 2004년에) '내가 시끄러우니까 사과한다, 그건 못하겠다'고 이야기한 적이 있다\"며 \"저도 그런 심정이다. 노 대통령과 같이 시끄러우니까, 많이 끌었으니까 이제 그냥...",
+    "source_url": "https://www.news1.kr/politics/assembly/6376917",
+    "link": "https://www.news1.kr/politics/assembly/6376917",
+    "published": "2026-12-04T18:35:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T23:09:06+09:00",
+    "candidate_matches": {
+      "UCu1FzjrHosuKGvgIx8oBi8w": {
+        "kind": "short_name_ambiguous",
+        "terms": [
+          "새날"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "새날"
+      }
+    ],
+    "dup_type": "독립 보도"
   },
   {
     "id": "59e0ea194d4afdd89849a18c",
@@ -3777,6 +4475,70 @@
     "summary": "◇ 국경을 넘은 사람들/ 김용민 외 10인 지음/ 328쪽·2만2000원·메디치미디어 다섯 아이 가운데 넷을 잃은 어머니가 있었다. 고향을 떠나며 둘을 잃었고, 나이지리아의 실향민 캠프에서 말라리아로 둘을 더 잃었다. 마지막..."
   },
   {
+    "id": "40c2af9b8f38eefe739a2b35",
+    "title": "윤호중, 李대통령 비판한 유시민에 “진보적 지성의 몰락”…추미애엔...",
+    "summary": "앞서 유 작가는 지난 1일 유튜브 채널 ‘새날’에 출연해 “권력에 중독되면 타인의 말을 경청하지 않고 자신의 직관을 신뢰하게 된다”며 “이 대통령이 윤석열 전 대통령을 닮아가고 있다”고 주장했다. 민주당 5선...",
+    "source_url": "https://www.segye.com/newsView/20261204508587?OutUrl=naver",
+    "link": "https://www.segye.com/newsView/20261204508587?OutUrl=naver",
+    "published": "2026-12-04T17:57:00+09:00",
+    "press_id": "segye",
+    "source_name": "세계일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T23:09:06+09:00",
+    "candidate_matches": {
+      "UCu1FzjrHosuKGvgIx8oBi8w": {
+        "kind": "short_name_ambiguous",
+        "terms": [
+          "새날"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "새날"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "8a94f4eb358dd66d14f4a84a",
+    "title": "정청래 \"김민석은 가해자…밀실 화해로 해결될 문제 아냐\"",
+    "summary": "정 전 대표는 이날 유튜브 채널 '새날'에 출연해 \"본질을 말씀드린다. 이 문제는 정청래와 김민석이 술을 마시다 일어난 폭행 사건이 아니다\"라며 이같이 말했다. 그는 \"가해자는 사과할 의무가 있고 피해자는 사과를 받을...",
+    "source_url": "https://www.newsis.com/view/NISX20261204_0003896668",
+    "link": "https://www.newsis.com/view/NISX20261204_0003896668",
+    "published": "2026-12-04T17:51:00+09:00",
+    "press_id": "newsis",
+    "source_name": "뉴시스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T23:09:06+09:00",
+    "candidate_matches": {
+      "UCu1FzjrHosuKGvgIx8oBi8w": {
+        "kind": "short_name_ambiguous",
+        "terms": [
+          "새날"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "새날"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
     "id": "30eb1c5aa4d4ad6f7d0def7e",
     "title": "김용민 의원, 6호선 남양주 연장안 국가철도망 계획에 반영",
     "source_url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612041510139670035",
@@ -3950,6 +4712,38 @@
         "channel_id": "UCavKamt3zRQ0hyoj9ClbnKw",
         "kind": "channel",
         "query": "아고라"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "257ecb4c7b247b48b6358d94",
+    "title": "정청래 \"대충 사과하고 끝나면 항상 '불공정 게임' 돼\"",
+    "summary": "정 의원은 4일 유튜브 새날에 출연해 8·17 전당대회 이후 지속되는 갈등과 관련해 \"당시 투표권을 갖고 있던 당원과 여론조사에 참여했거나 참여할 가능성이 있었던 국민이 다 피해자\"라며 \"둘이 밀실에서 악수하고...",
+    "source_url": "http://www.inews24.com/view/2034169",
+    "link": "http://www.inews24.com/view/2034169",
+    "published": "2026-12-04T17:27:00+09:00",
+    "press_id": "inews24",
+    "source_name": "아이뉴스24",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T23:09:06+09:00",
+    "candidate_matches": {
+      "UCu1FzjrHosuKGvgIx8oBi8w": {
+        "kind": "short_name_ambiguous",
+        "terms": [
+          "새날"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "새날"
       }
     ],
     "dup_type": "독립 보도"
@@ -4921,6 +5715,38 @@
         "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
         "kind": "host",
         "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "48efc95cc643257a59720e25",
+    "title": "최민희, 본회의서 ‘동물농장’ 영상 시청…왜?",
+    "summary": "유시민, 민주당 상황 비판하며 소설 '동물농장' 거론 유시민 \"민주당 윤리심판원은 '개'\" 새날> 인터뷰 자료의 저작권은 채널A에 있습니다. 전문 게재나 인터뷰 인용 보도 시, 아래와 같이 채널명과 정확한...",
+    "source_url": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000562958",
+    "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000562958",
+    "published": "2026-12-04T13:27:00+09:00",
+    "press_id": "channela",
+    "source_name": "채널A",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T23:09:06+09:00",
+    "candidate_matches": {
+      "UCu1FzjrHosuKGvgIx8oBi8w": {
+        "kind": "short_name_ambiguous",
+        "terms": [
+          "새날"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "새날"
       }
     ],
     "dup_type": "독립 보도"
@@ -6641,6 +7467,43 @@
     "dup_type": "독립 보도"
   },
   {
+    "id": "dc103e87cdc8423ab0d8b02f",
+    "title": "[포커스] '비상계엄 2년'...민주 계파 갈등 고조",
+    "summary": "최근에 김태규 의원이나 김민전 의원 같은 경우는 공식적으로 내란 아니라는, 내란을 부정하는 발언들을... [유시민 /작가 (출처:유튜브 새날) : 지난 1일 박지원 어르신이 유 작가, 다시 국민의힘이 집권했으면 좋겠어?...",
+    "source_url": "https://www.ytn.co.kr/_ln/0101_202612032243397357",
+    "link": "https://www.ytn.co.kr/_ln/0101_202612032243397357",
+    "published": "2026-12-03T22:43:00+09:00",
+    "press_id": "ytn",
+    "source_name": "YTN",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T23:08:09+09:00",
+    "candidate_matches": {
+      "UCu1FzjrHosuKGvgIx8oBi8w": {
+        "kind": "short_name_ambiguous",
+        "terms": [
+          "새날"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "[공식] 새날"
+      },
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "[공식] 새날"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
     "id": "bd206533ee3186319accae3c",
     "title": "유시민 \"민주당, 망하는 길로\" vs 박지원 \"뇌가 파괴돼\" [뉴스나우]",
     "summary": "[박지원 / 더불어민주당 의원 (유튜브 '장윤선의 취재편의점') : 유시민 작가가 스스로 60이 넘으면 뇌가 파괴돼서 판단을 못 한다 (얘기했어요). 그런데 그 영특한, 총명한 유시민 작가도 70이 넘으니까 역시 자기가...",
@@ -7173,6 +8036,80 @@
     }
   },
   {
+    "id": "42820b0e86394d0bb7017c55",
+    "title": "송영길 \"유시민 눈빛 이상해져…거의 70세인데 보기 무섭다\"",
+    "summary": "앞서 유 작가는 지난 1일 유튜브 채널 '새날'에 출연해 이 대통령과 민주당을 작심 비판했다. 유 작가는... 민주당 윤리심판원을 소설 속 '개'에, 이 대통령의 유튜브 방송과 민주당 공식 유튜브 채널 등을 선전 담당 돼지...",
+    "source_url": "https://www.hankyung.com/article/202612037226H",
+    "link": "https://www.hankyung.com/article/202612037226H",
+    "published": "2026-12-03T14:25:00+09:00",
+    "press_id": "hankyung",
+    "source_name": "한국경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T23:08:09+09:00",
+    "candidate_matches": {
+      "UCu1FzjrHosuKGvgIx8oBi8w": {
+        "kind": "short_name_ambiguous",
+        "terms": [
+          "새날"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "[공식] 새날"
+      },
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "[공식] 새날"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "df887e8fa43ae1ed86f6c1d1",
+    "title": "\"유시민, 70인데 눈빛 무서워…적개심·분노 이글\" 송영길 일침",
+    "summary": "유 작가는 유튜브 '새날'에 출연해 \"권력에 중독되면 타인의 말을 경청하지 않고 자신의 직관을 신뢰하게... 민주당의 공식 유튜브인 '민티07'과 청와대의 '대통령의 Y'를 두고 동물농장에서 나폴레옹의 선동가 역할을 하는...",
+    "source_url": "https://news.tvchosun.com/site/data/html_dir/2026/12/03/2026120390147.html",
+    "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/03/2026120390147.html",
+    "published": "2026-12-03T13:56:00+09:00",
+    "press_id": "tvchosun",
+    "source_name": "TV조선",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T23:08:09+09:00",
+    "candidate_matches": {
+      "UCu1FzjrHosuKGvgIx8oBi8w": {
+        "kind": "short_name_ambiguous",
+        "terms": [
+          "새날"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "[공식] 새날"
+      },
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "[공식] 새날"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
     "id": "f94f1498f46d4ebe4025bc44",
     "title": "중기부, 내년 예산 상생배달앱 육성·온누리상품권 확대에 집중",
     "summary": "중기부는 3일 여의도 중기중앙회에서 '2027년 예산안 백브리핑'을 열고 이같이 밝혔다. 전날 국회 본회의에서는 중기부의 내년 예산이 올해보다 1조7천636억원이 증액된 18조2천869억원으로 최종 확정됐다. 이는 국회에...",
@@ -7454,6 +8391,43 @@
     "pilot_only": true,
     "dup_type": "독립 보도",
     "summary": "전한길, 고성국 같은 그런 영향력 있는 유튜버들에 휘둘리고, 그걸 또 그 힘으로 장동혁 대표가 됐잖아요. 본인이 사석에서 한 녹취록을 보면 자기도 동의하지 않는데 표가 되니까 어쩔 수 없이 한다는 뉘앙스로 말이..."
+  },
+  {
+    "id": "ded2ae5d293a55a8dee08d97",
+    "title": "\"李 대통령. 尹 닮아가\" 유시민 후폭풍…전남광주 정치권 비판 봇물",
+    "summary": "유 작가는 지난 1일 유튜브 채널 새날에 출연해 이재명 대통령을 윤석열 전 대통령에, 민주당을 국민의힘을 닮아간다고 표현하고 최민희 의원을 징계한 민주당 윤리심판원을 사냥개, 민주당 공식 유튜브 채널을...",
+    "source_url": "https://www.news1.kr/local/gwangju-jeonnam/6374490",
+    "link": "https://www.news1.kr/local/gwangju-jeonnam/6374490",
+    "published": "2026-12-03T10:01:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T23:08:09+09:00",
+    "candidate_matches": {
+      "UCu1FzjrHosuKGvgIx8oBi8w": {
+        "kind": "short_name_ambiguous",
+        "terms": [
+          "새날"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "[공식] 새날"
+      },
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "[공식] 새날"
+      }
+    ],
+    "dup_type": "독립 보도"
   },
   {
     "id": "0a4f7c170e243fdb4f2c1e07",
@@ -7853,6 +8827,80 @@
     "pilot_only": true,
     "dup_type": "독립 보도",
     "summary": "반면 김용민 의원은 \"외부 비판을 경청하고 바꾸려고 노력해야 한다\"고 언급하는 등, 이견이 분분한 상황임을 짐작케 했습니다. 국민의힘도 '조작징계' 의혹으로 골머리를 앓고 있는데요. 전날 오후 의원총회가 열렸지만..."
+  },
+  {
+    "id": "717d8c7ec63a5e1347dc3274",
+    "title": "유시민 '동물농장' 비판 이튿날…이 대통령 \"극단적 광인 행태\"",
+    "summary": "유 작가는 전날 유튜브 채널 새날>에 출연해 \"이 대통령은 점점 더 윤석열과 닮아가고, 민주당은 점점... 친명계 초선 이건태 의원은 이날 당의 공식 유튜브 채널 의 '민티07'에 출연해 \"오히려 본인(유 작가)이...",
+    "source_url": "http://www.newstomato.com/ReadNews.aspx?no=1322781&inflow=N",
+    "link": "http://www.newstomato.com/ReadNews.aspx?no=1322781&inflow=N",
+    "published": "2026-12-02T18:16:00+09:00",
+    "press_id": "newstomato",
+    "source_name": "뉴스토마토",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T23:08:09+09:00",
+    "candidate_matches": {
+      "UCu1FzjrHosuKGvgIx8oBi8w": {
+        "kind": "short_name_ambiguous",
+        "terms": [
+          "새날"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "[공식] 새날"
+      },
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "[공식] 새날"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "b350ae8a4d4e10f05c99d594",
+    "title": "유시민, MB·朴·尹 \"나라 안망해\"...이재명은 \"필연적 실패\" 왜?",
+    "summary": "유 작가는 지난 1일 유튜브 채널 '새날'에 출연해 민주당 윤리심판원이 최민희 최고위원에게 당원 자격정지... 이는 김대중 전 대통령의 1997년 15대 대선 승리 공식과 동일하다. DJ는 박정희 정부 출신 보수인사 김종필...",
+    "source_url": "http://www.joseilbo.com/news/news_read.php?uid=580953&class=32&grp=",
+    "link": "http://www.joseilbo.com/news/news_read.php?uid=580953&class=32&grp=",
+    "published": "2026-12-02T17:58:00+09:00",
+    "press_id": "joseilbo",
+    "source_name": "조세일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T23:08:09+09:00",
+    "candidate_matches": {
+      "UCu1FzjrHosuKGvgIx8oBi8w": {
+        "kind": "short_name_ambiguous",
+        "terms": [
+          "새날"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "[공식] 새날"
+      },
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "[공식] 새날"
+      }
+    ],
+    "dup_type": "독립 보도"
   },
   {
     "id": "448ede677393f83ac8b0503b",
@@ -8510,6 +9558,43 @@
     }
   },
   {
+    "id": "6111b21dbb63b985c7d4272a",
+    "title": "유시민 “이 대통령·민주당, 윤석열·국민의힘 닮아가”",
+    "summary": "1일 유튜브 채널 '새날'에 출연한 유 작가는 \"이대로 가면 내후년 총선에서 국민의힘이 압승한다\"라며 \"그냥... 민주당 공식 유튜브인 '민티07'과 청와대의 '대통령의 Y'에 대해선 각각 \"김민석의 관영 방송, 이 대통령의 관영...",
+    "source_url": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000562560",
+    "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000562560",
+    "published": "2026-12-02T10:07:00+09:00",
+    "press_id": "channela",
+    "source_name": "채널A",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T23:08:09+09:00",
+    "candidate_matches": {
+      "UCu1FzjrHosuKGvgIx8oBi8w": {
+        "kind": "short_name_ambiguous",
+        "terms": [
+          "새날"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "[공식] 새날"
+      },
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "[공식] 새날"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
     "id": "d25e7ef887c4a7e393fef68f",
     "title": "2.5조 차이가 \"적절한 절충점\"…정유업계, 최고가격제 정산 수용할까",
     "summary": "적절한 수준의 절충점이라고 생각한다.” 최보선 산업통상부 자원산업국장은 지난 30일 백브리핑에서 석유 최고가격제 1차 손실보전금 책정 방식에 대해 이같이 언급했다. 1일 정부는 석유 최고가격제 시행에 따른...",
@@ -8555,6 +9640,43 @@
     "original_body_sha256": "20a4fffe9f0e64d5baabbe007cca9a55631baf155845cfa4e2e6f8350b4cf4d8",
     "mention_kind": "channel_name",
     "review_note": "채널 직접 대조 보류 · 기사 발언/진행자 관련성은 별도 검토"
+  },
+  {
+    "id": "95e05ddfc22c5935649b3960",
+    "title": "유시민 \"이 대통령, 윤석열 닮아가\"…최민희 징계도 언급",
+    "summary": "유 작가는 어제(1일) 유튜브 '새날'에 출연해 \"권력에 중독되면 타인의 말을 경청하지 않고 자신의 직관을... 유 작가는 또 민주당의 공식 유튜브인 '민티07'과 청와대의 '대통령의 Y'를 동물농장에서 나폴레옹의 선동가...",
+    "source_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873345&plink=ORI&cooper=NAVER",
+    "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873345&plink=ORI&cooper=NAVER",
+    "published": "2026-12-02T08:52:00+09:00",
+    "press_id": "sbs",
+    "source_name": "SBS",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T23:08:09+09:00",
+    "candidate_matches": {
+      "UCu1FzjrHosuKGvgIx8oBi8w": {
+        "kind": "short_name_ambiguous",
+        "terms": [
+          "새날"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "[공식] 새날"
+      },
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "[공식] 새날"
+      }
+    ],
+    "dup_type": "같은 사건"
   },
   {
     "id": "914843278054cc8570e6c043",
@@ -8781,6 +9903,81 @@
     "dup_type": "독립 보도"
   },
   {
+    "id": "feb8b29bc73f234791f966be",
+    "title": "‘동물농장’ 꺼내 든 유시민 “李 대통령, 윤석열 닮아가”…與 총선 ...",
+    "summary": "2일 정치권에 따르면 유 작가는 전날 유튜브 방송 ‘새날’에 출연해 “이재명 대통령은 점점 더 윤석열과... 징계를 결정한 민주당 윤리심판원을 숙청에 동원된 ‘사냥개’에 빗대고 민주당 공식 유튜브 방송 ‘민티07’과...",
+    "source_url": "https://www.sedaily.com/article/20121513?ref=naver",
+    "link": "https://www.sedaily.com/article/20121513?ref=naver",
+    "published": "2026-12-02T07:01:00+09:00",
+    "press_id": "sedaily",
+    "source_name": "서울경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T23:08:09+09:00",
+    "candidate_matches": {
+      "UCu1FzjrHosuKGvgIx8oBi8w": {
+        "kind": "short_name_ambiguous",
+        "terms": [
+          "새날"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "[공식] 새날"
+      },
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "[공식] 새날"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "c3e50cde0ee030fe7f926802",
+    "title": "유시민 \"이 대통령, 尹 닮아가…최민희 징계, 與 망해가는 증상\"",
+    "summary": "유 작가는 어제(1일) 유튜브 '새날'에 출연해 \"권력에 중독되면 타인의 말을 경청하지 않고 자신의 직관을... 유 작가는 또 민주당의 공식 유튜브인 '민티07'과 청와대의 '대통령의 Y'를 두고 동물농장에서 나폴레옹의 선동가...",
+    "source_url": "http://www.yonhapnewstv.co.kr/news/AKR20261202055828hph",
+    "link": "http://www.yonhapnewstv.co.kr/news/AKR20261202055828hph",
+    "published": "2026-12-02T05:59:00+09:00",
+    "press_id": "yonhapnewstv",
+    "source_name": "연합뉴스TV",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T23:08:09+09:00",
+    "candidate_matches": {
+      "UCu1FzjrHosuKGvgIx8oBi8w": {
+        "kind": "short_name_ambiguous",
+        "terms": [
+          "새날"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "[공식] 새날"
+      },
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "[공식] 새날"
+      }
+    ],
+    "dup_type": "통신사 전재",
+    "dup_of": "898177e014b87aad7d5f52e3"
+  },
+  {
     "id": "082f70c693f428e402f63082",
     "title": "시가총액 작아도 ‘돈 벌면’ 살려준다…코스닥 100곳 상폐 위기 탈출",
     "summary": "중소벤처기업부는 1일 중소기업중앙회에서 백브리핑을 열고 한국거래소의 코스닥 상장폐지 규정 개정안에 따른 기대 효과를 설명했다. 중기부에 따르면 지난주 기준 시총 200억원 미만 기업 200여 곳 중 20% 초반...",
@@ -8937,6 +10134,43 @@
     "summary": "진행자가 '당 외곽에 있는 유시민, 김어준, 최욱 같은 스피커들이 정치에 너무 깊숙히 개입하는 게 아닌가'라고 짚자, 송 의원은 \"언론은 관찰하고 조언하는 것인데 실제 플레이어가 돼서 직접 정치 세력화가 된 것은 상당히..."
   },
   {
+    "id": "431f18bdc5cba9637cfa4da9",
+    "title": "유시민 “李대통령 尹 닮아가고, 민주당은 망해간다”",
+    "summary": "유 작가는 이날 유튜브 '새날'에 출연해 “권력에 중독되면 타인의 말을 경청하지 않고 자신의 직관을... 유 작가는 민주당 공식 유튜브인 '민티07'과 청와대의 '대통령의 Y'도 강하게 비판했다. 그는 동물농장에서...",
+    "source_url": "https://www.ekn.kr/web/view.php?key=20261202029007513",
+    "link": "https://www.ekn.kr/web/view.php?key=20261202029007513",
+    "published": "2026-12-02T05:02:00+09:00",
+    "press_id": "ekn",
+    "source_name": "에너지경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T23:08:09+09:00",
+    "candidate_matches": {
+      "UCu1FzjrHosuKGvgIx8oBi8w": {
+        "kind": "short_name_ambiguous",
+        "terms": [
+          "새날"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "[공식] 새날"
+      },
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "[공식] 새날"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
     "id": "b9d7283523a3ec59a5497fcd",
     "title": "[데스크의 눈] 영크크와 늙크크",
     "summary": "올해 더불어민주당 전당대회를 앞두고 친명과 친청 지지층 사이에 ‘문조털래유’(문재인·조국·김어준·정청래·유시민), ‘한강새똥돼주길’(한준호·강득구·김민석·이동형·김용민·이언주·송영길)이라는 말이...",
@@ -8983,6 +10217,43 @@
     "dup_type": "독립 보도"
   },
   {
+    "id": "a251c1b0b63d1e3b83ec9ab1",
+    "title": "유시민 \"李대통령·與, 尹·국힘 닮아가…이대로면 총선 압승 내줄 것\"",
+    "summary": "유 작가는 1일 유튜브 채널 '새날'에 출연해 \"권력은 마약이다. 권력에 중독되면 타인의 말을 경청하지 않고... 유 작가는 민주당 공식 유튜브 채널 '민티07'을 \"김민석 대표의 관영 방송\", 청와대 유튜브 '대통령의 Y(와이)'를...",
+    "source_url": "https://www.fnnews.com/news/202612012319561667",
+    "link": "https://www.fnnews.com/news/202612012319561667",
+    "published": "2026-12-01T23:23:00+09:00",
+    "press_id": "fnnews",
+    "source_name": "파이낸셜뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T23:08:09+09:00",
+    "candidate_matches": {
+      "UCu1FzjrHosuKGvgIx8oBi8w": {
+        "kind": "short_name_ambiguous",
+        "terms": [
+          "새날"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "[공식] 새날"
+      },
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "[공식] 새날"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
     "id": "d47258375a47a157170b454a",
     "title": "검찰총장 권한 약화 공소청법 ‘공소취소’ 변수 되나",
     "summary": "하지만 김용민 더불어민주당 의원은 “검찰총장에게 그 권한을 주지 않겠다는 입법적 결단”이라며 수용하지 않았다. 반면 일선 검사의 권한은 강화됐다. 이전 검찰청법은 검사가 ‘소속 상급자’의 지휘·감독에 따른다고...",
@@ -9013,6 +10284,191 @@
       }
     ],
     "dup_type": "독립 보도"
+  },
+  {
+    "id": "6b934f8445220006fe5fd46f",
+    "title": "유시민 \"李대통령 尹 닮아가…최민희 징계는 민주당 망해가는 증상\"",
+    "summary": "유 작가는 이날 유튜브 채널 '새날'에 출연해 \"권력은 인간을 취하게 만드는 마약과 같다\"며 \"이 대통령은... 당 공식 유튜브 채널 등을 선전 수단에, 당 윤리심판원을 권력의 사냥개에 각각 비유했다. 또한 내부 비판을...",
+    "source_url": "https://www.newspim.com/news/view/20261201001395",
+    "link": "https://www.newspim.com/news/view/20261201001395",
+    "published": "2026-12-01T22:47:00+09:00",
+    "press_id": "newspim",
+    "source_name": "뉴스핌",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T23:08:09+09:00",
+    "candidate_matches": {
+      "UCu1FzjrHosuKGvgIx8oBi8w": {
+        "kind": "short_name_ambiguous",
+        "terms": [
+          "새날"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "[공식] 새날"
+      },
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "[공식] 새날"
+      }
+    ],
+    "dup_type": "같은 사건"
+  },
+  {
+    "id": "9af113c05624ebdd78d9b9cb",
+    "title": "유시민, 최민희 징계에 \"동물농장의 숙청…與 망해가는 증상\"[영상]",
+    "summary": "유 작가는 이날 유튜브 '새날'에 출연해 \"권력에 중독되면 타인의 말을 경청하지 않고 자신의 직관을... 당 공식 유튜브 '민티07'과 청와대 '대통령의 Y'는 소설 속 선동가 '스퀼러'에 빗대 \"민티07은 김민석의 관영 방송...",
+    "source_url": "https://www.nocutnews.co.kr/news/6615620?utm_source=naver&utm_medium=article&utm_campaign=20261202110436",
+    "link": "https://www.nocutnews.co.kr/news/6615620?utm_source=naver&utm_medium=article&utm_campaign=20261202110436",
+    "published": "2026-12-01T22:32:00+09:00",
+    "press_id": "nocutnews",
+    "source_name": "노컷뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T23:08:09+09:00",
+    "candidate_matches": {
+      "UCu1FzjrHosuKGvgIx8oBi8w": {
+        "kind": "short_name_ambiguous",
+        "terms": [
+          "새날"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "[공식] 새날"
+      },
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "[공식] 새날"
+      }
+    ],
+    "dup_type": "같은 사건"
+  },
+  {
+    "id": "898177e014b87aad7d5f52e3",
+    "title": "유시민 \"李대통령, 尹 닮아가\"…최민희 징계 \"與 망해가는 증상\"(종합)",
+    "summary": "유 작가는 이날 유튜브 '새날'에 출연해 \"권력에 중독되면 타인의 말을 경청하지 않고 자신의 직관을... 유 작가는 또 민주당의 공식 유튜브인 '민티07'과 청와대의 '대통령의 Y'를 두고 동물농장에서 나폴레옹의 선동가...",
+    "source_url": "https://www.yna.co.kr/view/AKR20261201185151001?input=1195m",
+    "link": "https://www.yna.co.kr/view/AKR20261201185151001?input=1195m",
+    "published": "2026-12-01T21:49:00+09:00",
+    "press_id": "yna",
+    "source_name": "연합뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T23:08:09+09:00",
+    "candidate_matches": {
+      "UCu1FzjrHosuKGvgIx8oBi8w": {
+        "kind": "short_name_ambiguous",
+        "terms": [
+          "새날"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "[공식] 새날"
+      },
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "[공식] 새날"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "b9c18c24a797a14f2bcd9012",
+    "title": "“민주당 망해가”… 유시민 또 독설",
+    "summary": "뉴시스 유 작가는 1일 유튜브 ‘새날’에 출연해 최 최고위원의 당원권 정지 2년 징계를 두고 “민주당이... 민주당 공식 유튜브 방송 ‘민티07’에 대해서는 “김 대표의 관영 방송”이라고 비판했다. 비판은 이...",
+    "source_url": "https://www.segye.com/newsView/20261201519741?OutUrl=naver",
+    "link": "https://www.segye.com/newsView/20261201519741?OutUrl=naver",
+    "published": "2026-12-01T21:21:00+09:00",
+    "press_id": "segye",
+    "source_name": "세계일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T23:08:09+09:00",
+    "candidate_matches": {
+      "UCu1FzjrHosuKGvgIx8oBi8w": {
+        "kind": "short_name_ambiguous",
+        "terms": [
+          "새날"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "[공식] 새날"
+      },
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "[공식] 새날"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "9856c15fea83b4ac3d11ffd2",
+    "title": "유시민, 최민희 징계에 \"與 망해가는 증상…윤리심판원은 사냥개\"",
+    "summary": "유시민 작가 (사진=뉴시스) 유 작가는 이날 유튜브 ‘새날’에 출연해 “동물농장을 보면 지금 민주당과... 유 작가는 민주당의 공식 유튜브인 ‘민티07’과 청와대의 ‘대통령의 Y’를 두고 동물농장에서 나폴레옹의...",
+    "source_url": "https://www.edaily.co.kr/News/Read?newsId=04690406645674256&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "link": "https://www.edaily.co.kr/News/Read?newsId=04690406645674256&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "published": "2026-12-01T20:41:00+09:00",
+    "press_id": "edaily",
+    "source_name": "이데일리",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T23:08:09+09:00",
+    "candidate_matches": {
+      "UCu1FzjrHosuKGvgIx8oBi8w": {
+        "kind": "short_name_ambiguous",
+        "terms": [
+          "새날"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "[공식] 새날"
+      },
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "[공식] 새날"
+      }
+    ],
+    "dup_type": "같은 사건"
   },
   {
     "id": "020157fa9d4347af1d29d7ce",
@@ -9050,6 +10506,228 @@
       "checked_at": "2026-12-06T16:45:45+09:00",
       "state": "not_verified"
     }
+  },
+  {
+    "id": "74363b3cb607e8a6e13f3b16",
+    "title": "유시민 \"이 대통령 점점 윤석열 닮아가‥최민희 징계는 숙청\"",
+    "summary": "유 작가는 오늘 유튜브 채널 '새날'에서 \"이재명 대통령도 문제가 심각하다\"며, \"이재명 대통령은 점점 더... 그러면서 민주당과 청와대의 공식 유튜브 채널을 동물농장에서 독재자의 선동가 역할을 하는 스퀼러에 비유해...",
+    "source_url": "https://imnews.imbc.com/news/2026/politics/article/6870134_36911.html",
+    "link": "https://imnews.imbc.com/news/2026/politics/article/6870134_36911.html",
+    "published": "2026-12-01T20:30:00+09:00",
+    "press_id": "mbc",
+    "source_name": "MBC",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T23:08:09+09:00",
+    "candidate_matches": {
+      "UCu1FzjrHosuKGvgIx8oBi8w": {
+        "kind": "short_name_ambiguous",
+        "terms": [
+          "새날"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "[공식] 새날"
+      },
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "[공식] 새날"
+      }
+    ],
+    "dup_type": "같은 사건"
+  },
+  {
+    "id": "c68454d06f75dc6a63d8d54e",
+    "title": "유시민, 최민희 징계에 \"민주당이 망해가는 많은 증상 중 하나\"",
+    "summary": "유 작가는 1일 유튜브 채널 '새날'에 출연해 \"최민희 의원에게 2년 당원권 정지를 하고 이런 것은 별게 아니다.... 아울러 유 작가는 이재명 대통령의 유튜브 방송 '대통령의 와이(Y)', 민주당 공식 유튜브 채널 '민티07'을 \"관영...",
+    "source_url": "https://www.newsis.com/view/NISX20261201_0003891426",
+    "link": "https://www.newsis.com/view/NISX20261201_0003891426",
+    "published": "2026-12-01T20:03:00+09:00",
+    "press_id": "newsis",
+    "source_name": "뉴시스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T23:08:09+09:00",
+    "candidate_matches": {
+      "UCu1FzjrHosuKGvgIx8oBi8w": {
+        "kind": "short_name_ambiguous",
+        "terms": [
+          "새날"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "[공식] 새날"
+      },
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "[공식] 새날"
+      }
+    ],
+    "dup_type": "같은 사건"
+  },
+  {
+    "id": "149198deec7ce3bb23d48a51",
+    "title": "유시민, 최민희 징계에 '동물농장' 꺼내며 \"與 망해가는 증상\"",
+    "summary": "유 작가는 이날 유튜브 '새날'에 출연해 \"동물농장을 보면 지금 민주당과 청와대에서 벌어지는 일의... 유 작가는 또 민주당의 공식 유튜브인 '민티07'과 청와대의 '대통령의 Y'를 두고 동물농장에서 나폴레옹의 선동가...",
+    "source_url": "https://www.yna.co.kr/view/AKR20261201185100001?input=1195m",
+    "link": "https://www.yna.co.kr/view/AKR20261201185100001?input=1195m",
+    "published": "2026-12-01T20:03:00+09:00",
+    "press_id": "yna",
+    "source_name": "연합뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T23:08:09+09:00",
+    "candidate_matches": {
+      "UCu1FzjrHosuKGvgIx8oBi8w": {
+        "kind": "short_name_ambiguous",
+        "terms": [
+          "새날"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "[공식] 새날"
+      },
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "[공식] 새날"
+      }
+    ],
+    "dup_type": "같은 사건"
+  },
+  {
+    "id": "2098184c60d3b2cbd08be52a",
+    "title": "\"망하는 길로 가는 민주당\"…'최민희 징계' 직격한 유시민",
+    "summary": "유 작가는 이날 유튜브 채널 '새날'에 출연해 최 최고위원이 당원자격정지 2년 처분을 받은 것과 관련해... 민주당 공식 유튜브 채널 '민티07'을 두고는 \"김민석의 관영 방송\"이라고 규정했다. 그러면서 \"이것을 전부 합치면...",
+    "source_url": "https://www.hankyung.com/article/2026120128837",
+    "link": "https://www.hankyung.com/article/2026120128837",
+    "published": "2026-12-01T19:56:00+09:00",
+    "press_id": "hankyung",
+    "source_name": "한국경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T23:08:09+09:00",
+    "candidate_matches": {
+      "UCu1FzjrHosuKGvgIx8oBi8w": {
+        "kind": "short_name_ambiguous",
+        "terms": [
+          "새날"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "[공식] 새날"
+      },
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "[공식] 새날"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "fa2f91b6abc9e13b2e9c5613",
+    "title": "유시민 \"이 대통령 윤석열 닮아가\"... 최민희 징계엔 \"민주당 망해가는...",
+    "summary": "유시민 \"최민희 숙청은 트로츠키 숙청과 같아\" 유 작가는 이날 유튜브 채널 '새날'에 출연해 \"권력에 중독되면... 당 공식 유튜브 채널인 '민주당TV'는 소설 속 선전 담당 돼지 '스퀄러'에 빗대 \"스퀄러로 여론을 선동하고 개로...",
+    "source_url": "https://www.hankookilbo.com/news/article/A2026120118580003732?did=NA",
+    "link": "https://www.hankookilbo.com/news/article/A2026120118580003732?did=NA",
+    "published": "2026-12-01T19:36:00+09:00",
+    "press_id": "hankookilbo",
+    "source_name": "한국일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T23:08:09+09:00",
+    "candidate_matches": {
+      "UCu1FzjrHosuKGvgIx8oBi8w": {
+        "kind": "short_name_ambiguous",
+        "terms": [
+          "새날"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "[공식] 새날"
+      },
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "[공식] 새날"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "2c49b1024c96a29f2220ab8e",
+    "title": "유시민 “최민희 숙청한 윤리심판원은 개... 잘 정리? 대통령이 남말하...",
+    "summary": "유씨는 이날 오후 유튜브 방송 ‘새날’에 출연해 이재명 정부와 더불어민주당의 상황을 조지 오웰의 소설... 그는 이재명 대통령이 출연하는 유튜브 ‘대통령의 Y’와 민주당의 공식 유튜브 방송인 ‘민티07’ 등에...",
+    "source_url": "https://www.chosun.com/politics/politics_general/2026/12/01/DQUK2O5A6NHGXKOSVJXZ5RXTOU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+    "link": "https://www.chosun.com/politics/politics_general/2026/12/01/DQUK2O5A6NHGXKOSVJXZ5RXTOU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+    "published": "2026-12-01T19:29:00+09:00",
+    "press_id": "chosun",
+    "source_name": "조선일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T23:08:09+09:00",
+    "candidate_matches": {
+      "UCu1FzjrHosuKGvgIx8oBi8w": {
+        "kind": "short_name_ambiguous",
+        "terms": [
+          "새날"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "[공식] 새날"
+      },
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "[공식] 새날"
+      }
+    ],
+    "dup_type": "독립 보도"
   },
   {
     "id": "21c8a9274303ef8fd6297b67",
@@ -9125,6 +10803,43 @@
       "checked_at": "2026-12-06T16:45:46+09:00",
       "state": "not_verified"
     }
+  },
+  {
+    "id": "6e8c2931d64ece09da47432e",
+    "title": "유시민, 최민희 징계에 \"민주당 망해가는 증상\"",
+    "summary": "유 작가는 이날 유튜브 '새날'에 출연해 “최민희 의원을 2년 당원권 정지한 것은 본인에게는 큰 일인데... 민주당의 공식 유튜브 방송인 ‘민티07’도 소설 속 돼지 ‘스퀼러’에 비유하면서 “이것을 전부 합치면 스퀼러”...",
+    "source_url": "https://news.tvchosun.com/site/data/html_dir/2026/12/01/2026120190277.html",
+    "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/01/2026120190277.html",
+    "published": "2026-12-01T19:00:00+09:00",
+    "press_id": "tvchosun",
+    "source_name": "TV조선",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T23:08:09+09:00",
+    "candidate_matches": {
+      "UCu1FzjrHosuKGvgIx8oBi8w": {
+        "kind": "short_name_ambiguous",
+        "terms": [
+          "새날"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "[공식] 새날"
+      },
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "[공식] 새날"
+      }
+    ],
+    "dup_type": "같은 사건"
   },
   {
     "id": "a97b303d432510c5d653d109",
@@ -9248,6 +10963,43 @@
         "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
         "kind": "host",
         "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "0fbc79426905ea4f5c529c65",
+    "title": "유시민, 최민희 징계에 “민주당 망해가는 증상…윤심원은 개”",
+    "summary": "유 작가는 1일 유튜브 방송 새날에 출연해 “최민희 의원을 2년 당원권 정지한 것은 최민희한테는 큰일인데... 민주당의 공식 유튜브 방송인 ‘민티07’ 등도 소설 속 돼지 ‘스퀼러’에 비유했다. 스퀼러는 나폴레옹의...",
+    "source_url": "https://www.sedaily.com/article/20121423?ref=naver",
+    "link": "https://www.sedaily.com/article/20121423?ref=naver",
+    "published": "2026-12-01T17:53:00+09:00",
+    "press_id": "sedaily",
+    "source_name": "서울경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T23:08:09+09:00",
+    "candidate_matches": {
+      "UCu1FzjrHosuKGvgIx8oBi8w": {
+        "kind": "short_name_ambiguous",
+        "terms": [
+          "새날"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "[공식] 새날"
+      },
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "[공식] 새날"
       }
     ],
     "dup_type": "독립 보도"
@@ -9399,6 +11151,43 @@
         "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
         "kind": "host",
         "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "7f9a74f6f8cd2f38fb3f3b0b",
+    "title": "'국빈' 김정은 베이징 도착...시진핑 영접받을까 [정치 ON]",
+    "summary": "그러니까 국빈이라 하면 인민대회당 앞에서 공식 환영식도 합니다마는 그리고 의장대 사열도 하죠. 그리고... 저 유튜브가 새날이라고 어제 최민희 의원이 출연했던 것과 같은 채널인데요. 저는 유튜브 정치가 사실 어찌...",
+    "source_url": "https://www.ytn.co.kr/_ln/0101_202612011635276791",
+    "link": "https://www.ytn.co.kr/_ln/0101_202612011635276791",
+    "published": "2026-12-01T16:35:00+09:00",
+    "press_id": "ytn",
+    "source_name": "YTN",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T23:08:09+09:00",
+    "candidate_matches": {
+      "UCu1FzjrHosuKGvgIx8oBi8w": {
+        "kind": "short_name_ambiguous",
+        "terms": [
+          "새날"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "[공식] 새날"
+      },
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "[공식] 새날"
       }
     ],
     "dup_type": "독립 보도"
