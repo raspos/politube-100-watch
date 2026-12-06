@@ -7,7 +7,11 @@ from .common import DATA, channels, load, now, day, save, safe_url, status
 from .collect_news import upstream, verified_outlet
 from .news_volume_scope import SELECTION_ID
 
-BODY = re.compile(r'(?:^|[\s_-])(?:article[-_]?(?:body|text|txt|content)|news[-_]?(?:body|text|content)|article-view-content-div|newsct_article)(?:$|[\s_-])', re.I)
+BODY = re.compile(
+    r'(?:^|[\s_-])(?:article[-_]?(?:body|text|txt|content)|news[-_]?(?:body|text|content)'
+    r'|article-view-content-div|newsct_article|article-end-body|cmadcontent|jose_news_view)(?:$|[\s_-])',
+    re.I,
+)
 
 class BodyParser(HTMLParser):
     def __init__(self):

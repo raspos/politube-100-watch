@@ -11,7 +11,7 @@ import sys
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from pipeline.common import DATA, ROOT, KST, channels, day, digest, load, now, save, status
+from pipeline.common import DATA, ROOT, KST, channels, day, digest, load, now, safe_url, save, status
 from pipeline.metrics import article_matches
 from pipeline.news_volume_scope import SELECTION_ID
 from bokwatch import dedupe
@@ -46,8 +46,13 @@ def normalise(item, matcher, clean):
             return None
     except (ValueError, TypeError):
         return None
+    # Some search results still use HTTP for established press hosts. Preserve
+    # the collected identifier while opening the source on the same HTTPS host.
+    source_url = 'https://' + link[len('http://'):] if link.startswith('http://') else link
+    if not safe_url(source_url):
+        return None
     return {'id': digest(link), 'title': clean(item.get('title', '')), 'summary': clean(item.get('description') or item.get('summary', ''))[:250],
-            'source_url': link, 'link': link, 'published': ts.astimezone(KST).isoformat(),
+            'source_url': source_url, 'link': link, 'published': ts.astimezone(KST).isoformat(),
             'press_id': outlet['id'], 'source_name': outlet['name'], 'channel_ids': [],
             'candidate_channel_ids': [], 'verification_status': 'pending', 'collected_at': now()}
 
@@ -56,8 +61,14 @@ def merge(old, new):
     for a in new:
         if a['id'] not in out:
             out[a['id']] = a
-        elif out[a['id']].get('verification_status') == 'pending' and not out[a['id']].get('summary'):
-            out[a['id']]['summary'] = a.get('summary', '')
+            continue
+        previous = out[a['id']]
+        if previous.get('verification_status') == 'pending':
+            if not previous.get('summary'):
+                previous['summary'] = a.get('summary', '')
+            previous_url = previous.get('source_url', '')
+            if previous_url.startswith('http://') and a.get('source_url') == 'https://' + previous_url[len('http://'):]:
+                previous['source_url'] = a['source_url']
     articles = list(out.values())
     dedupe.mark(articles)
     return sorted(articles, key=lambda a: a['published'], reverse=True)

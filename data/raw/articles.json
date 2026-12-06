@@ -1715,11 +1715,13 @@
     "published": "2026-12-05T21:51:00+09:00",
     "press_id": "hankookilbo",
     "source_name": "한국일보",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
     "candidate_channel_ids": [
       "UCu1FzjrHosuKGvgIx8oBi8w"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-06T23:09:06+09:00",
     "candidate_matches": {
       "UCu1FzjrHosuKGvgIx8oBi8w": {
@@ -1742,10 +1744,19 @@
       "state": "not_verified"
     },
     "volume_original_review": {
-      "checked_at": "2026-12-06T23:10:23+09:00",
+      "checked_at": "2026-12-06T23:16:29+09:00",
       "method": "search-literal-program-original-v1",
-      "state": "unavailable"
-    }
+      "state": "verified",
+      "channel_ids": [
+        "UCu1FzjrHosuKGvgIx8oBi8w"
+      ],
+      "original_body_sha256": "0ed3279dc69dff7538b82db88c4d6350b655b12bc84fad13b57000133b81bb59"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T23:16:29+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "0ed3279dc69dff7538b82db88c4d6350b655b12bc84fad13b57000133b81bb59",
+    "mention_kind": "channel_name"
   },
   {
     "id": "9a0d48589d7b1d55f579dd93",
@@ -2403,16 +2414,18 @@
   {
     "id": "649b38db56e9f1f7da20f062",
     "title": "\"덮고 갈 수 없다\"는 정청래…중진들 중재에도 민주당 갈등 '평행선'",
-    "source_url": "http://www.joseilbo.com/news/news_read.php?uid=581170&class=32&grp=",
+    "source_url": "https://www.joseilbo.com/news/news_read.php?uid=581170&class=32&grp=",
     "link": "http://www.joseilbo.com/news/news_read.php?uid=581170&class=32&grp=",
     "published": "2026-12-05T10:14:00+09:00",
     "press_id": "joseilbo",
     "source_name": "조세일보",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
     "candidate_channel_ids": [
       "UCu1FzjrHosuKGvgIx8oBi8w"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-05T18:05:17+09:00",
     "retrieved_queries": [
       "새날"
@@ -2463,7 +2476,21 @@
     },
     "pilot_only": true,
     "dup_type": "독립 보도",
-    "summary": "정청래 전 민주당 대표는 4일 유튜브 채널 '새날'에 출연해 김민석 대표와의 갈등을 해소하기 위해서는 먼저 전당대회 과정에서 제기된 의혹에 대한 책임 있는 사과가 이뤄져야 한다고 주장했다. 정 전 대표는 고 노무현 전..."
+    "summary": "정청래 전 민주당 대표는 4일 유튜브 채널 '새날'에 출연해 김민석 대표와의 갈등을 해소하기 위해서는 먼저 전당대회 과정에서 제기된 의혹에 대한 책임 있는 사과가 이뤄져야 한다고 주장했다. 정 전 대표는 고 노무현 전...",
+    "volume_original_review": {
+      "checked_at": "2026-12-06T23:19:41+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCu1FzjrHosuKGvgIx8oBi8w"
+      ],
+      "original_body_sha256": "09110359741a2a9b2f80584ae966c989bec10bda570fc1cee4393fa84e1c7b85"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T23:19:41+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "09110359741a2a9b2f80584ae966c989bec10bda570fc1cee4393fa84e1c7b85",
+    "mention_kind": "channel_name"
   },
   {
     "id": "bae5fad567ec587181355342",
@@ -2474,11 +2501,13 @@
     "published": "2026-12-05T10:10:00+09:00",
     "press_id": "ytn",
     "source_name": "YTN",
-    "channel_ids": [],
+    "channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
     "candidate_channel_ids": [
       "UC0M-_02RJqMlGTKUjF1WhJg"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-06T11:23:41+09:00",
     "candidate_matches": {
       "UC0M-_02RJqMlGTKUjF1WhJg": {
@@ -2506,10 +2535,19 @@
       "state": "not_verified"
     },
     "volume_original_review": {
-      "checked_at": "2026-12-06T23:10:58+09:00",
+      "checked_at": "2026-12-06T23:16:29+09:00",
       "method": "search-literal-program-original-v1",
-      "state": "unavailable"
-    }
+      "state": "verified",
+      "channel_ids": [
+        "UC0M-_02RJqMlGTKUjF1WhJg"
+      ],
+      "original_body_sha256": "75cb33df47cdd1981b581bb573ddb1a9f1681b8d5d9d0904ee9f73bc2c89117f"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T23:16:29+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "75cb33df47cdd1981b581bb573ddb1a9f1681b8d5d9d0904ee9f73bc2c89117f",
+    "mention_kind": "channel_name"
   },
   {
     "id": "e1ea46b0cffccdc930348c92",
@@ -2953,11 +2991,14 @@
     "published": "2026-12-05T06:26:00+09:00",
     "press_id": "ytn",
     "source_name": "YTN",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw",
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
     "candidate_channel_ids": [
       "UCAAvO0ehWox1bbym3rXKBZw"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-05T18:05:17+09:00",
     "retrieved_queries": [
       "김어준",
@@ -3017,10 +3058,20 @@
       "state": "not_verified"
     },
     "volume_original_review": {
-      "checked_at": "2026-12-06T23:10:25+09:00",
+      "checked_at": "2026-12-06T23:16:29+09:00",
       "method": "search-literal-program-original-v1",
-      "state": "unavailable"
-    }
+      "state": "verified",
+      "channel_ids": [
+        "UCAAvO0ehWox1bbym3rXKBZw",
+        "UCu1FzjrHosuKGvgIx8oBi8w"
+      ],
+      "original_body_sha256": "1066bc0037c56710adb5bd7071571d67e5983d91bc6df77ccce5dde2369f110c"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T23:16:29+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "1066bc0037c56710adb5bd7071571d67e5983d91bc6df77ccce5dde2369f110c",
+    "mention_kind": "channel_name"
   },
   {
     "id": "a9c9b9153f718d06bfcc004f",
@@ -3031,11 +3082,11 @@
     "press_id": "joongang",
     "source_name": "중앙일보",
     "channel_ids": [
+      "UC8SZ88GQa9XWwZxLNibO3ug",
       "UCAAvO0ehWox1bbym3rXKBZw",
       "UCMYhq9OyGI5UEz_NTAoHY7A",
-      "UCljnbFCt-4doBr7wtEIIbbw",
       "UCgOLQwRv1r2m9mhE1tfsn3Q",
-      "UC8SZ88GQa9XWwZxLNibO3ug"
+      "UCljnbFCt-4doBr7wtEIIbbw"
     ],
     "candidate_channel_ids": [
       "UCAAvO0ehWox1bbym3rXKBZw"
@@ -3109,9 +3160,17 @@
       "state": "not_verified"
     },
     "volume_original_review": {
-      "checked_at": "2026-12-06T23:10:38+09:00",
+      "checked_at": "2026-12-06T23:14:20+09:00",
       "method": "search-literal-program-original-v1",
-      "state": "unavailable"
+      "state": "verified",
+      "channel_ids": [
+        "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "UCAAvO0ehWox1bbym3rXKBZw",
+        "UCljnbFCt-4doBr7wtEIIbbw",
+        "UC8SZ88GQa9XWwZxLNibO3ug",
+        "UCgOLQwRv1r2m9mhE1tfsn3Q"
+      ],
+      "original_body_sha256": "2b656ccf2c542755b75ea2f86907f5663d2be0d26754f7aa9f968e3eaddb7898"
     }
   },
   {

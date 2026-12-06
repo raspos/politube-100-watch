@@ -132,32 +132,44 @@
       "UCxvU6bRtYhNLvZleAIGa-FQ",
       "UCzQJmmpZjqzJe96CwlrwlHQ"
     ],
-    "review_complete": false,
-    "pending_articles": 5,
+    "review_complete": true,
+    "pending_articles": 0,
     "channel_article_ids": {
+      "UC0M-_02RJqMlGTKUjF1WhJg": [
+        "bae5fad567ec587181355342"
+      ],
       "UC8SZ88GQa9XWwZxLNibO3ug": [
-        "33a25a0122c8c814a7ebcb64"
+        "33a25a0122c8c814a7ebcb64",
+        "a9c9b9153f718d06bfcc004f"
       ],
       "UCAAvO0ehWox1bbym3rXKBZw": [
+        "1bb15cd96afc249ce4ac496b",
         "33a25a0122c8c814a7ebcb64",
         "718bc2915f8cb7c0aec3b661",
         "8441bff42463ab50363c6a61",
-        "9ee18a449bd3ecd93cacb0b0"
+        "9ee18a449bd3ecd93cacb0b0",
+        "a9c9b9153f718d06bfcc004f"
       ],
       "UCMYhq9OyGI5UEz_NTAoHY7A": [
-        "33a25a0122c8c814a7ebcb64"
+        "33a25a0122c8c814a7ebcb64",
+        "a9c9b9153f718d06bfcc004f"
       ],
       "UCgOLQwRv1r2m9mhE1tfsn3Q": [
-        "33a25a0122c8c814a7ebcb64"
+        "33a25a0122c8c814a7ebcb64",
+        "a9c9b9153f718d06bfcc004f"
       ],
       "UCljnbFCt-4doBr7wtEIIbbw": [
-        "33a25a0122c8c814a7ebcb64"
+        "33a25a0122c8c814a7ebcb64",
+        "a9c9b9153f718d06bfcc004f"
       ],
       "UCu1FzjrHosuKGvgIx8oBi8w": [
+        "0235d6ae913028a5154e2acd",
         "17165a0f422acad3e66f07de",
+        "1bb15cd96afc249ce4ac496b",
         "2377024e7cb7ddbced822ba5",
         "3aacfb5c57a19ded10cec118",
         "4cbca9591fbd849533202591",
+        "649b38db56e9f1f7da20f062",
         "c818f5fca94b5acf20b36e72"
       ]
     }

@@ -149,3 +149,10 @@ class ExtractorTest(unittest.TestCase):
         html += '<div class="related-stories">유튜브 채널 백브리핑</div></article>'
         body, _ = original_body(html)
         self.assertNotIn('백브리핑', body)
+
+    def test_verified_publisher_body_containers(self):
+        content = '정치 현장 방송 관련 기사 본문입니다. ' * 8
+        for attr in ('class="article-end-body end-body"', 'id="CmAdContent" class="paragraph"', 'id="jose_news_view" class="viewpage_txt"'):
+            body, method = original_body(f'<div {attr}>{content}</div><footer>다른 기사</footer>')
+            self.assertEqual(method, 'explicit_article_body_v2')
+            self.assertEqual(body, content.strip())
