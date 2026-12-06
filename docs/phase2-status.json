@@ -1,12 +1,12 @@
 {
   "as_of": "2026-12-06",
-  "built_at": "2026-12-06T12:48:16+09:00",
+  "built_at": "2026-12-06T14:22:15+09:00",
   "channels": 100,
   "target": 100,
   "orientations": {
-    "progressive": 21,
+    "progressive": 22,
     "conservative": 42,
-    "unclassified": 37
+    "unclassified": 36
   },
   "identity_verified": 100,
   "external_subscriber_observations": 100,
@@ -114,8 +114,8 @@
     "quotes": {
       "state": "ok",
       "message": "검증 3건 · 후보 1196건 비공개 검토 대기",
-      "checked_at": "2026-12-06T12:48:15+09:00",
-      "last_success_at": "2026-12-06T12:48:15+09:00"
+      "checked_at": "2026-12-06T14:22:15+09:00",
+      "last_success_at": "2026-12-06T14:22:15+09:00"
     },
     "news_review": {
       "state": "ok",
@@ -126,8 +126,8 @@
   },
   "site_url": "https://politube.databrew.co.kr/",
   "history_since_2024_available": false,
-  "source_commit": "953437e26abfa2929e8ec0fc3cbf13d517040f40",
-  "workflow_run_url": "https://github.com/raspos/politube-100-watch/actions/runs/47605019438",
+  "source_commit": "677c640df47d3c5bdf079a6e5302c39c2ccb47c7",
+  "workflow_run_url": "https://github.com/raspos/politube-100-watch/actions/runs/47612728031",
   "youtube_collection": {
     "checked_at": "2026-12-06T12:48:14+09:00",
     "authentication_verified": true,
@@ -165,20 +165,23 @@
     "default_daily_quota_reference": 10000,
     "project_remaining_quota": null,
     "quota_note": "응답으로 남은 프로젝트 할당량은 확인할 수 없음. Cloud Console에서 별도 확인.",
-    "cross_owner_statistic_totals_published": false
+    "cross_owner_statistic_totals_published": true
   },
   "youtube_policy": {
-    "observation_window_days": 21,
+    "observation_window_days": 358,
     "state_artifact_retention_days": 7,
-    "cross_owner_aggregates_enabled": false,
-    "derived_metrics_enabled": false,
-    "long_term_authorization": false,
+    "max_total_retention_days": 365,
+    "cross_owner_aggregates_enabled": true,
+    "derived_metrics_enabled": true,
+    "long_term_authorization": true,
+    "approval_status": "user_confirmed",
+    "confirmation_date": "2026-12-06",
+    "confirmation_source": "service_owner_confirmation",
     "source_url": "https://developers.google.com/youtube/terms/developer-policies#handling-youtube-data-and-content",
-    "reason": "채널별 API 원수치만 표시 · 소유자 승인 없는 장기 보존·합산·파생 지표 보류"
+    "reason": "운영자가 확인한 예외 승인 범위 적용"
   },
   "unresolved": [
     "진보·보수 각 50개 분류 목표 미충족",
-    "API 장기보존·합산·파생 지표의 별도 승인",
     "Playboard 과거 자료·재이용 권한",
     "직전 기간 완전성·NMI 분모와 기준 기간"
   ]
