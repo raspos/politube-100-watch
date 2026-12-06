@@ -1,13 +1,13 @@
 {
-  "as_of": "2026-12-06",
+  "as_of": "2026-12-07",
   "youtube_as_of": "2026-12-06",
-  "built_at": "2026-12-06T23:21:11+09:00",
+  "built_at": "2026-12-07T00:48:09+09:00",
   "channels": 100,
   "target": 100,
   "orientations": {
-    "progressive": 29,
-    "conservative": 50,
-    "unclassified": 21
+    "progressive": 30,
+    "conservative": 48,
+    "unclassified": 22
   },
   "identity_verified": 100,
   "external_subscriber_observations": 100,
@@ -15,12 +15,244 @@
   "youtube_api_view_channels": 100,
   "news_records": 1782,
   "news_unique_after_dedupe": 1643,
-  "verified_articles": 80,
-  "verified_quotes": 21,
-  "pending_articles": 1561,
+  "verified_articles": 81,
+  "verified_quotes": 22,
+  "pending_articles": 1560,
+  "quote_backlog": {
+    "schema_version": 2,
+    "scope": "naver_title_summary_candidates",
+    "total_candidates": 1293,
+    "article_count": 918,
+    "archive_published": 22,
+    "pending": 1051,
+    "states": {
+      "published_verified": 4,
+      "duplicate_noncanonical_source": 238,
+      "source_unavailable": 4,
+      "original_direct_report_not_found": 20,
+      "model_checked_awaiting_verification": 2,
+      "original_awaiting_model": 16,
+      "original_unreviewed": 1009
+    },
+    "note": "검색 제목·요약 후보의 검토 상태 · 원문 직접 인용 후보 미확인은 현 규칙의 대조 결과",
+    "checked_at": "2026-12-07T00:48:09+09:00"
+  },
+  "quote_holdout": {
+    "evaluated_at": "2026-12-07T00:38:58+09:00",
+    "article_count": 100,
+    "reviewable_articles": 79,
+    "positive_cases": 6,
+    "model_cases": 60,
+    "press_count": 22,
+    "holdout_start": "2024-01-02T15:01:00+09:00",
+    "holdout_end": "2026-11-24T16:00:00+09:00",
+    "sampling": "article-v1-pre-phase3-events-4-periods-program-vs-name",
+    "reference": "GPT-6.2 Sol separate AI review; no human review",
+    "rule_version": "literal-news-quote-v3",
+    "models": {
+      "gemini": "gemini-3.5-flash-lite",
+      "openai": "gpt-5.4-nano"
+    },
+    "results": {
+      "gemini": {
+        "publication_precision": {
+          "numerator": 6,
+          "denominator": 10,
+          "rate": 0.6,
+          "wilson_95": [
+            0.31267376973365824,
+            0.8318196702937638
+          ]
+        },
+        "publication_recall": {
+          "numerator": 6,
+          "denominator": 6,
+          "rate": 1.0,
+          "wilson_95": [
+            0.6096657120978346,
+            1
+          ]
+        },
+        "speaker_accuracy": {
+          "numerator": 6,
+          "denominator": 6,
+          "rate": 1.0,
+          "wilson_95": [
+            0.6096657120978346,
+            1
+          ]
+        },
+        "published_original_exact": {
+          "numerator": 10,
+          "denominator": 10,
+          "rate": 1.0,
+          "wilson_95": [
+            0.7224672001371107,
+            0.9999999999999999
+          ]
+        },
+        "relevance_precision": {
+          "numerator": 18,
+          "denominator": 18,
+          "rate": 1.0,
+          "wilson_95": [
+            0.8241207763533425,
+            1
+          ]
+        },
+        "relevance_recall": {
+          "numerator": 18,
+          "denominator": 55,
+          "rate": 0.32727272727272727,
+          "wilson_95": [
+            0.21813065595168937,
+            0.45896776443421317
+          ]
+        }
+      },
+      "openai": {
+        "publication_precision": {
+          "numerator": 1,
+          "denominator": 7,
+          "rate": 0.14285714285714285,
+          "wilson_95": [
+            0.02567962434474355,
+            0.5131278292743189
+          ]
+        },
+        "publication_recall": {
+          "numerator": 1,
+          "denominator": 6,
+          "rate": 0.16666666666666666,
+          "wilson_95": [
+            0.030053369748306635,
+            0.5635028221864702
+          ]
+        },
+        "speaker_accuracy": {
+          "numerator": 1,
+          "denominator": 6,
+          "rate": 0.16666666666666666,
+          "wilson_95": [
+            0.030053369748306635,
+            0.5635028221864702
+          ]
+        },
+        "published_original_exact": {
+          "numerator": 7,
+          "denominator": 7,
+          "rate": 1.0,
+          "wilson_95": [
+            0.6456695649333126,
+            1
+          ]
+        },
+        "relevance_precision": {
+          "numerator": 10,
+          "denominator": 12,
+          "rate": 0.8333333333333334,
+          "wilson_95": [
+            0.5519691377470266,
+            0.9530348578161463
+          ]
+        },
+        "relevance_recall": {
+          "numerator": 10,
+          "denominator": 55,
+          "rate": 0.18181818181818182,
+          "wilson_95": [
+            0.10187670434449676,
+            0.3033045963663764
+          ]
+        }
+      },
+      "consensus": {
+        "publication_precision": {
+          "numerator": 1,
+          "denominator": 2,
+          "rate": 0.5,
+          "wilson_95": [
+            0.09453120573423074,
+            0.9054687942657693
+          ]
+        },
+        "publication_recall": {
+          "numerator": 1,
+          "denominator": 6,
+          "rate": 0.16666666666666666,
+          "wilson_95": [
+            0.030053369748306635,
+            0.5635028221864702
+          ]
+        },
+        "speaker_accuracy": {
+          "numerator": 1,
+          "denominator": 6,
+          "rate": 0.16666666666666666,
+          "wilson_95": [
+            0.030053369748306635,
+            0.5635028221864702
+          ]
+        },
+        "published_original_exact": {
+          "numerator": 2,
+          "denominator": 2,
+          "rate": 1.0,
+          "wilson_95": [
+            0.34238022750665303,
+            1
+          ]
+        }
+      }
+    },
+    "explicit_spoken_date_accuracy": {
+      "numerator": 0,
+      "denominator": 6,
+      "rate": 0.0,
+      "wilson_95": [
+        2.7755575615628914e-17,
+        0.3903342879021653
+      ]
+    },
+    "duplicate_merge_accuracy": null,
+    "duplicate_evaluation_limitation": "One reference utterance per stratified article; positive repeat-event pairs were not separately annotated.",
+    "estimated_usage_usd": 0.4381236,
+    "measured_models_usd": 0.0770456,
+    "measured_models_usd_per_correct_public_quote": 0.0770456,
+    "uncertain_usage_calls": 0,
+    "limitations": "One sampled quotation per article. Counts/accuracy are conditional on accessible originals and AI reference. The 95% Wilson intervals are descriptive for this sample.",
+    "publication_threshold_changed": false
+  },
+  "quote_auto_publication": false,
+  "quote_operations": [],
+  "archive_quotes": {
+    "count": 1,
+    "start": "2026-01-26T16:27:00+09:00",
+    "end": "2026-01-26T16:27:00+09:00"
+  },
+  "search_pages": {
+    "channels": 100,
+    "people": 8,
+    "quotes": 22
+  },
+  "weekly": {
+    "status": "awaiting_observations",
+    "period": {
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "timezone": "Asia/Seoul",
+      "measurement_end_date": "2026-12-07"
+    },
+    "coverage": {
+      "channels": 100,
+      "view_channels": 0,
+      "subscriber_channels": 0,
+      "news_days": 0
+    }
+  },
   "news": {
-    "daily": 4,
-    "days7": 59,
+    "daily": 0,
+    "days7": 57,
     "days30": 75,
     "change30": null,
     "outlets30": 23,
@@ -29,8 +261,8 @@
     "scope": "reviewed_keyword_search_sample",
     "groups": {
       "progressive": {
-        "daily": 3,
-        "days7": 46,
+        "daily": 0,
+        "days7": 44,
         "days30": 62,
         "change30": null,
         "outlets30": 21,
@@ -39,9 +271,9 @@
         "scope": "reviewed_keyword_search_sample"
       },
       "conservative": {
-        "daily": 1,
+        "daily": 0,
         "days7": 15,
-        "days30": 16,
+        "days30": 15,
         "change30": null,
         "outlets30": 10,
         "direct_citations30": 3,
@@ -51,9 +283,9 @@
       "unclassified": {
         "daily": 0,
         "days7": 1,
-        "days30": 1,
+        "days30": 2,
         "change30": null,
-        "outlets30": 1,
+        "outlets30": 2,
         "direct_citations30": 1,
         "comparison_verified": false,
         "scope": "reviewed_keyword_search_sample"
@@ -85,14 +317,14 @@
     "end": "2026-12-06T23:09:06+09:00"
   },
   "verified_news_publication_period": {
-    "start": "2026-09-24T04:31:00+09:00",
+    "start": "2026-01-26T16:27:00+09:00",
     "end": "2026-12-06T15:45:00+09:00"
   },
   "api_calls_today": {
-    "youtube": 1220,
-    "news": 902,
-    "news_review": 140,
-    "ai_quotes": 10
+    "youtube": 0,
+    "news": 0,
+    "news_review": 0,
+    "ai_quotes": 0
   },
   "monthly_requests_projection": {
     "news": 3420,
@@ -106,8 +338,8 @@
     "total": null
   },
   "ai_usage": {
-    "calls": 30,
-    "actual_usd": 0.20120015,
+    "calls": 77,
+    "actual_usd": 0.71917655,
     "unknown_cost_calls": 0
   },
   "quote_evaluation": {
@@ -152,28 +384,162 @@
   },
   "news_volume": {
     "name": "수집 뉴스언급량 지수 1.0",
-    "cohort_id": "a02839bf3b1f07c728bfbc0723cf5f6a0d9288ed2ace42357bf1c7c7fa4a1b3e",
+    "cohort_id": "c6acedbcbdf39c51e5ab17cb5b42f1d4e9506e8d7b85585df5626630d91f189a",
     "baseline": null,
-    "baseline_days": 1,
-    "normal_days": 1,
-    "normal_dates": [
-      "2026-12-05"
-    ],
+    "baseline_days": 0,
+    "normal_days": 0,
+    "normal_dates": [],
     "selection": "검색 제목·요약에 채널명 또는 검토된 별칭이 있고 기사 원문에서도 확인된 기사",
-    "latest_sample": {
-      "date": "2026-12-05",
-      "collection_ok": true,
-      "candidates": 15,
-      "verified": 14,
-      "resolved": 15,
-      "pending": 0
-    },
+    "latest_sample": null,
     "complete_recent30": false,
     "complete_recent14": false,
-    "recent_start": "2026-11-29",
-    "recent_end": "2026-12-05",
+    "recent_start": "2026-11-30",
+    "recent_end": "2026-12-06",
     "method": "최근 종료 7일 검증 기사 일평균 / 최초 정상 수집 30일 일평균 × 100",
-    "missing_policy": "실패·미검증일 제외 · 수집 범위 변경 시 새 기준 기간 축적"
+    "missing_policy": "실패·미검증일 제외 · 수집 범위 변경 시 새 기준 기간 축적",
+    "health": {
+      "cohort": {
+        "registry_sha256": "7ced5b0af9041b28fe3f307f9d75230d92c80dac332b1aa96793ade79824323a",
+        "query_plan_sha256": "ab5624f7e65c98672e6d0161b2a8a8bbb033009c89aef286fd0379f166ad2f0a",
+        "query_limit": 100,
+        "verification_method": "search-literal-program-original-v1",
+        "deduplication_method": "bokwatch-deduplication-v1",
+        "method": "verified-news-volume-v2",
+        "channel_classification_sha256": "d84283c5011185884ffe6531fd52e5a15766ab02c9f2564c307b4d01b86d83a9",
+        "id": "c6acedbcbdf39c51e5ab17cb5b42f1d4e9506e8d7b85585df5626630d91f189a",
+        "channel_count": 100,
+        "outlet_count": 47,
+        "query_count": 114,
+        "first_sample_date": null
+      },
+      "scope_changes": [
+        {
+          "cohort_id": "a02839bf3b1f07c728bfbc0723cf5f6a0d9288ed2ace42357bf1c7c7fa4a1b3e",
+          "first_date": "2026-12-05",
+          "last_date": "2026-12-05",
+          "changes": [
+            "classification_or_older_scope_version"
+          ]
+        },
+        {
+          "cohort_id": "f4938aedc7f929eae59b6b06a0560303e205227f44318cb0eca7f7ed2defeb40",
+          "first_date": "2026-12-05",
+          "last_date": "2026-12-05",
+          "changes": [
+            "verification_method",
+            "method"
+          ]
+        }
+      ],
+      "recent_days": [
+        {
+          "date": "2026-11-30",
+          "state": "missing",
+          "candidates": null,
+          "pending": null,
+          "verified": null
+        },
+        {
+          "date": "2026-12-01",
+          "state": "missing",
+          "candidates": null,
+          "pending": null,
+          "verified": null
+        },
+        {
+          "date": "2026-12-02",
+          "state": "missing",
+          "candidates": null,
+          "pending": null,
+          "verified": null
+        },
+        {
+          "date": "2026-12-03",
+          "state": "missing",
+          "candidates": null,
+          "pending": null,
+          "verified": null
+        },
+        {
+          "date": "2026-12-04",
+          "state": "missing",
+          "candidates": null,
+          "pending": null,
+          "verified": null
+        },
+        {
+          "date": "2026-12-05",
+          "state": "missing",
+          "candidates": null,
+          "pending": null,
+          "verified": null
+        },
+        {
+          "date": "2026-12-06",
+          "state": "missing",
+          "candidates": null,
+          "pending": null,
+          "verified": null
+        }
+      ],
+      "pending_days": 0,
+      "pending_articles": 0,
+      "pending_original_access": 0,
+      "oldest_pending_date": null,
+      "last_normal_date": null,
+      "original_access_latest": {
+        "checked_at": "2026-12-06T23:11:11+09:00",
+        "requests": 20,
+        "failures": 5,
+        "failure_rate": 0.25
+      },
+      "weekday_breakdown": [
+        {
+          "weekday": 0,
+          "label": "월",
+          "days": 0,
+          "average_verified_articles": null
+        },
+        {
+          "weekday": 1,
+          "label": "화",
+          "days": 0,
+          "average_verified_articles": null
+        },
+        {
+          "weekday": 2,
+          "label": "수",
+          "days": 0,
+          "average_verified_articles": null
+        },
+        {
+          "weekday": 3,
+          "label": "목",
+          "days": 0,
+          "average_verified_articles": null
+        },
+        {
+          "weekday": 4,
+          "label": "금",
+          "days": 0,
+          "average_verified_articles": null
+        },
+        {
+          "weekday": 5,
+          "label": "토",
+          "days": 0,
+          "average_verified_articles": null
+        },
+        {
+          "weekday": 6,
+          "label": "일",
+          "days": 0,
+          "average_verified_articles": null
+        }
+      ],
+      "calendar_note": "요일별 정상일의 표본 평균 · 별도 공휴일 조정 없음",
+      "deduplication_note": "동일 기사·재수집·전재·기사 수정 중복 제거 후 표본 확정"
+    }
   },
   "youtube_observation_period": {
     "start": "2026-12-06",
@@ -196,9 +562,9 @@
     },
     "quotes": {
       "state": "ok",
-      "message": "검증 21건 · 후보 1293건 비공개 검토 대기",
-      "checked_at": "2026-12-06T23:21:11+09:00",
-      "last_success_at": "2026-12-06T23:21:11+09:00"
+      "message": "공개 검증 22건 · 검색 발언 후보 1293건 · 검토 대기 1051건",
+      "checked_at": "2026-12-07T00:48:09+09:00",
+      "last_success_at": "2026-12-07T00:48:09+09:00"
     },
     "news_review": {
       "state": "partial",
@@ -215,8 +581,8 @@
   },
   "site_url": "https://politube.databrew.co.kr/",
   "history_since_2024_available": false,
-  "source_commit": "5c7128372eadc6322ffbab038656ba04d8fb19bb",
-  "workflow_run_url": "https://github.com/raspos/politube-100-watch/actions/runs/47660293059",
+  "source_commit": "31a8badbcb0d90030dcff0a1c75402b7ed0622c4",
+  "workflow_run_url": "https://github.com/raspos/politube-100-watch/actions/runs/47669106789",
   "youtube_collection": {
     "checked_at": "2026-12-06T23:06:15+09:00",
     "authentication_verified": true,
