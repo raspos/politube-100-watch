@@ -53,12 +53,14 @@ def merge(old, new):
     for a in new:
         if a['id'] not in out:
             out[a['id']] = a
+        elif out[a['id']].get('verification_status') == 'pending' and not out[a['id']].get('summary'):
+            out[a['id']]['summary'] = a.get('summary', '')
     articles = list(out.values())
     dedupe.mark(articles)
     return sorted(articles, key=lambda a: a['published'], reverse=True)
 
 def collect():
-    selected = [c for c in channels() if c['active_status'] == 'active']
+    selected = [c for c in channels() if c['active_status'] == 'active' and c.get('included', True)]
     if not selected:
         status('news', 'waiting', '채널 마스터 입력 대기 · 47개 매체 설정 완료')
         return
@@ -70,7 +72,9 @@ def collect():
     if not cid or not sec:
         status('news', 'waiting', '네이버 API HUB 키 연결 대기')
         return
-    queries = sorted({term for c in selected for term in [c['channel_name'], *c['host_names'], *c['aliases'], *c['search_keywords']] if term})
+    from pipeline.pilot_news import match_reason
+    plan = [{'channel_id': c['channel_id'], 'kind': kind, 'query': term} for c in selected for kind, terms in [('channel', [c['channel_name'], *c['aliases'], *c['search_keywords']]), ('host', c['host_names'] if c.get('host_search_enabled', True) else [])] for term in terms if term]
+    queries = sorted({p['query'] for p in plan})
     new, errors, calls = [], [], 0
     for query in queries:
         cache = ROOT / '.cache/news' / day(now()) / (digest(query) + '.json')
@@ -91,6 +95,8 @@ def collect():
                 continue
             text = article['title'] + ' ' + article['summary']
             article['candidate_channel_ids'] = [c['channel_id'] for c in selected if article_matches(article, c) or any(n in text for n in c['host_names'])]
+            article['candidate_matches'] = {c['channel_id']: match_reason(article, c) for c in selected if c['channel_id'] in article['candidate_channel_ids']}
+            article['retrieved_queries'] = [p for p in plan if p['query'] == query]
             if article['candidate_channel_ids']:
                 new.append(article)
     # Empty/error responses retain every previously valid article and success timestamp.
@@ -99,6 +105,7 @@ def collect():
     state = 'partial' if new and errors else 'ok' if new else 'failed' if errors else 'empty'
     status('news', state, f'검색 {len(queries)}개 · 수집 {len({a["id"] for a in new})}건 · 검토 대기 · 오류 {len(errors)}건', calls)
     save(DATA / 'review/news_errors.json', {'at': now(), 'errors': errors})
+    save(DATA / 'raw/news_coverage.json', {'observed_at': now(), 'method': 'NAVER API HUB · 채널명/별칭/검토된 진행자명 검색 · 최신 최대 100건/검색어', 'query_count': len(queries), 'channel_count': len(selected), 'complete_dates': [], 'full_corpus': False, 'limitations': ['검색 색인·최신 결과 제한', '관련성·원문 검토 대기 제외', '과거 기간 완전성 미확인', '언론사 전체 생산량 아님']})
 
 if __name__ == '__main__':
     collect()

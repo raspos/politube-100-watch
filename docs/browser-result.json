@@ -1,5 +1,5 @@
 {
-  "passed": 13,
+  "passed": 17,
   "checks": [
     "navigation:channels",
     "navigation:trends",
@@ -11,9 +11,13 @@
     "periods,methods,47-outlet-list",
     "mobile:390px,no-overflow,kpis-first-screen",
     "responsive:320",
+    "responsive:375",
     "responsive:768",
+    "responsive:1440",
     "responsive:1920",
-    "synthetic:sort,search,detail,orientation-filter"
+    "synthetic:sort,search,detail,orientation-filter",
+    "real:news-counts,verified-quote-search",
+    "dark-mode:tokens,no-script-error"
   ],
   "page_errors": []
 }

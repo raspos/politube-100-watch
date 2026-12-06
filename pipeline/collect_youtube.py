@@ -21,7 +21,7 @@ def merge_snapshots(old, new):
     return sorted(out.values(), key=lambda r: (r['date'], r['channel_id']))
 
 def collect():
-    selected = [c for c in channels() if c['active_status'] == 'active']
+    selected = [c for c in channels() if c['active_status'] == 'active' and c.get('included', True)]
     key = os.getenv('YOUTUBE_API_KEY')
     if not selected or not key:
         status('youtube', 'waiting', '채널 마스터 입력 대기' if not selected else 'YouTube API 키 연결 대기')

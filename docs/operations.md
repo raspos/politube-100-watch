@@ -1,49 +1,55 @@
 # 운영·배포
 
-공개 배포: https://politube.databrew.co.kr/ (GitHub Pages, HTTPS 강제).
+공개 서비스: https://politube.databrew.co.kr/ · 저장소: https://github.com/raspos/politube-100-watch
 
-DNS: Cloudflare CNAME politube → raspos.github.io, proxied=false(DNS only), ttl=1(Auto). 기존 레코드 수정·삭제 없이 신규 등록했다. 2026-12-05 확인: HTTPS 200, HTTP 301 → HTTPS, dashboard.json 200. 인증서 approved. databrew 메인 허브의 서비스 링크도 전용 도메인으로 연결한다.
+## Phase 2 현황 · 2026-12-06 KST
 
-저장소: https://github.com/raspos/politube-100-watch . 원래 GitHub Pages 주소는 전용 도메인으로 리다이렉트된다. 별도 Sites 미리보기는 소유자 전용으로 유지한다.
+공식 채널 신원과 선정 구독자 관측값을 확인한 100개를 등록했다. 외부 명시적 분류는 진보 21·보수 42·분류 유보 37개다. 선정 자료 기준일은 2026-12-06이며 API 실측과 분리한다. 진보·보수 각각 50개 목표에는 미달한다.
 
-검증: 데이터 규칙·수집기·뉴스 시험 수집 회귀 테스트 48개 통과. 브라우저 통합 검증 13개 통과, JavaScript 오류 0. 320·390·768·1920px에서 가로 넘침 없음. 내부 브라우저 연결 장애로 로컬 Chrome·Playwright를 사용했다. 합성 테스트 데이터는 메모리에서만 사용하고 배포 자료에 넣지 않았다.
+100개 채널의 112개 검색어로 네이버 API HUB 수집을 실행했다. 기존 20검색·400결과 시험 자료도 재사용했다. 관련성 검증 기사와 발언의 최신 건수·범위·호출량은 `data/processed/dashboard.json`, `docs/phase2-status.json`에서 확인한다. 47개 언론사 화이트리스트는 변경하지 않았다.
 
-2026-12-05 뉴스 시험 수집 변경 게시 후 Pages 갱신은 실패했다. 실행 47503060138(최초·재시도)과 새 실행 47503436938 모두 테스트·빌드·자료 저장·아티팩트 업로드는 성공했으나 deploy-pages에서 실패했다. API 상태는 deployment_failed, 상세 error/message는 null이었다. 마지막 정상 사이트는 HTTPS 200이며 DNS·HTTPS 설정은 유지했다. 원인 미확인 상태로 설정을 임의 변경하거나 실패를 성공으로 표시하지 않는다. 공개 검수 보고서와 소스 게시에는 영향이 없으며 사이트 갱신은 다음 정상 배포가 필요하다.
+일·7일·30일 뉴스언급 건수, 언급 매체 수, 직접 인용 기사 수, 채널 점유율과 그룹별 언급량을 공개한다. 원문을 확인하지 못한 기사·발언은 제외한다. 표본의 직전 기간 완전성이 검증되지 않았으므로 증감률은 N/A. 전체 기사량 분모와 기준 기간이 없는 정식 NMI도 N/A다.
 
-사용자의 후속 진행 지시에 따라 기존 gaemi-index의 NAVER_CLIENT_ID·NAVER_CLIENT_SECRET을 암호화해 이 저장소의 Actions Secrets로 연결했다. 키 값은 로그·소스·파일에 남기지 않았다. YouTube 키는 미연결 상태이며, 실수집에는 채널 마스터가 필요하다.
+## YouTube API 키
 
-기준: 2026-12-05 KST. 공개 집계에 승인된 채널·기사·발언은 0건이다. 채널 마스터가 아직 없어 YouTube 수치 대조는 진행하지 못했다. 제한된 뉴스 시험 표본은 별도로 확보했으며 원문 본문 검증 전 검색 오탐률·발언 추출 정확도는 측정하지 않았다.
+프로세스 환경변수, 기존 프로젝트의 `.env` 설정, 이 저장소의 Actions Secrets 이름을 점검했다. 사용할 수 있는 키는 확인하지 못했다. 다른 프로젝트의 YOUTUBE_API_KEY 항목 하나는 빈 값이었다. 키를 다른 저장소로 이전하지 않았다.
 
-뉴스 시험 수집은 API 20회, 검색 결과 400건(검색어 간 중복 포함), 검증된 호스트 기준 고유 URL 90건, 중복 제거 후 검토 표본 89건을 확보했다. 인용문 후보는 71건이며 공개 승인은 0건이다. 제목·요약 3건의 검토를 기록했고 원문 본문 검토는 미완료다. 시험 자료는 로컬 전용 폴더에 보관하고 집계 요약만 버전 관리한다. 상세 범위와 한계는 docs/news-pilot.md를 참조한다.
+1. [Google Cloud Console](https://console.cloud.google.com/)에서 이 서비스에 사용할 프로젝트를 선택하거나 생성한다.
+2. APIs & Services → Library → YouTube Data API v3 → Enable.
+3. APIs & Services → Credentials → Create credentials → API key. API restrictions에서 YouTube Data API v3만 허용한다. 서버에서 호출하는 Actions 키에 브라우저 HTTP referrer 제한을 적용하면 동작하지 않는다.
+4. [저장소 Actions Secrets](https://github.com/raspos/politube-100-watch/settings/secrets/actions) → New repository secret → 이름 `YOUTUBE_API_KEY`로 저장한다. 키 값을 이슈·커밋·채팅에 넣지 않는다.
+5. Actions → politube-daily → Run workflow → collect=true. 첫날부터 일별 snapshots와 최신 50개 영상 표본을 축적한다. 7·30일 기준일이 쌓이기 전 증감은 N/A다.
 
-사용자 요청에 따라 10개 검토 후보를 docs/channel-candidates.md와 data/review/channel_candidates.json에 정리했다. 공식 YouTube 메타데이터의 ID·표시 이름만 확인했으며 구독자·조회수는 추출하지 않았다. 후보의 정치 성향은 모두 unclassified, 채널 유형은 미확정(null), 활동 상태는 review다. data/channels.json과 공개 집계에는 추가하지 않았다.
+[공식 인증 안내](https://developers.google.com/youtube/data/guides/authentication), [현재 할당량 안내](https://developers.google.com/youtube/data/guides/quota_and_compliance_audits). 100개 기준 channels.list 2 + playlistItems.list 100 + videos.list 100 = 최대 약 202회·202 units/일. search.list는 사용하지 않는다. 누락 채널·실패·캐시에 따라 실제 호출 수는 달라진다.
 
-표시 제목은 폴리튜브100 WATCH. databrew 허브에서 이재명GPT·이재명 X 트래커와 함께 WATCHDOG 시리즈에 속한다. 기존 WATCH 시리즈와 별도이며 한글·영문 허브에 동일하게 적용한다.
+## 자동 갱신과 Pages 오류 수정
 
-연결 점검: 기존 gaemi-index 수집 모듈로 뉴스 API HUB를 1회 호출해 정상 응답(5개 검색 결과)을 확인했다. 시험 결과는 배포 데이터에 저장하지 않았다. 채널 마스터가 없어 채널별 수집은 계속 대기 상태다.
+매일 09:17 KST(00:17 UTC) 예약 실행, 수동 수집, 소스 push 빌드를 지원한다. 예약 시각에는 GitHub 지연이 있을 수 있다. 키 미설정·API 오류는 이전 정상 자료를 유지하며 다른 단계를 계속한다. 구조 검증 실패는 배포를 중단한다.
 
-예약·수동 실행은 시작 시 최신 main을 체크아웃한다. 앞선 실행이 저장한 가공 자료를 대기 중인 실행이 누락해 JSON rebase 충돌을 일으키는 문제를 방지한다.
+실패 실행 47503060138·47503436938은 테스트·빌드·아티팩트 업로드 후 deploy-pages가 실패했다. 오류 상세는 null이었다. Pages 환경은 main 브랜치 배포를 허용했지만 워크플로의 배포 작업에 github-pages 환경이 선언되지 않았다. 공식 구성에 맞춰 빌드·업로드와 배포 작업을 분리하고 needs, environment, 배포 URL과 전용 concurrency를 선언했다. 수정 실행 [47596200208](https://github.com/raspos/politube-100-watch/actions/runs/47596200208)은 성공했다. 원인을 GitHub 내부 장애로 단정하지 않는다.
 
-100개 채널 기준 YouTube 기본 수집량: channels.list 2회 + playlistItems.list 100회 + videos.list 100회 = 약 202 quota units/일(한 채널당 최신 업로드 50개 표본, 페이징 없음). 통계만 수집하면 2회. 재시도·추가 페이지·별도 API는 증가한다. 사용량은 data/processed/usage.json에 기록하며 캐시 적중은 호출량에서 뺀다.
+권한은 contents:write, pages:write, id-token:write. 아티팩트 경로는 dist. 실행 시작 시 최신 main을 체크아웃해 앞선 자동 데이터 커밋을 포함한다. 데이터 커밋에는 일별 원본 메타데이터·가공 결과를 보존하되 키·API 원응답·기사 전문·미검증 발언 후보는 제외한다.
 
-네이버 API HUB 호출 수는 마스터에서 중복 제거한 채널명·진행자·별칭·검색어 개수에 따른다. 쿼리당 최신 100건 검색만 하므로 전체 기사량·완전한 과거 뉴스 아카이브가 아니다. 47개 매체 전체 기사량은 기존 전체 수집 코퍼스를 별도로 입력해야 한다.
+Cloudflare의 기존 CNAME politube → raspos.github.io, DNS only, TTL Auto 및 GitHub Enforce HTTPS는 유지했다. databrew 허브의 WATCHDOG는 이재명GPT·이재명 X 트래커·폴리튜브100 WATCH로 연결한다. 별도 소유자 전용 Sites 미리보기는 본 공개 운영과 구분한다.
 
-초기 월 운영비:
+## 원문·발언 검토
 
-| 항목 | 예상·조건 |
+자동 관련성 검토는 1회 최대 20개 기사 원문 요청, 정확한 등록 매체 도메인과 기사 본문 내 공식 채널명·검토된 별칭을 확인한다. 일반 페이지·메뉴·관련 기사 영역은 증거로 쓰지 않으며, 원문 추출 실패·진행자 이름만 일치·짧고 모호한 이름은 검토 대기다. 기사 본문은 요청 중 대조한 뒤 해시만 남긴다. 동일일 실패 기사를 반복 요청하지 않는다.
+
+발언 자동 공개는 하지 않는다. 발언자=검토된 진행자, 원문 직접 인용, 기사와 채널의 관련성, 날짜 또는 결측과 주제·맥락을 별도 확인한다. 출연자의 말을 진행자의 말로 바꾸지 않는다. 미확인 발언일은 null, 날짜만 확인된 경우 시각을 표시하지 않는다. 기사 전문을 공개 저장소·웹에 재배포하지 않는다.
+
+## 검증·비용·미확보 구간
+
+단위·회귀 테스트 61개, Chrome 브라우저 통합 검증 17개. 공식 ID·이름 100개, 성향 충돌, 분류 유보 전체 포함, 중복·동명이인·표본 뉴스와 NMI 분리, 원문 영역·발언자·인용 경계·결측/0, 실제 발언 검색, 다크 모드, 320·375·390·768·1440·1920px 화면을 점검한다. 가상 데이터는 메모리 테스트에만 사용한다.
+
+| 비용 | 월 예상·조건 |
 | --- | --- |
-| 공개 GitHub 표준 Ubuntu Actions | 러너 요금 0원. 대용량 아티팩트·캐시는 별도 한도 적용 |
-| 정적 GitHub Pages | 기존 허브 호스팅 활용, 추가 유료 서버 미구성 |
-| LLM 발언 추출 | 0원. 이번 구현은 규칙 기반 후보 추출+검토 |
-| YouTube API | 기본 할당량 내 운영 목표. 실제 프로젝트 할당량 확인 필요 |
-| 네이버 API HUB | 기존 계약의 사용량·과금 조건 미확인, 금액 산정 불가 |
-| 플레이보드 과거 데이터 | 이용 권한·공급 계약 미확보, 금액 산정 불가 |
-| Sites·도메인 | 기존 계정·도메인 조건 적용, 신규 결제 없음. 요금제별 사용량 미확인 |
+| 공개 저장소 표준 Ubuntu Actions·정적 Pages | 추가 유료 서버 미구성, 표준 러너 비용 0원. [공식 과금 기준](https://docs.github.com/en/billing/concepts/product-billing/github-actions) |
+| LLM | 호출 0회·0원, 규칙 후보 추출과 원문 검토 |
+| YouTube | 현재 미연결·0회. 연결 후 기본 할당량 범위에서 운영 목표 |
+| 네이버 API HUB | 매일 정상 실행 시 112검색·월 30일 3,360회 예상. 기존 계약 단가 미확인으로 금액 미정 |
+| Playboard | 공급·재이용 계약 미확보, 비용 미정 |
 
-무료 구성으로 검증 가능한 고정 러너·LLM 비용은 월 0원이며 뉴스 API·플레이보드 비용을 포함한 총액은 미확정이다. https://docs.github.com/en/billing/concepts/product-billing/github-actions
+확정 가능한 추가 서버·러너·LLM 비용은 월 0원이며 API 계약을 포함한 총액은 미정이다. usage.json의 호출 로그를 청구서로 해석하지 않는다. 재시도·수동 실행은 예상 호출량에 추가된다.
 
-일별 실행은 GitHub Actions 예약(00:17 UTC = 09:17 KST), 수동 실행, 소스 변경 시 빌드를 지원한다. 예약 실행의 정확한 시각은 GitHub 지연 영향을 받는다. Secrets 미설정·빈 마스터는 waiting 상태로 기록한다. 수집 실패는 원본 정상값을 지우지 않고 다른 단계와 빌드를 계속한다. 데이터 구조 검증 실패는 배포를 중단한다.
-
-검토 순서: 채널 마스터 입력 → 주요 10개 채널 수집 → YouTube 공개 수치 대조 → 뉴스 관련성 검토 → 직접 발언의 원문·발언자 검토 → 전체 표본 확장. 이 실측 검증이 완료되기 전에는 100채널 수집 완료·NMI 기준 확정·과거 최고 검증 완료로 표시하지 않는다.
-
-저장소에는 원본과 가공 데이터를 분리한다. API 원응답 캐시·키는 공개하지 않는다. YouTube API 데이터 저장·갱신 정책은 운영 전 검토하여 장기 보존 권한과 갱신·삭제 절차를 확정해야 한다. 요청한 2024년 이후 역사는 이번 실행에서 확보하지 않았다.
+2024-01 이후 Playboard 월별 구독자·조회수·슈퍼챗과 역대 최고값은 미확보다. [접근·경쟁 서비스 조사](research.md)를 참조한다. 역산·합성·인접일 보간을 하지 않는다. YouTube API의 장기 보존·갱신·삭제 정책 검토도 실측 연결과 함께 진행해야 한다.

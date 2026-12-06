@@ -82,6 +82,10 @@ def channels(rows=None):
         evidence = c['classification_sources']
         approved = bool(evidence and c.get('classification_date') and c.get('classification_reviewed_by') and c.get('classification_verified') is True)
         approved = approved and all(isinstance(e, dict) and e.get('title') and safe_url(e.get('url')) for e in evidence)
+        source_groups = {e.get('orientation') for e in evidence if isinstance(e, dict) and e.get('orientation') in ['progressive', 'conservative']}
+        if len(source_groups) > 1 or (source_groups and c['political_orientation'] not in source_groups):
+            approved = False
+            c['classification_conflict'] = True
         if not approved:
             c['political_orientation'] = 'unclassified'
         if c['active_status'] not in ['active', 'inactive', 'review']:

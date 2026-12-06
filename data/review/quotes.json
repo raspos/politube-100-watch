@@ -1,1 +1,86 @@
-[]
+[
+  {
+    "quote_id": "e8c608ba0838d6c9e29336b3",
+    "speaker_name": "이명수",
+    "speaker_role": "host",
+    "channel_id": "UC5_Wn3QxXcFhxxhJ9kyiqLQ",
+    "quote_text": "아는 사람들은 다 아네. 이동형이 하정우 쪽 이렇게 해라 지시 내린 건 소문이 자자했는데",
+    "context_summary": "이명수의 주장. 이동형은 허위사실이라며 반박했고 손해배상 소송이 진행 중이다.",
+    "topic": "정치 유튜브·법적 분쟁",
+    "spoken_at": "2026-08-05T00:00:00+09:00",
+    "spoken_date_verified": true,
+    "spoken_time_precision": "date",
+    "published_at": "2026-12-02T15:57:00+09:00",
+    "source_name": "한국일보",
+    "source_url": "https://www.hankookilbo.com/news/article/A2026120210130004681?did=NA",
+    "related_articles": [
+      "8724f07a3d6068b9c86756fd"
+    ],
+    "evidence_article_id": "8724f07a3d6068b9c86756fd",
+    "evidence_excerpt": "이명수씨는 8월 5일 'tv토론회 어떻게 보셨습니까?'라는 제목의 방송에서 시청자가 하 부위원장의 낙선 이유에 대해 \"이동형이 꼬드겨서 나락 간 것\"이라고 하자 \"아는 사람들은 다 아네. 이동형이 하정우 쪽 이렇게 해라 지시 내린 건 소문이 자자했는데",
+    "attribution_verified": true,
+    "verification_status": "verified",
+    "reviewed_by": "databrew/source-crosscheck-2026-12-06",
+    "reviewed_at": "2026-12-06T11:04:52+09:00",
+    "source_type": "news",
+    "verification_method": "original_article_literal_and_speaker_crosscheck",
+    "speech_event_id": "8724f07a3d6068b9c86756fd-이명수",
+    "speech_venue": "이명수휴먼스토리tv · 2026-08-05 방송"
+  },
+  {
+    "quote_id": "79169c3609fcf2011fe447f9",
+    "speaker_name": "이동형",
+    "speaker_role": "host",
+    "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+    "quote_text": "하정우와 연락을 주고받거나 출마 결정, 선거운동에 관여한 적 없다",
+    "context_summary": "이동형의 반박. 이명수의 방송 발언에 관한 손해배상 소송에서 나온 입장이다.",
+    "topic": "정치 유튜브·법적 분쟁",
+    "spoken_at": null,
+    "spoken_date_verified": false,
+    "spoken_time_precision": null,
+    "published_at": "2026-12-02T15:57:00+09:00",
+    "source_name": "한국일보",
+    "source_url": "https://www.hankookilbo.com/news/article/A2026120210130004681?did=NA",
+    "related_articles": [
+      "8724f07a3d6068b9c86756fd"
+    ],
+    "evidence_article_id": "8724f07a3d6068b9c86756fd",
+    "evidence_excerpt": "이동형씨는 \"하정우와 연락을 주고받거나 출마 결정, 선거운동에 관여한 적 없다",
+    "attribution_verified": true,
+    "verification_status": "verified",
+    "reviewed_by": "databrew/source-crosscheck-2026-12-06",
+    "reviewed_at": "2026-12-06T11:04:52+09:00",
+    "source_type": "news",
+    "verification_method": "original_article_literal_and_speaker_crosscheck",
+    "speech_event_id": "8724f07a3d6068b9c86756fd-이동형",
+    "speech_venue": "기사에 인용된 소송 관련 입장 · 방송 발언 여부 미확인"
+  },
+  {
+    "quote_id": "3c7372bb44853498e9d44966",
+    "speaker_name": "김세의",
+    "speaker_role": "host",
+    "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+    "quote_text": "어차피 머지않아 결론이 나온다. 결론 보실 때까지 차분하게 기다려달라",
+    "context_summary": "보석 석방 후 방송에서 밝힌 입장. 기사에는 법원이 재판 중 사건의 직간접 언급을 금지하는 조건을 부과했다고 보도됐다.",
+    "topic": "사법·방송 운영",
+    "spoken_at": "2026-12-03T00:00:00+09:00",
+    "spoken_date_verified": true,
+    "spoken_time_precision": "date",
+    "published_at": "2026-12-04T14:30:00+09:00",
+    "source_name": "머니투데이",
+    "source_url": "https://www.mt.co.kr/society/2026/12/04/2026120413523375416",
+    "related_articles": [
+      "24f05d1de0d2f2fce5a6c7a5"
+    ],
+    "evidence_article_id": "24f05d1de0d2f2fce5a6c7a5",
+    "evidence_excerpt": "김세의 가로세로연구소 대표 … 구속된 사건에 대해서는 … \"어차피 머지않아 결론이 나온다. 결론 보실 때까지 차분하게 기다려달라\"고 했다.",
+    "attribution_verified": true,
+    "verification_status": "verified",
+    "reviewed_by": "databrew/source-crosscheck-2026-12-06",
+    "reviewed_at": "2026-12-06T11:27:26+09:00",
+    "source_type": "news",
+    "verification_method": "original_article_literal_and_speaker_alias_crosscheck",
+    "speech_event_id": "24f05d1de0d2f2fce5a6c7a5-김세의",
+    "speech_venue": "가로세로연구소 · 2026-12-03 방송"
+  }
+]

@@ -9,4 +9,5 @@ data/raw/youtube/
 data/raw/news_api/
 data/raw/quote_evidence/
 data/review/news_pilot_private/
+data/review/quote_candidates_private.json
 .openai/local*

@@ -1,6 +1,6 @@
 # 데이터 입력 계약
 
-실제 채널 마스터는 아직 없다. `data/channels.json`은 빈 배열이다. 다음 구조의 레코드 배열을 `python pipeline/import_data.py channels <path>`로 입력한다. 테스트용 채널은 tests 안에서만 생성한다.
+`data/channels.json`에 공식 신원을 대조한 100개 채널을 등록했다. 선정·제외 결정은 `data/review/channel_selection_decisions.json`에 기록한다. 다음 구조의 레코드 배열을 `python pipeline/import_data.py channels <path>`로 입력한다. 테스트용 채널은 tests 안에서만 생성한다.
 
 | 필드 | 형식·규칙 |
 | --- | --- |
@@ -22,9 +22,9 @@
 
 가공: `data/processed/dashboard.json`, status.json, usage.json, quote_extraction_cache.json.
 
-검토: `data/review/quotes.json` 및 오류 로그. 발언 증거의 짧은 발췌는 배포 JSON에 넣지 않는다.
+검토: 검증 완료 발언은 `data/review/quotes.json`, 미검증 후보는 Git에서 제외한 `data/review/quote_candidates_private.json`에 보관한다. 발언 증거의 짧은 발췌는 배포 JSON에 넣지 않는다.
 
-발언 레코드는 quote_id, speaker_name, channel_id, quote_text, context_summary, topic, spoken_at, published_at, source_name, source_url, related_articles, extraction_confidence, verification_status를 보존한다. 확장 필드 source_type=news, evidence_article_id, attribution_verified, reviewed_by, reviewed_at, speech_event_id를 사용한다. 영상 분석은 구현하지 않았다.
+발언 레코드는 quote_id, speaker_name, channel_id, quote_text, context_summary, topic, spoken_at, published_at, source_name, source_url, related_articles, extraction_confidence, verification_status를 보존한다. 확장 필드 speaker_role=host, speech_venue, spoken_time_precision, source_type=news, evidence_article_id, attribution_verified, reviewed_by, reviewed_at, speech_event_id를 사용한다. 영상 분석은 구현하지 않았다.
 
 ## 검토 적용
 
@@ -34,7 +34,7 @@
 
 `python pipeline/review.py quotes <decisions.json> --reviewer <name>`
 
-발언 결정: 기존 quote_id, speaker_name, channel_id, context_summary, topic, spoken_at 또는 null, spoken_date_verified, attribution_verified, evidence_excerpt, verification_status. 직접 인용 문자열은 변경할 수 없다. 원문에서 발언자와 직접 인용을 확인한 짧은 발췌를 증거로 제공한다. 기사와 채널의 연결도 검토를 통과해야 한다. 발언일 미확인은 null. 보도일을 발언일로 복사하지 않는다. 같은 발언의 관련 기사 통합은 같은 발언일 또는 명시적 speech_event_id가 있을 때만 적용한다.
+발언 결정: 기존 quote_id, speaker_name, channel_id, context_summary, topic, spoken_at 또는 null, spoken_date_verified, attribution_verified, evidence_excerpt, verification_status. 공개 발언자는 채널의 검토된 host_names와도 일치해야 한다. 직접 인용 문자열은 변경할 수 없다. 원문에서 발언자와 직접 인용을 확인한 짧은 발췌를 증거로 제공한다. 기사와 채널의 연결도 검토를 통과해야 한다. 발언일 미확인은 null. 보도일을 발언일로 복사하지 않는다. 같은 발언의 관련 기사 통합은 같은 발언일 또는 명시적 speech_event_id가 있을 때만 적용한다.
 
 ## NMI
 
@@ -59,3 +59,9 @@ registry_sha256은 press.yaml + press_verified.json 원본 바이트의 SHA-256.
 ## 시계열·정밀도
 
 정확히 7·30일 전 스냅샷이 있어야 증감을 계산한다. 인접 날짜로 보간하지 않는다. 구독자 합계는 중복 구독자 포함. 기간 조회수는 공개 누적 조회수 차이이며 삭제 등으로 음수가 되면 N/A. 최근 업로드 영상은 채널별 최대 50개 표본이다. 일간 수집이 쌓여야 월간 완전 합계를 표시한다.
+
+## 관측 뉴스와 외부 선정 수치
+
+뉴스 일·7일·30일 건수, 매체 수, 직접 인용 기사 수, 채널 점유율과 그룹 합계는 원문 관련성 검토를 마친 고유 기사 표본에서 계산한다. 전체 생산량 분모 없이도 표시하되 정식 NMI와 분리한다. 동일 범위의 직전 기간이 검증되지 않으면 증감률은 null.
+
+selection_observation={subscribers,source_url,source_date,collected_at,precision,used_for:selection_only}. 외부 순위 수치는 API snapshots에 넣지 않는다. 최초 선정 기준일은 2026-12-06. 같은 날짜라도 출처별 갱신 시각·반올림 차이가 있으며 전체 시장의 완전 표본을 뜻하지 않는다.

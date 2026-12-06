@@ -2,12 +2,13 @@ from __future__ import annotations
 import csv
 import hashlib
 import io
+import os
 import shutil
 import sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from pipeline.common import DATA, ROOT, channels, day, load, now, save, safe_url
-from pipeline.metrics import channel_metrics, overview, offset, window_dates, complete_sum, change, snapshot_at, nmi, money_total, unique_articles
+from pipeline.metrics import channel_metrics, overview, offset, window_dates, complete_sum, change, snapshot_at, nmi, money_total, unique_articles, news_summary, period_news
 from pipeline.quotes import consolidate, verified
 from bokwatch.press import load_outlets, validate_config
 
@@ -30,9 +31,10 @@ def build():
                 raise ValueError('Invalid statistic')
     articles = load(DATA / 'raw/articles.json', [])
     # Only reviewer-linked articles may supply public metrics and quotes.
-    valid_articles = [a for a in articles if a.get('verification_status') == 'verified' and a.get('reviewed_by') and a.get('reviewed_at') and safe_url(a.get('source_url'))]
+    valid_articles = [a for a in articles if not a.get('dup_of') and a.get('verification_status') == 'verified' and a.get('reviewed_by') and a.get('reviewed_at') and safe_url(a.get('source_url'))]
     article_index = {a['id']: a for a in valid_articles}
-    quotes = consolidate([q for q in load(DATA / 'review/quotes.json', []) if verified(q, article_index) and q.get('channel_id') in known])
+    channel_hosts = {c['channel_id']: c['host_names'] for c in master}
+    quotes = consolidate([q for q in load(DATA / 'review/quotes.json', []) if verified(q, article_index, channel_hosts) and q.get('channel_id') in known])
     money = load(DATA / 'raw/superchat.json', [])
     from pipeline.import_data import validate_money
     validate_money(money)
@@ -42,10 +44,16 @@ def build():
     logs = load(DATA / 'processed/status.json', {})
     # Targeted keyword results are a sample. No claims of full-period coverage from a single successful call.
     coverage = load(DATA / 'raw/news_coverage.json', {})
-    news_available = all(d in coverage.get('complete_dates', []) for d in window_dates(offset(date, -59), date))
+    comparable = all(d in coverage.get('complete_dates', []) for d in window_dates(offset(date, -59), date))
+    news_available = bool(valid_articles or coverage.get('observed_at'))
     rows = [channel_metrics(c, snapshots, valid_articles, quotes, money, corpus, config['nmi_baseline'], date, news_available) for c in master]
     video_records = load(DATA / 'raw/videos.json', [])
     for row in rows:
+        row['selection_subscribers'] = row.get('selection_observation', {}).get('subscribers')
+        row['selection_source_url'] = row.get('selection_observation', {}).get('source_url')
+        row['selection_date'] = row.get('selection_observation', {}).get('source_date')
+        row['news'] = news_summary(valid_articles, quotes, [row['channel_id']], date, news_available, comparable)
+        row['news_growth'] = row['news']['change30']
         sample = [v for v in video_records if v['channel_id'] == row['channel_id'] and v.get('source_url')]
         values = [v.get('views') for v in sample]
         total = complete_sum(values)
@@ -54,23 +62,33 @@ def build():
         cited_ids = {aid for q in quotes if q['channel_id'] == row['channel_id'] for aid in q['related_articles']}
         row['direct_citation_articles30'] = len([a for a in unique_articles(valid_articles, [row['channel_id']]) if a['id'] in cited_ids and offset(date,-29) <= day(a['published']) <= date]) if news_available else None
     series = []
-    dates = sorted({s['date'] for s in snapshots} | {r['date'] for r in money} | {r['date'] for r in corpus.get('daily', [])})
+    dates = sorted({s['date'] for s in snapshots} | {r['date'] for r in money} | {r['date'] for r in corpus.get('daily', [])} | {day(a['published']) for a in valid_articles})
     ids = [c['channel_id'] for c in included]
     for d in dates:
         item = {'date': d, 'subscribers': complete_sum((snapshot_at(snapshots, cid, d) or {}).get('subscribers') for cid in ids),
                 'views': complete_sum(change(snapshots, cid, d, 1, 'views') for cid in ids),
                 'superchat': complete_sum(money_total(money, cid, d, d) for cid in ids),
-                'nmi': nmi(valid_articles, corpus, ids, d, d, config['nmi_baseline']) if ids else None}
+                'nmi': nmi(valid_articles, corpus, ids, d, d, config['nmi_baseline']) if ids else None,
+                'news': period_news(valid_articles, ids, d, d, news_available)}
         for group in ['progressive', 'conservative', 'unclassified']:
             members = [c['channel_id'] for c in included if c['political_orientation'] == group]
             item[group] = complete_sum(change(snapshots, cid, d, 1, 'views') for cid in members)
         series.append(item)
     for row in rows:
+        by_date = {s['date']: s for s in row['history']}
+        for d in dates:
+            by_date.setdefault(d, {'date': d, 'subscribers': None, 'views': None})
+        row['history'] = sorted(by_date.values(), key=lambda s: s['date'])
         for item in row['history']:
             item['superchat'] = money_total(money, row['channel_id'], item['date'], item['date'])
-            item['news'] = len([a for a in unique_articles(valid_articles, [row['channel_id']]) if day(a['published']) == item['date']]) if item['date'] in coverage.get('complete_dates', []) else None
+            item['news'] = period_news(valid_articles, [row['channel_id']], item['date'], item['date'], news_available)
     public_quotes = [{k: v for k, v in q.items() if k not in ['evidence_excerpt', 'reviewed_by']} for q in quotes]
-    latest_success = max([s['collected_at'] for s in snapshots], default=None)
+    latest_success = max([s['collected_at'] for s in snapshots] + [a['reviewed_at'] for a in valid_articles], default=None)
+    news = news_summary(valid_articles, quotes, ids, date, news_available, comparable)
+    for row in rows:
+        row['news_share30'] = row['news30'] / news['days30'] * 100 if row['included'] and news['days30'] else None
+    news['groups'] = {g: news_summary(valid_articles, quotes, [c['channel_id'] for c in included if c['political_orientation'] == g], date, news_available, comparable) for g in ['progressive','conservative','unclassified']}
+    news['coverage'] = coverage
     payload = {'schema_version': 1, 'built_at': now(), 'as_of': date, 'last_data_at': latest_success,
                'target_channels': 100, 'outlets_count': 47, 'registry_sha256': fingerprint,
                'status': logs, 'channels': rows, 'series': series,
@@ -79,18 +97,38 @@ def build():
                'articles': [{k: a[k] for k in ['id','title','published','source_url','source_name','channel_ids','dup_of'] if k in a} for a in valid_articles],
                'events': [e for e in load(DATA / 'events.json', []) if e.get('verified') and safe_url(e['source_url'])],
                'videos': [v for v in video_records if v['channel_id'] in known and safe_url(v.get('source_url'), ['youtube.com'])],
-               'baseline': config['nmi_baseline'], 'news_complete': news_available,
-               'pending_articles': sum(a.get('verification_status') != 'verified' for a in articles),
-               'pending_quotes': sum(q.get('verification_status') != 'verified' for q in load(DATA / 'review/quotes.json', [])),
+               'baseline': config['nmi_baseline'], 'news_complete': comparable, 'news': news,
+               'pending_articles': sum(a.get('verification_status') == 'pending' and not a.get('dup_of') for a in articles),
+               'pending_quotes': load(DATA / 'processed/quote_review_counts.json', {}).get('pending', 0),
                'outlets': [{'id': o['id'], 'name': o['name'], 'type': o['type']} for o in registry],
                'usage': load(DATA / 'processed/usage.json', [])[-90:]}
+    payload['selection'] = {'subscribers': complete_sum(c.get('selection_observation', {}).get('subscribers') for c in included), 'date': '2026-12-06', 'source': '이슈타운·lazytube 공개 순위', 'api_measured': False}
     target = ROOT / 'dist'
     target.mkdir(exist_ok=True)
     shutil.copytree(ROOT / 'site', target, dirs_exist_ok=True)
     save(target / 'data/dashboard.json', payload)
     save(DATA / 'processed/dashboard.json', payload)
+    usage=load(DATA/'processed/usage.json',[])
+    report={'as_of':date,'built_at':payload['built_at'],'channels':len(included),'target':100,
+            'orientations':{g:sum(c['political_orientation']==g for c in included) for g in ['progressive','conservative','unclassified']},
+            'identity_verified':sum(c.get('identity_verification',{}).get('verified') is True for c in included),
+            'external_subscriber_observations':sum(c.get('selection_observation',{}).get('subscribers') is not None for c in included),
+            'youtube_api_subscriber_channels':sum(r['subscribers'] is not None for r in rows if r['included']),
+            'youtube_api_view_channels':len({s['channel_id'] for s in snapshots if s.get('views') is not None}),
+            'news_records':len(articles),'news_unique_after_dedupe':sum(not a.get('dup_of') for a in articles),
+            'verified_articles':len(valid_articles),'verified_quotes':len(quotes),'pending_articles':payload['pending_articles'],
+            'news':news,'collection_period':{'start':min([a.get('collected_at') for a in articles if a.get('collected_at')],default=None),'end':max([a.get('collected_at') for a in articles if a.get('collected_at')],default=None)},
+            'verified_news_publication_period':{'start':min([a['published'] for a in valid_articles],default=None),'end':max([a['published'] for a in valid_articles],default=None)},
+            'api_calls_today':{k:sum(r.get('calls',0) for r in usage if r['component']==k and day(r['at'])==date) for k in ['youtube','news','news_review']},
+            'monthly_requests_projection':{'news':coverage.get('query_count',0)*30,'youtube_when_enabled':202*30},
+            'monthly_cost_krw':{'additional_fixed_server_runner':0,'llm':0,'news_contract':None,'historical_data_contract':None,'total':None},
+            'schedule_kst':'09:17','status':logs,'site_url':config['site_url'],'history_since_2024_available':False,
+            'source_commit':os.getenv('GITHUB_SHA'),'workflow_run_url':('https://github.com/'+os.environ['GITHUB_REPOSITORY']+'/actions/runs/'+os.environ['GITHUB_RUN_ID']) if os.getenv('GITHUB_RUN_ID') else None,
+            'unresolved':['YOUTUBE_API_KEY 미등록','진보·보수 각 50개 분류 목표 미충족','Playboard 과거 자료·재이용 권한','직전 기간 완전성·NMI 분모와 기준 기간']}
+    save(ROOT/'docs/phase2-status.json',report)
+    save(target/'data/operating-status.json',report)
     save(target / 'downloads/channels.json', rows)
-    fields = ['channel_id','channel_name','political_orientation','subscribers','delta7','delta30','peak','drawdown','views30','views_growth','superchat30','news30','nmi','quotes30','source_url','collected_at']
+    fields = ['channel_id','channel_name','political_orientation','subscribers','selection_subscribers','selection_source_url','selection_date','delta7','delta30','peak','drawdown','views30','views_growth','superchat30','news30','nmi','quotes30','source_url','collected_at']
     stream = io.StringIO()
     writer = csv.DictWriter(stream, fieldnames=fields, extrasaction='ignore')
     writer.writeheader()

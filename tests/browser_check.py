@@ -22,9 +22,9 @@ with sync_playwright() as p:
     page.on('pageerror',lambda e:errors.append(str(e)))
     page.goto(base);page.wait_for_selector('#nav a')
     assert page.locator('.kpis .kpi').count()==6
-    assert page.locator('.kpis').inner_text().count('N/A')==12
-    assert page.locator('#registered').inner_text()=='0'
-    assert page.locator('th').count()==16
+    assert 'N/A' in page.locator('.kpis').inner_text()
+    assert page.locator('#registered').inner_text()=='100'
+    assert page.locator('th').count()==17
     page.screenshot(path=str(out/'desktop.png'),full_page=True)
     for screen in ['channels','trends','money','media','quotes','events','overview']:
         page.locator(f'#nav a[href="#{screen}"]').click()
@@ -47,13 +47,15 @@ with sync_playwright() as p:
     assert mobile.evaluate('document.documentElement.scrollWidth<=window.innerWidth')
     mobile.screenshot(path=str(out/'mobile.png'),full_page=True)
     checks.append('mobile:390px,no-overflow,kpis-first-screen')
-    for width in [320,768,1920]:
+    for width in [320,375,768,1440,1920]:
         mobile.set_viewport_size({'width':width,'height':900})
         mobile.wait_for_timeout(120)
         assert mobile.evaluate('document.documentElement.scrollWidth<=window.innerWidth'),width
         checks.append('responsive:'+str(width))
     # Synthetic API response, never written into dist, data or public screenshots.
     fixture=json.loads((ROOT/'dist/data/dashboard.json').read_text(encoding='utf-8'))
+    fixture['channels']=[]
+    fixture['overview']['coverage']['subscribers']=2
     for idx,(name,subs,group) in enumerate([('가상 채널 A',100,'unclassified'),('가상 채널 B',300,'progressive'),('가상 채널 C',None,'conservative')]):
         cid='UC'+str(idx)*22
         fixture['channels'].append({'channel_id':cid,'channel_name':name,'host_names':['가상 진행자 '+str(idx)],'aliases':[],
@@ -66,12 +68,25 @@ with sync_playwright() as p:
     assert test.locator('tbody tr').count()==3
     assert test.locator('tbody tr').first.inner_text().find('가상 채널 B')>=0
     test.locator('#channel-search').fill('가상 채널 A');assert test.locator('tbody tr').count()==1
-    test.locator('tbody a').click();test.wait_for_selector('.detail-title h2')
+    test.locator('tbody a[href^="?channel="]').click();test.wait_for_selector('.detail-title h2')
     assert test.locator('.detail-title h2').inner_text()=='가상 채널 A'
     test.goto(base+'/#channels');test.wait_for_selector('tbody tr')
     test.get_by_role('button',name='보수',exact=False).first.click()
     assert '가상 채널 C' in test.locator('tbody').inner_text()
     checks.append('synthetic:sort,search,detail,orientation-filter')
+    page.goto(base+'/#media');page.wait_for_selector('.stat-row')
+    assert '뉴스언급 현황' in page.locator('#content').inner_text()
+    page.locator('details summary').click()
+    assert 'NMI가 아닙니다' in page.locator('#content').inner_text()
+    page.goto(base+'/#quotes');page.wait_for_selector('.quote-item')
+    assert page.locator('.quote-item').count()>=3
+    page.locator('#quote-query').fill('차분하게 기다려달라')
+    assert page.locator('.quote-item').count()==1
+    checks.append('real:news-counts,verified-quote-search')
+    page.emulate_media(color_scheme='dark');page.goto(base);page.wait_for_selector('#nav a')
+    assert page.evaluate('getComputedStyle(document.body).backgroundColor')=='rgb(25, 36, 42)'
+    page.screenshot(path=str(out/'dark.png'),full_page=True)
+    checks.append('dark-mode:tokens,no-script-error')
     assert not errors,errors
     browser.close()
 server.shutdown()

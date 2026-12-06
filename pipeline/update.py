@@ -8,12 +8,13 @@ from pipeline.collect_youtube import collect as youtube
 from pipeline.collect_news import collect as news
 from pipeline.quotes import run as quotes
 from pipeline.build import build
+from pipeline.verify_news import run as verify_news
 
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--collect', action='store_true')
     args = parser.parse_args()
-    stages = [('youtube', youtube), ('news', news), ('quotes', quotes)] if args.collect else [('quotes', quotes)]
+    stages = [('youtube', youtube), ('news', news), ('news_review', verify_news), ('quotes', quotes)] if args.collect else [('quotes', quotes)]
     for name, action in stages:
         try:
             action()

@@ -1,14 +1,20 @@
 {
   "youtube": {
     "state": "waiting",
-    "message": "채널 마스터 입력 대기",
-    "checked_at": "2026-12-05T18:17:06+09:00",
+    "message": "YouTube API 키 연결 대기",
+    "checked_at": "2026-12-06T11:23:34+09:00",
     "last_success_at": null
   },
   "news": {
-    "state": "waiting",
-    "message": "채널 마스터 입력 대기 · 47개 매체 설정 완료",
-    "checked_at": "2026-12-05T18:17:06+09:00",
-    "last_success_at": null
+    "state": "ok",
+    "message": "검색 112개 · 수집 1683건 · 검토 대기 · 오류 0건",
+    "checked_at": "2026-12-06T11:24:54+09:00",
+    "last_success_at": "2026-12-06T11:24:54+09:00"
+  },
+  "quotes": {
+    "state": "ok",
+    "message": "검증 3건 · 후보 1194건 비공개 검토 대기",
+    "checked_at": "2026-12-06T11:40:38+09:00",
+    "last_success_at": "2026-12-06T11:40:38+09:00"
   }
 }

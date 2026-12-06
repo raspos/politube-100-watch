@@ -66,6 +66,18 @@ def period_news(articles, ids, start, end, available=False):
         return None
     return len([a for a in unique_articles(articles, ids) if start <= day(a['published']) <= end])
 
+def news_summary(articles, quotes, ids, date, available, comparable=False):
+    """Observed, reviewed search results; never an estimate of the whole press corpus."""
+    selected = [a for a in unique_articles(articles, ids) if offset(date, -29) <= day(a['published']) <= date]
+    counts = {str(n): period_news(articles, ids, offset(date, 1-n), date, available) for n in [1, 7, 30]}
+    prior = period_news(articles, ids, offset(date, -59), offset(date, -30), available)
+    cited = {aid for q in quotes if q.get('verification_status') == 'verified' and q.get('channel_id') in ids for aid in q['related_articles']}
+    return {'daily': counts['1'], 'days7': counts['7'], 'days30': counts['30'],
+            'change30': pct(counts['30'], prior) if comparable else None,
+            'outlets30': len({a['press_id'] for a in selected}) if available else None,
+            'direct_citations30': len({a['id'] for a in selected if a['id'] in cited}) if available else None,
+            'comparison_verified': comparable, 'scope': 'reviewed_keyword_search_sample'}
+
 def money_total(records, cid, start, end):
     rows = {r['date']: r for r in records if r['channel_id'] == cid and r.get('verified') and r.get('permission_reference') and r.get('source_url') and r.get('currency') == 'KRW' and r.get('period_timezone') == 'Asia/Seoul'}
     dates = window_dates(start, end)
@@ -84,14 +96,14 @@ def channel_metrics(c, snapshots, articles, quotes, money, corpus, baseline, dat
     peak = c.get('verified_all_time_peak')
     peak = peak if peak and peak.get('verified') and peak.get('source_url') and peak.get('value', -1) >= (subs or 0) else None
     start = offset(date, -29)
-    q30 = [q for q in quotes if q['channel_id'] == cid and q.get('verification_status') == 'verified' and q.get('spoken_at') and start <= day(q['spoken_at']) <= date]
+    q30 = [q for q in quotes if q['channel_id'] == cid and q.get('verification_status') == 'verified' and start <= day(q['published_at']) <= date]
     return {**c, 'subscribers': subs, 'delta7': change(snapshots, cid, date, 7, 'subscribers'),
             'delta30': change(snapshots, cid, date, 30, 'subscribers'), 'subscriber_growth': pct(subs, prior.get('subscribers')),
             'peak': peak['value'] if peak else None, 'drawdown': pct(subs, peak['value']) if peak else None,
             'observed_peak': max([s['subscribers'] for s in snapshots if s['channel_id'] == cid and s.get('subscribers') is not None], default=None),
             'views30': v30, 'views_growth': pct(v30, prev30), 'superchat30': money_total(money, cid, start, date),
             'news30': period_news(articles, [cid], start, date, news_available),
-            'news_growth': pct(period_news(articles, [cid], start, date, news_available), period_news(articles, [cid], offset(date, -59), offset(date, -30), news_available)),
+            'news_growth': None,
             'nmi': nmi(articles, corpus, [cid], start, date, baseline), 'quotes30': len(q30) if news_available else None,
             'views_per_subscriber': v30 / subs if v30 is not None and subs else None,
             'source_url': latest.get('source_url'), 'collected_at': latest.get('collected_at'),
@@ -110,11 +122,11 @@ def overview(rows, snapshots, articles, quotes, corpus, baseline, date, news_ava
     old_sc = complete_sum(money_total(money or [], cid, offset(date, -59), offset(date, -30)) for cid in ids)
     nmi_value = nmi(articles, corpus, ids, offset(date, -29), date, baseline) if ids else None
     old_nmi = nmi(articles, corpus, ids, offset(date, -59), offset(date, -30), baseline) if ids else None
-    q7 = [q for q in quotes if q['channel_id'] in ids and q.get('spoken_at') and offset(date, -6) <= day(q['spoken_at']) <= date]
-    pq7 = [q for q in quotes if q['channel_id'] in ids and q.get('spoken_at') and offset(date, -13) <= day(q['spoken_at']) <= offset(date, -7)]
+    q7 = [q for q in quotes if q['channel_id'] in ids and offset(date, -6) <= day(q['published_at']) <= date]
+    pq7 = [q for q in quotes if q['channel_id'] in ids and offset(date, -13) <= day(q['published_at']) <= offset(date, -7)]
     return {'subscribers': subscribers, 'subscriber_change': pct(subscribers, old_subs), 'views30': views, 'views_change': pct(views, old_views),
             'superchat30': sc, 'superchat_change': pct(sc, old_sc), 'delta30': delta, 'delta_change': pct(delta, old_delta), 'nmi': nmi_value, 'nmi_change': pct(nmi_value, old_nmi),
-            'quotes7': len(q7) if news_available and ids else None, 'quotes_change': pct(len(q7), len(pq7)) if news_available else None,
+            'quotes7': len(q7) if news_available and ids else None, 'quotes_change': None,
             'channels': len(selected), 'coverage': {k: sum(r[k] is not None for r in selected) for k in ['subscribers','views30','superchat30','nmi']},
             'growing': sum((r['delta30'] or 0) > 0 for r in selected), 'declining': sum((r['delta30'] or 0) < 0 for r in selected),
             'top5_share': sum(sorted([r['views30'] for r in selected], reverse=True)[:5]) / views * 100 if views else None,

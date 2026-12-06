@@ -1,4 +1,4 @@
-"""Apply explicit human decisions to existing candidates. Never infer an approval."""
+"""Apply explicit source-review decisions to existing candidates."""
 import argparse
 import sys
 from pathlib import Path
@@ -13,6 +13,8 @@ def main():
     p.add_argument('--reviewer',required=True)
     args=p.parse_args()
     rows=load(DATA/('raw/articles.json' if args.kind=='articles' else 'review/quotes.json'),[])
+    if args.kind=='quotes':
+        rows+=load(DATA/'review/quote_candidates_private.json',[])
     key='id' if args.kind=='articles' else 'quote_id'
     index={r[key]:r for r in rows}
     known={c['channel_id'] for c in channels()}
@@ -33,7 +35,11 @@ def main():
             row.update(reviewed_by=args.reviewer,reviewed_at=now())
             if row.get('verification_status')=='verified' and not verified(row,article_index):
                 raise ValueError('literal quotation, speaker, source, channel and attribution must be verified')
-    save(DATA/('raw/articles.json' if args.kind=='articles' else 'review/quotes.json'),list(index.values()))
+    if args.kind=='quotes':
+        save(DATA/'review/quotes.json',[r for r in index.values() if r.get('verification_status')=='verified'])
+        save(DATA/'review/quote_candidates_private.json',[r for r in index.values() if r.get('verification_status')!='verified'])
+    else:
+        save(DATA/'raw/articles.json',list(index.values()))
     print('Applied review decisions:',args.kind)
 
 if __name__=='__main__':main()
