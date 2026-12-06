@@ -9,6 +9,29 @@ from pipeline import collect_youtube as yt
 from pipeline.common import save,load
 
 class CollectorTests(unittest.TestCase):
+    def test_unavailable_upload_is_replaced_from_next_page(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root=Path(temp);data=root/'data';cid='UC'+'x'*22
+            def answer(endpoint,params,timeout):
+                response=Mock(status_code=200)
+                if endpoint.endswith('/channels'):
+                    payload={'items':[{'id':cid,'statistics':{'subscriberCount':'100','viewCount':'1000','videoCount':'100'},'contentDetails':{'relatedPlaylists':{'uploads':'UU-test'}}}]}
+                elif endpoint.endswith('/playlistItems'):
+                    ids=['v50'] if params.get('pageToken') else ['gone']+['v'+str(i) for i in range(1,50)]
+                    payload={'items':[{'contentDetails':{'videoId':v}} for v in ids]}
+                    if not params.get('pageToken'):payload['nextPageToken']='next'
+                else:
+                    payload={'items':[{'id':v,'snippet':{'title':'Test '+v,'publishedAt':'2026-12-06T00:00:00Z'},'statistics':{'viewCount':'10'}} for v in params['id'].split(',') if v!='gone']}
+                response.json.return_value=payload;return response
+            with patch.object(yt,'DATA',data),patch.object(yt,'ROOT',root),patch.object(yt,'channels',return_value=[{'channel_id':cid,'active_status':'active'}]),patch.dict(os.environ,{'YOUTUBE_API_KEY':'SYNTHETIC_TEST_KEY'}),patch('requests.Session.get',side_effect=answer),patch.object(yt,'status'):
+                yt.collect()
+            videos=load(data/'raw/videos.json')
+            self.assertEqual(len(videos),50)
+            self.assertEqual(videos[-1]['video_id'],'v50')
+            meta=load(data/'processed/youtube_collection.json')
+            self.assertEqual(meta['unavailable_video_items'],1)
+            self.assertEqual(meta['unfilled_sample_channels'],[])
+            self.assertEqual(meta['requests'],5)
     def test_empty_successful_upload_sample_removes_previous_video(self):
         with tempfile.TemporaryDirectory() as temp:
             root=Path(temp);data=root/'data';cid='UC'+'x'*22
@@ -17,7 +40,7 @@ class CollectorTests(unittest.TestCase):
                 response=Mock(status_code=200)
                 response.json.return_value={'items':[{'id':cid,'statistics':{},'contentDetails':{'relatedPlaylists':{'uploads':'UU-test'}}}]} if endpoint.endswith('/channels') else {'items':[]}
                 return response
-            with patch.object(yt,'DATA',data),patch.object(yt,'ROOT',root),patch.object(yt,'channels',return_value=[{'channel_id':cid,'active_status':'active'}]),patch.dict(os.environ,{'YOUTUBE_API_KEY':'SYNTHETIC_TEST_KEY'}),patch('requests.get',side_effect=answer),patch.object(yt,'status'):
+            with patch.object(yt,'DATA',data),patch.object(yt,'ROOT',root),patch.object(yt,'channels',return_value=[{'channel_id':cid,'active_status':'active'}]),patch.dict(os.environ,{'YOUTUBE_API_KEY':'SYNTHETIC_TEST_KEY'}),patch('requests.Session.get',side_effect=answer),patch.object(yt,'status'):
                 yt.collect()
             self.assertEqual(load(data/'raw/videos.json'),[])
     def test_network_failure_preserves_last_snapshot(self):
@@ -25,7 +48,7 @@ class CollectorTests(unittest.TestCase):
             root=Path(temp);data=root/'data'
             original=[{'channel_id':'UC'+'x'*22,'date':'2026-12-04','subscribers':100}]
             save(data/'raw/snapshots.json',original)
-            with patch.object(yt,'DATA',data),patch.object(yt,'ROOT',root),patch.object(yt,'channels',return_value=[{'channel_id':'UC'+'x'*22,'active_status':'active'}]),patch.dict(os.environ,{'YOUTUBE_API_KEY':'SYNTHETIC_TEST_KEY'}),patch('requests.get',side_effect=requests.Timeout('test')),patch.object(yt,'status') as status:
+            with patch.object(yt,'DATA',data),patch.object(yt,'ROOT',root),patch.object(yt,'channels',return_value=[{'channel_id':'UC'+'x'*22,'active_status':'active'}]),patch.dict(os.environ,{'YOUTUBE_API_KEY':'SYNTHETIC_TEST_KEY'}),patch('requests.Session.get',side_effect=requests.Timeout('test')),patch.object(yt,'status') as status:
                 yt.collect()
                 self.assertEqual(load(data/'raw/snapshots.json'),original)
                 self.assertEqual(status.call_args.args[1],'failed')
@@ -38,7 +61,7 @@ class CollectorTests(unittest.TestCase):
                 ids=params['id'].split(',');response=Mock(status_code=200)
                 response.json.return_value={'items':[{'id':cid,'statistics':{'subscriberCount':'100','viewCount':'1000'}} for cid in ids]}
                 return response
-            with patch.object(yt,'DATA',data),patch.object(yt,'ROOT',root),patch.object(yt,'channels',return_value=selected),patch.dict(os.environ,{'YOUTUBE_API_KEY':'SYNTHETIC_TEST_KEY'}),patch('requests.get',side_effect=answer) as get,patch.object(yt,'status') as status:
+            with patch.object(yt,'DATA',data),patch.object(yt,'ROOT',root),patch.object(yt,'channels',return_value=selected),patch.dict(os.environ,{'YOUTUBE_API_KEY':'SYNTHETIC_TEST_KEY'}),patch('requests.Session.get',side_effect=answer) as get,patch.object(yt,'status') as status:
                 yt.collect()
                 self.assertEqual(get.call_count,2)
                 self.assertEqual(len(load(data/'raw/snapshots.json')),100)

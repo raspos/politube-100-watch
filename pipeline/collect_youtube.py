@@ -31,6 +31,9 @@ def collect():
     calls, units, new, videos, errors = 0, 0, [], [], []
     resources = {'channels': 0, 'playlistItems': 0, 'videos': 0}
     refreshed_samples=set()
+    unavailable_items=0
+    sample_shortfalls=[]
+    session=requests.Session()
     stamp = now()
     def api(resource, params):
         nonlocal calls, units
@@ -41,7 +44,7 @@ def collect():
         units += 1
         resources[resource] += 1
         try:
-            r = requests.get('https://www.googleapis.com/youtube/v3/' + resource, params={**params, 'key': key}, timeout=20)
+            r = session.get('https://www.googleapis.com/youtube/v3/' + resource, params={**params, 'key': key}, timeout=20)
             if r.status_code != 200:
                 try:
                     error=r.json().get('error',{});reasons=[e.get('reason') for e in error.get('errors',[])]+[e.get('reason') for e in error.get('details',[])]
@@ -66,22 +69,40 @@ def collect():
                 playlist = item.get('contentDetails', {}).get('relatedPlaylists', {}).get('uploads')
                 if not playlist:
                     continue
+                sample=[];page_received=False
                 try:
-                    page = api('playlistItems', {'playlistId': playlist, 'part': 'contentDetails', 'maxResults': 50})
-                    ids = [r['contentDetails']['videoId'] for r in page.get('items', [])]
-                    if ids:
-                        vdata = api('videos', {'id': ','.join(ids), 'part': 'snippet,statistics', 'maxResults': 50})
-                        for v in vdata.get('items', []):
-                            videos.append({'video_id': v['id'], 'channel_id': item['id'], 'title': v['snippet']['title'],
-                                           'published_at': v['snippet']['publishedAt'], 'views': int(v['statistics']['viewCount']) if 'viewCount' in v.get('statistics', {}) else None,
-                                           'likes': int(v['statistics']['likeCount']) if 'likeCount' in v.get('statistics', {}) else None,
-                                           'comments': int(v['statistics']['commentCount']) if 'commentCount' in v.get('statistics', {}) else None,
-                                           'collected_at': stamp, 'source_url': 'https://www.youtube.com/watch?v=' + v['id']})
-                    refreshed_samples.add(item['id'])
+                    token=None;seen_ids=set();seen_tokens=set()
+                    for page_number in range(5):
+                        params={'playlistId':playlist,'part':'contentDetails','maxResults':50}
+                        if token:params['pageToken']=token
+                        page=api('playlistItems',params);page_received=True
+                        ids=list(dict.fromkeys(r['contentDetails']['videoId'] for r in page.get('items',[]) if r['contentDetails']['videoId'] not in seen_ids))
+                        seen_ids.update(ids)
+                        if ids:
+                            vdata=api('videos',{'id':','.join(ids),'part':'snippet,statistics','maxResults':50})
+                            returned_videos={v['id']:v for v in vdata.get('items',[])}
+                            unavailable_items+=len(set(ids)-set(returned_videos))
+                            for vid in ids:
+                                v=returned_videos.get(vid)
+                                if v is None:continue
+                                sample.append({'video_id':v['id'],'channel_id':item['id'],'title':v['snippet']['title'],
+                                    'published_at':v['snippet']['publishedAt'],'views':int(v['statistics']['viewCount']) if 'viewCount' in v.get('statistics',{}) else None,
+                                    'likes':int(v['statistics']['likeCount']) if 'likeCount' in v.get('statistics',{}) else None,
+                                    'comments':int(v['statistics']['commentCount']) if 'commentCount' in v.get('statistics',{}) else None,
+                                    'collected_at':stamp,'source_url':'https://www.youtube.com/watch?v='+v['id']})
+                                if len(sample)==50:break
+                        token=page.get('nextPageToken')
+                        if len(sample)>=50 or not token or token in seen_tokens:break
+                        seen_tokens.add(token)
                 except ValueError as e:
                     errors.append(str(e))
+                if page_received:
+                    refreshed_samples.add(item['id']);videos.extend(sample)
+                    inventory=new[-1]['videos']
+                    if inventory is not None and len(sample)<min(50,inventory):sample_shortfalls.append(item['id'])
         except ValueError as e:
             errors.append(str(e))
+    session.close()
     if new:
         save(DATA / 'raw/snapshots.json', merge_snapshots(load(DATA / 'raw/snapshots.json', []), new))
     if refreshed_samples:
@@ -105,6 +126,7 @@ def collect():
         'channels_requested':len(selected),'channels_returned':len(new),'subscribers_observed':sum(r['subscribers'] is not None for r in new),
         'views_observed':sum(r['views'] is not None for r in new),'video_counts_observed':sum(r['videos'] is not None for r in new),
         'latest_video_records':len(videos),'latest_video_channels':len({r['channel_id'] for r in videos}),
+        'unavailable_video_items':unavailable_items,'unfilled_sample_channels':sample_shortfalls,
         'requests':calls,'quota_units':units,'requests_by_resource':resources,'error_count':len(errors),
         'default_daily_quota_reference':10000,'project_remaining_quota':None,
         'quota_note':'응답으로 남은 프로젝트 할당량은 확인할 수 없음. Cloud Console에서 별도 확인.',

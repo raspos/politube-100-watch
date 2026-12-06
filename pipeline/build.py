@@ -116,7 +116,10 @@ def build():
     shutil.copytree(ROOT / 'site', target, dirs_exist_ok=True)
     save(target / 'data/dashboard.json', payload)
     save(DATA / 'processed/dashboard.json', payload)
-    save(target/'data/youtube-comparison.json',load(DATA/'processed/youtube_comparison.json',[]))
+    comparison=[{'channel_id':r['channel_id'],'master_name':r['master_channel_name'],'api_name':r['channel_name'],
+                 'external_subscribers':r['selection_subscribers'],'external_date':r['selection_date'],'external_source_url':r['selection_source_url'],
+                 'api_subscribers':r['subscribers'],'api_collected_at':r['collected_at']} for r in rows if r.get('collected_at')]
+    save(target/'data/youtube-comparison.json',comparison)
     usage=load(DATA/'processed/usage.json',[])
     report={'as_of':date,'built_at':payload['built_at'],'channels':len(included),'target':100,
             'orientations':{g:sum(c['political_orientation']==g for c in included) for g in ['progressive','conservative','unclassified']},
