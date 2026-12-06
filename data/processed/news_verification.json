@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-06T16:46:00+09:00",
+  "checked_at": "2026-12-06T20:57:46+09:00",
   "requests": 20,
-  "verified_articles": 11,
+  "verified_articles": 10,
   "network_errors": 0,
-  "method": "original-body-channel-literal-v1",
+  "method": "original-body-channel-literal-v2",
   "quotes_auto_published": 0
 }

@@ -1,5 +1,181 @@
 [
   {
+    "id": "1f1689dc243d13613670fe79",
+    "title": "[만물상] 진짜 돼지는 누구인가",
+    "summary": "그러자 친명계는 장기 권력을 누려온 86 정치인들을 독재자 돼지 ‘나폴레옹’, 이들 곁에서 권력을 누린 유씨와 김어준씨를 돼지 ‘스퀼러’에 비유했다. 이보다 앞서 국민의힘도 이 대통령 비판에 ‘동물농장’을...",
+    "source_url": "https://www.chosun.com/opinion/manmulsang/2026/12/06/6GJ3RTQVIBG7JI2V3YPZRLD3AU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+    "link": "https://www.chosun.com/opinion/manmulsang/2026/12/06/6GJ3RTQVIBG7JI2V3YPZRLD3AU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+    "published": "2026-12-06T20:12:00+09:00",
+    "press_id": "chosun",
+    "source_name": "조선일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T20:55:24+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "8ccd6a3143130531633fb970",
+    "title": "한준호 학력 논란에…與 \"오세훈도 편입 숨겨\" vs 서울시 \"물타기 말라\"",
+    "summary": "시는 \"간단한 기사 검색만으로도 확인할 수 있는 사실임에도 민주당 원내대변인이 백브리핑에서 사실과 다른 내용을 언급한 것은 매우 유감\"이라고 비판했다. 앞서 이주희 민주당 원내대변인은 이날 국회에서 기자들과...",
+    "source_url": "http://www.inews24.com/view/2034358",
+    "link": "http://www.inews24.com/view/2034358",
+    "published": "2026-12-06T17:40:00+09:00",
+    "press_id": "inews24",
+    "source_name": "아이뉴스24",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T20:55:51+09:00",
+    "candidate_matches": {
+      "UCjwnrb7cwSnTBmIxK9EpLyQ": {
+        "kind": "channel_term",
+        "terms": [
+          "백브리핑"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      },
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "82e64b2fad6e16401752965f",
+    "title": "與, 한준호 총력 방어…“학벌지상주의 돌아보는 계기”",
+    "summary": "그러면서 “간단한 기사 검색만으로도 확인할 수 있는 사실임에도 민주당 원내대변인이 백브리핑에서 사실과 다른 내용을 언급한 것은 매우 유감”이라고 지적했다. 시는 “민주당은 사실관계가 다른 사례를 끌어들여...",
+    "source_url": "https://www.kmib.co.kr/article/20261206501001",
+    "link": "https://www.kmib.co.kr/article/20261206501001",
+    "published": "2026-12-06T17:08:00+09:00",
+    "press_id": "kmib",
+    "source_name": "국민일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T20:55:51+09:00",
+    "candidate_matches": {
+      "UCjwnrb7cwSnTBmIxK9EpLyQ": {
+        "kind": "channel_term",
+        "terms": [
+          "백브리핑"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      },
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "d6edfc8986f1601e7fffa23d",
+    "title": "서울시 “오세훈 편입 이력 숨긴 적 없어”…민주당 주장 반박",
+    "summary": "서울시는 “간단한 기사 검색만으로도 확인할 수 있는 사실임에도 민주당 원내대변인이 백브리핑에서 사실과 다른 내용을 언급한 것은 매우 유감”이라고 했다. 이어 “민주당은 사실관계가 다른 사례를 끌어들여...",
+    "source_url": "https://biz.chosun.com/policy/politics/2026/12/06/FBPSFIL5WJENFHSN326NVPFMGU/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+    "link": "https://biz.chosun.com/policy/politics/2026/12/06/FBPSFIL5WJENFHSN326NVPFMGU/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+    "published": "2026-12-06T17:06:00+09:00",
+    "press_id": "chosunbiz",
+    "source_name": "조선비즈",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T20:55:51+09:00",
+    "candidate_matches": {
+      "UCjwnrb7cwSnTBmIxK9EpLyQ": {
+        "kind": "channel_term",
+        "terms": [
+          "백브리핑"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      },
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      }
+    ],
+    "dup_type": "통신사 전재",
+    "dup_of": "351570752cd5ef896418a47b"
+  },
+  {
+    "id": "b4c91b993d73ccae61255f9d",
+    "title": "“알리지 않은 게 거짓말은 아니지 않나”…한준호 구하기 나선 與",
+    "summary": "유튜버 김어준씨가 운영하는 딴지일보 게시판엔 “거짓말이 일상 아닌가”, “인생 자체가 뒤죽박죽” 등 비판 댓글이 다수 달리고 있다. 청와대도 오는 10일 인사청문회를 지켜보자는 분위기다. 학력 등 과거 이력에...",
+    "source_url": "https://www.joongang.co.kr/article/25485013",
+    "link": "https://www.joongang.co.kr/article/25485013",
+    "published": "2026-12-06T16:46:00+09:00",
+    "press_id": "joongang",
+    "source_name": "중앙일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T20:55:24+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
     "id": "e0423f4d7e4af7b8c7e8322e",
     "title": "서울시 \"오세훈 편입 이력 이미 공개된 사실\"…민주당 주장 반박",
     "summary": "이에 서울시는 \"간단한 기사 검색만으로도 확인할 수 있는 사실임에도 민주당 원내대변인이 백브리핑에서 사실과 다른 내용을 언급한 것은 매우 유감\"이라고 강조했다. 이어 \"민주당은 사실관계가 다른 사례를 끌어들여...",
@@ -5595,6 +5771,38 @@
     }
   },
   {
+    "id": "1828a46ea4d18c7547cdb0b0",
+    "title": "한준호 'IQ 163 천재'인 줄 알았는데…19년 전 방송 재조명",
+    "summary": "박지원 더불어민주당 의원은 한 후보자가 장관으로 지명된 직후인 지난달 24일 유튜브 방송 '매불쇼'에 출연해 그를 \"천재, IQ 160 멘사\"라고 소개하기도 했다. 그러나 한 후보자 인사청문회 준비단이 전날 공개한 내용은...",
+    "source_url": "https://www.hankyung.com/article/202612048919H",
+    "link": "https://www.hankyung.com/article/202612048919H",
+    "published": "2026-12-04T10:06:00+09:00",
+    "press_id": "hankyung",
+    "source_name": "한국경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T20:55:44+09:00",
+    "candidate_matches": {
+      "UCMYhq9OyGI5UEz_NTAoHY7A": {
+        "kind": "channel_term",
+        "terms": [
+          "매불쇼"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "매불쇼"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
     "id": "2b8e806a0fc98e4a986590fc",
     "title": "묻지 않아도 먼저 말 걸고 외국어 실시간 통역…구글 새 AI",
     "summary": "패트릭 페리터 아고라 제품·마케팅 담당 수석부사장은 “언어 때문에 대화에서 소외되는 사람이 있어서는 안 된다”며 “더 많은 사람이 자신에게 가장 익숙한 언어로 자연스럽게 참여할 수 있는 음성 경험을...",
@@ -6188,7 +6396,8 @@
         "query": "김용민"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "재수집",
+    "dup_of": "a9f0942b08bc9058e1810852"
   },
   {
     "id": "29f0effb87f339dc51d3b65c",
@@ -6326,7 +6535,8 @@
         "query": "장윤선의 취재편의점"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "재수집",
+    "dup_of": "ccefa83323c86bbc79514b44"
   },
   {
     "id": "ad865fab0df58fbf73802e6a",
@@ -6363,7 +6573,8 @@
         "query": "장윤선의 취재편의점"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "재수집",
+    "dup_of": "4c6c08d306a9179e39294e80"
   },
   {
     "id": "65ce974365b06243dd123383",
@@ -9770,11 +9981,13 @@
     "published": "2026-12-01T10:48:00+09:00",
     "press_id": "joongang",
     "source_name": "중앙일보",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
     "candidate_channel_ids": [
       "UCAAvO0ehWox1bbym3rXKBZw"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-06T11:23:44+09:00",
     "candidate_matches": {
       "UCAAvO0ehWox1bbym3rXKBZw": {
@@ -9792,7 +10005,17 @@
         "query": "겸손은힘들다 뉴스공장"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T20:57:14+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T20:57:16+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "b11d09d5e1b5de562a6da9053f36d8ae13258feb17e6ac84e4ed8a5f1823badd",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
   },
   {
     "id": "32499e9237782252f78d1feb",
@@ -9893,7 +10116,11 @@
         "query": "시사타파TV"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T20:57:16+09:00",
+      "state": "not_verified"
+    }
   },
   {
     "id": "6db0e822c384b636ad182708",
@@ -10155,7 +10382,11 @@
         "query": "서정욱TV"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T20:57:17+09:00",
+      "state": "not_verified"
+    }
   },
   {
     "id": "591a3b576b451baa0eed8d94",
@@ -10227,6 +10458,38 @@
     "summary": "◆ 노영희> 그래서 뭐 그것 자체는 그건 아니고 앞으로 아마 최욱 씨의 그 매불쇼 이런 데도 나가고 여기저기 나가실 거긴 합니다. 근데 저는 그런 것보다도 신천지 문제를 왜 또 꺼냈는지 솔직히 좀 이거 하고 좀. 그러니까..."
   },
   {
+    "id": "114ae0db1f5c788a142d435d",
+    "title": "[오늘의 정치일정] 12월 1일(화)",
+    "summary": "09:10 의원총회(본관224호) 09:30 Peace QUAD-동아시아 4자회의(의원회관 제1세미나실) 10:00 국민주권의 날 전시 개막식(국회박물관 1층) 11:00 국가보안법폐지 국민운동 기자회견(국회 정문 앞) 15:50 유튜브 매불쇼 출연",
+    "source_url": "https://www.newspim.com/news/view/20261130001418",
+    "link": "https://www.newspim.com/news/view/20261130001418",
+    "published": "2026-12-01T06:05:00+09:00",
+    "press_id": "newspim",
+    "source_name": "뉴스핌",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T20:55:44+09:00",
+    "candidate_matches": {
+      "UCMYhq9OyGI5UEz_NTAoHY7A": {
+        "kind": "channel_term",
+        "terms": [
+          "매불쇼"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "매불쇼"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
     "id": "ff2057f5e722f61ba46fe8d5",
     "title": "[뉴스분석] \"김민석 퇴진하라\"…민주당 지지자 장외투쟁까지 부른 계파...",
     "summary": "[사진='시사타파TV' 유튜브 중계 영상 캡쳐] ◆\"김민석 퇴진하라\"…당원들 국회 앞 장외투쟁 친청계의 반발은 당원들의 장외 집회로도 이어졌다. 친청계 성향 민주당 당원들과 유튜버 등은 지난달 28일 국회 앞에서 김...",
@@ -10235,11 +10498,13 @@
     "published": "2026-12-01T06:00:00+09:00",
     "press_id": "newspim",
     "source_name": "뉴스핌",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCzQJmmpZjqzJe96CwlrwlHQ"
+    ],
     "candidate_channel_ids": [
       "UCzQJmmpZjqzJe96CwlrwlHQ"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-06T11:24:20+09:00",
     "candidate_matches": {
       "UCzQJmmpZjqzJe96CwlrwlHQ": {
@@ -10259,6 +10524,112 @@
         "channel_id": "UCzQJmmpZjqzJe96CwlrwlHQ",
         "kind": "channel",
         "query": "시사타파TV"
+      }
+    ],
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T20:57:17+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T20:57:19+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "f7cd8ab9c92136ebf9cb3bc77d8077e42dc6b0d25757fde8c886bd3e3b005ec1",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
+  },
+  {
+    "id": "a9f0942b08bc9058e1810852",
+    "title": "[오늘의 국회일정] 국회의장·상임위·세미나·기자회견·주요 정당 - 12...",
+    "summary": "정문 앞 15:50, 유튜브 매불쇼 출연 ◆개혁신당 *이기인 비상대책위원장 조희대 대법원장 탄핵 중단 촉구 단식 투쟁 *천하람 원내대표 18:20 여수MBC 전화인터뷰 19:30 MBCR 출연",
+    "source_url": "https://www.newspim.com/news/view/20261130001338",
+    "link": "https://www.newspim.com/news/view/20261130001338",
+    "published": "2026-12-01T05:00:00+09:00",
+    "press_id": "newspim",
+    "source_name": "뉴스핌",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T20:55:44+09:00",
+    "candidate_matches": {
+      "UCMYhq9OyGI5UEz_NTAoHY7A": {
+        "kind": "channel_term",
+        "terms": [
+          "매불쇼"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "매불쇼"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "4c6c08d306a9179e39294e80",
+    "title": "[오늘의 주요일정]정치(12월1일 화요일)",
+    "summary": "유튜브 매불쇼 출연 ◇개혁신당【비상대책위원장】 조희대 대법원장 탄핵 중단 촉구 단식 투쟁 【원내대표】 18:20 여수MBC 전화인터뷰 19:30 MBCR 출연 ◇진보당...",
+    "source_url": "https://www.newsis.com/view/NISX20261130_0003889619",
+    "link": "https://www.newsis.com/view/NISX20261130_0003889619",
+    "published": "2026-12-01T05:00:00+09:00",
+    "press_id": "newsis",
+    "source_name": "뉴시스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T20:55:44+09:00",
+    "candidate_matches": {
+      "UCMYhq9OyGI5UEz_NTAoHY7A": {
+        "kind": "channel_term",
+        "terms": [
+          "매불쇼"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "매불쇼"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "ccefa83323c86bbc79514b44",
+    "title": "[오늘의 주요일정] 정치·정부 (1일, 화)",
+    "summary": "유튜브 매불쇼 출연 ◇진보당 -당대표 08:30 당3역-의원단 비공개 간담회 (국회 본관 앞 농성장) 11:00 청년정당화 길을 묻다 뉴웨이즈 박혜민 대표 초청 강연회 (국회 의원회관 5간담회의실) 13:20...",
+    "source_url": "https://www.news1.kr/politics/president/6371075",
+    "link": "https://www.news1.kr/politics/president/6371075",
+    "published": "2026-12-01T05:00:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T20:55:44+09:00",
+    "candidate_matches": {
+      "UCMYhq9OyGI5UEz_NTAoHY7A": {
+        "kind": "channel_term",
+        "terms": [
+          "매불쇼"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "매불쇼"
       }
     ],
     "dup_type": "독립 보도"
@@ -10294,7 +10665,11 @@
         "query": "겸손은힘들다 뉴스공장"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T20:57:19+09:00",
+      "state": "not_verified"
+    }
   },
   {
     "id": "4ea22fbaa04dc2dd86713304",
@@ -10368,7 +10743,11 @@
         "query": "시사타파TV"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T20:57:19+09:00",
+      "state": "not_verified"
+    }
   },
   {
     "id": "a8c2f91e57f2d71303c604ef",
@@ -10928,7 +11307,11 @@
         "query": "박시영"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T20:57:21+09:00",
+      "state": "not_verified"
+    }
   },
   {
     "id": "e98a8a2bc75cce55e56f2d77",
@@ -10992,7 +11375,11 @@
         "query": "박시영"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T20:57:25+09:00",
+      "state": "not_verified"
+    }
   },
   {
     "id": "5baa815bbba73ea4ff3afcaf",
@@ -11040,11 +11427,13 @@
     "published": "2026-11-30T09:40:00+09:00",
     "press_id": "sbs",
     "source_name": "SBS",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCIMv9bOOGWGIfg6wPcRLItQ"
+    ],
     "candidate_channel_ids": [
       "UCIMv9bOOGWGIfg6wPcRLItQ"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-06T11:24:03+09:00",
     "candidate_matches": {
       "UCIMv9bOOGWGIfg6wPcRLItQ": {
@@ -11061,7 +11450,17 @@
         "query": "박시영"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T20:57:26+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T20:57:27+09:00",
+    "review_method": "jsonld_article_body",
+    "original_body_sha256": "18a42eeb8880c89c8a9ba26045d0926dd9466ecd9414c939e4536ba0b71b0b35",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
   },
   {
     "id": "ae75ad3ee9b9a8794c43ea16",
@@ -11403,12 +11802,14 @@
     "published": "2026-11-30T00:23:00+09:00",
     "press_id": "joongang",
     "source_name": "중앙일보",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCIMv9bOOGWGIfg6wPcRLItQ"
+    ],
     "candidate_channel_ids": [
       "UCljnbFCt-4doBr7wtEIIbbw",
       "UCIMv9bOOGWGIfg6wPcRLItQ"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-05T18:05:17+09:00",
     "retrieved_queries": [
       "김용민TV"
@@ -11461,7 +11862,17 @@
     },
     "pilot_only": true,
     "dup_type": "같은 사건",
-    "summary": "송영길·정동영·김정호·김용민 의원 등은 이름을 올리지 않았다. 중진들의 수습 시도에도 갈등은 지지층 간... ‘박시영TV’ 등 30여 개 채널을 거론하며 “구독 취소로 매운맛을 보여주자”는 게시물과 댓글이 이어졌다."
+    "summary": "송영길·정동영·김정호·김용민 의원 등은 이름을 올리지 않았다. 중진들의 수습 시도에도 갈등은 지지층 간... ‘박시영TV’ 등 30여 개 채널을 거론하며 “구독 취소로 매운맛을 보여주자”는 게시물과 댓글이 이어졌다.",
+    "original_review": {
+      "checked_at": "2026-12-06T20:57:27+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T20:57:29+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "2b972457eb90da7edf2ba34311a5bb4ee7456b1ad3d8a6ebe331797e8c3e3ed0",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
   },
   {
     "id": "d16ea86b9149aef6829bfdaf",
@@ -11471,12 +11882,14 @@
     "published": "2026-11-29T18:25:00+09:00",
     "press_id": "joongang",
     "source_name": "중앙일보",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCIMv9bOOGWGIfg6wPcRLItQ"
+    ],
     "candidate_channel_ids": [
       "UCljnbFCt-4doBr7wtEIIbbw",
       "UCIMv9bOOGWGIfg6wPcRLItQ"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-05T18:05:17+09:00",
     "retrieved_queries": [
       "김용민TV"
@@ -11529,7 +11942,17 @@
     },
     "pilot_only": true,
     "dup_type": "독립 보도",
-    "summary": "송영길·정동영·김정호·김용민 의원 등은 이름을 올리지 않았다. 중진들의 수습 시도에도 양 계파는 대치는... ‘박시영TV’ 등 30여 개 채널을 거론하며 “구독 취소로 매운맛을 보여주자”는 게시물과 댓글이 이어졌다...."
+    "summary": "송영길·정동영·김정호·김용민 의원 등은 이름을 올리지 않았다. 중진들의 수습 시도에도 양 계파는 대치는... ‘박시영TV’ 등 30여 개 채널을 거론하며 “구독 취소로 매운맛을 보여주자”는 게시물과 댓글이 이어졌다....",
+    "original_review": {
+      "checked_at": "2026-12-06T20:57:29+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T20:57:31+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "35962d40fdc3314a5d9d2e6c78c0f47fb6607844e86106c6812802f21ecc2dc6",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
   },
   {
     "id": "e73a5f6f910c0a678b23f745",
@@ -11690,7 +12113,11 @@
         "query": "박시영"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T20:57:31+09:00",
+      "state": "not_verified"
+    }
   },
   {
     "id": "5f07451e2a86ec2701da7652",
@@ -11701,13 +12128,18 @@
     "published": "2026-11-28T10:44:00+09:00",
     "press_id": "edaily",
     "source_name": "이데일리",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w",
+      "UCIMv9bOOGWGIfg6wPcRLItQ",
+      "UCzQJmmpZjqzJe96CwlrwlHQ",
+      "UCkI2g2FvX-haxXqqDMqc96A"
+    ],
     "candidate_channel_ids": [
       "UCIMv9bOOGWGIfg6wPcRLItQ",
       "UCzQJmmpZjqzJe96CwlrwlHQ",
       "UCkI2g2FvX-haxXqqDMqc96A"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-06T11:24:03+09:00",
     "candidate_matches": {
       "UCIMv9bOOGWGIfg6wPcRLItQ": {
@@ -11736,7 +12168,17 @@
         "query": "박시영"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T20:57:32+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T20:57:34+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "1e34928179f731fac320290381082587828651e27cf5430d5d65769b2f05d9fd",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
   },
   {
     "id": "7fa6a35b67b092b8f98a8828",
@@ -11858,12 +12300,15 @@
     "published": "2026-11-27T19:01:00+09:00",
     "press_id": "kmib",
     "source_name": "국민일보",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCIMv9bOOGWGIfg6wPcRLItQ",
+      "UCzQJmmpZjqzJe96CwlrwlHQ"
+    ],
     "candidate_channel_ids": [
       "UCIMv9bOOGWGIfg6wPcRLItQ",
       "UCzQJmmpZjqzJe96CwlrwlHQ"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-06T11:24:03+09:00",
     "candidate_matches": {
       "UCIMv9bOOGWGIfg6wPcRLItQ": {
@@ -11886,7 +12331,17 @@
         "query": "박시영"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T20:57:34+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T20:57:36+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "58845d62ece1c278484eea611c30820407eace9f4396e0d3596fc262b0cc92ee",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
   },
   {
     "id": "1f7f44dc6053889e082dc765",
@@ -12232,7 +12687,11 @@
         "query": "서정욱TV"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T20:57:36+09:00",
+      "state": "not_verified"
+    }
   },
   {
     "id": "8cbe712c3f233d4421546e00",
@@ -12376,7 +12835,11 @@
         "query": "시사타파TV"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T20:57:37+09:00",
+      "state": "not_verified"
+    }
   },
   {
     "id": "91a386eeda15d74d113dd418",
@@ -12387,12 +12850,15 @@
     "published": "2026-11-27T00:27:00+09:00",
     "press_id": "joongang",
     "source_name": "중앙일보",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCIMv9bOOGWGIfg6wPcRLItQ",
+      "UCzQJmmpZjqzJe96CwlrwlHQ"
+    ],
     "candidate_channel_ids": [
       "UCIMv9bOOGWGIfg6wPcRLItQ",
       "UCzQJmmpZjqzJe96CwlrwlHQ"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-06T11:24:03+09:00",
     "candidate_matches": {
       "UCIMv9bOOGWGIfg6wPcRLItQ": {
@@ -12415,7 +12881,17 @@
         "query": "박시영"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T20:57:38+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T20:57:40+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "890a2b8f06ebd81b2aef4d23904a7d9972041b9b82d58a9a7230fd26c67aec89",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
   },
   {
     "id": "28bb200b27997b6a7019150d",
@@ -12484,7 +12960,11 @@
         "query": "박시영"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T20:57:40+09:00",
+      "state": "not_verified"
+    }
   },
   {
     "id": "bdbe16d31a0e6d76044b4196",
@@ -12569,12 +13049,15 @@
     "published": "2026-11-26T16:35:00+09:00",
     "press_id": "joongang",
     "source_name": "중앙일보",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCIMv9bOOGWGIfg6wPcRLItQ",
+      "UCzQJmmpZjqzJe96CwlrwlHQ"
+    ],
     "candidate_channel_ids": [
       "UCIMv9bOOGWGIfg6wPcRLItQ",
       "UCzQJmmpZjqzJe96CwlrwlHQ"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-06T11:24:03+09:00",
     "candidate_matches": {
       "UCIMv9bOOGWGIfg6wPcRLItQ": {
@@ -12597,7 +13080,17 @@
         "query": "박시영"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T20:57:41+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T20:57:43+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "57b89702c527b5510a07bd7820a376763a840b08baa3a1c9e33bdb309cd13c1b",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
   },
   {
     "id": "0927fb4ec0ab463d27fbcca4",
@@ -12607,11 +13100,13 @@
     "published": "2026-11-26T10:47:00+09:00",
     "press_id": "edaily",
     "source_name": "이데일리",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
     "candidate_channel_ids": [
       "UCMYhq9OyGI5UEz_NTAoHY7A"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-05T18:05:18+09:00",
     "retrieved_queries": [
       "최욱의 매불쇼"
@@ -12662,7 +13157,17 @@
     },
     "pilot_only": true,
     "dup_type": "독립 보도",
-    "summary": "이 대표는 지난 23일 유튜브 ‘최욱의 매불쇼’에 출연해 부동산 현안을 논의할 예정이었으나, 본격적인... 이에 진행자인 최욱은 “매불쇼도 욕을 많이 먹는다”라며 “(고정 출연자인) 곽수산씨가 이재명 정부 기조에..."
+    "summary": "이 대표는 지난 23일 유튜브 ‘최욱의 매불쇼’에 출연해 부동산 현안을 논의할 예정이었으나, 본격적인... 이에 진행자인 최욱은 “매불쇼도 욕을 많이 먹는다”라며 “(고정 출연자인) 곽수산씨가 이재명 정부 기조에...",
+    "original_review": {
+      "checked_at": "2026-12-06T20:57:43+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T20:57:46+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "afc20208cc25119dfa10e0dfe6fa7ce59ed293b94142547381d85ef87cbb1312",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
   },
   {
     "id": "900a3b436b9626cb868b773c",
@@ -12731,6 +13236,45 @@
     "summary": "김용민 / 부산지방변호사회 회장 \"판결 결과와 관련돼서 마음에 들지 않는단 이유로 국가 권력이 특히 국회가... 조 대법원장 탄핵에 반대하는 사법부의 목소리가 점점 더 커질 것으로 보입니다. TV조선 이나영입니다."
   },
   {
+    "id": "8f9ccd48aa9a7b6ee81f3fae",
+    "title": "강찬호 \"조희대 탄핵, 끌어내릴 목적의 '조작기소'인 셈...與 이탈표·기...",
+    "summary": "100% 맞는 말씀이고 내일 보니까는 이른바 반명 유튜버들 이종원 씨라든가 총수격인 김어준하고 매불쇼> 요 두 사람만 안 나오고 나머지들은 총집결해서 여의도역 4번 5번 출구까지 지정해 가지고... 하여간 시위를 하겠다는...",
+    "source_url": "https://www.ytn.co.kr/_ln/0101_202611260744263917",
+    "link": "https://www.ytn.co.kr/_ln/0101_202611260744263917",
+    "published": "2026-11-26T07:44:00+09:00",
+    "press_id": "ytn",
+    "source_name": "YTN",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A",
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T20:55:44+09:00",
+    "candidate_matches": {
+      "UCMYhq9OyGI5UEz_NTAoHY7A": {
+        "kind": "channel_term",
+        "terms": [
+          "매불쇼"
+        ]
+      },
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "매불쇼"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
     "id": "b42de9ad91665bd7bfaa4737",
     "title": "[오늘의 주요일정] 정치·정부 (26일, 목)",
     "summary": "09:00 장윤선의 취재편의점 출연 10:00 학교 급식실 인력 확충 예산 편성 촉구 기자회견 (국회 소통관) 10:00 진보당 긴급토론회-전시작전권, 왜 지금 환수해야 하는가 (국회 의원회관 제7간담회의실) -원내대표 09:00...",
@@ -12765,7 +13309,8 @@
         "query": "장윤선의 취재편의점"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "재수집",
+    "dup_of": "4217648221437787634d2545"
   },
   {
     "id": "591d850ad7eb0bff3b5e1e5b",
@@ -12800,6 +13345,71 @@
         "channel_id": "UCAVVxLmPDFkSTROPue8ZrRA",
         "kind": "channel",
         "query": "장윤선의 취재편의점"
+      }
+    ],
+    "dup_type": "재수집",
+    "dup_of": "f00062c02c192ce116046e07"
+  },
+  {
+    "id": "15c70c0750dc644a0286cf4a",
+    "title": "[오늘의 국회일정] 상임위·세미나·주요 정당 - 11월 26일",
+    "summary": "유튜브 매불쇼 출연 17:30 조희대 대법원장 탄핵 촉구 촛불집회 / 국회 본청 앞 계단 ◆개혁신당 *이기인 비상대책위원장 09:30 비상대책위원회의 / 개혁신당 대회의실 15:00 개정 형사소송법 시행에 따른 현장 점검과...",
+    "source_url": "https://www.newspim.com/news/view/20261125001326",
+    "link": "https://www.newspim.com/news/view/20261125001326",
+    "published": "2026-11-26T05:00:00+09:00",
+    "press_id": "newspim",
+    "source_name": "뉴스핌",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T20:55:44+09:00",
+    "candidate_matches": {
+      "UCMYhq9OyGI5UEz_NTAoHY7A": {
+        "kind": "channel_term",
+        "terms": [
+          "매불쇼"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "매불쇼"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "efe4d23ff2bde074bcb09522",
+    "title": "[오늘의 정치일정] 11월 26일(목)",
+    "summary": "(국회 본청 앞 계단) -김준형 원내대표 09:30, 최고위원회의(본관 정문 앞 천막) 10:00, 외교통일위원회 전체회의(본관 401호) 14:00, 유튜브 매불쇼 출연 17:30, 조희대 대법원장 탄핵 촉구 촛불집회(국회 본청 앞 계단)",
+    "source_url": "https://www.newspim.com/news/view/20261125001338",
+    "link": "https://www.newspim.com/news/view/20261125001338",
+    "published": "2026-11-26T05:00:00+09:00",
+    "press_id": "newspim",
+    "source_name": "뉴스핌",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T20:55:44+09:00",
+    "candidate_matches": {
+      "UCMYhq9OyGI5UEz_NTAoHY7A": {
+        "kind": "channel_term",
+        "terms": [
+          "매불쇼"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "매불쇼"
       }
     ],
     "dup_type": "독립 보도"
@@ -14659,6 +15269,134 @@
     "dup_type": "독립 보도"
   },
   {
+    "id": "a65e6d9c979583a6881fb4e5",
+    "title": "[오늘의 정치일정] 11월 24일(화)",
+    "summary": "조희대 대법원장 탄핵 촉구 촛불집회(국회 본관 앞 계단) -김준형 원내대표 10:00 중앙선거관리위원회 정책토론회(MBC상암) 15:40 유튜브 매불쇼 출연 17:30, 조희대 대법원장 탄핵 촉구 촛불집회(국회 본관 앞 계단)",
+    "source_url": "https://www.newspim.com/news/view/20261123001198",
+    "link": "https://www.newspim.com/news/view/20261123001198",
+    "published": "2026-11-24T06:05:00+09:00",
+    "press_id": "newspim",
+    "source_name": "뉴스핌",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T20:55:44+09:00",
+    "candidate_matches": {
+      "UCMYhq9OyGI5UEz_NTAoHY7A": {
+        "kind": "channel_term",
+        "terms": [
+          "매불쇼"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "매불쇼"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "4217648221437787634d2545",
+    "title": "[오늘의 주요일정] 정치·정부 (24일, 화)",
+    "summary": "유튜브 매불쇼 출연 17:30 조희대 대법원장 탄핵 촉구 촛불집회 (국회 본관 앞 계단) ◇진보당 -당대표 통상업무 -원내대표 통상업무 ◇개혁신당 -비상대책위원장 통상업무 -원내대표 18:00 JTBC 이가혁 라이브...",
+    "source_url": "https://www.news1.kr/politics/assembly/6363422",
+    "link": "https://www.news1.kr/politics/assembly/6363422",
+    "published": "2026-11-24T05:00:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T20:55:44+09:00",
+    "candidate_matches": {
+      "UCMYhq9OyGI5UEz_NTAoHY7A": {
+        "kind": "channel_term",
+        "terms": [
+          "매불쇼"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "매불쇼"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "fd3161b663fed4f4f4356b33",
+    "title": "[오늘의 국회일정] 국회의장·상임위·세미나·기자회견·주요 정당 - 11...",
+    "summary": "유튜브 매불쇼 출연 17:30, 조희대 대법원장 탄핵 촉구 촛불집회 / 국회 본관 앞 계단 ◆개혁신당 *이기인 비상대책위원장 통상일정 *천하람 원내대표 18:00 JTBC 이가혁라이브 출연 18:20 여수MBC <라디오전망대...",
+    "source_url": "https://www.newspim.com/news/view/20261123001161",
+    "link": "https://www.newspim.com/news/view/20261123001161",
+    "published": "2026-11-24T05:00:00+09:00",
+    "press_id": "newspim",
+    "source_name": "뉴스핌",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T20:55:44+09:00",
+    "candidate_matches": {
+      "UCMYhq9OyGI5UEz_NTAoHY7A": {
+        "kind": "channel_term",
+        "terms": [
+          "매불쇼"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "매불쇼"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "f00062c02c192ce116046e07",
+    "title": "[오늘의 주요일정]정치(11월24일 화요일)",
+    "summary": "유튜브 매불쇼 출연 17:30, 조희대 대법원장 탄핵 촉구 촛불집회(국회 본청 앞 계단) ◇개혁신당【비상대책위원장】 통상일정 【원내대표】 18:00 JTBC 이가혁라이브 출연 18:20 여수MBC 전화인터뷰...",
+    "source_url": "https://www.newsis.com/view/NISX20261123_0003880049",
+    "link": "https://www.newsis.com/view/NISX20261123_0003880049",
+    "published": "2026-11-24T05:00:00+09:00",
+    "press_id": "newsis",
+    "source_name": "뉴시스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T20:55:44+09:00",
+    "candidate_matches": {
+      "UCMYhq9OyGI5UEz_NTAoHY7A": {
+        "kind": "channel_term",
+        "terms": [
+          "매불쇼"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "매불쇼"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
     "id": "aafec28b86d001a6794e08a1",
     "title": "원주경찰서, 여성 1인 가구 범죄 예방 이동형 CCTV 설치",
     "summary": "원룸 밀집·범죄 취약지역에 1천만원 투입…주민 불안 해소 강원 원주경찰서는 23일 여성 1인 가구 밀집 지역에 이동형 폐쇄회로(CC)TV를 설치해 범죄 예방과 안전한 주거환경 조성에 나섰다. 이번 사업은 원주시와 협력해...",
@@ -15453,7 +16191,7 @@
       }
     ],
     "dup_type": "재수집",
-    "dup_of": "1b80a0bc181ebcd3d895f068"
+    "dup_of": "af43cd960aabcf3f17b35975"
   },
   {
     "id": "e5f2c4b6b397b6ee864f0e15",
@@ -15490,8 +16228,8 @@
         "query": "장윤선의 취재편의점"
       }
     ],
-    "dup_type": "수정·업데이트",
-    "dup_of": "d189c646af30b4804611fcff"
+    "dup_type": "재수집",
+    "dup_of": "e2fc864b1eeffe1bf15cad62"
   },
   {
     "id": "ae1ab0a33aef2d72d505db7f",
@@ -15529,7 +16267,7 @@
       }
     ],
     "dup_type": "재수집",
-    "dup_of": "f57001ee62d1eae67f6daf77"
+    "dup_of": "1d255bda1fc126fd04731489"
   },
   {
     "id": "b75ac39e4eefd3a0a6424193",
@@ -15737,6 +16475,38 @@
         "channel_id": "UCIMv9bOOGWGIfg6wPcRLItQ",
         "kind": "channel",
         "query": "박시영TV"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "68570120f0ad1d648810d4af",
+    "title": "'내국인 역차별'의 의제화, 이재명 대통령의 의도는?[숫자로 본 대한민...",
+    "summary": "그는 진보진영의 대표적 스피커인 유시민씨가 진행했던 북알릴레오, 민주당 성향 매불쇼 등의 유튜브에... 11일 매불쇼)\"이라며 노골적으로 권력분립을 비판했다. 이 대통령의 내국인 역차별 발언은 진보 엘리트층의...",
+    "source_url": "https://www.hankookilbo.com/news/article/A2026111812590002443?did=NA",
+    "link": "https://www.hankookilbo.com/news/article/A2026111812590002443?did=NA",
+    "published": "2026-11-19T04:31:00+09:00",
+    "press_id": "hankookilbo",
+    "source_name": "한국일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T20:55:44+09:00",
+    "candidate_matches": {
+      "UCMYhq9OyGI5UEz_NTAoHY7A": {
+        "kind": "channel_term",
+        "terms": [
+          "매불쇼"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "매불쇼"
       }
     ],
     "dup_type": "독립 보도"
@@ -16117,7 +16887,8 @@
         "query": "박시영TV"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "재수집",
+    "dup_of": "1d255bda1fc126fd04731489"
   },
   {
     "id": "1b80a0bc181ebcd3d895f068",
@@ -16154,7 +16925,8 @@
         "query": "박시영TV"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "재수집",
+    "dup_of": "af43cd960aabcf3f17b35975"
   },
   {
     "id": "d189c646af30b4804611fcff",
@@ -16191,7 +16963,8 @@
         "query": "박시영TV"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "수정·업데이트",
+    "dup_of": "e2fc864b1eeffe1bf15cad62"
   },
   {
     "id": "02217970dd0e8e0d86c9a445",
@@ -16267,6 +17040,134 @@
     ],
     "dup_type": "재수집",
     "dup_of": "ef6ac26bb56cb2c8652f6c86"
+  },
+  {
+    "id": "e2fc864b1eeffe1bf15cad62",
+    "title": "[오늘의 국회일정] 국회의장·상임위·세미나·기자회견·주요 정당 - 11...",
+    "summary": "유튜브 매불쇼 출연 ◆개혁신당 *이기인 비상대책위원장 09:30 비상대책위원회의 / 개혁신당 대회의실 14:00 최인호 신임 정무수석 접견 / 개혁신당 대회의실 *천하람 원내대표 09:30 비상대책위원회의 / 개혁신당...",
+    "source_url": "https://www.newspim.com/news/view/20261115000134",
+    "link": "https://www.newspim.com/news/view/20261115000134",
+    "published": "2026-11-16T05:00:00+09:00",
+    "press_id": "newspim",
+    "source_name": "뉴스핌",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T20:55:44+09:00",
+    "candidate_matches": {
+      "UCMYhq9OyGI5UEz_NTAoHY7A": {
+        "kind": "channel_term",
+        "terms": [
+          "매불쇼"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "매불쇼"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "af43cd960aabcf3f17b35975",
+    "title": "[오늘의 주요일정] 정치·정부 (16일, 월)",
+    "summary": "유튜브 매불쇼 출연 ◇진보당 -당대표 10:00 진보당 최고위원회 (진보당 회의실, 국회 본관 222호) 14:30 최인호 정무수석 예방 (진보당 회의실, 국회 본관 222호) 18:30 정의기억연대 후원의밤 (서울여성플라자)...",
+    "source_url": "https://www.news1.kr/politics/assembly/6354522",
+    "link": "https://www.news1.kr/politics/assembly/6354522",
+    "published": "2026-11-16T05:00:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T20:55:44+09:00",
+    "candidate_matches": {
+      "UCMYhq9OyGI5UEz_NTAoHY7A": {
+        "kind": "channel_term",
+        "terms": [
+          "매불쇼"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "매불쇼"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "1d255bda1fc126fd04731489",
+    "title": "[오늘의 주요일정]정치(11월16일 월요일)",
+    "summary": "유튜브 매불쇼 출연 ◇개혁신당【비상대책위원장】 09:30 비상대책위원회의(개혁신당 대회의실 / 국회 본청 170호) 14:00 최인호 신임 정무수석 접견(개혁신당 대회의실 / 국회 본청 170호) 【원내대표】 09:30...",
+    "source_url": "https://www.newsis.com/view/NISX20261115_0003868818",
+    "link": "https://www.newsis.com/view/NISX20261115_0003868818",
+    "published": "2026-11-16T05:00:00+09:00",
+    "press_id": "newsis",
+    "source_name": "뉴시스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T20:55:44+09:00",
+    "candidate_matches": {
+      "UCMYhq9OyGI5UEz_NTAoHY7A": {
+        "kind": "channel_term",
+        "terms": [
+          "매불쇼"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "매불쇼"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "880452952b88df205fbb6cc7",
+    "title": "[오늘의 정치일정] 11월 16일(월)",
+    "summary": "유튜브 매불쇼 출연 -이기인 비상대책위원장 09:30 비상대책위원회의(개혁신당 대회의실, 국회 본청 170호) 14:00 최인호 신임 정무수석 접견(개혁신당 대회의실, 국회 본청 170호) -천하람 원내대표 09:30...",
+    "source_url": "https://www.newspim.com/news/view/20261115000139",
+    "link": "https://www.newspim.com/news/view/20261115000139",
+    "published": "2026-11-16T04:00:00+09:00",
+    "press_id": "newspim",
+    "source_name": "뉴스핌",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T20:55:44+09:00",
+    "candidate_matches": {
+      "UCMYhq9OyGI5UEz_NTAoHY7A": {
+        "kind": "channel_term",
+        "terms": [
+          "매불쇼"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "매불쇼"
+      }
+    ],
+    "dup_type": "독립 보도"
   },
   {
     "id": "ef6ac26bb56cb2c8652f6c86",
@@ -17528,6 +18429,134 @@
     "dup_type": "독립 보도"
   },
   {
+    "id": "f530a0e8eadf7b1364479bda",
+    "title": "[오늘의 정치일정] 11월 10일(화)",
+    "summary": "원내대표 07:30 KBS1라디오 출연 09:30 의원총회(본관224호) 13:30 초광역특구법 철회 및 정부여당 규탄 국회-시민사회 공동 기자회견(본청 앞 계단) 14:55 SBS 출연 16:00 유튜브 매불쇼> 출연",
+    "source_url": "https://www.newspim.com/news/view/20261110000002",
+    "link": "https://www.newspim.com/news/view/20261110000002",
+    "published": "2026-11-10T06:05:00+09:00",
+    "press_id": "newspim",
+    "source_name": "뉴스핌",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T20:55:44+09:00",
+    "candidate_matches": {
+      "UCMYhq9OyGI5UEz_NTAoHY7A": {
+        "kind": "channel_term",
+        "terms": [
+          "매불쇼"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "매불쇼"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "706237b574c21359fe08b366",
+    "title": "[오늘의 국회일정] 국회의장·상임위·세미나·기자회견·주요 정당 - 11...",
+    "summary": "유튜브 매불쇼> 출연 ◆개혁신당 *이기인 비상대책위원장 통상일정 * 천하람 원내대표 10:30 제22회 항공우주법 세미나/ 공군호텔 3층 그랜드볼룸홀(서울 영등포구 신길동 1196) 18:20 여수MBC <라디오전망대...",
+    "source_url": "https://www.newspim.com/news/view/20261109001304",
+    "link": "https://www.newspim.com/news/view/20261109001304",
+    "published": "2026-11-10T05:00:00+09:00",
+    "press_id": "newspim",
+    "source_name": "뉴스핌",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T20:55:44+09:00",
+    "candidate_matches": {
+      "UCMYhq9OyGI5UEz_NTAoHY7A": {
+        "kind": "channel_term",
+        "terms": [
+          "매불쇼"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "매불쇼"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "4817ac0a627dad403d340190",
+    "title": "[오늘의 주요일정]정치(11월10일 화요일)",
+    "summary": "유튜브 매불쇼> 출연 ◇개혁신당【비상대책위원장】 통상일정 【원내대표】 10:30 제22회 항공우주법 세미나(공군호텔 3층 그랜드볼룸홀/서울 영등포구 신길동 1196) 18:20 여수MBC 전화인터뷰...",
+    "source_url": "https://www.newsis.com/view/NISX20261109_0003861072",
+    "link": "https://www.newsis.com/view/NISX20261109_0003861072",
+    "published": "2026-11-10T05:00:00+09:00",
+    "press_id": "newsis",
+    "source_name": "뉴시스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T20:55:44+09:00",
+    "candidate_matches": {
+      "UCMYhq9OyGI5UEz_NTAoHY7A": {
+        "kind": "channel_term",
+        "terms": [
+          "매불쇼"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "매불쇼"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "4cf80cdcd8fd4e257956767a",
+    "title": "[오늘의 주요일정] 정치·정부 (10일, 화)",
+    "summary": "유튜브 '매불쇼' 출연 ◇진보당 -당대표 09:00 청해부대 '꼼수 파병' 철회! 진보당 최고위원회-의원단 긴급 기자회견 (청와대 분수대 동측) -원내대표 09:00 청해부대 '꼼수 파병' 철회! 진보당 최고위원회-의원단...",
+    "source_url": "https://www.news1.kr/politics/assembly/6348255",
+    "link": "https://www.news1.kr/politics/assembly/6348255",
+    "published": "2026-11-10T05:00:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T20:55:44+09:00",
+    "candidate_matches": {
+      "UCMYhq9OyGI5UEz_NTAoHY7A": {
+        "kind": "channel_term",
+        "terms": [
+          "매불쇼"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "매불쇼"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
     "id": "46712db682f966ee3b04a7de",
     "title": "[趙甲濟 칼럼] 미국 공화당 참패가 한국에 주는 교훈",
     "summary": "조지 오웰의 소설 ‘동물농장’의 돼지들이 만든 말장난 “모든 동물들은 평등하다. 그러나 몇몇 동물들은 더 평등하다”가 헌법 위에 오를 태세이다. 조갑제 언론인, 조갑제닷컴·TV 대표",
@@ -17844,6 +18873,38 @@
     "dup_type": "독립 보도"
   },
   {
+    "id": "ec504ca29a8439a6a09cbc3a",
+    "title": "조국 \"조작기소 특검, 재판부가 직권으로 위헌제청 할수도\"",
+    "summary": "조 원장은 6일 페이스북에 \"매불쇼에 출연해 조작기소 특검법에 대해 재판부가 직권으로 위헌제청을 할 가능성이 있다고 언급했다\"며 \"어떤 부분이 그런 것이냐는 질문이 많아 간단히 답한다\"고 밝혔다. 이어 \"특검법 부칙은...",
+    "source_url": "https://www.hankyung.com/article/202611060311H",
+    "link": "https://www.hankyung.com/article/202611060311H",
+    "published": "2026-11-06T10:49:00+09:00",
+    "press_id": "hankyung",
+    "source_name": "한국경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T20:55:44+09:00",
+    "candidate_matches": {
+      "UCMYhq9OyGI5UEz_NTAoHY7A": {
+        "kind": "channel_term",
+        "terms": [
+          "매불쇼"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "매불쇼"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
     "id": "8e53c054824d47c0962426a7",
     "title": "서정욱 \"오장한석 서로 적대적, 어떤 보수 연대도 없을 것\"[뉴스락]",
     "summary": "◇ 박성태> 서정욱TV에서도 그렇게 얘기하시나요? ◆ 서정욱> 아니, 서정욱TV에서는 아예 한동훈 안 다룹니다. 다뤄봤자 맨날 욕만 얻어 먹으니. ◇ 박성태> 곤란한 주제는 빼고 한다. ◆ 서정욱> 근데 당의 현실은 지금 이게...",
@@ -17913,6 +18974,38 @@
         "channel_id": "UCNzWZmsJ2QmBss30LeZZTdg",
         "kind": "channel",
         "query": "서정욱TV"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "0a0ec6bf5236a054bea4d4ed",
+    "title": "꼬인 실타래 풀릴까…민주, 오늘부터 '신천지 의혹' 조사 개별 열람",
+    "summary": "친청계로 분류되는 최민희 최고위원은 같은 날 유튜브 방송 '매불쇼'에 출연해 김 대표의 사과를 두고 \"왜 대승적 결단인가. 사실 궁여지책이지\"라며 김 대표의 사과를 당내 통합을 위한 결단으로 평가한 의원들을...",
+    "source_url": "https://www.news1.kr/politics/assembly/6344695",
+    "link": "https://www.news1.kr/politics/assembly/6344695",
+    "published": "2026-11-06T07:22:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T20:55:44+09:00",
+    "candidate_matches": {
+      "UCMYhq9OyGI5UEz_NTAoHY7A": {
+        "kind": "channel_term",
+        "terms": [
+          "매불쇼"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "매불쇼"
       }
     ],
     "dup_type": "독립 보도"
@@ -18154,6 +19247,38 @@
     "dup_type": "독립 보도"
   },
   {
+    "id": "f7ffa8433e454631b67015d4",
+    "title": "공개 사과·정치적 책임 요구한 친청…김민석 “당 통합·민생에 매진할...",
+    "summary": "최 최고위원은 오후 유튜브 ‘매불쇼’에서도 김 대표의 사과를 “대승적 결단이 아니라 궁여지책”이라며 “김 대표의 사과가 진정성이 있으려면 친석(친김민석)계 의원들이 이러시면 안 된다”고 했다. 일부 의원들의 김...",
+    "source_url": "https://www.seoul.co.kr/news/politics/2026/11/05/20261105005004?wlog_tag3=naver",
+    "link": "https://www.seoul.co.kr/news/politics/2026/11/05/20261105005004?wlog_tag3=naver",
+    "published": "2026-11-05T05:02:00+09:00",
+    "press_id": "seoul",
+    "source_name": "서울신문",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T20:55:44+09:00",
+    "candidate_matches": {
+      "UCMYhq9OyGI5UEz_NTAoHY7A": {
+        "kind": "channel_term",
+        "terms": [
+          "매불쇼"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "매불쇼"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
     "id": "29baa59faa054f5e7090ac39",
     "title": "與, 당내·정부 이견에도 '조작기소 특검법' 강행…野 \"결국 공소취소용...",
     "summary": "곧이어 열린 비공개 법안소위에선 이진수 법무차관과 민주당 김용민 의원이 파견검사 규모와 수사 주체를... 방침인데 국민의힘은 무제한 토론, 필리버스터와 함께 장외투쟁도 검토중입니다. 국회에서 TV조선 조유진입니다.",
@@ -18223,6 +19348,102 @@
         "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
         "kind": "channel",
         "query": "김용민TV"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "e687ee1bf498e7e2c1911b94",
+    "title": "김민석 ‘신천지 사과’에도…친청계 “궁여지책”·국힘 “정계은퇴”",
+    "summary": "최 최고위원은 오후 유튜브 ‘매불쇼’에서도 김 대표의 사과를 “대승적 결단이 아니라 궁여지책”이라며 “김 대표의 사과가 진정성이 있으려면 친석(친김민석)계 의원들이 이러시면 안 된다”고 했다. 일부 의원들의 김...",
+    "source_url": "https://www.seoul.co.kr/news/politics/2026/11/04/20261104500326?wlog_tag3=naver",
+    "link": "https://www.seoul.co.kr/news/politics/2026/11/04/20261104500326?wlog_tag3=naver",
+    "published": "2026-11-04T18:00:00+09:00",
+    "press_id": "seoul",
+    "source_name": "서울신문",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T20:55:44+09:00",
+    "candidate_matches": {
+      "UCMYhq9OyGI5UEz_NTAoHY7A": {
+        "kind": "channel_term",
+        "terms": [
+          "매불쇼"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "매불쇼"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "4ade275a2d9e8603bd68ec9c",
+    "title": "김민석 사과가 되레 갈등 분출…친청계 \"2차 가해\" 강력 반발",
+    "summary": "친청계로 분류되는 최민희 최고위원도 이날 유튜브 방송 '매불쇼'에 출연해 김 대표의 사과를 두고 \"왜 대승적 결단인가. 사실 궁여지책이지\"라고 비판했다. 최 최고위원은 친석계로 분류되는 김동아·김용만 의원과 전용기...",
+    "source_url": "https://www.news1.kr/politics/assembly/6343120",
+    "link": "https://www.news1.kr/politics/assembly/6343120",
+    "published": "2026-11-04T16:45:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T20:55:44+09:00",
+    "candidate_matches": {
+      "UCMYhq9OyGI5UEz_NTAoHY7A": {
+        "kind": "channel_term",
+        "terms": [
+          "매불쇼"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "매불쇼"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "dc5a059a554c19b3c547e65b",
+    "title": "[고수다] 397억 걸린 '尹 선거법 위반' 2심 유죄‥박지원 \"국민이 행복한...",
+    "summary": "왜냐하면 제가 어제 매불쇼>에 출연했죠. 하고 끝나고 또 방송에 가니까 못 갔어요. 저도 처음에는 조희대 국정조사 문제를 논의하고 조작기소 특검법에 대해서는 논의 안 했는데 국정조사는 좀 보류하고 조작기소...",
+    "source_url": "https://imnews.imbc.com/replay/2026/nw1400/article/6863163_36974.html",
+    "link": "https://imnews.imbc.com/replay/2026/nw1400/article/6863163_36974.html",
+    "published": "2026-11-04T15:40:00+09:00",
+    "press_id": "mbc",
+    "source_name": "MBC",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T20:55:44+09:00",
+    "candidate_matches": {
+      "UCMYhq9OyGI5UEz_NTAoHY7A": {
+        "kind": "channel_term",
+        "terms": [
+          "매불쇼"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "매불쇼"
       }
     ],
     "dup_type": "독립 보도"
