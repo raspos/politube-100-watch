@@ -1,0 +1,81 @@
+{
+  "checked_at": "2026-12-06T12:52:26+09:00",
+  "passed": 7,
+  "checks": [
+    "raw-values,subscriber-sort,channel-detail,latest-videos",
+    "live-api-coverage",
+    "responsive:375",
+    "responsive:390",
+    "responsive:768",
+    "responsive:1440",
+    "verified-quote-archive"
+  ],
+  "page_errors": [],
+  "subscriber_channels": 100,
+  "view_channels": 100,
+  "video_records": 4895,
+  "unfilled_samples": 1,
+  "comparison_rows": 100,
+  "external_name_compatible": 100,
+  "external_name_matches": 99,
+  "successful_collection": {
+    "checked_at": "2026-12-06T12:48:14+09:00",
+    "authentication_verified": true,
+    "scope": "repair_incomplete_samples",
+    "channels_requested": 100,
+    "channels_requested_this_run": 1,
+    "channels_returned": 100,
+    "channels_returned_this_run": 1,
+    "subscribers_observed": 100,
+    "views_observed": 100,
+    "video_counts_observed": 100,
+    "latest_video_records": 4895,
+    "latest_video_channels": 100,
+    "unavailable_video_items": 0,
+    "unfilled_sample_channels": [
+      "UCksyDD1Gv6wmpyXJezZkVXw"
+    ],
+    "requests": 4,
+    "quota_units": 4,
+    "requests_by_resource": {
+      "channels": 1,
+      "playlistItems": 1,
+      "videos": 1,
+      "search": 1
+    },
+    "error_count": 0,
+    "quota_buckets_requested": {
+      "general": 3,
+      "search": 1
+    },
+    "default_daily_quota_buckets": {
+      "general": 10000,
+      "search": 100
+    },
+    "default_daily_quota_reference": 10000,
+    "project_remaining_quota": null,
+    "quota_note": "응답으로 남은 프로젝트 할당량은 확인할 수 없음. Cloud Console에서 별도 확인.",
+    "cross_owner_statistic_totals_published": false
+  },
+  "unit_regression_tests": 68,
+  "existing_browser_checks": 17,
+  "deployment_run_id": 47605019438,
+  "public_data_matches_pages_artifact": true,
+  "source_assets_match_repository": true,
+  "https_enforced": true,
+  "state_artifact_retention_days": 7,
+  "pages_artifact_retention_days": 1,
+  "api_value_files_versioned_in_git": false,
+  "completed_youtube_requests_today": 408,
+  "completed_quota_buckets_today": {
+    "general": 407,
+    "search": 1
+  },
+  "cancelled_diagnostic_run_usage_included": false,
+  "verified_news_articles": 56,
+  "verified_quotes": 3,
+  "known_data_limitations": [
+    "4개 채널의 실제 공개 영상 수 50개 미만",
+    "1개 채널의 업로드·검색 API에서 추가 공개 영상 확인 불가 · 49개만 보관"
+  ]
+}
