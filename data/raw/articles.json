@@ -13449,7 +13449,11 @@
         "query": "장윤선의 취재편의점"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T21:11:32+09:00",
+      "state": "not_verified"
+    }
   },
   {
     "id": "7577ed41531284365272e595",
@@ -13735,7 +13739,11 @@
         "query": "박시영"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T21:11:54+09:00",
+      "state": "not_verified"
+    }
   },
   {
     "id": "1450fadb7991f7b118835fe9",
@@ -13804,7 +13812,11 @@
         "query": "박시영"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T21:11:55+09:00",
+      "state": "not_verified"
+    }
   },
   {
     "id": "e65dc9d8072692c01ee35f8a",
@@ -14129,7 +14141,11 @@
         "query": "시사타파TV"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T21:11:56+09:00",
+      "state": "not_verified"
+    }
   },
   {
     "id": "44418e559dee17be0cfc2496",
@@ -14198,7 +14214,11 @@
         "query": "박시영"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T21:11:57+09:00",
+      "state": "not_verified"
+    }
   },
   {
     "id": "9ca5556871bc72e067c51f5f",
@@ -14674,7 +14694,11 @@
         "query": "강성범tv"
       }
     ],
-    "dup_type": "같은 사건"
+    "dup_type": "같은 사건",
+    "original_review": {
+      "checked_at": "2026-12-06T21:12:17+09:00",
+      "state": "not_verified"
+    }
   },
   {
     "id": "0e7cfeb9e2cc0d563521e895",
@@ -14722,11 +14746,13 @@
     "published": "2026-11-24T13:31:00+09:00",
     "press_id": "newsis",
     "source_name": "뉴시스",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCMNGwNS4yCEsCCyu2soQDrQ"
+    ],
     "candidate_channel_ids": [
       "UCMNGwNS4yCEsCCyu2soQDrQ"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-06T11:23:42+09:00",
     "candidate_matches": {
       "UCMNGwNS4yCEsCCyu2soQDrQ": {
@@ -14748,7 +14774,17 @@
         "query": "강성범tv"
       }
     ],
-    "dup_type": "같은 사건"
+    "dup_type": "같은 사건",
+    "original_review": {
+      "checked_at": "2026-12-06T21:12:18+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T21:12:19+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "fbc6f19f403e44f07593c9d46d94fd701e77a6e0575c8febfca3be33e5b821fd",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
   },
   {
     "id": "2095531ce8d5eeb1f0b365e1",
@@ -14785,7 +14821,11 @@
         "query": "강성범tv"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T21:12:19+09:00",
+      "state": "not_verified"
+    }
   },
   {
     "id": "c4144703f726023df7a8ec0d",
@@ -15442,11 +15482,13 @@
     "published": "2026-11-23T16:43:00+09:00",
     "press_id": "hankyung",
     "source_name": "한국경제",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCIMv9bOOGWGIfg6wPcRLItQ"
+    ],
     "candidate_channel_ids": [
       "UCIMv9bOOGWGIfg6wPcRLItQ"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-06T11:24:03+09:00",
     "candidate_matches": {
       "UCIMv9bOOGWGIfg6wPcRLItQ": {
@@ -15463,7 +15505,17 @@
         "query": "박시영"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T21:12:22+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T21:12:23+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "881fc7cd7ce1d123f5f98562436d00345e9f14a922dc4e25f9b6cd318256e59a",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
   },
   {
     "id": "a68bccbe71fd99c1fa1a2a4e",
@@ -15506,11 +15558,13 @@
     "published": "2026-11-23T12:20:00+09:00",
     "press_id": "ekn",
     "source_name": "에너지경제",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCIMv9bOOGWGIfg6wPcRLItQ"
+    ],
     "candidate_channel_ids": [
       "UCIMv9bOOGWGIfg6wPcRLItQ"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-06T11:24:03+09:00",
     "candidate_matches": {
       "UCIMv9bOOGWGIfg6wPcRLItQ": {
@@ -15527,7 +15581,17 @@
         "query": "박시영"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T21:12:23+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T21:12:24+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "d5062ae175f30390bfe8b5e94dfebfdd88085a650c70910bb53f950e61792e28",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
   },
   {
     "id": "d80f076f5c8c6a10fec2af4c",
@@ -15538,11 +15602,13 @@
     "published": "2026-11-23T11:39:00+09:00",
     "press_id": "tvchosun",
     "source_name": "TV조선",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCIMv9bOOGWGIfg6wPcRLItQ"
+    ],
     "candidate_channel_ids": [
       "UCIMv9bOOGWGIfg6wPcRLItQ"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-06T11:24:03+09:00",
     "candidate_matches": {
       "UCIMv9bOOGWGIfg6wPcRLItQ": {
@@ -15559,7 +15625,17 @@
         "query": "박시영"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T21:12:24+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T21:12:24+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "dd8320c11ffc0a3206ad5309295eaa4b5c2fe01dd890841b41351f2624eb9d5e",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
   },
   {
     "id": "7e5eddab5fa33d840f06a816",
@@ -15635,11 +15711,13 @@
     "published": "2026-11-22T15:11:00+09:00",
     "press_id": "mt",
     "source_name": "머니투데이",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCIMv9bOOGWGIfg6wPcRLItQ"
+    ],
     "candidate_channel_ids": [
       "UCIMv9bOOGWGIfg6wPcRLItQ"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-06T11:24:03+09:00",
     "candidate_matches": {
       "UCIMv9bOOGWGIfg6wPcRLItQ": {
@@ -15656,7 +15734,17 @@
         "query": "박시영"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T21:12:24+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T21:12:25+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "c004415b56bab6930d6424f0b84b447144fa62e65d8e44047143c8b7eda47a00",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
   },
   {
     "id": "1b27bb83c2dced2944986247",
@@ -15667,11 +15755,13 @@
     "published": "2026-11-22T10:14:00+09:00",
     "press_id": "chosunbiz",
     "source_name": "조선비즈",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCzQJmmpZjqzJe96CwlrwlHQ"
+    ],
     "candidate_channel_ids": [
       "UCzQJmmpZjqzJe96CwlrwlHQ"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-06T11:24:20+09:00",
     "candidate_matches": {
       "UCzQJmmpZjqzJe96CwlrwlHQ": {
@@ -15693,7 +15783,17 @@
         "query": "시사타파TV"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T21:12:25+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T21:12:26+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "f50b665dc0eb9e23a764834157f0334d4c43e2c36e1823f447257b0be78c3f30",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
   },
   {
     "id": "443ada6748094353df7e8fad",
@@ -15704,11 +15804,13 @@
     "published": "2026-11-21T12:56:00+09:00",
     "press_id": "newsis",
     "source_name": "뉴시스",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCIMv9bOOGWGIfg6wPcRLItQ"
+    ],
     "candidate_channel_ids": [
       "UCIMv9bOOGWGIfg6wPcRLItQ"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-06T11:24:03+09:00",
     "candidate_matches": {
       "UCIMv9bOOGWGIfg6wPcRLItQ": {
@@ -15725,7 +15827,17 @@
         "query": "박시영"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T21:12:26+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T21:12:26+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "31a2e6c1ef222a9f46cd50db847eac55c4bebd51ab069363bebe01272d4e7561",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
   },
   {
     "id": "9ed36f9397c168ec75704842",
@@ -15856,7 +15968,11 @@
         "query": "박시영"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T21:12:26+09:00",
+      "state": "not_verified"
+    }
   },
   {
     "id": "05e2eb5077be3137147bfbf1",
@@ -15931,7 +16047,11 @@
         "query": "시사타파TV"
       }
     ],
-    "dup_type": "같은 사건"
+    "dup_type": "같은 사건",
+    "original_review": {
+      "checked_at": "2026-12-06T21:12:27+09:00",
+      "state": "not_verified"
+    }
   },
   {
     "id": "0dfa5ee3cb2ff71ac7369a55",
@@ -15968,7 +16088,11 @@
         "query": "시사타파TV"
       }
     ],
-    "dup_type": "같은 사건"
+    "dup_type": "같은 사건",
+    "original_review": {
+      "checked_at": "2026-12-06T21:12:28+09:00",
+      "state": "not_verified"
+    }
   },
   {
     "id": "ef63a7621e65bb3a84a563f4",
@@ -15979,11 +16103,13 @@
     "published": "2026-11-20T14:51:00+09:00",
     "press_id": "fnnews",
     "source_name": "파이낸셜뉴스",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCzQJmmpZjqzJe96CwlrwlHQ"
+    ],
     "candidate_channel_ids": [
       "UCzQJmmpZjqzJe96CwlrwlHQ"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-06T11:24:20+09:00",
     "candidate_matches": {
       "UCzQJmmpZjqzJe96CwlrwlHQ": {
@@ -16005,7 +16131,17 @@
         "query": "시사타파TV"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T21:12:51+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T21:12:52+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "09dd79133d75de5c4d0c60d125a7485f0a8436eecc87a26e485233de10c56d27",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
   },
   {
     "id": "b9cd661ef62d1b3dffc3a18a",
@@ -16016,11 +16152,13 @@
     "published": "2026-11-20T14:50:00+09:00",
     "press_id": "joongang",
     "source_name": "중앙일보",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCzQJmmpZjqzJe96CwlrwlHQ"
+    ],
     "candidate_channel_ids": [
       "UCzQJmmpZjqzJe96CwlrwlHQ"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-06T11:24:20+09:00",
     "candidate_matches": {
       "UCzQJmmpZjqzJe96CwlrwlHQ": {
@@ -16042,7 +16180,17 @@
         "query": "시사타파TV"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T21:12:52+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T21:12:53+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "65296450169a4bde2e6aae088e9d89ae0c59666435c0afe4e541e321abe577e0",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
   },
   {
     "id": "506e52dfc08d631716de9fe4",
@@ -16053,11 +16201,13 @@
     "published": "2026-11-20T14:18:00+09:00",
     "press_id": "edaily",
     "source_name": "이데일리",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCzQJmmpZjqzJe96CwlrwlHQ"
+    ],
     "candidate_channel_ids": [
       "UCzQJmmpZjqzJe96CwlrwlHQ"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-06T11:24:20+09:00",
     "candidate_matches": {
       "UCzQJmmpZjqzJe96CwlrwlHQ": {
@@ -16079,7 +16229,17 @@
         "query": "시사타파TV"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T21:12:53+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-06T21:12:55+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "9ee9c9c7ee4a4cad68e0a6a8106e7c52490fd03a41862ca809895f8908f10fa0",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
   },
   {
     "id": "eabe209390389d239bc463df",

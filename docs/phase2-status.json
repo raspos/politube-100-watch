@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-06",
-  "built_at": "2026-12-06T20:57:46+09:00",
+  "built_at": "2026-12-06T21:14:00+09:00",
   "channels": 100,
   "target": 100,
   "orientations": {
@@ -14,15 +14,15 @@
   "youtube_api_view_channels": 100,
   "news_records": 1738,
   "news_unique_after_dedupe": 1600,
-  "verified_articles": 58,
+  "verified_articles": 68,
   "verified_quotes": 19,
-  "pending_articles": 1539,
+  "pending_articles": 1529,
   "news": {
     "daily": 3,
     "days7": 47,
-    "days30": 53,
+    "days30": 63,
     "change30": null,
-    "outlets30": 18,
+    "outlets30": 20,
     "direct_citations30": 10,
     "comparison_verified": false,
     "scope": "reviewed_keyword_search_sample",
@@ -30,9 +30,9 @@
       "progressive": {
         "daily": 2,
         "days7": 35,
-        "days30": 41,
+        "days30": 51,
         "change30": null,
-        "outlets30": 15,
+        "outlets30": 18,
         "direct_citations30": 7,
         "comparison_verified": false,
         "scope": "reviewed_keyword_search_sample"
@@ -59,7 +59,7 @@
       }
     },
     "coverage": {
-      "observed_at": "2026-12-06T20:57:14+09:00",
+      "observed_at": "2026-12-06T21:11:32+09:00",
       "method": "NAVER API HUB · 채널명/별칭/검토된 진행자명 검색 · 최신 최대 100건/검색어",
       "query_count": 114,
       "channel_count": 100,
@@ -87,10 +87,10 @@
     "end": "2026-12-06T13:39:00+09:00"
   },
   "api_calls_today": {
-    "youtube": 814,
-    "news": 674,
-    "news_review": 100,
-    "ai_quotes": 0
+    "youtube": 1017,
+    "news": 788,
+    "news_review": 120,
+    "ai_quotes": 4
   },
   "monthly_requests_projection": {
     "news": 3420,
@@ -104,8 +104,8 @@
     "total": null
   },
   "ai_usage": {
-    "calls": 20,
-    "actual_usd": 0.1207964,
+    "calls": 24,
+    "actual_usd": 0.16232905,
     "unknown_cost_calls": 0
   },
   "quote_evaluation": {
@@ -172,40 +172,40 @@
     "youtube": {
       "state": "ok",
       "message": "100/100개 채널 수집 · 오류 0건",
-      "checked_at": "2026-12-06T20:54:53+09:00",
-      "last_success_at": "2026-12-06T20:54:53+09:00"
+      "checked_at": "2026-12-06T21:09:35+09:00",
+      "last_success_at": "2026-12-06T21:09:35+09:00"
     },
     "news": {
       "state": "ok",
       "message": "검색 114개 · 수집 1705건 · 검토 대기 · 오류 0건",
-      "checked_at": "2026-12-06T20:57:14+09:00",
-      "last_success_at": "2026-12-06T20:57:14+09:00"
+      "checked_at": "2026-12-06T21:11:32+09:00",
+      "last_success_at": "2026-12-06T21:11:32+09:00"
     },
     "quotes": {
       "state": "ok",
       "message": "검증 19건 · 후보 1225건 비공개 검토 대기",
-      "checked_at": "2026-12-06T20:57:46+09:00",
-      "last_success_at": "2026-12-06T20:57:46+09:00"
+      "checked_at": "2026-12-06T21:14:00+09:00",
+      "last_success_at": "2026-12-06T21:14:00+09:00"
     },
     "news_review": {
-      "state": "ok",
-      "message": "원문 요청 20건 · 관련성 확인 10건 · 통신 오류 0건",
-      "checked_at": "2026-12-06T20:57:46+09:00",
+      "state": "partial",
+      "message": "원문 요청 20건 · 관련성 확인 10건 · 통신 오류 3건",
+      "checked_at": "2026-12-06T21:12:55+09:00",
       "last_success_at": "2026-12-06T20:57:46+09:00"
     },
     "ai_quotes": {
-      "state": "waiting",
-      "message": "자동 모델 검증 연결 대기 · 확인된 인용 유지",
-      "checked_at": "2026-12-06T20:57:46+09:00",
+      "state": "partial",
+      "message": "기사 처리 2건 · 원문 검증 인용 추가 0건 · 실패 2건",
+      "checked_at": "2026-12-06T21:14:00+09:00",
       "last_success_at": null
     }
   },
   "site_url": "https://politube.databrew.co.kr/",
   "history_since_2024_available": false,
-  "source_commit": "f004328b75c82c5f670d5d0a6a3488461eea6cbf",
-  "workflow_run_url": "https://github.com/raspos/politube-100-watch/actions/runs/47646138049",
+  "source_commit": "57c8080fb250afb86586932aa80505fa69bc99ec",
+  "workflow_run_url": "https://github.com/raspos/politube-100-watch/actions/runs/47647555315",
   "youtube_collection": {
-    "checked_at": "2026-12-06T20:53:20+09:00",
+    "checked_at": "2026-12-06T21:08:28+09:00",
     "authentication_verified": true,
     "scope": "full_collection",
     "channels_requested": 100,
