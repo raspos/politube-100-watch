@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "built_at": "2026-12-06T11:45:45+09:00",
+  "built_at": "2026-12-06T11:46:14+09:00",
   "as_of": "2026-12-06",
   "last_data_at": "2026-12-06T11:45:43+09:00",
   "target_channels": 100,
@@ -22,8 +22,8 @@
     "quotes": {
       "state": "ok",
       "message": "검증 3건 · 후보 1194건 비공개 검토 대기",
-      "checked_at": "2026-12-06T11:45:45+09:00",
-      "last_success_at": "2026-12-06T11:45:45+09:00"
+      "checked_at": "2026-12-06T11:46:14+09:00",
+      "last_success_at": "2026-12-06T11:46:14+09:00"
     },
     "news_review": {
       "state": "ok",
@@ -14226,6 +14226,14 @@
     },
     {
       "at": "2026-12-06T11:45:45+09:00",
+      "component": "quotes",
+      "state": "ok",
+      "calls": 0,
+      "quota_units": 0,
+      "cost_krw": 0
+    },
+    {
+      "at": "2026-12-06T11:46:14+09:00",
       "component": "quotes",
       "state": "ok",
       "calls": 0,

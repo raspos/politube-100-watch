@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-06",
-  "built_at": "2026-12-06T11:45:45+09:00",
+  "built_at": "2026-12-06T11:46:14+09:00",
   "channels": 100,
   "target": 100,
   "orientations": {
@@ -114,8 +114,8 @@
     "quotes": {
       "state": "ok",
       "message": "검증 3건 · 후보 1194건 비공개 검토 대기",
-      "checked_at": "2026-12-06T11:45:45+09:00",
-      "last_success_at": "2026-12-06T11:45:45+09:00"
+      "checked_at": "2026-12-06T11:46:14+09:00",
+      "last_success_at": "2026-12-06T11:46:14+09:00"
     },
     "news_review": {
       "state": "ok",
@@ -126,8 +126,8 @@
   },
   "site_url": "https://politube.databrew.co.kr/",
   "history_since_2024_available": false,
-  "source_commit": "8751c3f9ce9237aea6b154e45799e7e8f919db79",
-  "workflow_run_url": "https://github.com/raspos/politube-100-watch/actions/runs/47599639105",
+  "source_commit": "898d7315e6132350bb21649e1ab69d8567e6c51d",
+  "workflow_run_url": "https://github.com/raspos/politube-100-watch/actions/runs/47599883375",
   "unresolved": [
     "YOUTUBE_API_KEY 미등록",
     "진보·보수 각 50개 분류 목표 미충족",
