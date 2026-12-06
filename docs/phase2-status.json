@@ -1,6 +1,7 @@
 {
   "as_of": "2026-12-06",
-  "built_at": "2026-12-06T21:14:00+09:00",
+  "youtube_as_of": "2026-12-06",
+  "built_at": "2026-12-06T23:05:09+09:00",
   "channels": 100,
   "target": 100,
   "orientations": {
@@ -23,7 +24,7 @@
     "days30": 63,
     "change30": null,
     "outlets30": 20,
-    "direct_citations30": 10,
+    "direct_citations30": 12,
     "comparison_verified": false,
     "scope": "reviewed_keyword_search_sample",
     "groups": {
@@ -33,7 +34,7 @@
         "days30": 51,
         "change30": null,
         "outlets30": 18,
-        "direct_citations30": 7,
+        "direct_citations30": 9,
         "comparison_verified": false,
         "scope": "reviewed_keyword_search_sample"
       },
@@ -150,11 +151,13 @@
   },
   "news_volume": {
     "name": "수집 뉴스언급량 지수 1.0",
-    "cohort_id": "f4938aedc7f929eae59b6b06a0560303e205227f44318cb0eca7f7ed2defeb40",
+    "cohort_id": "b3e226c4731590211e43af6ab58aa9b0567317a8767a512f8431e47a97f4a3e6",
     "baseline": null,
     "baseline_days": 0,
     "normal_days": 0,
     "normal_dates": [],
+    "selection": "검색 제목·요약에 채널명 또는 검토된 별칭이 있고 기사 원문에서도 확인된 기사",
+    "latest_sample": null,
     "complete_recent30": false,
     "complete_recent14": false,
     "recent_start": "2026-11-29",
@@ -184,8 +187,8 @@
     "quotes": {
       "state": "ok",
       "message": "검증 19건 · 후보 1225건 비공개 검토 대기",
-      "checked_at": "2026-12-06T21:14:00+09:00",
-      "last_success_at": "2026-12-06T21:14:00+09:00"
+      "checked_at": "2026-12-06T23:05:09+09:00",
+      "last_success_at": "2026-12-06T23:05:09+09:00"
     },
     "news_review": {
       "state": "partial",
@@ -202,8 +205,8 @@
   },
   "site_url": "https://politube.databrew.co.kr/",
   "history_since_2024_available": false,
-  "source_commit": "57c8080fb250afb86586932aa80505fa69bc99ec",
-  "workflow_run_url": "https://github.com/raspos/politube-100-watch/actions/runs/47647555315",
+  "source_commit": "6d4ab034f035bedd821d142e8ae9e64c86267471",
+  "workflow_run_url": "https://github.com/raspos/politube-100-watch/actions/runs/47658703943",
   "youtube_collection": {
     "checked_at": "2026-12-06T21:08:28+09:00",
     "authentication_verified": true,
