@@ -5,6 +5,7 @@ import re
 from html.parser import HTMLParser
 from .common import DATA, channels, load, now, day, save, safe_url, status
 from .collect_news import upstream, verified_outlet
+from .news_volume_scope import SELECTION_ID
 
 BODY = re.compile(r'(?:^|[\s_-])(?:article[-_]?(?:body|text|txt|content)|news[-_]?(?:body|text|content)|article-view-content-div|newsct_article)(?:$|[\s_-])', re.I)
 
@@ -67,32 +68,64 @@ def literal_channel_ids(body, master):
         return len(term)>=4
     return [c['channel_id'] for c in master if c.get('included') and any(matches(t) for t in [c['channel_name'],*c['aliases']])]
 
-def run(limit=20):
+def search_literal_channel_ids(article, master):
+    # Never make a name appear by joining the end of a title to a summary.
+    return set(literal_channel_ids(article.get('title') or '', master)) | set(
+        literal_channel_ids(article.get('summary') or '', master)
+    )
+
+
+def run(limit=20, volume_ids=()):
     import requests
     from .ai_quotes import fetch_body
     records=load(DATA/'raw/articles.json',[]); master=channels();matcher=upstream().PressMatcher()
-    fetched=0;verified=0;failed=0
-    for article in records:
+    rank = {aid: pos for pos, aid in reversed(list(enumerate(volume_ids)))}
+    queue = sorted(records, key=lambda article: rank.get(article['id'], len(volume_ids)))
+    fetched=0;verified=0;failed=0;unavailable=0
+    for article in queue:
         if fetched>=limit:break
-        if article.get('verification_status')!='pending' or article.get('dup_of') or not safe_url(article.get('source_url')):continue
-        if article.get('original_review',{}).get('checked_at') and day(article['original_review']['checked_at']) == day(now()):continue
+        index_review = article['id'] in rank
+        previous = article.get('volume_original_review', {}) if index_review else article.get('original_review', {})
+        if index_review and previous.get('method') == SELECTION_ID and previous.get('state') in ('verified','no_match'):
+            continue
+        if not index_review and (article.get('verification_status')!='pending' or article.get('dup_of')):
+            continue
+        if not safe_url(article.get('source_url')) or day(previous.get('checked_at')) == day(now()):
+            continue
         # Fetch only where a non-ambiguous channel term was already observed.
         source=verified_outlet(article['source_url'],matcher)
-        if not source or source['id']!=article.get('press_id') or not literal_channel_ids(article.get('title','')+' '+article.get('summary',''),master):continue
+        if not source or source['id']!=article.get('press_id'):
+            continue
+        if not index_review and not search_literal_channel_ids(article, master):
+            continue
         fetched+=1
-        article['original_review']={'checked_at':now(),'state':'not_verified'}
+        stamp = now()
+        article['original_review']={'checked_at':stamp,'state':'not_verified'}
+        if index_review:
+            article['volume_original_review'] = {'checked_at': stamp, 'method': SELECTION_ID, 'state': 'unavailable'}
         try:
             source_body=fetch_body(article)
-            if not source_body:continue
+            if not source_body:
+                unavailable+=1
+                continue
             body=source_body['body']
             ids=literal_channel_ids(body,master)
+            if index_review:
+                article['volume_original_review'].update(
+                    state='verified' if ids else 'no_match',
+                    channel_ids=ids,
+                    original_body_sha256=source_body['sha256'],
+                )
             if not ids:continue
-            article.update(channel_ids=ids,verification_status='verified',reviewed_by='pipeline/original-body-channel-literal-v2',reviewed_at=now(),review_method=source_body['method'],
-                           original_body_sha256=source_body['sha256'],mention_kind='channel_name',review_note='기사 본문에서 공식 채널명·검토된 별칭 직접 대조')
+            if article.get('verification_status')!='verified':
+                article.update(verification_status='verified',reviewed_by='pipeline/original-body-channel-literal-v2',reviewed_at=stamp,review_method=source_body['method'],
+                               original_body_sha256=source_body['sha256'],mention_kind='channel_name',review_note='기사 본문에서 공식 채널명·검토된 별칭 직접 대조')
+            article['channel_ids'] = sorted(set(article.get('channel_ids', [])) | set(ids))
             article['original_review']['state']='verified'
             verified+=1
         except requests.RequestException:failed+=1
     save(DATA/'raw/articles.json',records)
-    save(DATA/'processed/news_verification.json',{'checked_at':now(),'requests':fetched,'verified_articles':verified,'network_errors':failed,'method':'original-body-channel-literal-v2','quotes_auto_published':0})
-    status('news_review','ok' if not failed else 'partial',f'원문 요청 {fetched}건 · 관련성 확인 {verified}건 · 통신 오류 {failed}건',calls=fetched)
+    save(DATA/'processed/news_verification.json',{'checked_at':now(),'requests':fetched,'verified_articles':verified,'network_errors':failed,'body_unavailable':unavailable,'method':'original-body-channel-literal-v2','quotes_auto_published':0})
+    state = 'partial' if failed or unavailable else 'ok'
+    status('news_review',state,f'원문 요청 {fetched}건 · 관련성 확인 {verified}건 · 통신 오류 {failed}건 · 본문 미확보 {unavailable}건',calls=fetched)
     return fetched,verified

@@ -9,7 +9,8 @@ const stat = (label, value) => `<div class="stat-row"><span>${label}</span><b>${
 
 export function marketPanel({market: market = {}, overview}) {
   const {observations = {}, group_shares: shares = {}} = market;
-  const period = observations.start ? `${observations.start} — ${observations.end} · ${observations.dates}일` : '관측 대기';
+  const period = !observations.start ? '관측 대기' : observations.start === observations.end
+    ? `${observations.start} · 1일` : `${observations.start} — ${observations.end} · ${observations.dates}일`;
   const groupRows = Object.entries(groups).map(([group, label]) => `<tr><th scope="row">${label}</th>
     <td>${quantity(shares[group]?.total_views, '%', 1)}</td>
     <td>${quantity(shares[group]?.views30, '%', 1)}</td></tr>`).join('');
@@ -30,30 +31,46 @@ export function marketPanel({market: market = {}, overview}) {
   </section>`;
 }
 
-export function volumePanel({news_volume: volume}) {
+export function volumePanel({news_volume: volume, news = {}}) {
   if (!volume) return '';
   const caption = volume.baseline
     ? `기준 ${volume.baseline.start} — ${volume.baseline.end}의 정상 수집 30일 = 100`
     : '정상 수집 30일 확보 후 산출';
+  const rows = Object.entries({all:'전체', ...groups}).map(([group, label]) => {
+    const count = (group === 'all' ? news : news.groups?.[group])?.days7;
+    return stat(label, volume.baseline ? num(volume.groups?.[group]?.index7, 1) : quantity(count, '건'));
+  });
+  const sample = volume.latest_sample;
+  const lastSample = sample ? (
+    sample.collection_ok
+      ? `최근 확인 대상 ${sample.date} · 검증 ${num(sample.verified)}건 / 후보 ${num(sample.candidates)}건 · 대기 ${num(sample.pending)}건`
+      : `최근 확인 대상 ${sample.date} · 수집 미완료`
+  ) : '';
   return `<section class="section">
     <div class="section-title"><h2>수집 뉴스언급량 지수 1.0</h2><span class="meta">정상 기준일 ${volume.baseline_days ?? 0} / 30</span></div>
-    <div class="volume-grid">${Object.entries({all:'전체', ...groups}).map(([group, label]) => stat(label, num(volume.groups?.[group]?.index7, 1))).join('')}</div>
-    <p class="table-note">${esc(caption)} · 최근 종료 7일 일평균 ÷ 기준 일평균 × 100. 전체 기사량 대비 정식 NMI는 별도로 집계합니다.</p>
+    <div class="table-note">${volume.baseline ? '최근 종료 7일 지수' : '최근 7일 · 검증 기사 검색 표본'}</div>
+    <div class="volume-grid">${rows.join('')}</div>
+    ${lastSample ? `<p class="table-note">${esc(lastSample)}</p>` : ''}
+    <details class="volume-method"><summary class="meta">지수 기준·수집 범위</summary>
+      <p class="table-note">${esc(caption)} · 최근 종료 7일 일평균 ÷ 기준 일평균 × 100. 전체 기사량 대비 정식 NMI는 별도로 집계합니다.</p>
+      ${volume.selection ? `<p class="table-note">${esc(volume.selection)}</p>` : ''}
+    </details>
   </section>`;
 }
 
-export function issuePanel({issues = []}, full = false) {
-  const rows = issues.slice(0, full ? 50 : 8).map(row => `<tr>
+export function issuePanel({issues = [], news_volume: volume}, full = false) {
+  const visible = full ? issues : issues.filter(row => row.today_articles > 0);
+  const rows = visible.slice(0, full ? 50 : 8).map(row => `<tr>
     <th scope="row">${esc(row.keyword)}</th><td>${num(row.today_articles)}</td><td>${num(row.articles7)}</td>
     <td>${num(row.channels)}</td><td>${num(row.quotes)}</td><td>${num(row.outlets)}</td><td>${row.surge ? '급증' : '—'}</td>
   </tr>`).join('');
   return `<section class="section">
     <div class="section-title"><h2>${full ? 'ISSUES · 기사·발언 키워드' : '오늘의 주요 키워드'}</h2>
-      ${full ? '<span class="meta">검증 기사 기준</span>' : '<a class="meta" href="#issues">키워드 현황</a>'}</div>
+      ${full ? `<span class="meta">${volume?.complete_recent14 ? '검증 기사 기준' : '급증 판단 기간 확보 대기'}</span>` : '<a class="meta" href="#issues">키워드 현황</a>'}</div>
     <div class="table-scroll issue-table" tabindex="0" aria-label="이슈 키워드 표"><table class="plain-table"><thead>
       <tr><th scope="col">키워드</th><th scope="col">오늘 기사</th><th scope="col">7일 기사</th>
         <th scope="col">채널</th><th scope="col">발언</th><th scope="col">언론사</th><th scope="col">급증</th></tr>
-    </thead><tbody>${rows || '<tr><td colspan="7">검증 기사 대기</td></tr>'}</tbody></table></div>
+    </thead><tbody>${rows || `<tr><td colspan="7">${full ? '검증 기사 대기' : '오늘 확인된 키워드 없음'}</td></tr>`}</tbody></table></div>
     ${full ? '<p class="table-note">유사 표현은 용어 사전으로 통합합니다. 최근 종료 7일을 직전 7일과 비교하며, 최소 표본과 정상 수집 기간을 충족한 키워드의 급증 여부를 표시합니다.</p>' : ''}
   </section>`;
 }

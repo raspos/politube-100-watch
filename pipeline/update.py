@@ -12,7 +12,16 @@ from pipeline.build import build
 from pipeline.verify_news import run as verify_news
 from pipeline.youtube_policy import prune
 from pipeline.ai_quotes import run as ai_quotes
-from pipeline.phase3_metrics import record_news_day
+from pipeline.phase3_metrics import cohort_id, pending_volume_review, record_news_day, refresh_news_review
+
+
+def attempt(name, action):
+    try:
+        return action()
+    except Exception as error:
+        # Request exceptions may contain credential-bearing URLs.
+        status(name, 'failed', '수집 실패 · 마지막 정상 데이터 유지 · ' + type(error).__name__)
+        return None
 
 def main():
     parser = argparse.ArgumentParser()
@@ -20,26 +29,24 @@ def main():
     parser.add_argument('--repair-youtube-samples', action='store_true')
     args = parser.parse_args()
     prune()
-    stages = [('youtube', youtube), ('news', news), ('news_review', verify_news), ('ai_quotes',ai_quotes), ('quotes', quotes)] if args.collect else [('quotes', quotes)]
-    if args.repair_youtube_samples:stages=[('youtube',lambda:youtube(repair_only=True)),('quotes',quotes)]
-    collection = None
-    for name, action in stages:
-        try:
-            result = action()
-            if name == 'news':
-                collection = result
-        except Exception as e:
-            # Do not serialize exception strings: request URLs may contain keys.
-            status(name, 'failed', '수집 실패 · 마지막 정상 데이터 유지 · ' + type(e).__name__)
-    if args.collect:
+    if args.repair_youtube_samples:
+        attempt('youtube', lambda: youtube(repair_only=True))
+    elif args.collect:
+        attempt('youtube', youtube)
+        collection = attempt('news', news)
         registry_hash = hashlib.sha256((DATA / 'press.yaml').read_bytes() + (DATA / 'press_verified.json').read_bytes()).hexdigest()
         coverage, observed_ids = collection or (load(DATA / 'raw/news_coverage.json', {}), None)
+        master = channels()
         path = DATA / 'processed/news_volume_daily.json'
         ledger = record_news_day(
-            load(path, []), coverage, channels(), registry_hash,
+            load(path, []), coverage, master, registry_hash,
             load(DATA / 'raw/articles.json', []), now(), observed_ids,
         )
-        save(path, ledger)
+        priority = pending_volume_review(ledger, cohort_id(master, registry_hash, coverage))
+        attempt('news_review', lambda: verify_news(volume_ids=priority))
+        attempt('ai_quotes', ai_quotes)
+        save(path, refresh_news_review(ledger, load(DATA / 'raw/articles.json', [])))
+    attempt('quotes', quotes)
     build()
 
 if __name__ == '__main__':

@@ -11,6 +11,19 @@ def snapshot_at(snapshots, cid, date):
     values = [s for s in snapshots if s['channel_id'] == cid and s['date'] == date and s.get('source_url')]
     return max(values, key=lambda s: s['collected_at']) if values else None
 
+def headline_observation_date(snapshots, channel_ids, end):
+    """Choose one real KST observation date rather than mixing different days."""
+    ids = set(channel_ids)
+    coverage = {}
+    for sample in snapshots:
+        cid, date = sample['channel_id'], sample['date']
+        if cid in ids and date <= end and sample.get('source_url') and any(
+            sample.get(metric) is not None for metric in ('subscribers', 'views', 'videos')
+        ):
+            coverage.setdefault(date, set()).add(cid)
+    complete = [date for date, observed in coverage.items() if observed == ids]
+    return max(complete, default=max(coverage, default=None))
+
 def change(snapshots, cid, date, days, key):
     a, b = snapshot_at(snapshots, cid, date), snapshot_at(snapshots, cid, offset(date, -days))
     if not a or not b or a.get(key) is None or b.get(key) is None:
@@ -86,24 +99,26 @@ def money_total(records, cid, start, end):
         return None
     return sum(rows[d]['amount'] for d in dates)
 
-def channel_metrics(c, snapshots, articles, quotes, money, corpus, baseline, date, news_available):
+def channel_metrics(c, snapshots, articles, quotes, money, corpus, baseline, date, news_available, *, youtube_date=None):
     cid = c['channel_id']
-    latest = snapshot_at(snapshots, cid, date) or {}
+    observed = youtube_date or date
+    latest = snapshot_at(snapshots, cid, observed) or {}
     subs = latest.get('subscribers')
     api_source=any(s.get('source')=='youtube_data_api_v3' for s in snapshots if s['channel_id']==cid)
     restricted=api_source and not derived_enabled()
-    v30 = None if restricted else change(snapshots, cid, date, 30, 'views')
-    prev30 = None if restricted else change(snapshots, cid, offset(date, -30), 30, 'views')
-    prior = snapshot_at(snapshots, cid, offset(date, -30)) or {}
+    v30 = None if restricted else change(snapshots, cid, observed, 30, 'views')
+    prev30 = None if restricted else change(snapshots, cid, offset(observed, -30), 30, 'views')
+    prior = snapshot_at(snapshots, cid, offset(observed, -30)) or {}
     # An observed maximum is not an all-time maximum.
     peak = c.get('verified_all_time_peak')
     peak = peak if peak and peak.get('verified') and peak.get('source_url') and peak.get('value', -1) >= (subs or 0) else None
     start = offset(date, -29)
     q30 = [q for q in quotes if q['channel_id'] == cid and q.get('verification_status') == 'verified' and start <= day(q['published_at']) <= date]
-    return {**c, 'subscribers': subs, 'api_source':api_source, 'api_restricted': restricted, 'delta7': None if restricted else change(snapshots, cid, date, 7, 'subscribers'),
-            'delta30': None if restricted else change(snapshots, cid, date, 30, 'subscribers'), 'subscriber_growth': None if restricted else pct(subs, prior.get('subscribers')),
+    return {**c, 'subscribers': subs, 'api_source':api_source, 'api_restricted': restricted, 'delta7': None if restricted else change(snapshots, cid, observed, 7, 'subscribers'),
+            'delta30': None if restricted else change(snapshots, cid, observed, 30, 'subscribers'), 'subscriber_growth': None if restricted else pct(subs, prior.get('subscribers')),
             'peak': peak['value'] if peak else None, 'drawdown': pct(subs, peak['value']) if peak and not restricted else None,
-            'observed_peak': None if restricted else max([s['subscribers'] for s in snapshots if s['channel_id'] == cid and s.get('subscribers') is not None], default=None),
+            'observed_peak': None if restricted else max(
+                (s['subscribers'] for s in snapshots if s['channel_id'] == cid and s['date'] <= observed and s.get('subscribers') is not None), default=None),
             'views30': v30, 'views_growth': pct(v30, prev30), 'superchat30': money_total(money, cid, start, date),
             'news30': period_news(articles, [cid], start, date, news_available),
             'news_growth': None,
@@ -112,16 +127,17 @@ def channel_metrics(c, snapshots, articles, quotes, money, corpus, baseline, dat
             'source_url': latest.get('source_url'), 'collected_at': latest.get('collected_at'),
             'history': sorted([s for s in snapshots if s['channel_id'] == cid], key=lambda s: s['date'])}
 
-def overview(rows, snapshots, articles, quotes, corpus, baseline, date, news_available, money=None):
+def overview(rows, snapshots, articles, quotes, corpus, baseline, date, news_available, money=None, *, youtube_date=None):
     selected = [r for r in rows if r['included']]
     ids = [r['channel_id'] for r in selected]
+    observed = youtube_date or date
     restricted=not aggregation_enabled() and any(r.get('api_source') or r.get('api_restricted') for r in selected)
     subscribers = None if restricted else complete_sum(r['subscribers'] for r in selected)
-    old_subs = None if restricted else complete_sum((snapshot_at(snapshots, cid, offset(date, -30)) or {}).get('subscribers') for cid in ids)
+    old_subs = None if restricted else complete_sum((snapshot_at(snapshots, cid, offset(observed, -30)) or {}).get('subscribers') for cid in ids)
     views = None if restricted else complete_sum(r['views30'] for r in selected)
-    old_views = None if restricted else complete_sum(change(snapshots, cid, offset(date, -30), 30, 'views') for cid in ids)
+    old_views = None if restricted else complete_sum(change(snapshots, cid, offset(observed, -30), 30, 'views') for cid in ids)
     delta = None if restricted else complete_sum(r['delta30'] for r in selected)
-    old_delta = None if restricted else complete_sum(change(snapshots, cid, offset(date, -30), 30, 'subscribers') for cid in ids)
+    old_delta = None if restricted else complete_sum(change(snapshots, cid, offset(observed, -30), 30, 'subscribers') for cid in ids)
     sc = complete_sum(r['superchat30'] for r in selected)
     old_sc = complete_sum(money_total(money or [], cid, offset(date, -59), offset(date, -30)) for cid in ids)
     nmi_value = nmi(articles, corpus, ids, offset(date, -29), date, baseline) if ids else None

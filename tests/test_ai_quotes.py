@@ -4,8 +4,11 @@ from tempfile import TemporaryDirectory
 import unittest
 from unittest.mock import patch
 
-from pipeline.ai_quotes import agreement, call_model, ground_decision, publication_budget, quote_record, validate_decision
-from pipeline.common import save
+from pipeline.ai_quotes import (
+    VERSION, agreement, broadcast_date, call_model, candidate_articles, candidates,
+    ground_decision, publication_budget, quote_record, run, validate_decision,
+)
+from pipeline.common import load, save
 from pipeline.quotes import consolidate, verified
 from pipeline.verify_news import literal_channel_ids, original_body
 
@@ -21,7 +24,65 @@ GUEST = {'related': True, 'direct': True, 'speaker_name': '이출연',
 BODY = f'이출연은 유튜브 정치 현장 방송에 출연해 “{TEXT}”라고 말했다.'
 
 
+def article(article_id, title, date='2026-12-06', **fields):
+    return {'id': article_id, 'title': title, 'published': date+'T08:00:00+09:00',
+            'verification_status': 'pending', 'channel_ids': [], 'source_name': '매체',
+            'source_url': 'https://example.com/'+article_id, **fields}
+
+
 class ExtractorTest(unittest.TestCase):
+    def test_explicit_program_date_requires_two_original_evidence_windows(self):
+        first = '2026년 12월 4일 유튜브 정치 현장 방송에 출연'
+        second = '2026-12-04 정치 현장 방송 인터뷰'
+        decisions = [{**GUEST, 'speech_event': event, 'venue_evidence': event} for event in (first, second)]
+        row = article('news', '유튜브 정치 현장 방송')
+        self.assertEqual(broadcast_date(*decisions, row, CHANNEL), '2026-12-04')
+        self.assertIsNone(broadcast_date(*decisions, {**row,'published':'2026-12-03T00:00:00+09:00'}, CHANNEL))
+        self.assertIsNone(broadcast_date(decisions[0], {**decisions[1],'venue_evidence':''}, row, CHANNEL))
+        changed = second.replace('12-04','12-03')
+        self.assertIsNone(broadcast_date(decisions[0], {**GUEST,'speech_event':changed,'venue_evidence':changed}, row, CHANNEL))
+
+    def test_high_signal_recent_articles_precede_name_only_matches(self):
+        exact = article('exact', '이출연, 유튜브 정치 현장 방송 출연', '2026-12-05')
+        press = article('host', f'김진행, “{TEXT}”')
+        ambiguous = article('unrelated', '김진행 인사 발령')
+        old = article('old', '유튜브 정치 현장 방송 인터뷰', '2026-11-29')
+        failed = article('failed', '유튜브 정치 현장 방송 인터뷰')
+        retry = article('retry', '유튜브 정치 현장 방송 인터뷰', '2026-12-04')
+        cache = {failed['id']: {'day':'2026-12-05'}, retry['id']: {'day':'2026-12-04'}}
+        plan = candidate_articles([press, ambiguous, old, failed, exact, retry], [CHANNEL], cache, '2026-12-06')
+        self.assertEqual([a['id'] for a in plan], ['exact', 'retry', 'host'])
+
+    def test_headline_does_not_consume_model_candidate_slots(self):
+        source = f'“발언의 요약 헤드라인”\n{BODY}'
+        row = article('news', '유튜브 정치 현장 방송')
+        self.assertEqual([case['quote_text'] for case in candidates(row, source, [CHANNEL])], [TEXT])
+
+    def test_failed_source_does_not_consume_model_pair_budget(self):
+        first = article('b', '유튜브 정치 현장 방송')
+        second = article('a', '유튜브 정치 현장 방송')
+        source = {'body': BODY, 'sha256': hashlib.sha256(BODY.encode()).hexdigest()}
+
+        def answer(_, cases):
+            return [{**GUEST, 'case_id': case['case_id']} for case in cases]
+
+        with TemporaryDirectory() as home, patch.dict('os.environ', {
+            'OPENAI_API_KEY': 'test', 'GEMINI_API_KEY': 'test', 'POLITUBE_AI_LIVE_ENABLED': 'true',
+        }), patch('pipeline.ai_quotes.DATA', Path(home)), patch('pipeline.ai_quotes.channels', return_value=[CHANNEL]), \
+                patch('pipeline.ai_quotes.now', return_value='2026-12-06T10:00:00+09:00'), \
+                patch('pipeline.ai_quotes.fetch_body', side_effect=[None, source]), \
+                patch('pipeline.ai_quotes.call_model', side_effect=answer) as models, \
+                patch('pipeline.ai_quotes.status') as status:
+            root = Path(home)
+            save(root/'raw/articles.json', [first, second])
+            save(root/'review/ai_quote_evaluation.json', {'extractor_version': VERSION, 'automatic_publication_enabled': True})
+            run(limit=1, source_limit=2)
+            self.assertEqual(models.call_count, 2)
+            [created] = load(root/'review/quotes.json')
+            self.assertEqual(created['evidence_article_id'], second['id'])
+            self.assertEqual(load(root/'processed/ai_quote_cache.json')[first['id']]['state'], 'source_unavailable')
+            self.assertEqual(status.call_args.args[1], 'partial')
+
     def test_daily_and_monthly_budgets_stop_requests(self):
         with TemporaryDirectory() as home, patch.dict('os.environ', {'OPENAI_API_KEY': 'test'}), \
                 patch('pipeline.ai_quotes.now', return_value='2026-12-06T10:00:00+09:00'), \

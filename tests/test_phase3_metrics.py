@@ -1,12 +1,15 @@
 """Test failed collection, coherent time windows, and strict market arithmetic."""
 
 import unittest
+from unittest.mock import patch
 
 from pipeline.common import channels
 from pipeline.metrics import offset
+from pipeline.news_volume_scope import SELECTION_ID
+from pipeline.verify_news import run as review_originals
 from pipeline.phase3_metrics import (
     cohort_id, enrich_rows, hhi, interval_change, issues, market, news_volume,
-    pearson, record_news_day, relations,
+    pearson, pending_volume_review, record_news_day, refresh_news_review, relations,
 )
 from test_pipeline import CID, article, snap
 
@@ -17,6 +20,7 @@ COVERAGE = {
     'observed_at': STAMP, 'query_count': 112, 'channel_count': 100, 'outlet_count': 47,
     'failed_queries': 0, 'query_plan_sha256': 'plan-v1', 'query_limit': 100,
     'verification_method': 'verified-source-v2',
+    'volume_selection': SELECTION_ID,
 }
 
 
@@ -28,7 +32,7 @@ class NewsVolumeTests(unittest.TestCase):
         cls.scope = cohort_id(cls.master, 'registry', COVERAGE)
 
     def test_scope_changes_when_verification_or_search_changes(self):
-        for change in ({'query_limit': 50}, {'query_plan_sha256': 'different'}, {'verification_method': 'different'}):
+        for change in ({'query_limit': 50}, {'query_plan_sha256': 'different'}, {'volume_selection': 'different'}):
             self.assertNotEqual(self.scope, cohort_id(self.master, 'registry', {**COVERAGE, **change}))
 
     def test_current_success_empty_and_stale_coverage_are_distinct(self):
@@ -50,10 +54,73 @@ class NewsVolumeTests(unittest.TestCase):
         ledger = record_news_day([], COVERAGE, self.master, 'registry', records, STAMP, {'recorded'})
         self.assertFalse(ledger[0]['review_complete'])
         source.update(verification_status='verified', reviewed_at=STAMP, reviewed_by='test')
+        source['volume_original_review'] = {
+            'method': SELECTION_ID, 'state': 'verified', 'channel_ids': [cid],
+            'checked_at': STAMP, 'original_body_sha256': 'a' * 64,
+        }
         future = offset(END, 1) + 'T14:00:00+09:00'
         ledger = record_news_day(ledger, {**COVERAGE, 'observed_at': future}, self.master, 'registry', records, future, set())
         self.assertTrue(ledger[0]['review_complete'])
         self.assertEqual(ledger[0]['channel_article_ids'], {cid: ['recorded']})
+
+    def test_negative_review_resolves_only_with_source_proof_and_preserves_samples(self):
+        cid = self.members[0]
+        source = article('seen', COLLECTION_DAY, channel_ids=[cid], verification_status='pending')
+        other = article('late', COLLECTION_DAY, channel_ids=[cid], verification_status='pending')
+        ledger = record_news_day([], COVERAGE, self.master, 'registry', [source, other], STAMP, {'seen'})
+        self.assertEqual(pending_volume_review(ledger, self.scope), ['seen'])
+        source['volume_original_review'] = {
+            'method': SELECTION_ID, 'state': 'unavailable', 'checked_at': STAMP,
+        }
+        report = news_volume(refresh_news_review(ledger, [source]), self.scope, self.master, END)
+        self.assertEqual(report['baseline_days'], 0)
+        self.assertEqual(report['latest_sample']['pending'], 1)
+        # A later archive dedupe does not change the first sample's review identity.
+        source['dup_of'] = 'late'
+        source['volume_original_review'].update(state='no_match', original_body_sha256='b' * 64)
+        frozen = refresh_news_review(ledger, [source, other])
+        self.assertEqual(frozen[0]['candidate_article_ids'], ['seen'])
+        self.assertTrue(frozen[0]['review_complete'])
+        report = news_volume(frozen, self.scope, self.master, END)
+        self.assertEqual(report['baseline_days'], 1)
+        self.assertEqual(report['latest_sample']['verified'], 0)
+        self.assertEqual(report['latest_sample']['resolved'], 1)
+        # Rerunning the same day does not replace the successful original sample.
+        self.assertEqual(record_news_day(frozen, COVERAGE, self.master, 'registry', [source, other], STAMP, {'late'}), frozen)
+
+    def test_unavailable_original_article_is_not_a_valid_empty_day(self):
+        ledger = record_news_day([], COVERAGE, self.master, 'registry', [], STAMP, {'missing'})
+        self.assertFalse(ledger[0]['collection_ok'])
+        self.assertEqual(pending_volume_review(ledger, self.scope), [])
+
+    def test_legacy_daily_ledger_is_left_intact(self):
+        old = {'date': COLLECTION_DAY, 'cohort_id': 'legacy', 'method': 'verified-news-volume-v1',
+               'candidate_article_ids': ['legacy'], 'collection_ok': True, 'review_complete': False,
+               'pending_articles': 1, 'member_ids': [self.members[0]], 'channel_article_ids': {}}
+        self.assertEqual(refresh_news_review([old], []), [old])
+
+    def test_review_prioritizes_sample_and_resolves_only_available_original(self):
+        news = [
+            article('unselected', COLLECTION_DAY, verification_status='pending'),
+            article('resolved', COLLECTION_DAY, verification_status='pending'),
+            article('unavailable', COLLECTION_DAY, verification_status='pending'),
+        ]
+        source = {'body': '이 기사에 채널을 가리키는 문구는 없다.', 'method': 'fixture', 'sha256': 'c' * 64}
+        with (
+            patch('pipeline.verify_news.load', return_value=news),
+            patch('pipeline.verify_news.save'),
+            patch('pipeline.verify_news.status'),
+            patch('pipeline.verify_news.upstream'),
+            patch('pipeline.verify_news.verified_outlet', return_value={'id': news[0]['press_id']}),
+            patch('pipeline.ai_quotes.fetch_body', side_effect=[source, None]) as fetch,
+        ):
+            review_originals(limit=2, volume_ids=('resolved', 'unavailable'))
+        self.assertEqual([args.args[0]['id'] for args in fetch.call_args_list], ['resolved', 'unavailable'])
+        self.assertNotIn('volume_original_review', news[0])
+        self.assertEqual(news[1]['volume_original_review']['state'], 'no_match')
+        self.assertEqual(news[1]['verification_status'], 'pending')
+        self.assertEqual(news[2]['volume_original_review']['state'], 'unavailable')
+        self.assertNotIn('original_body_sha256', news[2]['volume_original_review'])
 
     def test_first_thirty_successful_days_exclude_failed_days_and_future_dates(self):
         cid1, cid2 = self.members[:2]

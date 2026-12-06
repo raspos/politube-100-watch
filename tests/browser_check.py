@@ -6,10 +6,10 @@ import http.server
 import json
 import mimetypes
 import threading
-from datetime import datetime
+from datetime import date, datetime, timedelta
 from pathlib import Path
 from urllib.parse import urlsplit
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import expect, sync_playwright
 
 ROOT=Path(__file__).resolve().parents[1]
 SITE=ROOT/('site' if os.getenv('POLITUBE_QA_SOURCE') else 'dist')
@@ -37,7 +37,8 @@ with sync_playwright() as p:
     assert page.locator('.kpis .kpi').count()==6
     assert 'N/A' in page.locator('.kpis').inner_text()
     assert page.locator('#registered').inner_text()=='100'
-    assert page.locator('th:has([data-sort])').count()==28
+    has_volume_baseline=bool(public_data.get('news_volume',{}).get('baseline'))
+    assert page.locator('th:has([data-sort])').count()==(28 if has_volume_baseline else 27)
     page.screenshot(path=str(out/'desktop.png'),full_page=True)
     for screen in ['channels','trends','money','media','quotes','events','impact','issues','overview']:
         page.locator(f'#nav a[href="#{screen}"]').click()
@@ -67,13 +68,16 @@ with sync_playwright() as p:
         checks.append('responsive:'+str(width))
     # Synthetic API response, never written into dist, data or public screenshots.
     fixture=copy.deepcopy(public_data)
+    fixture['as_of']='2026-12-06'
+    fixture['youtube_as_of']='2026-12-05'
     fixture['channels']=[]
     fixture['overview']['coverage']['subscribers']=2
     for idx,(name,subs,group) in enumerate([('가상 채널 A',100,'unclassified'),('가상 채널 B',300,'progressive'),('가상 채널 C',None,'conservative')]):
         cid='UC'+str(idx)*22
         fixture['channels'].append({'channel_id':cid,'channel_name':name,'host_names':['가상 진행자 '+str(idx)],'aliases':[],
           'included':True,'channel_url':'https://youtube.com/channel/'+cid,'political_orientation':group,'classification_sources':[],
-          'subscribers':subs,'delta7':None,'delta30':None,'peak':None,'drawdown':None,'views30':None,'views_growth':None,
+          'subscribers':subs,'delta7':None,'delta30':None,'peak':None,'drawdown':None,'views30':1000000,'views_growth':None,
+          'direct_citation_articles30':3,
           'superchat30':None,'news30':None,'nmi':None,'quotes30':None,'history':[], 'observed_peak':subs,
           'views7':idx*100, 'momentum_history':[{'views7':idx*30},{'views7':idx*100}]})
     test=context.new_page()
@@ -84,6 +88,8 @@ with sync_playwright() as p:
     test.locator('#channel-search').fill('가상 채널 A');assert test.locator('tbody tr').count()==1
     test.locator('tbody a[href^="?channel="]').click();test.wait_for_selector('.detail-title h2')
     assert test.locator('.detail-title h2').inner_text()=='가상 채널 A'
+    assert 'YouTube 기준 2026-12-05' in test.locator('#kpis').inner_text()
+    assert test.locator('.stat-row').filter(has_text='조회수 100만 회당 직접 인용').locator('b').inner_text()=='N/A'
     test.goto(base+'/#channels');test.wait_for_selector('tbody tr')
     assert test.locator('tbody tr').count()==3
     test.locator('[data-sort="views7"]').press('Enter')
@@ -99,7 +105,7 @@ with sync_playwright() as p:
     assert '뉴스언급 현황' in page.locator('#content').inner_text()
     if 'news_volume' in public_data:
         assert page.get_by_role('heading',name='수집 뉴스언급량 지수 1.0').count()==1
-    page.locator('#content details summary').first.click()
+    page.locator('#content details summary').filter(has_text='정식 NMI').click()
     assert 'NMI가 아닙니다' in page.locator('#content').inner_text()
     page.goto(base+'/#quotes');page.locator('[data-quick="all"]').click()
     page.wait_for_selector('.quote-item')
@@ -129,6 +135,10 @@ with sync_playwright() as p:
     test.reload()
     test.wait_for_selector('.today-quotes .quote-item')
     assert test.locator('.today-quotes .quote-item').count()==1
+    test.locator('#today-quote-archive').click()
+    assert test.locator('[data-quick="today"]').get_attribute('aria-pressed')=='true'
+    assert test.locator('#quote-results .quote-item').count()==1
+    test.locator('#nav a[href="#overview"]').click()
     test.locator('[data-today="24"]').press('Enter')
     assert test.locator('.today-quotes .quote-item').count()==2
     test.locator('[data-today="7"]').click()
@@ -148,6 +158,41 @@ with sync_playwright() as p:
     test.locator('#quote-from').fill('2026-12-06')
     assert test.locator('#quote-results .quote-item').count()==1
     checks.append('synthetic:today,24h,7d,timeline,sort,reports,person,date')
+
+    fixture['news']={'days7':12,'groups':{'progressive':{'days7':5},
+                       'conservative':{'days7':0},'unclassified':{'days7':None}}}
+    fixture['news_volume']={'baseline':None,'baseline_days':0,
+                            'selection':'공식 채널명 확인 표본',
+                            'latest_sample':{'date':'2026-12-05','collection_ok':True,
+                                             'candidates':4,'verified':3,'resolved':3,'pending':1}}
+    test.goto(base+'/#media')
+    test.reload()
+    test.wait_for_selector('.volume-grid')
+    assert test.locator('.volume-grid b').all_text_contents()==['12건','5건','0건','N/A']
+    assert '검증 3건 / 후보 4건 · 대기 1건' in test.locator('#content').inner_text()
+    test.locator('.volume-method summary').click()
+    assert '공식 채널명 확인 표본' in test.locator('.volume-method').inner_text()
+    checks.append('synthetic:news-counts-before-index,scope,zero-and-missing')
+
+    fixture['series']=[]
+    origin=date(2026,9,1)
+    for n in range((date(2026,12,6)-origin).days+1):
+        current=origin+timedelta(days=n)
+        fixture['series'].append({'date':current.isoformat(),'views':10,
+                                  'progressive':3,'conservative':None if current==date(2026,10,1) else 2,
+                                  'unclassified':5})
+    test.goto(base+'/#trends')
+    test.reload()
+    test.wait_for_selector('#trend-metric')
+    test.locator('[data-period="90"]').click()
+    test.locator('[data-frequency="monthly"]').click()
+    expect(test.locator('.full-chart circle')).to_have_count(3)
+    assert test.locator('.full-chart polyline').count()==1
+    assert '2026-10 · 전체: 310 회' in test.locator('.full-chart circle title').all_text_contents()
+    group_chart=test.locator('.charts .chart-wrap')
+    assert group_chart.locator('circle').count()==8
+    assert group_chart.locator('polyline').count()==2
+    checks.append('synthetic:monthly-complete-totals-and-group-gaps')
 
     fixture['relations']={'enabled':False,'sample_size':0,'points':[]}
     test.goto(base+'/#impact')

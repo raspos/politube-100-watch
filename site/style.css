@@ -21,6 +21,8 @@
 }
 
 .volume-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.volume-method{margin-top:7px}
+.volume-method summary{cursor:pointer}
 .market .split>div{min-width:0}
 .market-shares{white-space:normal}
 .market-shares th,.market-shares td,.plain-table th,.plain-table td{padding:7px 10px}

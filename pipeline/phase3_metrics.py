@@ -9,9 +9,11 @@ from collections import defaultdict
 
 from .common import complete_sum, day, safe_url
 from .metrics import change, offset, snapshot_at, unique_articles, window_dates
+from .news_volume_scope import SELECTION_ID, SELECTION_LABEL
 
 GROUPS = ("progressive", "conservative", "unclassified")
-VOLUME_METHOD = "verified-news-volume-v1"
+
+VOLUME_METHOD = "verified-news-volume-v2"
 EXPECTED_CHANNELS = 100
 EXPECTED_OUTLETS = 47
 
@@ -46,26 +48,26 @@ def news_days(articles):
     return days
 
 
-def enrich_rows(rows, snapshots, articles, quotes, date, enabled=True, volume=None):
+def enrich_rows(rows, snapshots, articles, quotes, date, enabled=True, *, youtube_date=None):
     observed_news = news_days(articles)
+    observed = youtube_date or date
     quote_dates = defaultdict(list)
     for quote in quotes:
         quote_dates[quote["channel_id"]].append(day(quote["published_at"]))
     by_channel = defaultdict(list)
     for snapshot in snapshots:
         by_channel[snapshot["channel_id"]].append(snapshot)
-    coverage_dates = set((volume or {}).get("normal_dates", []))
     for row in rows:
         cid = row["channel_id"]
         own = sorted(by_channel[cid], key=lambda item: item["collected_at"])
         observed_peak = max(
-            (s["subscribers"] for s in own if s.get("subscribers") is not None),
+            (s["subscribers"] for s in own if s["date"] <= observed and s.get("subscribers") is not None),
             default=None,
         )
         subscribers, views, videos = row["subscribers"], row["total_views"], row["video_count"]
         row.update(
-            views24h=interval_change(own, cid, date) if enabled else None,
-            views7=change(own, cid, date, 7, "views") if enabled else None,
+            views24h=interval_change(own, cid, observed) if enabled else None,
+            views7=change(own, cid, observed, 7, "views") if enabled else None,
             observed_drawdown=(subscribers / observed_peak - 1) * 100
             if enabled and observed_peak and subscribers is not None else None,
             news7=row["news"]["days7"],
@@ -75,7 +77,7 @@ def enrich_rows(rows, snapshots, articles, quotes, date, enabled=True, volume=No
             average_video_views=views / videos if enabled and views is not None and videos else None,
             news_outlets30=row["news"]["outlets30"],
         )
-        source_dates = {s["date"] for s in own} | set(observed_news[cid]) | coverage_dates
+        source_dates = {s["date"] for s in own} | set(observed_news[cid])
         history = []
         for date_at_point in sorted(d for d in source_dates if d <= date)[-90:]:
             current = snapshot_at(own, cid, date_at_point) or {}
@@ -90,9 +92,7 @@ def enrich_rows(rows, snapshots, articles, quotes, date, enabled=True, volume=No
             for days in (7, 30):
                 window = window_dates(offset(date_at_point, 1 - days), date_at_point)
                 found = set().union(*(observed_news[cid].get(d, set()) for d in window))
-                news_history[f"news{days}"] = len(found) if found or all(
-                    d in coverage_dates for d in window
-                ) else None
+                news_history[f"news{days}"] = len(found) if found else None
             history.append({
                 "date": date_at_point,
                 "views24h": interval_change(own, cid, date_at_point) if enabled else None,
@@ -154,7 +154,8 @@ def cohort_id(master, registry_hash, coverage=None):
         "registry": registry_hash,
         "query_plan": coverage.get("query_plan_sha256"),
         "query_limit": coverage.get("query_limit"),
-        "verification": coverage.get("verification_method"),
+        "selection": coverage.get("volume_selection"),
+        "verification": SELECTION_ID,
         "method": VOLUME_METHOD,
     }
     return hashlib.sha256(json.dumps(scope, sort_keys=True).encode()).hexdigest()
@@ -202,6 +203,19 @@ def news_volume(ledger, scope, master, date):
         if row["included"]:
             groups["all"].append(row["channel_id"])
             groups[row["political_orientation"]].append(row["channel_id"])
+    latest = daily[max(daily)] if daily else None
+    latest_sample = None
+    if latest is not None:
+        candidates = len(latest["candidate_article_ids"]) if "candidate_article_ids" in latest else None
+        pending = latest.get("pending_articles")
+        latest_sample = {
+            "date": latest["date"],
+            "collection_ok": latest.get("collection_ok") is True,
+            "candidates": candidates,
+            "verified": len(set().union(*latest.get("channel_article_ids", {}).values())),
+            "resolved": candidates - pending if candidates is not None and pending is not None else None,
+            "pending": pending,
+        }
     return {
         "name": "수집 뉴스언급량 지수 1.0",
         "cohort_id": scope,
@@ -209,6 +223,8 @@ def news_volume(ledger, scope, master, date):
         "baseline_days": len(baseline_dates),
         "normal_days": len(valid),
         "normal_dates": sorted(valid),
+        "selection": SELECTION_LABEL,
+        "latest_sample": latest_sample,
         "complete_recent30": complete30,
         "complete_recent14": complete14,
         "recent_start": recent7[0],
@@ -225,13 +241,14 @@ def news_volume(ledger, scope, master, date):
 
 
 def record_news_day(ledger, coverage, master, registry_hash, articles, stamp, observed_ids=None):
-    """Use only candidates from this run's queries. Re-evaluate pending originals on later runs."""
+    """Freeze this run's exact channel/program sample for one closed KST date."""
     date = offset(day(stamp), -1)
     scope = cohort_id(master, registry_hash, coverage)
     ids = sorted(row["channel_id"] for row in master if row["included"])
     current_run = day(coverage.get("observed_at")) == day(stamp) and observed_ids is not None
     normal = bool(
         current_run and coverage.get("query_plan_sha256") and coverage.get("query_count", 0) > 0
+        and coverage.get("volume_selection") == SELECTION_ID
         and coverage.get("failed_queries") == 0 and coverage.get("channel_count") == len(ids)
         and len(ids) == EXPECTED_CHANNELS and coverage.get("outlet_count") == EXPECTED_OUTLETS
     )
@@ -241,7 +258,9 @@ def record_news_day(ledger, coverage, master, registry_hash, articles, stamp, ob
         article = article_index.get(aid)
         if article and article.get("dup_of"):
             article = article_index.get(article["dup_of"])
-        if article and day(article["published"]) == date:
+        if article is None:
+            normal = False
+        elif day(article["published"]) == date:
             candidate_ids.add(article["id"])
     current = {
         "date": date,
@@ -250,7 +269,8 @@ def record_news_day(ledger, coverage, master, registry_hash, articles, stamp, ob
         "collection_ok": normal,
         "registry_sha256": registry_hash,
         "query_plan_sha256": coverage.get("query_plan_sha256"),
-        "verification_method": coverage.get("verification_method"),
+        "verification_method": SELECTION_ID,
+        "volume_selection": coverage.get("volume_selection"),
         "query_count": coverage.get("query_count") if current_run else None,
         "failed_queries": coverage.get("failed_queries") if current_run else None,
         "outlet_count": coverage.get("outlet_count") if current_run else None,
@@ -276,34 +296,43 @@ def refresh_news_review(ledger, articles):
     for original in ledger:
         row = dict(original)
         output.append(row)
-        if "candidate_article_ids" not in row:
+        if row.get("method") != VOLUME_METHOD or row.get("volume_selection") != SELECTION_ID:
             continue
         period = row["date"]
         unresolved = 0
         confirmed = {cid: set() for cid in row["member_ids"]}
         for aid in row["candidate_article_ids"]:
             article = article_index.get(aid)
-            if article and article.get("dup_of"):
-                article = article_index.get(article["dup_of"])
-            if article and day(article["published"]) != period:
+            review = article.get("volume_original_review", {}) if article else {}
+            proof_valid = (
+                article and day(article["published"]) == period and safe_url(article.get("source_url"))
+                and review.get("method") == SELECTION_ID and review.get("checked_at")
+                and re.fullmatch(r"[a-f0-9]{64}", review.get("original_body_sha256") or "")
+            )
+            if proof_valid and review.get("state") == "no_match":
                 continue
-            if article and article.get("verification_status") == "rejected":
-                continue
-            if not article or article.get("verification_status") != "verified" or not (
-                article.get("reviewed_by") and article.get("reviewed_at")
-                and safe_url(article.get("source_url"))
-            ):
+            confirmed_members = set(review.get("channel_ids", [])) & set(confirmed)
+            if not proof_valid or review.get("state") != "verified" or not confirmed_members:
                 unresolved += 1
                 continue
-            for cid in article.get("channel_ids", []):
-                if cid in confirmed:
-                    confirmed[cid].add(article["id"])
+            for cid in confirmed_members:
+                confirmed[cid].add(aid)
         row.update(
             review_complete=unresolved == 0,
             pending_articles=unresolved,
             channel_article_ids={cid: sorted(ids) for cid, ids in confirmed.items() if ids},
         )
     return output
+
+
+def pending_volume_review(ledger, scope):
+    """Queue freshest sampled originals first; reserve their recorded identities."""
+    return list(dict.fromkeys(
+        aid
+        for row in reversed(ledger)
+        if row.get("cohort_id") == scope and row.get("collection_ok") and not row.get("review_complete")
+        for aid in row.get("candidate_article_ids", ())
+    ))
 
 
 def pearson(pairs):
@@ -412,21 +441,26 @@ def relations(rows, volume, articles, quotes, date, enabled=True):
     }
 
 
-def issues(articles, quotes, date, volume):
+def issues(articles, quotes, date, volume, sample_records=None):
     observed = [
         article for article in unique_articles(articles)
         if offset(date, -14) <= day(article["published"]) <= date
     ]
     comparison_ids = set(volume.get("comparison_14_article_ids", []))
+    comparison_rows = [
+        article for article in (articles if sample_records is None else sample_records)
+        if article["id"] in comparison_ids
+    ]
     output = []
     for keyword, aliases in keywords(observed).items():
         matched = [a for a in observed if matches_keyword(article_topics(a), aliases)]
+        sampled = [a for a in comparison_rows if matches_keyword(article_topics(a), aliases)]
         current = [a for a in matched if offset(date, -6) <= day(a["published"]) <= date]
         closed = [
-            a for a in matched if a["id"] in comparison_ids and offset(date, -7) <= day(a["published"]) < date
+            a for a in sampled if offset(date, -7) <= day(a["published"]) < date
         ]
         prior = [
-            a for a in matched if a["id"] in comparison_ids and offset(date, -14) <= day(a["published"]) < offset(date, -7)
+            a for a in sampled if offset(date, -14) <= day(a["published"]) < offset(date, -7)
         ]
         matching_quotes = [
             q for q in quotes

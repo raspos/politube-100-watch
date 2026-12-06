@@ -421,13 +421,17 @@
     "quote_text": "괜히 (기간을) 넘겨 면죄부를 주는 모습은 절대 바람직하지 않다",
     "context_summary": "전용기 최고위원이 시기를 넘겨 면죄부를 주는 것은 바람직하지 않다고 주장함.",
     "topic": "탄핵소추 시기",
-    "spoken_at": null,
-    "spoken_date_verified": false,
+    "spoken_at": "2026-12-04T00:00:00+09:00",
+    "spoken_date_verified": true,
     "published_at": "2026-12-04T09:54:00+09:00",
     "source_name": "TV조선",
     "source_url": "https://news.tvchosun.com/site/data/html_dir/2026/12/04/2026120490111.html",
     "related_articles": [
-      "b9ff7b44b211ac2bd5fb9b26"
+      "b9ff7b44b211ac2bd5fb9b26",
+      "1c4ea78a35ed87866c98839e",
+      "3b5cfc5726157eb25713ce91",
+      "58c21490db2e126a4caee283",
+      "61a26621f3db16c54b3c4908"
     ],
     "evidence_article_id": "b9ff7b44b211ac2bd5fb9b26",
     "speaker_evidence_sha256": "cc5021fc99337ee43dea525aac454e02f992c94a5c4199973994e6f289d85437",
@@ -440,8 +444,41 @@
     "source_type": "news",
     "verification_method": "two_model_consensus_literal_original",
     "original_body_sha256": "974b4ba86d747ae7774e1f30e9bdd120ab863344ae9126da11de3a996672afd5",
-    "speech_event_id": null,
-    "speech_venue": "방송 출연 원문 대조"
+    "speech_event_id": "09a858baaa7778e48bb4138d",
+    "speech_venue": "방송 출연 원문 대조",
+    "spoken_time_precision": "date",
+    "related_source_verifications": [
+      {
+        "article_id": "b9ff7b44b211ac2bd5fb9b26",
+        "original_body_sha256": "974b4ba86d747ae7774e1f30e9bdd120ab863344ae9126da11de3a996672afd5",
+        "verified_at": "2026-12-06T22:59:39+09:00",
+        "verification_method": "same_broadcast_original_quote_review"
+      },
+      {
+        "article_id": "1c4ea78a35ed87866c98839e",
+        "original_body_sha256": "2517305fb9cb65f882c287476c528f285a253c4223462eaba1f6ae851b6ac022",
+        "verified_at": "2026-12-06T22:59:39+09:00",
+        "verification_method": "same_broadcast_original_quote_review"
+      },
+      {
+        "article_id": "3b5cfc5726157eb25713ce91",
+        "original_body_sha256": "89ac6bb6ed1e65e1cb6458797f206ec7bf0ad6353bad28d1dca20ddbf088cedc",
+        "verified_at": "2026-12-06T22:59:39+09:00",
+        "verification_method": "same_broadcast_original_quote_review"
+      },
+      {
+        "article_id": "58c21490db2e126a4caee283",
+        "original_body_sha256": "a1b3b0d83a8095872c56cb24081aeded658e587fc288db0cbb97613e52b1d7a7",
+        "verified_at": "2026-12-06T22:59:40+09:00",
+        "verification_method": "same_broadcast_original_quote_review"
+      },
+      {
+        "article_id": "61a26621f3db16c54b3c4908",
+        "original_body_sha256": "e9f991d973a30ee07e5f5e75c1a38971382448307f8c2bdbd0308a08a3c21602",
+        "verified_at": "2026-12-06T22:59:40+09:00",
+        "verification_method": "same_broadcast_original_quote_review"
+      }
+    ]
   },
   {
     "quote_id": "1764d471d2f575724faaddb6",
@@ -541,13 +578,15 @@
     "quote_text": "처음에는 걱정도 많았지만, 탄핵소추를 당론으로 결정하고 하나씩 뜯어보니 탄핵을 안 할 수가 없고 (탄핵이) 될 것이라는 느낌이 온다",
     "context_summary": "전용기 의원이 당론으로 결정된 탄핵소추안을 검토한 결과 탄핵이 가능할 것이라고 밝힘.",
     "topic": "조희대 대법원장 탄핵소추 당론 추진",
-    "spoken_at": null,
-    "spoken_date_verified": false,
+    "spoken_at": "2026-12-04T00:00:00+09:00",
+    "spoken_date_verified": true,
     "published_at": "2026-12-04T11:20:00+09:00",
     "source_name": "조선비즈",
     "source_url": "https://biz.chosun.com/policy/politics/assembly/2026/12/04/TQ4S2TSOTZAWXHMPY45K34L5YE/?utm_source=naver&utm_medium=original&utm_campaign=biz",
     "related_articles": [
-      "3b5cfc5726157eb25713ce91"
+      "3b5cfc5726157eb25713ce91",
+      "1c4ea78a35ed87866c98839e",
+      "58c21490db2e126a4caee283"
     ],
     "evidence_article_id": "3b5cfc5726157eb25713ce91",
     "speaker_evidence_sha256": "25bf8853a5686a484d5e3eb987f8e4c3719da31175c9bc0926feb5b41bfe34d0",
@@ -560,7 +599,28 @@
     "source_type": "news",
     "verification_method": "two_model_consensus_literal_original",
     "original_body_sha256": "89ac6bb6ed1e65e1cb6458797f206ec7bf0ad6353bad28d1dca20ddbf088cedc",
-    "speech_event_id": null,
-    "speech_venue": "방송 출연 원문 대조"
+    "speech_event_id": "09a858baaa7778e48bb4138d",
+    "speech_venue": "방송 출연 원문 대조",
+    "spoken_time_precision": "date",
+    "related_source_verifications": [
+      {
+        "article_id": "3b5cfc5726157eb25713ce91",
+        "original_body_sha256": "89ac6bb6ed1e65e1cb6458797f206ec7bf0ad6353bad28d1dca20ddbf088cedc",
+        "verified_at": "2026-12-06T22:59:40+09:00",
+        "verification_method": "same_broadcast_original_quote_review"
+      },
+      {
+        "article_id": "1c4ea78a35ed87866c98839e",
+        "original_body_sha256": "2517305fb9cb65f882c287476c528f285a253c4223462eaba1f6ae851b6ac022",
+        "verified_at": "2026-12-06T22:59:40+09:00",
+        "verification_method": "same_broadcast_original_quote_review"
+      },
+      {
+        "article_id": "58c21490db2e126a4caee283",
+        "original_body_sha256": "a1b3b0d83a8095872c56cb24081aeded658e587fc288db0cbb97613e52b1d7a7",
+        "verified_at": "2026-12-06T22:59:40+09:00",
+        "verification_method": "same_broadcast_original_quote_review"
+      }
+    ]
   }
 ]
