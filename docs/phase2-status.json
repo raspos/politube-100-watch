@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-06",
-  "built_at": "2026-12-06T12:34:45+09:00",
+  "built_at": "2026-12-06T12:39:03+09:00",
   "channels": 100,
   "target": 100,
   "orientations": {
@@ -12,27 +12,27 @@
   "external_subscriber_observations": 100,
   "youtube_api_subscriber_channels": 100,
   "youtube_api_view_channels": 100,
-  "news_records": 1694,
-  "news_unique_after_dedupe": 1567,
-  "verified_articles": 43,
+  "news_records": 1695,
+  "news_unique_after_dedupe": 1568,
+  "verified_articles": 56,
   "verified_quotes": 3,
-  "pending_articles": 1521,
+  "pending_articles": 1509,
   "news": {
-    "daily": 4,
-    "days7": 38,
-    "days30": 38,
+    "daily": 5,
+    "days7": 51,
+    "days30": 51,
     "change30": null,
-    "outlets30": 18,
+    "outlets30": 20,
     "direct_citations30": 2,
     "comparison_verified": false,
     "scope": "reviewed_keyword_search_sample",
     "groups": {
       "progressive": {
         "daily": 1,
-        "days7": 21,
-        "days30": 21,
+        "days7": 29,
+        "days30": 29,
         "change30": null,
-        "outlets30": 12,
+        "outlets30": 13,
         "direct_citations30": 1,
         "comparison_verified": false,
         "scope": "reviewed_keyword_search_sample"
@@ -48,18 +48,18 @@
         "scope": "reviewed_keyword_search_sample"
       },
       "unclassified": {
-        "daily": 2,
-        "days7": 7,
-        "days30": 7,
+        "daily": 3,
+        "days7": 12,
+        "days30": 12,
         "change30": null,
-        "outlets30": 6,
+        "outlets30": 11,
         "direct_citations30": 1,
         "comparison_verified": false,
         "scope": "reviewed_keyword_search_sample"
       }
     },
     "coverage": {
-      "observed_at": "2026-12-06T12:27:27+09:00",
+      "observed_at": "2026-12-06T12:38:42+09:00",
       "method": "NAVER API HUB · 채널명/별칭/검토된 진행자명 검색 · 최신 최대 100건/검색어",
       "query_count": 112,
       "channel_count": 100,
@@ -75,16 +75,16 @@
   },
   "collection_period": {
     "start": "2026-12-05T18:05:17+09:00",
-    "end": "2026-12-06T12:26:49+09:00"
+    "end": "2026-12-06T12:37:29+09:00"
   },
   "verified_news_publication_period": {
     "start": "2026-09-24T04:31:00+09:00",
-    "end": "2026-12-06T10:08:00+09:00"
+    "end": "2026-12-06T12:30:00+09:00"
   },
   "api_calls_today": {
-    "youtube": 202,
-    "news": 336,
-    "news_review": 40
+    "youtube": 404,
+    "news": 448,
+    "news_review": 60
   },
   "monthly_requests_projection": {
     "news": 3360,
@@ -102,34 +102,34 @@
     "youtube": {
       "state": "ok",
       "message": "100/100개 채널 수집 · 오류 0건",
-      "checked_at": "2026-12-06T12:25:27+09:00",
-      "last_success_at": "2026-12-06T12:25:27+09:00"
+      "checked_at": "2026-12-06T12:36:39+09:00",
+      "last_success_at": "2026-12-06T12:36:39+09:00"
     },
     "news": {
       "state": "ok",
-      "message": "검색 112개 · 수집 1682건 · 검토 대기 · 오류 0건",
-      "checked_at": "2026-12-06T12:27:27+09:00",
-      "last_success_at": "2026-12-06T12:27:27+09:00"
+      "message": "검색 112개 · 수집 1683건 · 검토 대기 · 오류 0건",
+      "checked_at": "2026-12-06T12:38:42+09:00",
+      "last_success_at": "2026-12-06T12:38:42+09:00"
     },
     "quotes": {
       "state": "ok",
-      "message": "검증 3건 · 후보 1194건 비공개 검토 대기",
-      "checked_at": "2026-12-06T12:34:45+09:00",
-      "last_success_at": "2026-12-06T12:34:45+09:00"
+      "message": "검증 3건 · 후보 1196건 비공개 검토 대기",
+      "checked_at": "2026-12-06T12:39:03+09:00",
+      "last_success_at": "2026-12-06T12:39:03+09:00"
     },
     "news_review": {
       "state": "ok",
-      "message": "원문 요청 20건 · 관련성 확인 12건 · 통신 오류 0건",
-      "checked_at": "2026-12-06T12:27:51+09:00",
-      "last_success_at": "2026-12-06T12:27:51+09:00"
+      "message": "원문 요청 20건 · 관련성 확인 13건 · 통신 오류 0건",
+      "checked_at": "2026-12-06T12:39:03+09:00",
+      "last_success_at": "2026-12-06T12:39:03+09:00"
     }
   },
   "site_url": "https://politube.databrew.co.kr/",
   "history_since_2024_available": false,
   "source_commit": "75c8c30a38d7569ac1c0190ffd0dcb55c4113559",
-  "workflow_run_url": "https://github.com/raspos/politube-100-watch/actions/runs/47603956736",
+  "workflow_run_url": "https://github.com/raspos/politube-100-watch/actions/runs/47603959900",
   "youtube_collection": {
-    "checked_at": "2026-12-06T12:23:50+09:00",
+    "checked_at": "2026-12-06T12:35:18+09:00",
     "authentication_verified": true,
     "channels_requested": 100,
     "channels_returned": 100,
@@ -138,6 +138,10 @@
     "video_counts_observed": 100,
     "latest_video_records": 4895,
     "latest_video_channels": 100,
+    "unavailable_video_items": 0,
+    "unfilled_sample_channels": [
+      "UCksyDD1Gv6wmpyXJezZkVXw"
+    ],
     "requests": 202,
     "quota_units": 202,
     "requests_by_resource": {

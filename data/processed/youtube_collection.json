@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-06T12:23:50+09:00",
+  "checked_at": "2026-12-06T12:35:18+09:00",
   "authentication_verified": true,
   "channels_requested": 100,
   "channels_returned": 100,
@@ -8,6 +8,10 @@
   "video_counts_observed": 100,
   "latest_video_records": 4895,
   "latest_video_channels": 100,
+  "unavailable_video_items": 0,
+  "unfilled_sample_channels": [
+    "UCksyDD1Gv6wmpyXJezZkVXw"
+  ],
   "requests": 202,
   "quota_units": 202,
   "requests_by_resource": {
