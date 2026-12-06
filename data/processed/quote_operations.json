@@ -1,0 +1,19 @@
+[
+  {
+    "at": "2026-12-07T00:55:50+09:00",
+    "original_requests": 6,
+    "source_unavailable": 0,
+    "originals_without_candidates": 1,
+    "articles_completed": 4,
+    "model_disagreements": 45,
+    "model_errors": 1,
+    "calls": 10,
+    "quotes_added": 0,
+    "historical_quotes_added": 0,
+    "auto_publication_enabled": false,
+    "awaiting_publication_review": 2,
+    "estimated_usd": 0.08249655,
+    "source_retrieval_rate": 1.0,
+    "unknown_cost_calls": 0
+  }
+]
