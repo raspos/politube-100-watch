@@ -2,19 +2,25 @@
   "youtube": {
     "state": "waiting",
     "message": "YouTube API 키 연결 대기",
-    "checked_at": "2026-12-06T11:23:34+09:00",
+    "checked_at": "2026-12-06T11:43:11+09:00",
     "last_success_at": null
   },
   "news": {
     "state": "ok",
     "message": "검색 112개 · 수집 1683건 · 검토 대기 · 오류 0건",
-    "checked_at": "2026-12-06T11:24:54+09:00",
-    "last_success_at": "2026-12-06T11:24:54+09:00"
+    "checked_at": "2026-12-06T11:45:14+09:00",
+    "last_success_at": "2026-12-06T11:45:14+09:00"
   },
   "quotes": {
     "state": "ok",
     "message": "검증 3건 · 후보 1194건 비공개 검토 대기",
-    "checked_at": "2026-12-06T11:42:38+09:00",
-    "last_success_at": "2026-12-06T11:42:38+09:00"
+    "checked_at": "2026-12-06T11:45:45+09:00",
+    "last_success_at": "2026-12-06T11:45:45+09:00"
+  },
+  "news_review": {
+    "state": "ok",
+    "message": "원문 요청 20건 · 관련성 확인 8건 · 통신 오류 0건",
+    "checked_at": "2026-12-06T11:45:45+09:00",
+    "last_success_at": "2026-12-06T11:45:45+09:00"
   }
 }

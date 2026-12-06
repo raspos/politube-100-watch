@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "built_at": "2026-12-06T11:42:38+09:00",
+  "built_at": "2026-12-06T11:45:45+09:00",
   "as_of": "2026-12-06",
-  "last_data_at": "2026-12-06T11:25:01+09:00",
+  "last_data_at": "2026-12-06T11:45:43+09:00",
   "target_channels": 100,
   "outlets_count": 47,
   "registry_sha256": "7ced5b0af9041b28fe3f307f9d75230d92c80dac332b1aa96793ade79824323a",
@@ -10,20 +10,26 @@
     "youtube": {
       "state": "waiting",
       "message": "YouTube API 키 연결 대기",
-      "checked_at": "2026-12-06T11:23:34+09:00",
+      "checked_at": "2026-12-06T11:43:11+09:00",
       "last_success_at": null
     },
     "news": {
       "state": "ok",
       "message": "검색 112개 · 수집 1683건 · 검토 대기 · 오류 0건",
-      "checked_at": "2026-12-06T11:24:54+09:00",
-      "last_success_at": "2026-12-06T11:24:54+09:00"
+      "checked_at": "2026-12-06T11:45:14+09:00",
+      "last_success_at": "2026-12-06T11:45:14+09:00"
     },
     "quotes": {
       "state": "ok",
       "message": "검증 3건 · 후보 1194건 비공개 검토 대기",
-      "checked_at": "2026-12-06T11:42:38+09:00",
-      "last_success_at": "2026-12-06T11:42:38+09:00"
+      "checked_at": "2026-12-06T11:45:45+09:00",
+      "last_success_at": "2026-12-06T11:45:45+09:00"
+    },
+    "news_review": {
+      "state": "ok",
+      "message": "원문 요청 20건 · 관련성 확인 8건 · 통신 오류 0건",
+      "checked_at": "2026-12-06T11:45:45+09:00",
+      "last_success_at": "2026-12-06T11:45:45+09:00"
     }
   },
   "channels": [
@@ -168,7 +174,7 @@
       "average_recent_video_views": null,
       "recent_video_sample_size": 0,
       "direct_citation_articles30": 0,
-      "news_share30": 5.555555555555555
+      "news_share30": 3.8461538461538463
     },
     {
       "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
@@ -237,7 +243,7 @@
       "views30": null,
       "views_growth": null,
       "superchat30": null,
-      "news30": 9,
+      "news30": 14,
       "news_growth": null,
       "nmi": null,
       "quotes30": 0,
@@ -278,7 +284,7 @@
           "subscribers": null,
           "views": null,
           "superchat": null,
-          "news": 5
+          "news": 10
         },
         {
           "date": "2026-12-05",
@@ -300,10 +306,10 @@
       "selection_date": "2026-12-06",
       "news": {
         "daily": 0,
-        "days7": 9,
-        "days30": 9,
+        "days7": 14,
+        "days30": 14,
         "change30": null,
-        "outlets30": 8,
+        "outlets30": 11,
         "direct_citations30": 0,
         "comparison_verified": false,
         "scope": "reviewed_keyword_search_sample"
@@ -311,7 +317,7 @@
       "average_recent_video_views": null,
       "recent_video_sample_size": 0,
       "direct_citation_articles30": 0,
-      "news_share30": 50.0
+      "news_share30": 53.84615384615385
     },
     {
       "channel_id": "UCxvU6bRtYhNLvZleAIGa-FQ",
@@ -718,7 +724,7 @@
       "average_recent_video_views": null,
       "recent_video_sample_size": 0,
       "direct_citation_articles30": 0,
-      "news_share30": 16.666666666666664
+      "news_share30": 11.538461538461538
     },
     {
       "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
@@ -859,7 +865,7 @@
       "average_recent_video_views": null,
       "recent_video_sample_size": 0,
       "direct_citation_articles30": 0,
-      "news_share30": 5.555555555555555
+      "news_share30": 3.8461538461538463
     },
     {
       "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
@@ -1000,7 +1006,7 @@
       "average_recent_video_views": null,
       "recent_video_sample_size": 0,
       "direct_citation_articles30": 1,
-      "news_share30": 5.555555555555555
+      "news_share30": 3.8461538461538463
     },
     {
       "channel_id": "UCAVVxLmPDFkSTROPue8ZrRA",
@@ -1810,7 +1816,7 @@
       "average_recent_video_views": null,
       "recent_video_sample_size": 0,
       "direct_citation_articles30": 0,
-      "news_share30": 5.555555555555555
+      "news_share30": 3.8461538461538463
     },
     {
       "channel_id": "UCuU65KInHrp9fUC4mS4ad5g",
@@ -3021,7 +3027,7 @@
       "average_recent_video_views": null,
       "recent_video_sample_size": 0,
       "direct_citation_articles30": 0,
-      "news_share30": 5.555555555555555
+      "news_share30": 3.8461538461538463
     },
     {
       "channel_id": "UCgOLQwRv1r2m9mhE1tfsn3Q",
@@ -3156,7 +3162,7 @@
       "average_recent_video_views": null,
       "recent_video_sample_size": 0,
       "direct_citation_articles30": 0,
-      "news_share30": 5.555555555555555
+      "news_share30": 3.8461538461538463
     },
     {
       "channel_id": "UCM8BcGB6BWKq3utIMhGKnUA",
@@ -3640,7 +3646,7 @@
       "views30": null,
       "views_growth": null,
       "superchat30": null,
-      "news30": 2,
+      "news30": 5,
       "news_growth": null,
       "nmi": null,
       "quotes30": 1,
@@ -3681,7 +3687,7 @@
           "subscribers": null,
           "views": null,
           "superchat": null,
-          "news": 1
+          "news": 4
         },
         {
           "date": "2026-12-05",
@@ -3703,10 +3709,10 @@
       "selection_date": "2026-12-06",
       "news": {
         "daily": 1,
-        "days7": 2,
-        "days30": 2,
+        "days7": 5,
+        "days30": 5,
         "change30": null,
-        "outlets30": 1,
+        "outlets30": 3,
         "direct_citations30": 1,
         "comparison_verified": false,
         "scope": "reviewed_keyword_search_sample"
@@ -3714,7 +3720,7 @@
       "average_recent_video_views": null,
       "recent_video_sample_size": 0,
       "direct_citation_articles30": 1,
-      "news_share30": 11.11111111111111
+      "news_share30": 19.230769230769234
     },
     {
       "channel_id": "UCxuf3GXK290vcpFW0lxm0Uw",
@@ -11080,7 +11086,7 @@
       "average_recent_video_views": null,
       "recent_video_sample_size": 0,
       "direct_citation_articles30": 0,
-      "news_share30": 11.11111111111111
+      "news_share30": 7.6923076923076925
     },
     {
       "channel_id": "UC9QDYCITVyVxj_JWZ7a9zEg",
@@ -11592,7 +11598,7 @@
       "average_recent_video_views": null,
       "recent_video_sample_size": 0,
       "direct_citation_articles30": 1,
-      "news_share30": 5.555555555555555
+      "news_share30": 3.8461538461538463
     },
     {
       "channel_id": "UCZcKfUzxlBXNyAX_mVRTTlQ",
@@ -13290,7 +13296,7 @@
       "views": null,
       "superchat": null,
       "nmi": null,
-      "news": 6,
+      "news": 14,
       "progressive": null,
       "conservative": null,
       "unclassified": null
@@ -13599,6 +13605,86 @@
       ]
     },
     {
+      "id": "601e21e015c080dffe0d4a9b",
+      "title": "與 전용기 “헌법재판소, 조희대 탄핵안 기각하면 문 닫아야”",
+      "published": "2026-12-04T14:24:00+09:00",
+      "source_url": "https://www.edaily.co.kr/News/Read?newsId=03047126645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+      "source_name": "이데일리",
+      "channel_ids": [
+        "UCAAvO0ehWox1bbym3rXKBZw"
+      ]
+    },
+    {
+      "id": "f92f93620fd02e4a7d5317fb",
+      "title": "전용기 \"曺 탄핵안 기각시키면 헌법재판소도 문 닫아야\"",
+      "published": "2026-12-04T13:57:00+09:00",
+      "source_url": "https://www.hankyung.com/article/202612049700H",
+      "source_name": "한국경제",
+      "channel_ids": [
+        "UCAAvO0ehWox1bbym3rXKBZw"
+      ]
+    },
+    {
+      "id": "f516492078ac7f07ebe5e4dc",
+      "title": "'김수현 명예훼손 혐의' 김세의, 보석 석방 직후 유튜브 생방송",
+      "published": "2026-12-04T13:26:00+09:00",
+      "source_url": "https://www.etoday.co.kr/news/view/2656997",
+      "source_name": "이투데이",
+      "channel_ids": [
+        "UC0M-_02RJqMlGTKUjF1WhJg"
+      ]
+    },
+    {
+      "id": "1c4ea78a35ed87866c98839e",
+      "title": "與 전용기 “조희대 탄핵안 기각시 헌재 문 닫아야”",
+      "published": "2026-12-04T12:20:00+09:00",
+      "source_url": "https://www.segye.com/newsView/20261204507771?OutUrl=naver",
+      "source_name": "세계일보",
+      "channel_ids": [
+        "UCAAvO0ehWox1bbym3rXKBZw"
+      ]
+    },
+    {
+      "id": "5e412542a4f1a3af71a9e4cd",
+      "title": "與최고위원 \"조희대 탄핵, 느낌온다…헌재, 기각시 문 닫아야\"",
+      "published": "2026-12-04T12:09:00+09:00",
+      "source_url": "https://www.yna.co.kr/view/AKR20261204082900001?input=1195m",
+      "source_name": "연합뉴스",
+      "channel_ids": [
+        "UCAAvO0ehWox1bbym3rXKBZw"
+      ]
+    },
+    {
+      "id": "100c61a3f24cd269f3784382",
+      "title": "'법적 공방' 김수현, 밝은 미소→손하트…1년 8개월만에 취재진 앞에",
+      "published": "2026-12-04T11:33:00+09:00",
+      "source_url": "https://www.mt.co.kr/entertainment/2026/12/04/2026120411015442888",
+      "source_name": "머니투데이",
+      "channel_ids": [
+        "UC0M-_02RJqMlGTKUjF1WhJg"
+      ]
+    },
+    {
+      "id": "3b5cfc5726157eb25713ce91",
+      "title": "전용기 與최고위원 “조희대 탄핵 기각되면 헌법재판소 문 닫아야”",
+      "published": "2026-12-04T11:20:00+09:00",
+      "source_url": "https://biz.chosun.com/policy/politics/assembly/2026/12/04/TQ4S2TSOTZAWXHMPY45K34L5YE/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+      "source_name": "조선비즈",
+      "channel_ids": [
+        "UCAAvO0ehWox1bbym3rXKBZw"
+      ]
+    },
+    {
+      "id": "b8bd801beb0cdb9ab5869ee3",
+      "title": "풀려난 김세의, 곧장 유튜브로 “12㎏ 빠져, 위고비 저리 가라”",
+      "published": "2026-12-04T11:14:00+09:00",
+      "source_url": "https://www.edaily.co.kr/News/Read?newsId=02633846645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+      "source_name": "이데일리",
+      "channel_ids": [
+        "UC0M-_02RJqMlGTKUjF1WhJg"
+      ]
+    },
+    {
       "id": "8724f07a3d6068b9c86756fd",
       "title": "[단독] 하정우 낙선 원인 두고 친여 채널 간 소송전... \"대통령 소통 여...",
       "published": "2026-12-02T15:57:00+09:00",
@@ -13732,30 +13818,30 @@
   "news_complete": false,
   "news": {
     "daily": 4,
-    "days7": 18,
-    "days30": 18,
+    "days7": 26,
+    "days30": 26,
     "change30": null,
-    "outlets30": 12,
+    "outlets30": 13,
     "direct_citations30": 2,
     "comparison_verified": false,
     "scope": "reviewed_keyword_search_sample",
     "groups": {
       "progressive": {
         "daily": 1,
-        "days7": 14,
-        "days30": 14,
+        "days7": 19,
+        "days30": 19,
         "change30": null,
-        "outlets30": 10,
+        "outlets30": 12,
         "direct_citations30": 1,
         "comparison_verified": false,
         "scope": "reviewed_keyword_search_sample"
       },
       "conservative": {
         "daily": 1,
-        "days7": 3,
-        "days30": 3,
+        "days7": 6,
+        "days30": 6,
         "change30": null,
-        "outlets30": 2,
+        "outlets30": 4,
         "direct_citations30": 1,
         "comparison_verified": false,
         "scope": "reviewed_keyword_search_sample"
@@ -13772,7 +13858,7 @@
       }
     },
     "coverage": {
-      "observed_at": "2026-12-06T11:24:54+09:00",
+      "observed_at": "2026-12-06T11:45:14+09:00",
       "method": "NAVER API HUB · 채널명/별칭/검토된 진행자명 검색 · 최신 최대 100건/검색어",
       "query_count": 112,
       "channel_count": 100,
@@ -13786,7 +13872,7 @@
       ]
     }
   },
-  "pending_articles": 1539,
+  "pending_articles": 1532,
   "pending_quotes": 1194,
   "outlets": [
     {
@@ -14108,6 +14194,38 @@
     },
     {
       "at": "2026-12-06T11:42:38+09:00",
+      "component": "quotes",
+      "state": "ok",
+      "calls": 0,
+      "quota_units": 0,
+      "cost_krw": 0
+    },
+    {
+      "at": "2026-12-06T11:43:11+09:00",
+      "component": "youtube",
+      "state": "waiting",
+      "calls": 0,
+      "quota_units": 0,
+      "cost_krw": 0
+    },
+    {
+      "at": "2026-12-06T11:45:14+09:00",
+      "component": "news",
+      "state": "ok",
+      "calls": 112,
+      "quota_units": 0,
+      "cost_krw": 0
+    },
+    {
+      "at": "2026-12-06T11:45:45+09:00",
+      "component": "news_review",
+      "state": "ok",
+      "calls": 20,
+      "quota_units": 0,
+      "cost_krw": 0
+    },
+    {
+      "at": "2026-12-06T11:45:45+09:00",
       "component": "quotes",
       "state": "ok",
       "calls": 0,

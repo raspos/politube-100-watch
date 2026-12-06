@@ -1,5 +1,37 @@
 [
   {
+    "id": "479cde2be3337e36cde1cb48",
+    "title": "경기장 트래픽 몰려도 중계는 따로…LGU+, 5G 슬라이싱 검증",
+    "summary": "주심 헬멧의 '엄파이어 캠'은 포수 뒤에서 바라본 타석을 담았고, 이동형 '로닌캠'은 그라운드를 오가며... 기존에도 엄파이어 캠이나 이동형 카메라를 활용한 무선 중계는 가능했다. 다만 주로 5GHz 비면허 대역을 이용해...",
+    "source_url": "https://www.etnews.com/20261206000058",
+    "link": "https://www.etnews.com/20261206000058",
+    "published": "2026-12-06T11:37:00+09:00",
+    "press_id": "etnews",
+    "source_name": "전자신문",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T11:44:36+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
     "id": "b7f8ffca443f84b64567c9a1",
     "title": "[속보]정청래, 反김민석 깃발 들었다…“당대표 1인 중심 안돼”",
     "summary": "정 전 대표는 회견 직후 이어진 백브리핑에서도 “오죽하면 집권여당 당원들이 당대표 사퇴하라고 집회 시위까지 하겠느냐”며 현 지도부의 리더십 위기를 거듭 강조했다. 민생·경제 분야에서도 정 전 대표는 정부...",
@@ -34,7 +66,11 @@
         "query": "백브리핑"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T11:45:15+09:00",
+      "state": "not_verified"
+    }
   },
   {
     "id": "25fca4f2aa845a8b2547152e",
@@ -710,7 +746,11 @@
         "query": "시사타파TV"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T11:45:16+09:00",
+      "state": "not_verified"
+    }
   },
   {
     "id": "aff1b8aae1403b7ec7419175",
@@ -1138,7 +1178,11 @@
         }
       ]
     },
-    "summary": "전용기 민주당 탄핵소추추진단 수석부단장은 전날(4일) 유튜브 '김어준의 겸손은힘들다 뉴스공장'에 출연해 \"처음에는 걱정도 많았지만 탄핵소추를 당론으로 결정하고 하나씩 뜯어보니까 (조 대법원장) 탄핵을 안 할 수..."
+    "summary": "전용기 민주당 탄핵소추추진단 수석부단장은 전날(4일) 유튜브 '김어준의 겸손은힘들다 뉴스공장'에 출연해 \"처음에는 걱정도 많았지만 탄핵소추를 당론으로 결정하고 하나씩 뜯어보니까 (조 대법원장) 탄핵을 안 할 수...",
+    "original_review": {
+      "checked_at": "2026-12-06T11:45:20+09:00",
+      "state": "not_verified"
+    }
   },
   {
     "id": "43c8950a1b98721115e406b3",
@@ -1446,7 +1490,11 @@
         "query": "가로세로연구소"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T11:45:23+09:00",
+      "state": "not_verified"
+    }
   },
   {
     "id": "e1ea46b0cffccdc930348c92",
@@ -1913,7 +1961,11 @@
     },
     "pilot_only": true,
     "dup_type": "독립 보도",
-    "summary": "[최민희 / 더불어민주당 최고위원(지난달 30일, 유튜브 채널 '김어준의 겸손은힘들다 뉴스공장') : 제가 그렇게 아끼고 사랑했던 민주당에서는 더 이상 출마할 수 없다는 사형 선고를 받은 상태입니다.] 친정청래계 탄압이다..."
+    "summary": "[최민희 / 더불어민주당 최고위원(지난달 30일, 유튜브 채널 '김어준의 겸손은힘들다 뉴스공장') : 제가 그렇게 아끼고 사랑했던 민주당에서는 더 이상 출마할 수 없다는 사형 선고를 받은 상태입니다.] 친정청래계 탄압이다...",
+    "original_review": {
+      "checked_at": "2026-12-06T11:45:24+09:00",
+      "state": "not_verified"
+    }
   },
   {
     "id": "a9c9b9153f718d06bfcc004f",
@@ -2593,7 +2645,11 @@
         "query": "가로세로연구소"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T11:45:24+09:00",
+      "state": "not_verified"
+    }
   },
   {
     "id": "7165af989fc6d80f3185ed35",
@@ -3626,7 +3682,11 @@
         "query": "겸손은힘들다 뉴스공장"
       }
     ],
-    "dup_type": "같은 사건"
+    "dup_type": "같은 사건",
+    "original_review": {
+      "checked_at": "2026-12-06T11:45:26+09:00",
+      "state": "not_verified"
+    }
   },
   {
     "id": "d1dd93d4146131167d8b4e1c",
@@ -3779,7 +3839,11 @@
         "query": "가로세로연구소"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T11:45:27+09:00",
+      "state": "not_verified"
+    }
   },
   {
     "id": "906632d543bb4799bf292ea6",
@@ -3904,11 +3968,13 @@
     "published": "2026-12-04T14:24:00+09:00",
     "press_id": "edaily",
     "source_name": "이데일리",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
     "candidate_channel_ids": [
       "UCAAvO0ehWox1bbym3rXKBZw"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-06T11:23:44+09:00",
     "candidate_matches": {
       "UCAAvO0ehWox1bbym3rXKBZw": {
@@ -3926,7 +3992,17 @@
         "query": "겸손은힘들다 뉴스공장"
       }
     ],
-    "dup_type": "같은 사건"
+    "dup_type": "같은 사건",
+    "original_review": {
+      "checked_at": "2026-12-06T11:45:28+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v1",
+    "reviewed_at": "2026-12-06T11:45:30+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "eb82cd5fd4fe5ff8c01fb5a18ec34e5f4fa8df92797a1b9a7ef2626077cc5144",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
   },
   {
     "id": "f92f93620fd02e4a7d5317fb",
@@ -3937,11 +4013,13 @@
     "published": "2026-12-04T13:57:00+09:00",
     "press_id": "hankyung",
     "source_name": "한국경제",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
     "candidate_channel_ids": [
       "UCAAvO0ehWox1bbym3rXKBZw"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-06T11:23:44+09:00",
     "candidate_matches": {
       "UCAAvO0ehWox1bbym3rXKBZw": {
@@ -3959,7 +4037,17 @@
         "query": "겸손은힘들다 뉴스공장"
       }
     ],
-    "dup_type": "같은 사건"
+    "dup_type": "같은 사건",
+    "original_review": {
+      "checked_at": "2026-12-06T11:45:30+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v1",
+    "reviewed_at": "2026-12-06T11:45:30+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "bcfd4350af0107e6a92e420c29ae045f3b0212b0ad96b0711f729fdd2387ddee",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
   },
   {
     "id": "24c966fdcc10a445e8a53f0c",
@@ -3992,7 +4080,11 @@
         "query": "겸손은힘들다 뉴스공장"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T11:45:30+09:00",
+      "state": "not_verified"
+    }
   },
   {
     "id": "bd9f4513eab006ee9dc7ee1a",
@@ -4029,7 +4121,11 @@
         "query": "가로세로연구소"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T11:45:30+09:00",
+      "state": "not_verified"
+    }
   },
   {
     "id": "23158116f2309b98387a8651",
@@ -4138,11 +4234,13 @@
     "published": "2026-12-04T13:26:00+09:00",
     "press_id": "etoday",
     "source_name": "이투데이",
-    "channel_ids": [],
+    "channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
     "candidate_channel_ids": [
       "UC0M-_02RJqMlGTKUjF1WhJg"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-06T11:23:41+09:00",
     "candidate_matches": {
       "UC0M-_02RJqMlGTKUjF1WhJg": {
@@ -4164,7 +4262,17 @@
         "query": "가로세로연구소"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T11:45:31+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v1",
+    "reviewed_at": "2026-12-06T11:45:32+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "b19a89f268bede67e885e4c2513789ab91f293cabacf463388992d99d3ed593d",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
   },
   {
     "id": "863f516897c2c3c65dc68ca7",
@@ -4201,7 +4309,11 @@
         "query": "가로세로연구소"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T11:45:32+09:00",
+      "state": "not_verified"
+    }
   },
   {
     "id": "008eb96812465270d97a0c31",
@@ -4244,11 +4356,13 @@
     "published": "2026-12-04T12:20:00+09:00",
     "press_id": "segye",
     "source_name": "세계일보",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
     "candidate_channel_ids": [
       "UCAAvO0ehWox1bbym3rXKBZw"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-06T11:23:44+09:00",
     "candidate_matches": {
       "UCAAvO0ehWox1bbym3rXKBZw": {
@@ -4266,7 +4380,17 @@
         "query": "겸손은힘들다 뉴스공장"
       }
     ],
-    "dup_type": "같은 사건"
+    "dup_type": "같은 사건",
+    "original_review": {
+      "checked_at": "2026-12-06T11:45:38+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v1",
+    "reviewed_at": "2026-12-06T11:45:39+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "9ad919c9fd3aadd8a60626a90a15024d8c1c11554e2d4820eede4f1740786a14",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
   },
   {
     "id": "5e412542a4f1a3af71a9e4cd",
@@ -4277,11 +4401,13 @@
     "published": "2026-12-04T12:09:00+09:00",
     "press_id": "yna",
     "source_name": "연합뉴스",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
     "candidate_channel_ids": [
       "UCAAvO0ehWox1bbym3rXKBZw"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-06T11:23:44+09:00",
     "candidate_matches": {
       "UCAAvO0ehWox1bbym3rXKBZw": {
@@ -4299,7 +4425,17 @@
         "query": "겸손은힘들다 뉴스공장"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T11:45:39+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v1",
+    "reviewed_at": "2026-12-06T11:45:40+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "1566a71824aec676e6745c00bde2ee6efcfb7f9d2a52eed1674a412f09c85c1a",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
   },
   {
     "id": "3742f734bdc660bcbbfe72d7",
@@ -4343,11 +4479,13 @@
     "published": "2026-12-04T11:33:00+09:00",
     "press_id": "mt",
     "source_name": "머니투데이",
-    "channel_ids": [],
+    "channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
     "candidate_channel_ids": [
       "UC0M-_02RJqMlGTKUjF1WhJg"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-06T11:23:41+09:00",
     "candidate_matches": {
       "UC0M-_02RJqMlGTKUjF1WhJg": {
@@ -4369,7 +4507,17 @@
         "query": "가로세로연구소"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T11:45:40+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v1",
+    "reviewed_at": "2026-12-06T11:45:40+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "9eacc99914f594e1fccc2746a0dd10440e801873e1d3dd4ceea5c6c7e62d691c",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
   },
   {
     "id": "3b5cfc5726157eb25713ce91",
@@ -4380,11 +4528,13 @@
     "published": "2026-12-04T11:20:00+09:00",
     "press_id": "chosunbiz",
     "source_name": "조선비즈",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
     "candidate_channel_ids": [
       "UCAAvO0ehWox1bbym3rXKBZw"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-06T11:23:44+09:00",
     "candidate_matches": {
       "UCAAvO0ehWox1bbym3rXKBZw": {
@@ -4402,7 +4552,17 @@
         "query": "겸손은힘들다 뉴스공장"
       }
     ],
-    "dup_type": "같은 사건"
+    "dup_type": "같은 사건",
+    "original_review": {
+      "checked_at": "2026-12-06T11:45:40+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v1",
+    "reviewed_at": "2026-12-06T11:45:41+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "f7265c9e84bb1866f6d89b590b369fd64948e6839fd5a3313fc1a6b3c41edd92",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
   },
   {
     "id": "c361de2024d77faadf5a4c12",
@@ -4445,11 +4605,13 @@
     "published": "2026-12-04T11:14:00+09:00",
     "press_id": "edaily",
     "source_name": "이데일리",
-    "channel_ids": [],
+    "channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
     "candidate_channel_ids": [
       "UC0M-_02RJqMlGTKUjF1WhJg"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-06T11:23:41+09:00",
     "candidate_matches": {
       "UC0M-_02RJqMlGTKUjF1WhJg": {
@@ -4471,7 +4633,17 @@
         "query": "가로세로연구소"
       }
     ],
-    "dup_type": "같은 사건"
+    "dup_type": "같은 사건",
+    "original_review": {
+      "checked_at": "2026-12-06T11:45:41+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v1",
+    "reviewed_at": "2026-12-06T11:45:43+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "837341ad82f41f68b98e75d506b1083c8b2c91548aa225d3b0ba39a336a66848",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
   },
   {
     "id": "66661fd9e3bcb4edde3ba667",
@@ -4536,7 +4708,11 @@
         "query": "겸손은힘들다 뉴스공장"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T11:45:43+09:00",
+      "state": "not_verified"
+    }
   },
   {
     "id": "1788c217a629071d6c996583",
