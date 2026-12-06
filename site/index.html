@@ -29,7 +29,7 @@
 <nav class="tabs" aria-label="화면 선택" id="nav"></nav>
 <div id="content" aria-live="polite"><p class="load-message">현황판을 불러오는 중입니다.</p></div>
 <section id="method" class="method"><div class="section-title"><h2>집계 기준</h2><button id="method-toggle" aria-expanded="false" aria-controls="method-body">산식·출처 보기</button></div><div id="method-body" hidden>
-<div class="method-grid"><div><h3>YouTube</h3><p>YouTube Data API의 채널별 공개 원수치. 구독자 수는 유효숫자 3자리 절삭값이며 비공개 값은 N/A. 관측값은 최근 21일 보관합니다. 별도 승인 없는 합산·파생 지표와 장기 보존은 보류합니다.</p><a href="https://developers.google.com/youtube/data/reference/rest/v3/channels" target="_blank" rel="noopener">YouTube API 기준</a></div>
+<div class="method-grid"><div><h3>YouTube</h3><p>YouTube Data API의 채널별 공개 원수치. 구독자 수는 유효숫자 3자리 절삭값이며 비공개 값은 N/A. 합계·증감·평균은 databrew 계산값입니다. 운영자가 확인한 예외 승인에 따라 복원본을 포함해 최대 365일 보관합니다. 과거 관측이 없는 기간은 N/A로 표시합니다.</p><a href="https://developers.google.com/youtube/data/reference/rest/v3/channels" target="_blank" rel="noopener">YouTube API 기준</a></div>
 <div><h3>뉴스언급지수 · NMI</h3><p>기간 언급 비중 ÷ 기준 기간 언급 비중 × 100. 언급 비중은 중복 제거 관련 기사 수 ÷ 47개 매체 전체 수집 기사 수. 같은 수집 범위·방식이 확인된 기간만 비교합니다. 기준값 0 또는 분모 미확보 시 N/A.</p><p id="baseline-note">기준 기간 미설정 · 2025년 연속성 검증 대기</p></div>
 <div><h3>슈퍼챗·인용</h3><p>슈퍼챗은 전체 수익·순수익과 다릅니다. 재이용 권한, 통화, 집계 시간대가 확인된 자료만 집계합니다. 발언은 기사에서 확인한 최소 인용문만 공개하며, 요약과 구분합니다.</p><a href="https://playboard.co/policies/terms" target="_blank" rel="noopener">플레이보드 이용약관</a></div>
 <div><h3>분류·표본</h3><p>검토자와 분류 근거가 없는 채널은 분류 유보. 정당·정치인·언론사 공식 채널은 본 집계에서 분리합니다. 그룹 합계는 채널 수와 누락값에 영향을 받습니다. 순위는 선택한 객관적 통계에만 근거합니다.</p><button id="outlets-toggle">47개 매체 목록</button></div></div><div id="outlets" hidden></div></div></section>

@@ -66,4 +66,4 @@ registry_sha256은 press.yaml + press_verified.json 원본 바이트의 SHA-256.
 
 selection_observation={subscribers,source_url,source_date,collected_at,precision,used_for:selection_only}. 외부 순위 수치는 API snapshots에 넣지 않는다. 최초 선정 기준일은 2026-12-06. 같은 날짜라도 출처별 갱신 시각·반올림 차이가 있으며 전체 시장의 완전 표본을 뜻하지 않는다.
 
-YouTube snapshots/videos는 공개 Git 원본이 아니라 최근 21일의 단기 상태다. dashboard.json·API/외부 대조 값도 Git에서 제외한다. CI는 7일 만료 관측 자료를 복원하고 만료값을 먼저 제거한다. public row의 total_views, video_count는 API 원수치이며, 소유자가 다른 채널의 합산·API 파생 지표는 승인 전 null이다.
+YouTube snapshots/videos는 공개 Git 원본이 아니라 최근 358일의 단기 상태다. dashboard.json·API/외부 대조 값도 Git에서 제외한다. CI는 7일 만료 관측 자료를 복원하고 만료값을 먼저 제거한다. public row의 total_views, video_count는 API 원수치다. 합산·파생 지표는 운영자가 확인한 예외 범위에서 활성화하며, 보존은 복원본까지 최대 365일이다. 승인 범위가 없는 경우 해당 지표는 null이다.

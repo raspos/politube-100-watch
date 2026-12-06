@@ -10,7 +10,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from pipeline.common import DATA, ROOT, channels, day, load, now, save, safe_url
 from pipeline.metrics import channel_metrics, overview, offset, window_dates, complete_sum, change, snapshot_at, nmi, money_total, unique_articles, news_summary, period_news
 from pipeline.quotes import consolidate, verified
-from pipeline.youtube_policy import prune, publication
+from pipeline.youtube_policy import prune, publication, aggregation_enabled, derived_enabled
 from bokwatch.press import load_outlets, validate_config
 
 def build():
@@ -49,6 +49,7 @@ def build():
     comparable = all(d in coverage.get('complete_dates', []) for d in window_dates(offset(date, -59), date))
     news_available = bool(valid_articles or coverage.get('observed_at'))
     rows = [channel_metrics(c, snapshots, valid_articles, quotes, money, corpus, config['nmi_baseline'], date, news_available) for c in master]
+    aggregate=aggregation_enabled();derived=derived_enabled()
     for row in rows:
         latest=snapshot_at(snapshots,row['channel_id'],date) or {}
         row['total_views']=latest.get('views')
@@ -63,7 +64,8 @@ def build():
         row['news'] = news_summary(valid_articles, quotes, [row['channel_id']], date, news_available, comparable)
         row['news_growth'] = row['news']['change30']
         sample = [v for v in video_records if v['channel_id'] == row['channel_id'] and v.get('source_url')]
-        row['average_recent_video_views'] = None
+        total=complete_sum(v.get('views') for v in sample) if derived else None
+        row['average_recent_video_views'] = total/len(sample) if total is not None and sample else None
         row['recent_video_sample_size'] = len(sample)
         cited_ids = {aid for q in quotes if q['channel_id'] == row['channel_id'] for aid in q['related_articles']}
         row['direct_citation_articles30'] = len([a for a in unique_articles(valid_articles, [row['channel_id']]) if a['id'] in cited_ids and offset(date,-29) <= day(a['published']) <= date]) if news_available else None
@@ -71,14 +73,15 @@ def build():
     dates = sorted({s['date'] for s in snapshots} | {r['date'] for r in money} | {r['date'] for r in corpus.get('daily', [])} | {day(a['published']) for a in valid_articles})
     ids = [c['channel_id'] for c in included]
     for d in dates:
-        item = {'date': d, 'subscribers': None,
-                'views': None,
+        item = {'date': d, 'subscribers': complete_sum((snapshot_at(snapshots,cid,d) or {}).get('subscribers') for cid in ids) if aggregate else None,
+                'total_views':complete_sum((snapshot_at(snapshots,cid,d) or {}).get('views') for cid in ids) if aggregate else None,
+                'views': complete_sum(change(snapshots,cid,d,1,'views') for cid in ids) if aggregate and derived else None,
                 'superchat': complete_sum(money_total(money, cid, d, d) for cid in ids),
                 'nmi': nmi(valid_articles, corpus, ids, d, d, config['nmi_baseline']) if ids else None,
                 'news': period_news(valid_articles, ids, d, d, news_available)}
         for group in ['progressive', 'conservative', 'unclassified']:
             members = [c['channel_id'] for c in included if c['political_orientation'] == group]
-            item[group] = None
+            item[group] = complete_sum(change(snapshots,cid,d,1,'views') for cid in members) if aggregate and derived else None
         series.append(item)
     for row in rows:
         by_date = {s['date']: s for s in row['history']}
@@ -109,8 +112,10 @@ def build():
                'outlets': [{'id': o['id'], 'name': o['name'], 'type': o['type']} for o in registry],
                'usage': load(DATA / 'processed/usage.json', [])[-90:]}
     payload['selection'] = {'subscribers': complete_sum(c.get('selection_observation', {}).get('subscribers') for c in included), 'date': '2026-12-06', 'source': '이슈타운·lazytube 공개 순위', 'api_measured': False}
+    payload['groups']={g:overview([r for r in rows if r['political_orientation']==g],snapshots,valid_articles,quotes,corpus,config['nmi_baseline'],date,news_available,money) for g in ['progressive','conservative','unclassified']}
     publication(payload)
     payload['youtube_collection']=load(DATA/'processed/youtube_collection.json',{})
+    payload['youtube_collection']['cross_owner_statistic_totals_published']=payload['overview'].get('subscribers') is not None
     target = ROOT / 'dist'
     target.mkdir(exist_ok=True)
     shutil.copytree(ROOT / 'site', target, dirs_exist_ok=True)
@@ -137,8 +142,10 @@ def build():
             'schedule_kst':'09:17','status':logs,'site_url':config['site_url'],'history_since_2024_available':False,
             'source_commit':os.getenv('GITHUB_SHA'),'workflow_run_url':('https://github.com/'+os.environ['GITHUB_REPOSITORY']+'/actions/runs/'+os.environ['GITHUB_RUN_ID']) if os.getenv('GITHUB_RUN_ID') else None,
             'youtube_collection':payload['youtube_collection'],'youtube_policy':payload['youtube_policy'],
-            'unresolved':([] if payload['youtube_collection'].get('authentication_verified') else ['YouTube API 인증 미확인'])+['진보·보수 각 50개 분류 목표 미충족','API 장기보존·합산·파생 지표의 별도 승인','Playboard 과거 자료·재이용 권한','직전 기간 완전성·NMI 분모와 기준 기간']}
-    save(ROOT/'docs/phase2-status.json',report)
+            'youtube_totals':{k:payload['overview'].get(k) for k in ['subscribers','total_views','video_count']},
+            'unresolved':([] if payload['youtube_collection'].get('authentication_verified') else ['YouTube API 인증 미확인'])+([] if aggregate and derived and payload['youtube_policy']['long_term_authorization'] else ['API 예외 승인 범위 확인'])+['진보·보수 각 50개 분류 목표 미충족','Playboard 과거 자료·재이용 권한','직전 기간 완전성·NMI 분모와 기준 기간']}
+    # Aggregates share the approved finite lifetime; do not freeze them in Git history.
+    save(ROOT/'docs/phase2-status.json',{k:v for k,v in report.items() if k!='youtube_totals'})
     save(target/'data/operating-status.json',report)
     save(target / 'downloads/channels.json', rows)
     fields = ['channel_id','channel_name','political_orientation','subscribers','total_views','video_count','selection_subscribers','selection_source_url','selection_date','delta7','delta30','peak','drawdown','views30','views_growth','superchat30','news30','nmi','quotes30','source_url','collected_at']

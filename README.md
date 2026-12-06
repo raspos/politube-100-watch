@@ -25,4 +25,4 @@ node tools/serve.mjs
 
 Phase 2: [운영 현황·키 설정](docs/operations.md), [경쟁 서비스·과거 데이터 접근 조사](docs/research.md), [공통 디자인 적용](DESIGN.md).
 
-YouTube API 실측은 최근 21일의 원수치만 보관하고 만료형 Actions 자료로 복원한다. 공개 Git에는 API 통계·대조 값·실측 화면 캡처를 보존하지 않는다. [보존·합산 정책](docs/youtube-policy.md).
+운영자가 확인한 예외 승인에 따라 YouTube 합계·파생지표를 활성화했다. 보존 허용 상한은 복원본을 포함해 365일이며 관측 상태 358일·복원 자료 7일로 관리한다. 공개 Git에는 API 통계·대조 값·실측 화면 캡처를 보존하지 않는다. [보존·합산 정책](docs/youtube-policy.md).

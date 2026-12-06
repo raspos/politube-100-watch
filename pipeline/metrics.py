@@ -2,6 +2,7 @@
 from __future__ import annotations
 import datetime as dt
 from .common import channels, complete_sum, day, digest, pct
+from .youtube_policy import aggregation_enabled, derived_enabled
 
 def offset(date, days):
     return (dt.date.fromisoformat(date) + dt.timedelta(days=days)).isoformat()
@@ -89,7 +90,8 @@ def channel_metrics(c, snapshots, articles, quotes, money, corpus, baseline, dat
     cid = c['channel_id']
     latest = snapshot_at(snapshots, cid, date) or {}
     subs = latest.get('subscribers')
-    restricted=any(s.get('source')=='youtube_data_api_v3' for s in snapshots if s['channel_id']==cid)
+    api_source=any(s.get('source')=='youtube_data_api_v3' for s in snapshots if s['channel_id']==cid)
+    restricted=api_source and not derived_enabled()
     v30 = None if restricted else change(snapshots, cid, date, 30, 'views')
     prev30 = None if restricted else change(snapshots, cid, offset(date, -30), 30, 'views')
     prior = snapshot_at(snapshots, cid, offset(date, -30)) or {}
@@ -98,7 +100,7 @@ def channel_metrics(c, snapshots, articles, quotes, money, corpus, baseline, dat
     peak = peak if peak and peak.get('verified') and peak.get('source_url') and peak.get('value', -1) >= (subs or 0) else None
     start = offset(date, -29)
     q30 = [q for q in quotes if q['channel_id'] == cid and q.get('verification_status') == 'verified' and start <= day(q['published_at']) <= date]
-    return {**c, 'subscribers': subs, 'api_restricted': restricted, 'delta7': None if restricted else change(snapshots, cid, date, 7, 'subscribers'),
+    return {**c, 'subscribers': subs, 'api_source':api_source, 'api_restricted': restricted, 'delta7': None if restricted else change(snapshots, cid, date, 7, 'subscribers'),
             'delta30': None if restricted else change(snapshots, cid, date, 30, 'subscribers'), 'subscriber_growth': None if restricted else pct(subs, prior.get('subscribers')),
             'peak': peak['value'] if peak else None, 'drawdown': pct(subs, peak['value']) if peak and not restricted else None,
             'observed_peak': None if restricted else max([s['subscribers'] for s in snapshots if s['channel_id'] == cid and s.get('subscribers') is not None], default=None),
@@ -113,7 +115,7 @@ def channel_metrics(c, snapshots, articles, quotes, money, corpus, baseline, dat
 def overview(rows, snapshots, articles, quotes, corpus, baseline, date, news_available, money=None):
     selected = [r for r in rows if r['included']]
     ids = [r['channel_id'] for r in selected]
-    restricted=any(r.get('api_restricted') for r in selected)
+    restricted=not aggregation_enabled() and any(r.get('api_source') or r.get('api_restricted') for r in selected)
     subscribers = None if restricted else complete_sum(r['subscribers'] for r in selected)
     old_subs = None if restricted else complete_sum((snapshot_at(snapshots, cid, offset(date, -30)) or {}).get('subscribers') for cid in ids)
     views = None if restricted else complete_sum(r['views30'] for r in selected)
@@ -126,10 +128,16 @@ def overview(rows, snapshots, articles, quotes, corpus, baseline, date, news_ava
     old_nmi = nmi(articles, corpus, ids, offset(date, -59), offset(date, -30), baseline) if ids else None
     q7 = [q for q in quotes if q['channel_id'] in ids and offset(date, -6) <= day(q['published_at']) <= date]
     pq7 = [q for q in quotes if q['channel_id'] in ids and offset(date, -13) <= day(q['published_at']) <= offset(date, -7)]
-    return {'subscribers': subscribers, 'subscriber_change': pct(subscribers, old_subs), 'views30': views, 'views_change': pct(views, old_views),
+    total_views=None if restricted else complete_sum(r.get('total_views') for r in selected)
+    comparable=all(r['delta30'] is not None for r in selected) and bool(selected)
+    return {'subscribers': subscribers, 'total_views':total_views,
+            'video_count':None if restricted else complete_sum(r.get('video_count') for r in selected),
+            'subscriber_change': pct(subscribers, old_subs), 'views30': views, 'views_change': pct(views, old_views),
             'superchat30': sc, 'superchat_change': pct(sc, old_sc), 'delta30': delta, 'delta_change': pct(delta, old_delta), 'nmi': nmi_value, 'nmi_change': pct(nmi_value, old_nmi),
             'quotes7': len(q7) if news_available and ids else None, 'quotes_change': None,
             'channels': len(selected), 'coverage': {k: sum(r[k] is not None for r in selected) for k in ['subscribers','views30','superchat30','nmi']},
-            'growing': sum((r['delta30'] or 0) > 0 for r in selected), 'declining': sum((r['delta30'] or 0) < 0 for r in selected),
+            'growing': sum(r['delta30']>0 for r in selected) if comparable else None, 'declining': sum(r['delta30']<0 for r in selected) if comparable else None,
+            'total_views_top5_share':sum(sorted([r['total_views'] for r in selected],reverse=True)[:5])/total_views*100 if total_views and derived_enabled() else None,
+            'total_views_top10_share':sum(sorted([r['total_views'] for r in selected],reverse=True)[:10])/total_views*100 if total_views and derived_enabled() else None,
             'top5_share': sum(sorted([r['views30'] for r in selected], reverse=True)[:5]) / views * 100 if views else None,
             'top10_share': sum(sorted([r['views30'] for r in selected], reverse=True)[:10]) / views * 100 if views else None}
