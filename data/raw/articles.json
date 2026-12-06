@@ -1,5 +1,424 @@
 [
   {
+    "id": "e0423f4d7e4af7b8c7e8322e",
+    "title": "서울시 \"오세훈 편입 이력 이미 공개된 사실\"…민주당 주장 반박",
+    "summary": "이에 서울시는 \"간단한 기사 검색만으로도 확인할 수 있는 사실임에도 민주당 원내대변인이 백브리핑에서 사실과 다른 내용을 언급한 것은 매우 유감\"이라고 강조했다. 이어 \"민주당은 사실관계가 다른 사례를 끌어들여...",
+    "source_url": "https://www.mt.co.kr/politics/2026/12/06/2026120616205565382",
+    "link": "https://www.mt.co.kr/politics/2026/12/06/2026120616205565382",
+    "published": "2026-12-06T16:26:00+09:00",
+    "press_id": "mt",
+    "source_name": "머니투데이",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T16:44:25+09:00",
+    "candidate_matches": {
+      "UCjwnrb7cwSnTBmIxK9EpLyQ": {
+        "kind": "channel_term",
+        "terms": [
+          "백브리핑"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      },
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      }
+    ],
+    "dup_type": "제목 변경",
+    "dup_of": "351570752cd5ef896418a47b"
+  },
+  {
+    "id": "62abeec0d27792146460f935",
+    "title": "명소보다 골목, 여행지보다 여행법 … 내 취향대로 떠난다",
+    "summary": "이동형 '사우나버스', 20·30대의 '쑥뜸', 고창 갯벌 '사운드 워킹' 등 감각과 인문·치유를 결합한 맞춤형 회복 프로그램이 주목받고 있는 것도 이런 이유에서다. 개인별 회복 루틴 중심의 웰니스 관광도 대폭 확대될...",
+    "source_url": "https://www.mk.co.kr/article/12227156",
+    "link": "https://www.mk.co.kr/article/12227156",
+    "published": "2026-12-06T16:21:00+09:00",
+    "press_id": "mk",
+    "source_name": "매일경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T16:45:01+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "351570752cd5ef896418a47b",
+    "title": "서울시 \"오세훈 편입 이력 숨긴 적 없다\"…민주당 주장 반박",
+    "summary": "서울시는 \"간단한 기사 검색만으로도 확인할 수 있는 사실임에도 민주당 원내대변인이 백브리핑에서 사실과 다른 내용을 언급한 것은 매우 유감\"이라고 했다. 이어 \"민주당은 사실관계가 다른 사례를 끌어들여 물타기 할...",
+    "source_url": "https://www.news1.kr/local/seoul/6377574",
+    "link": "https://www.news1.kr/local/seoul/6377574",
+    "published": "2026-12-06T15:48:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T16:44:25+09:00",
+    "candidate_matches": {
+      "UCjwnrb7cwSnTBmIxK9EpLyQ": {
+        "kind": "channel_term",
+        "terms": [
+          "백브리핑"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      },
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      }
+    ],
+    "dup_type": "같은 사건",
+    "original_review": {
+      "checked_at": "2026-12-06T16:45:42+09:00",
+      "state": "not_verified"
+    }
+  },
+  {
+    "id": "be1d7f99a31c542dba41fa3b",
+    "title": "오세훈 측 \"편입 이력 이미 공개…물타기 말라\"",
+    "summary": "대한 백브리핑 과정에서 오 시장의 편입 이력을 언급한 데 따른 것이다. 서울시는 \"간단한 기사 검색만으로도 확인할 수 있는 사실임에도 민주당 원내대변인이 백브리핑에서 사실과 다른 내용을 언급한 것은 매우 유감...",
+    "source_url": "https://www.fnnews.com/news/202612061502262779",
+    "link": "https://www.fnnews.com/news/202612061502262779",
+    "published": "2026-12-06T15:06:00+09:00",
+    "press_id": "fnnews",
+    "source_name": "파이낸셜뉴스",
+    "channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
+    "candidate_channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
+    "verification_status": "verified",
+    "collected_at": "2026-12-06T16:44:25+09:00",
+    "candidate_matches": {
+      "UCjwnrb7cwSnTBmIxK9EpLyQ": {
+        "kind": "channel_term",
+        "terms": [
+          "백브리핑"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      },
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      }
+    ],
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T16:45:42+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v1",
+    "reviewed_at": "2026-12-06T16:45:43+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "cfc5ad02b48069e2d23ba1504429df1fe875b33e94510c2202d1abc342f18812",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
+  },
+  {
+    "id": "dd5033b36e74a28398256e4a",
+    "title": "“야구장에 5G 전용차로 깔았다”…LG유플러스, 5G SA로 중계 영상 끊김...",
+    "summary": "흔들림을 줄이는 장치를 장착한 이동형 ‘로닌캠’도 5G망으로 그라운드 영상을 같이 전송했다. 이는 기존 무선 중계에 활용하던 비면허 주파수와 달리, 이동통신사가 관리하는 통신망을 이용해 간섭에 따른 품질 저하...",
+    "source_url": "https://www.mk.co.kr/article/12227086",
+    "link": "https://www.mk.co.kr/article/12227086",
+    "published": "2026-12-06T14:57:00+09:00",
+    "press_id": "mk",
+    "source_name": "매일경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T16:45:01+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "72582804cf1252638ed8522f",
+    "title": "서울시 \"오세훈 편입 숨긴 적 없다…민주당, 한준호 물타기\"",
+    "summary": "시는 이어 \"간단한 기사 검색만으로도 확인할 수 있는 사실임에도 민주당 원내대변인이 백브리핑에서 사실과 다른 내용을 언급한 것은 매우 유감\"이라고 밝혔다. 그러면서 \"민주당은 사실관계가 다른 사례를 끌어들여...",
+    "source_url": "https://www.newsis.com/view/NISX20261206_0003897579",
+    "link": "https://www.newsis.com/view/NISX20261206_0003897579",
+    "published": "2026-12-06T14:54:00+09:00",
+    "press_id": "newsis",
+    "source_name": "뉴시스",
+    "channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
+    "candidate_channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
+    "verification_status": "verified",
+    "collected_at": "2026-12-06T16:44:25+09:00",
+    "candidate_matches": {
+      "UCjwnrb7cwSnTBmIxK9EpLyQ": {
+        "kind": "channel_term",
+        "terms": [
+          "백브리핑"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      },
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      }
+    ],
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T16:45:43+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v1",
+    "reviewed_at": "2026-12-06T16:45:44+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "39f992b6c0afcdfded0db847d2e93e9e5e0b06bc9d2333b7eab39bcac0607957",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
+  },
+  {
+    "id": "34b4cdb3a31e5d1c8367f3d1",
+    "title": "경찰, '김용남 모친 사채업' 의혹 제기 시사타파TV 운영자 불송치",
+    "summary": "6일 경찰 등에 따르면 서울 마포경찰서는 지난달 18일 유튜브 채널 '시사타파TV' 운영자 이종원씨의 공직선거법상 허위 사실 공표와 형법상 사자명예훼손 혐의에 대해 혐의없음(증거불충분)으로 불송치했다. 김 전 의원...",
+    "source_url": "https://www.mt.co.kr/society/2026/12/06/2026120613404241297",
+    "link": "https://www.mt.co.kr/society/2026/12/06/2026120613404241297",
+    "published": "2026-12-06T13:58:00+09:00",
+    "press_id": "mt",
+    "source_name": "머니투데이",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCzQJmmpZjqzJe96CwlrwlHQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T16:44:45+09:00",
+    "candidate_matches": {
+      "UCzQJmmpZjqzJe96CwlrwlHQ": {
+        "kind": "channel_term",
+        "terms": [
+          "시사타파TV"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCzQJmmpZjqzJe96CwlrwlHQ",
+        "kind": "channel",
+        "query": "시사타파TV"
+      },
+      {
+        "channel_id": "UCzQJmmpZjqzJe96CwlrwlHQ",
+        "kind": "channel",
+        "query": "시사타파TV"
+      }
+    ],
+    "dup_type": "제목 변경",
+    "dup_of": "392ea1e62ed175221ff11246"
+  },
+  {
+    "id": "06063129e782f0b8f3c63784",
+    "title": "깃발 든 정청래, \"범법 정당 위험 누가 만들었나\" 김민석 겨냥…與 내홍...",
+    "summary": "그는 지난 10월 31일 유튜브 채널 '박시영TV'에 출연해 \"(김민석 대표) 취임 100일 정도 되면 성과, 지지율, 여러 가지 평 이런 것들이 판가름이 날 것\"이라며 \"그 이후 제 역할은 무엇일지, 제가 기치를 내걸 것은 무엇인지...",
+    "source_url": "https://www.newsis.com/view/NISX20261206_0003897480",
+    "link": "https://www.newsis.com/view/NISX20261206_0003897480",
+    "published": "2026-12-06T13:39:00+09:00",
+    "press_id": "newsis",
+    "source_name": "뉴시스",
+    "channel_ids": [
+      "UCIMv9bOOGWGIfg6wPcRLItQ"
+    ],
+    "candidate_channel_ids": [
+      "UCIMv9bOOGWGIfg6wPcRLItQ"
+    ],
+    "verification_status": "verified",
+    "collected_at": "2026-12-06T16:44:21+09:00",
+    "candidate_matches": {
+      "UCIMv9bOOGWGIfg6wPcRLItQ": {
+        "kind": "channel_term",
+        "terms": [
+          "박시영TV"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCIMv9bOOGWGIfg6wPcRLItQ",
+        "kind": "host",
+        "query": "박시영"
+      }
+    ],
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T16:45:44+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v1",
+    "reviewed_at": "2026-12-06T16:45:44+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "5a4d536970c70294a1aae3957c0b7507dd5b5d4e9a5c8be142edba6f499760bf",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
+  },
+  {
+    "id": "3ba85d9008ffdf1925076f25",
+    "title": "주민이 투자하고 수익 나눈다…인천 남동구 '동네 태양광' 승부수",
+    "summary": "이동형 국민솔라인천협동조합 상임이사는 남동산단 에너지 자급자족 사업에 참여한 민간기업이 2025년 10월 기준 9곳에 불과하다며 남동제2유수지를 수상태양광이나 태양광 발전을 결합한 주차장으로 활용하는 방안을...",
+    "source_url": "https://www.fnnews.com/news/202612061310150025",
+    "link": "https://www.fnnews.com/news/202612061310150025",
+    "published": "2026-12-06T13:21:00+09:00",
+    "press_id": "fnnews",
+    "source_name": "파이낸셜뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T16:45:01+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "306d24ef2ac05f144b801704",
+    "title": "공 궤적까지 생생하게...최신 5G 기술로 야구도 끊김없이 중계",
+    "summary": "이와 함께 흔들림을 잡아주는 짐벌에 카메라를 장착한 이동형 ‘로닌캠(Ronin CAM)’도 5G 단독모드망에 연결해 그라운드의 현장 모습을 전했다. 통신 자원을 별도로 할당하면서 관중의 사진·영상 업로드가 몰리는...",
+    "source_url": "https://www.sedaily.com/article/20123210?ref=naver",
+    "link": "https://www.sedaily.com/article/20123210?ref=naver",
+    "published": "2026-12-06T13:19:00+09:00",
+    "press_id": "sedaily",
+    "source_name": "서울경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T16:45:01+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "b96a3c75f4e82fc9fc1dcf57",
+    "title": "관중 1만명 몰려도 끊김 없이…LG U+, 5G 슬라이싱 실증",
+    "summary": "이동형 카메라인 '로닌캠'도 5G SA망에 연결해 경기 현장을 생중계했다. LG유플러스는 이날 경기장에 1만명 이상의 관중이 몰리면서 데이터 사용량이 급증했지만 안정적으로 고화질 영상을 전송할 수 있었다고 설명했다....",
+    "source_url": "https://www.fnnews.com/news/202612061152176642",
+    "link": "https://www.fnnews.com/news/202612061152176642",
+    "published": "2026-12-06T12:47:00+09:00",
+    "press_id": "fnnews",
+    "source_name": "파이낸셜뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-06T16:45:01+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
     "id": "374ae6315459347dc2dcde25",
     "title": "윤상현, '범야권 공동투쟁위' 제안…張, 내주 이기인 단식장 방문 예정",
     "summary": "최보윤 수석대변인은 별도 백브리핑에서 “(당 지도부가) 다음주초경에 이 위원장 단식장을 방문할 예정”이라며 “방문해서 단식을 만류할 것으로 파악한다”고 말했다. 그러면서 “그러면서 지금 문제의 본질은...",
@@ -8221,11 +8640,13 @@
     "published": "2026-12-02T05:34:00+09:00",
     "press_id": "etoday",
     "source_name": "이투데이",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
     "candidate_channel_ids": [
       "UCjwnrb7cwSnTBmIxK9EpLyQ"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-06T11:24:06+09:00",
     "candidate_matches": {
       "UCjwnrb7cwSnTBmIxK9EpLyQ": {
@@ -8247,7 +8668,17 @@
         "query": "백브리핑"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T16:45:44+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v1",
+    "reviewed_at": "2026-12-06T16:45:45+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "14bcd905388a2e147497b775ec1a7b2fddad3df0f60446b92dc4ab61b6d6ce97",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
   },
   {
     "id": "75874881c15131e6b6df2e64",
@@ -8426,7 +8857,11 @@
         "query": "겸손은힘들다 뉴스공장"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T16:45:45+09:00",
+      "state": "not_verified"
+    }
   },
   {
     "id": "21c8a9274303ef8fd6297b67",
@@ -8497,7 +8932,11 @@
     },
     "pilot_only": true,
     "dup_type": "독립 보도",
-    "summary": "'빨간아재' 같은 경우는 아예 생중계하다시피 이렇게 조국 후보를 변론을 했지만 결국 2년 실형이 나왔잖아요? 그런데 아니, 김용남은 그렇게 공격을 하고 무슨 사채업자, 송영길이가 왜 사채업자를 지지하고 이거 왜 교체..."
+    "summary": "'빨간아재' 같은 경우는 아예 생중계하다시피 이렇게 조국 후보를 변론을 했지만 결국 2년 실형이 나왔잖아요? 그런데 아니, 김용남은 그렇게 공격을 하고 무슨 사채업자, 송영길이가 왜 사채업자를 지지하고 이거 왜 교체...",
+    "original_review": {
+      "checked_at": "2026-12-06T16:45:46+09:00",
+      "state": "not_verified"
+    }
   },
   {
     "id": "a97b303d432510c5d653d109",
@@ -8508,11 +8947,13 @@
     "published": "2026-12-01T18:31:00+09:00",
     "press_id": "fnnews",
     "source_name": "파이낸셜뉴스",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
     "candidate_channel_ids": [
       "UCjwnrb7cwSnTBmIxK9EpLyQ"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-06T11:24:06+09:00",
     "candidate_matches": {
       "UCjwnrb7cwSnTBmIxK9EpLyQ": {
@@ -8534,7 +8975,17 @@
         "query": "백브리핑"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T16:45:47+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v1",
+    "reviewed_at": "2026-12-06T16:45:48+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "a34068ffd4afb2989b220ba5dd4db331e1e7c29dc5f99e220a222088210d673d",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
   },
   {
     "id": "00e9101bf074d8e41fa33d0b",
@@ -8545,11 +8996,13 @@
     "published": "2026-12-01T18:19:00+09:00",
     "press_id": "fnnews",
     "source_name": "파이낸셜뉴스",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
     "candidate_channel_ids": [
       "UCjwnrb7cwSnTBmIxK9EpLyQ"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-06T11:24:06+09:00",
     "candidate_matches": {
       "UCjwnrb7cwSnTBmIxK9EpLyQ": {
@@ -8571,7 +9024,17 @@
         "query": "백브리핑"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T16:45:48+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v1",
+    "reviewed_at": "2026-12-06T16:45:48+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "ebe039eb95c15043a0e17eb8fc9ef8a86fbcbaf837ab7f3595edb96ad7bdaac6",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
   },
   {
     "id": "24f125ec157cfb896bed531c",
@@ -8640,7 +9103,11 @@
         "query": "백브리핑"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T16:45:48+09:00",
+      "state": "not_verified"
+    }
   },
   {
     "id": "5884d00b7b9c198722fde9d5",
@@ -8673,7 +9140,11 @@
         "query": "겸손은힘들다 뉴스공장"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T16:45:49+09:00",
+      "state": "not_verified"
+    }
   },
   {
     "id": "4500afc71a34ae52a4382ea2",
@@ -8710,7 +9181,11 @@
         "query": "백브리핑"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T16:45:50+09:00",
+      "state": "not_verified"
+    }
   },
   {
     "id": "f975717ca16fd3b67cd781a3",
@@ -8855,7 +9330,11 @@
         "query": "백브리핑"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T16:45:53+09:00",
+      "state": "not_verified"
+    }
   },
   {
     "id": "871903809858d022d9e71ef9",
@@ -8866,11 +9345,13 @@
     "published": "2026-12-01T15:00:00+09:00",
     "press_id": "kbs",
     "source_name": "KBS",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
     "candidate_channel_ids": [
       "UCjwnrb7cwSnTBmIxK9EpLyQ"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-06T11:24:06+09:00",
     "candidate_matches": {
       "UCjwnrb7cwSnTBmIxK9EpLyQ": {
@@ -8892,7 +9373,17 @@
         "query": "백브리핑"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T16:45:54+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v1",
+    "reviewed_at": "2026-12-06T16:45:55+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "267dcc5254a2ce1621211c9db307a7b9b70772b3537c04cf6fbc8bd3c97dd101",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
   },
   {
     "id": "1b730c7c4570b809c8122fdf",
@@ -8903,11 +9394,13 @@
     "published": "2026-12-01T14:31:00+09:00",
     "press_id": "etnews",
     "source_name": "전자신문",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
     "candidate_channel_ids": [
       "UCjwnrb7cwSnTBmIxK9EpLyQ"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-06T11:24:06+09:00",
     "candidate_matches": {
       "UCjwnrb7cwSnTBmIxK9EpLyQ": {
@@ -8929,7 +9422,17 @@
         "query": "백브리핑"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T16:45:55+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v1",
+    "reviewed_at": "2026-12-06T16:45:56+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "e13c38a4a30e78f3e7a59c9857b32be5d3966bfe09fe9eb3d485482b70c84ad1",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
   },
   {
     "id": "22905147dcc34c00170389fd",
@@ -8940,11 +9443,13 @@
     "published": "2026-12-01T14:28:00+09:00",
     "press_id": "etoday",
     "source_name": "이투데이",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
     "candidate_channel_ids": [
       "UCjwnrb7cwSnTBmIxK9EpLyQ"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-06T11:24:06+09:00",
     "candidate_matches": {
       "UCjwnrb7cwSnTBmIxK9EpLyQ": {
@@ -8966,7 +9471,17 @@
         "query": "백브리핑"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T16:45:56+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v1",
+    "reviewed_at": "2026-12-06T16:45:57+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "76672fe4fdf1fd9cf74f4de042735023c7d6d642f9c8d5df6dd6e89c83b93167",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
   },
   {
     "id": "8a49cde6dd77c13b7f916941",
@@ -8977,11 +9492,13 @@
     "published": "2026-12-01T14:26:00+09:00",
     "press_id": "hankyung",
     "source_name": "한국경제",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
     "candidate_channel_ids": [
       "UCjwnrb7cwSnTBmIxK9EpLyQ"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-06T11:24:06+09:00",
     "candidate_matches": {
       "UCjwnrb7cwSnTBmIxK9EpLyQ": {
@@ -9003,7 +9520,17 @@
         "query": "백브리핑"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T16:45:57+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v1",
+    "reviewed_at": "2026-12-06T16:45:57+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "b506a802facd7a9199fb938eccf674e8134be9ec699827bf47d01dd64354e907",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
   },
   {
     "id": "3c1097e78d1b3d574ac1748d",
@@ -9013,11 +9540,13 @@
     "published": "2026-12-01T13:23:00+09:00",
     "press_id": "tvchosun",
     "source_name": "TV조선",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCIMv9bOOGWGIfg6wPcRLItQ"
+    ],
     "candidate_channel_ids": [
       "UCIMv9bOOGWGIfg6wPcRLItQ"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-05T18:05:17+09:00",
     "retrieved_queries": [
       "박시영",
@@ -9069,7 +9598,17 @@
     },
     "pilot_only": true,
     "dup_type": "독립 보도",
-    "summary": "10월 28일 유튜브 채널 '박시영TV'에 출연해서는 \"윤석열 딱정벌레가 자기 집을 다 해체했는데, 지금 정부와 이재명 대통령도 똑같이 한다\"고 비판했다. 이 대통령이 자신을 당선시킨 정치적 기반을 스스로 허물고 있다는..."
+    "summary": "10월 28일 유튜브 채널 '박시영TV'에 출연해서는 \"윤석열 딱정벌레가 자기 집을 다 해체했는데, 지금 정부와 이재명 대통령도 똑같이 한다\"고 비판했다. 이 대통령이 자신을 당선시킨 정치적 기반을 스스로 허물고 있다는...",
+    "original_review": {
+      "checked_at": "2026-12-06T16:45:57+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v1",
+    "reviewed_at": "2026-12-06T16:45:58+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "bb9b66e69f134b7908fc455df8b287a0615dfbff6303a2bebecd0b2be398a7b9",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명/검토된 별칭 직접 대조; 발언자 검증과 별개"
   },
   {
     "id": "64ee7e8e2551cbd05a39cd2a",
@@ -9172,7 +9711,11 @@
         "query": "겸손은힘들다 뉴스공장"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T16:45:58+09:00",
+      "state": "not_verified"
+    }
   },
   {
     "id": "37bda9fc426300729801cac1",
@@ -9209,7 +9752,11 @@
         "query": "백브리핑"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-06T16:45:59+09:00",
+      "state": "not_verified"
+    }
   },
   {
     "id": "10a47a45976e98d7f57f5c8d",

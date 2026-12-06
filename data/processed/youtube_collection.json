@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-06T12:48:14+09:00",
+  "checked_at": "2026-12-06T16:42:07+09:00",
   "authentication_verified": true,
-  "scope": "repair_incomplete_samples",
+  "scope": "full_collection",
   "channels_requested": 100,
-  "channels_requested_this_run": 1,
+  "channels_requested_this_run": 100,
   "channels_returned": 100,
-  "channels_returned_this_run": 1,
+  "channels_returned_this_run": 100,
   "subscribers_observed": 100,
   "views_observed": 100,
   "video_counts_observed": 100,
@@ -15,17 +15,17 @@
   "unfilled_sample_channels": [
     "UCksyDD1Gv6wmpyXJezZkVXw"
   ],
-  "requests": 4,
-  "quota_units": 4,
+  "requests": 203,
+  "quota_units": 203,
   "requests_by_resource": {
-    "channels": 1,
-    "playlistItems": 1,
-    "videos": 1,
+    "channels": 2,
+    "playlistItems": 100,
+    "videos": 100,
     "search": 1
   },
   "error_count": 0,
   "quota_buckets_requested": {
-    "general": 3,
+    "general": 202,
     "search": 1
   },
   "default_daily_quota_buckets": {
