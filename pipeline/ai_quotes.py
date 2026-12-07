@@ -6,6 +6,7 @@ import json
 import os
 import re
 import time
+from collections import Counter, deque
 import requests
 from .common import DATA, channels, day, digest, load, now, save, safe_url, status
 from .verify_news import original_body, literal_channel_ids
@@ -61,7 +62,7 @@ def candidate_articles(articles, master, cache, today, historical=False):
         if article.get('dup_of') or prior == VERSION:
             continue
         if isinstance(prior, dict):
-            if prior.get('state') in ('complete','no_candidates') and prior.get('article_fingerprint')==article_fingerprint(article):
+            if prior.get('state') in ('complete','no_candidates') and prior.get('extractor_version')==VERSION and prior.get('article_fingerprint')==article_fingerprint(article):
                 continue
             if prior.get('day','') > retry_after:
                 continue
@@ -126,7 +127,52 @@ def candidates(article, body, master=None):
             'article_title':article['title'],'published_at':article['published'],'channels':[{'channel_id':c['channel_id'],'channel_name':c['channel_name'],'aliases':c['aliases'],'host_names':c['host_names']} for c in choices]})
     return out
 
-def call_model(provider,cases,ledger_path=None,budget=1.0, *, profile=None, instructions=None, schema=None, purpose='live'):
+class IncompleteModelResult(ValueError):
+    """A billed structured response with possibly recoverable complete rows."""
+
+    def __init__(self, accepted=()):
+        super().__init__('model case IDs mismatch')
+        self.accepted = tuple(accepted)
+
+
+def structured_rows(text, cases, schema):
+    try:
+        envelope = json.loads(text)
+        rows = envelope['results']
+    except (ValueError, KeyError, TypeError):
+        raise IncompleteModelResult() from None
+    if not isinstance(rows, list):
+        raise IncompleteModelResult()
+    expected = {case['case_id'] for case in cases}
+    spec = schema['properties']['results']['items']
+    properties = spec['properties']
+    required = set(spec.get('required', ()))
+    ids = Counter(row.get('case_id') for row in rows if isinstance(row, dict) and isinstance(row.get('case_id'), str))
+    types = {'string': str, 'boolean': bool, 'null': type(None), 'integer': int, 'array': list, 'object': dict}
+
+    def conforms(row):
+        if not required <= row.keys() or (spec.get('additionalProperties') is False and set(row) - properties.keys()):
+            return False
+        for key, value in row.items():
+            field = properties.get(key, {})
+            allowed = field.get('type', [])
+            allowed = [allowed] if isinstance(allowed, str) else allowed
+            if allowed and not any(type(value) is types.get(kind) for kind in allowed):
+                return False
+            if 'enum' in field and value not in field['enum']:
+                return False
+        return True
+
+    accepted = [
+        row for row in rows if isinstance(row, dict) and isinstance(row.get('case_id'), str)
+        and row['case_id'] in expected and ids[row['case_id']] == 1 and conforms(row)
+    ]
+    if len(accepted) != len(cases) or len(accepted) != len(rows):
+        raise IncompleteModelResult(accepted)
+    return accepted
+
+
+def call_model(provider,cases,ledger_path=None,budget=1.0, *, profile=None, instructions=None, schema=None, purpose='live', timeout=90):
     profile=profile or PROFILES[provider]
     instructions=instructions or INSTRUCTIONS
     schema=schema or SCHEMA
@@ -145,25 +191,79 @@ def call_model(provider,cases,ledger_path=None,budget=1.0, *, profile=None, inst
     ledger.append(record);save(ledger_path,ledger)
     try:
         if provider=='openai':
-            response=requests.post('https://api.openai.com/v1/responses',headers={'Authorization':'Bearer '+key},json={'model':profile['model'],'instructions':instructions,'input':payload,'store':False,'max_output_tokens':maximum_output,'reasoning':{'effort':profile.get('effort','none')},'text':{'format':{'type':'json_schema','name':'politube_quotes','strict':True,'schema':schema}}},timeout=90)
+            response=requests.post('https://api.openai.com/v1/responses',headers={'Authorization':'Bearer '+key},json={'model':profile['model'],'instructions':instructions,'input':payload,'store':False,'max_output_tokens':maximum_output,'reasoning':{'effort':profile.get('effort','none')},'text':{'format':{'type':'json_schema','name':'politube_quotes','strict':True,'schema':schema}}},timeout=timeout)
         else:
-            response=requests.post('https://generativelanguage.googleapis.com/v1beta/models/'+profile['model']+':generateContent',headers={'x-goog-api-key':key},json={'systemInstruction':{'parts':[{'text':instructions}]},'contents':[{'role':'user','parts':[{'text':payload}]}],'generationConfig':{'maxOutputTokens':maximum_output,'responseMimeType':'application/json','responseJsonSchema':schema}},timeout=90)
+            response=requests.post('https://generativelanguage.googleapis.com/v1beta/models/'+profile['model']+':generateContent',headers={'x-goog-api-key':key},json={'systemInstruction':{'parts':[{'text':instructions}]},'contents':[{'role':'user','parts':[{'text':payload}]}],'generationConfig':{'maxOutputTokens':maximum_output,'responseMimeType':'application/json','responseJsonSchema':schema}},timeout=timeout)
         if response.status_code!=200:
             record.update(state='rejected',http_status=response.status_code,actual_usd=0 if response.status_code in [400,401,403,404,429] else None)
             raise ValueError(provider+' HTTP '+str(response.status_code))
-        result=response.json()
-        if provider=='openai':
-            text=''.join(p.get('text','') for item in result.get('output',[]) for p in item.get('content',[]) if p.get('type')=='output_text');usage=result['usage'];inp=usage['input_tokens'];out=usage['output_tokens']
-        else:
-            text=''.join(p.get('text','') for p in result.get('candidates',[{}])[0].get('content',{}).get('parts',[]) if not p.get('thought'));usage=result['usageMetadata'];inp=usage['promptTokenCount'];out=usage.get('candidatesTokenCount',0)+usage.get('thoughtsTokenCount',0)
-        record.update(input_tokens=inp,output_tokens=out,actual_usd=(inp*profile['input']+out*profile['output'])/1e6,state='completed')
-        data=json.loads(text)['results']
-        if not isinstance(data,list) or any(not isinstance(item,dict) for item in data):
-            raise ValueError('model result structure mismatch')
-        expected={c['case_id'] for c in cases}
-        if len(data)!=len(cases) or {r['case_id'] for r in data}!=expected:raise ValueError('model case IDs mismatch')
+        record['http_status'] = 200
+        try:
+            result = response.json()
+            if provider == 'openai':
+                usage = result.get('usage') or {}
+                inp, out = usage.get('input_tokens'), usage.get('output_tokens')
+            else:
+                usage = result.get('usageMetadata') or {}
+                inp = usage.get('promptTokenCount')
+                out = usage.get('candidatesTokenCount', 0) + usage.get('thoughtsTokenCount', 0)
+            if type(inp) is int and type(out) is int and min(inp, out) >= 0:
+                record.update(input_tokens=inp, output_tokens=out, actual_usd=(inp*profile['input']+out*profile['output'])/1e6)
+            if provider == 'openai':
+                parts = [part for item in result.get('output', []) for part in item.get('content', [])]
+                blocked = any(part.get('type') == 'refusal' for part in parts) or result.get('status') in ('failed', 'cancelled')
+                text = ''.join(part.get('text', '') for part in parts if part.get('type') == 'output_text')
+            else:
+                answer = (result.get('candidates') or [{}])[0]
+                block_reason = (result.get('promptFeedback') or {}).get('blockReason')
+                blocked = block_reason not in (None, 'BLOCK_REASON_UNSPECIFIED') or answer.get('finishReason') not in (
+                    None, 'FINISH_REASON_UNSPECIFIED', 'STOP', 'MAX_TOKENS',
+                )
+                text = ''.join(part.get('text', '') for part in answer.get('content', {}).get('parts', []) if not part.get('thought'))
+        except (ValueError, AttributeError, KeyError, TypeError):
+            record['state'] = 'invalid_result'
+            raise IncompleteModelResult() from None
+        if blocked:
+            record['state'] = 'result_unavailable'
+            raise ValueError('model response unavailable')
+        try:
+            data = structured_rows(text, cases, schema)
+        except IncompleteModelResult as error:
+            record.update(state='invalid_result', valid_cases=len(error.accepted))
+            raise
+        record['state'] = 'completed'
         return data
     finally:save(ledger_path,ledger)
+
+
+def recover_model_results(provider, cases, deadline, max_requests=4):
+    """Retry unresolved cases only on malformed or incomplete successful responses."""
+    waiting = deque([(cases, len(cases) == 1)])
+    accepted = {}
+    requests_sent = 0
+    while waiting and requests_sent < max_requests:
+        remaining = deadline - time.monotonic()
+        if remaining <= 0:
+            break
+        batch, retry_single = waiting.popleft()
+        requests_sent += 1
+        try:
+            rows = call_model(provider, batch, timeout=min(90, remaining))
+        except IncompleteModelResult as error:
+            rows = error.accepted
+            resolved = {row['case_id'] for row in rows}
+            missing = [case for case in batch if case['case_id'] not in resolved]
+            if len(missing) > 1:
+                midpoint = len(missing) // 2
+                waiting.extend([(missing[:midpoint], False), (missing[midpoint:], False)])
+            elif missing and (len(batch) > 1 or retry_single):
+                waiting.append((missing, False))
+        except (ValueError, requests.RequestException):
+            # HTTP, transport, refused content and budget failures are not splits.
+            break
+        accepted.update({row['case_id']: row for row in rows})
+    return accepted
+
 
 def validate_decision(case,decision,body,master):
     by_id={c['channel_id']:c for c in master}
@@ -276,6 +376,7 @@ def run(limit=4, source_limit=8, archive_limit=1):
     processed=accepted=attempts=0
     source_failures=model_failures=empty_sources=0
     disagreements=historical_added=pending_publication=0
+    paired_cases=unpaired_cases=0
     usage_path=DATA/'processed/ai_usage.json'
     usage_start=len(load(usage_path,[]))
     today=now()[:10]
@@ -302,7 +403,8 @@ def run(limit=4, source_limit=8, archive_limit=1):
     for lane,article in review_plan():
         article_id=article['id']
         fingerprint=article_fingerprint(article)
-        previous=cache.get(article_id) or {}
+        cached=cache.get(article_id)
+        previous=cached if isinstance(cached,dict) else {}
         info={'day':today,'article_fingerprint':fingerprint,'extractor_version':VERSION,'lane':lane}
         attempts+=1
         used[lane]['sources']+=1
@@ -312,33 +414,55 @@ def run(limit=4, source_limit=8, archive_limit=1):
             source=None
         if not source:
             source_failures+=1
-            cache[article_id]={**info,'state':'source_unavailable'}
+            # Retain earlier proofs and editorial holds for the last observed
+            # revision. A failed fetch cannot assign them to a newer revision.
+            cache[article_id]={**info,**previous,'day':today,'state':'source_unavailable'}
             continue
         original_hash=source['sha256']
-        if isinstance(previous,dict) and previous.get('state') in ('complete','no_candidates') and previous.get('original_body_sha256')==original_hash:
+        same_original = previous.get('original_body_sha256') == original_hash
+        same_extractor = same_original and previous.get('extractor_version') == VERSION
+        if same_extractor and previous.get('state') in ('complete','no_candidates'):
             cache[article_id]={**previous,**info}
             continue
         all_candidates=candidates(article,source['body'],master)
-        reviewed = set(previous.get('reviewed_candidate_hashes',[])) if (
-            isinstance(previous,dict) and previous.get('original_body_sha256')==original_hash) else set()
-        cases=[case for case in all_candidates if digest(case['quote_text']) not in reviewed][:20]
+        by_id = {case['case_id']: case for case in all_candidates}
+        literals = {case_id: digest(case['quote_text']) for case_id, case in by_id.items()}
+        old_reviewed = set(previous.get('reviewed_candidate_hashes', ())) if same_extractor else set()
+        reviewed_ids = set(previous.get('reviewed_case_ids', ())) & by_id.keys() if same_extractor else set()
+        if same_extractor and 'reviewed_case_ids' not in previous:
+            occurrences = Counter(literals.values())
+            reviewed_ids.update(cid for cid, literal in literals.items()
+                                if literal in old_reviewed and occurrences[literal] == 1)
+        cases = [case for case in all_candidates if case['case_id'] not in reviewed_ids][:20]
+        body_hashes = set(literals.values())
+        pending = set(previous.get('pending_promotion_hashes', ())) & body_hashes if same_original else set()
         proof={'original_body_sha256':original_hash,
-               'body_candidate_hashes':sorted({digest(c['quote_text']) for c in all_candidates})}
+               'body_candidate_hashes':sorted(body_hashes)}
         if not cases:
             empty_sources+=1
-            cache[article_id]={**info,**proof,'state':'complete' if reviewed else 'no_candidates',
-                               'reviewed_candidate_hashes':sorted(reviewed)}
+            cache[article_id]={**info,**proof,'state':'complete' if reviewed_ids else 'no_candidates',
+                               'reviewed_candidate_hashes':sorted(old_reviewed & body_hashes),
+                               'reviewed_case_ids':sorted(reviewed_ids),
+                               'pending_promotion_hashes':sorted(pending)}
             continue
         used[lane]['pairs']+=1
-        try:
-            by_id={c['case_id']:c for c in cases}
-            primary=[ground_decision(by_id[d['case_id']],d,source['body'],master) for d in call_model('gemini',cases)]
-            secondary=[ground_decision(by_id[d['case_id']],d,source['body'],master) for d in call_model('openai',cases)]
-            pairs={r['case_id']:r for r in secondary}
-            approved=[]
-            for decision in primary:
-                case=by_id[decision['case_id']]
-                other=pairs[case['case_id']]
+        primary = recover_model_results('gemini', cases, deadline)
+        # Without a primary decision a secondary result cannot confirm this
+        # occurrence. Spend the second provider's quota only on pairable cases.
+        confirming = [case for case in cases if case['case_id'] in primary]
+        secondary = recover_model_results('openai', confirming, deadline) if confirming else {}
+        if len(secondary) != len(cases):
+            model_failures += 1
+        approved=[]
+        completed = set()
+        for case in confirming:
+            case_id = case['case_id']
+            if case_id not in secondary:
+                continue
+            try:
+                decision = ground_decision(case,primary[case_id],source['body'],master)
+                other = ground_decision(case,secondary[case_id],source['body'],master)
+                completed.add(case_id)
                 if not agreement(decision,other):
                     disagreements+=1
                     continue
@@ -351,15 +475,17 @@ def run(limit=4, source_limit=8, archive_limit=1):
                     continue
                 if publication_budget(case['quote_text'],article_id,quotes+approved):
                     approved.append(q)
-        except (ValueError,KeyError,TypeError,requests.RequestException):
-            model_failures+=1
-            cache[article_id]={**info,**proof,'state':'model_or_result_failed'}
-            continue
-        processed+=1
-        pending=[]
+            except (ValueError,KeyError,TypeError):
+                completed.discard(case_id)
+        if len(secondary) == len(cases) and len(completed) != len(cases):
+            model_failures += 1
+        paired_cases += len(completed)
+        unpaired_cases += len(cases) - len(completed)
+        processed += len(completed) == len(cases)
         if approved and not automatic:
-            pending=[digest(q['quote_text']) for q in approved]
-            pending_publication+=len(pending)
+            held = {digest(q['quote_text']) for q in approved}
+            pending_publication += len(held - pending)
+            pending.update(held)
             approved=[]
         if approved:
             if article.get('verification_status')!='verified':
@@ -369,12 +495,13 @@ def run(limit=4, source_limit=8, archive_limit=1):
             quote_ids.update(q['quote_id'] for q in approved)
             accepted+=len(approved)
             historical_added+=len(approved) if lane=='historical' else 0
-        reviewed.update(digest(c['quote_text']) for c in cases)
-        cache[article_id]={**info,**proof,'state':'complete' if set(proof['body_candidate_hashes'])<=reviewed else 'partial_complete',
-                           'reviewed_candidate_hashes':sorted(reviewed),
-                           'pending_promotion_hashes':sorted(set(pending)|(
-                               set(previous.get('pending_promotion_hashes',[])) if isinstance(previous,dict)
-                               and previous.get('original_body_sha256')==original_hash else set()))}
+        reviewed_ids.update(completed)
+        reviewed_hashes = (old_reviewed & body_hashes) | {literals[cid] for cid in reviewed_ids}
+        state = 'complete' if by_id.keys() <= reviewed_ids else 'partial_complete' if reviewed_ids else 'model_or_result_failed'
+        cache[article_id]={**info,**proof,'state':state,
+                           'reviewed_case_ids':sorted(reviewed_ids),
+                           'reviewed_candidate_hashes':sorted(reviewed_hashes),
+                           'pending_promotion_hashes':sorted(pending)}
     save(DATA/'review/quotes.json',quotes);save(DATA/'raw/articles.json',articles);save(DATA/'processed/ai_quote_cache.json',cache)
     expenses=load(usage_path,[])[usage_start:]
     calls=len(expenses)
@@ -383,6 +510,7 @@ def run(limit=4, source_limit=8, archive_limit=1):
     history.append({'at':now(),'original_requests':attempts,'source_unavailable':source_failures,
                     'originals_without_candidates':empty_sources,'articles_completed':processed,
                     'model_disagreements':disagreements,'model_errors':model_failures,'calls':calls,
+                    'paired_cases':paired_cases,'unpaired_cases':unpaired_cases,
                     'quotes_added':accepted,'historical_quotes_added':historical_added,
                     'auto_publication_enabled':automatic,'awaiting_publication_review':pending_publication,
                     'estimated_usd':sum(e.get('actual_usd') or 0 for e in expenses),

@@ -80,12 +80,20 @@ def consolidate(quotes,articles=None):
         q['latest_published_at']=max((a['published'] for a in sources),default=q.get('published_at'))
     return list(grouped.values())
 
+def inventory_exclusion(article):
+    if article.get('dup_of'):
+        return 'duplicate_source'
+    if not safe_url(article.get('source_url')):
+        return 'unusable_source_url'
+    return None
+
+
 def review_state(candidate, article, published, cached):
     from pipeline.ai_quotes import VERSION, article_fingerprint
     from pipeline.news_volume_scope import SELECTION_ID
 
     literal = digest(candidate['quote_text'])
-    if article.get('dup_of') or not safe_url(article.get('source_url')):
+    if inventory_exclusion(article):
         return 'duplicate_noncanonical_source'
     if (article['id'], literal) in published:
         return 'published_verified'
@@ -131,9 +139,14 @@ def candidate_inventory(candidates, articles, archive, channel_hosts, ai_cache):
     # same string. Match only the source article attached to the reviewed excerpt.
     published = {(q['evidence_article_id'], digest(q['quote_text'])) for q in approved}
     assignments = {}
+    exclusions = Counter()
     for candidate in candidates:
         aid = candidate['evidence_article_id']
-        assignments[candidate['quote_id']] = review_state(candidate, index[aid], published, ai_cache.get(aid))
+        article = index[aid]
+        state = review_state(candidate, article, published, ai_cache.get(aid))
+        assignments[candidate['quote_id']] = state
+        if state == 'duplicate_noncanonical_source':
+            exclusions[inventory_exclusion(article)] += 1
     counts = Counter(assignments.values())
     total = len(assignments)
     return assignments, {
@@ -144,6 +157,7 @@ def candidate_inventory(candidates, articles, archive, channel_hosts, ai_cache):
         'archive_published': len(consolidate(approved, publishable_articles)),
         'pending': total - counts['published_verified'] - counts['duplicate_noncanonical_source'],
         'states': {state: counts[state] for state in INVENTORY_STATES},
+        'exclusions': {reason: exclusions[reason] for reason in ('duplicate_source', 'unusable_source_url')},
         'note': '검색 제목·요약 후보의 검토 상태 · 원문 직접 인용 후보 미확인은 현 규칙의 대조 결과',
     }
 

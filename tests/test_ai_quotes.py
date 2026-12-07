@@ -1,11 +1,14 @@
 import hashlib
+import json
+import time
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 
 from pipeline.ai_quotes import (
-    VERSION, agreement, automatic_publication_allowed, broadcast_date, call_model, candidate_articles, candidates,
+    VERSION, IncompleteModelResult, agreement, automatic_publication_allowed, broadcast_date, call_model, candidate_articles, candidates,
+    recover_model_results,
     ground_decision, publication_budget, quote_record, run, validate_decision,
 )
 from pipeline.common import load, save
@@ -71,7 +74,7 @@ class ExtractorTest(unittest.TestCase):
         second = article('a', '유튜브 정치 현장 방송')
         source = {'body': BODY, 'sha256': hashlib.sha256(BODY.encode()).hexdigest()}
 
-        def answer(_, cases):
+        def answer(_, cases, **options):
             return [{**GUEST, 'case_id': case['case_id']} for case in cases]
 
         with TemporaryDirectory() as home, patch.dict('os.environ', {
@@ -101,6 +104,89 @@ class ExtractorTest(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, expected):
                     call_model('openai', [CASE], path)
             post.assert_not_called()
+
+    def test_malformed_http_success_is_billed_and_only_the_missing_case_retries(self):
+        def response(rows):
+            return Mock(status_code=200, json=Mock(return_value={
+                'usage': {'input_tokens': 500, 'output_tokens': 100},
+                'output': [{'content': [{'type': 'output_text', 'text': json.dumps({'results': rows})}]}],
+            }))
+
+        second = {**CASE, 'case_id': 'second'}
+        first_decision = {**GUEST, 'case_id': CASE['case_id']}
+        malformed = {**GUEST, 'case_id': second['case_id'], 'related': 'true'}
+        second_decision = {**GUEST, 'case_id': second['case_id']}
+        with TemporaryDirectory() as home, patch.dict('os.environ', {'OPENAI_API_KEY': 'test'}), \
+                patch('pipeline.ai_quotes.DATA', Path(home)), patch('pipeline.ai_quotes.requests.post',
+                    side_effect=[response([first_decision, malformed]), response([second_decision])]) as post:
+            found = recover_model_results('openai', [CASE, second], time.monotonic() + 30)
+            self.assertEqual(found, {d['case_id']: d for d in (first_decision, second_decision)})
+            sent = [json.loads(call.kwargs['json']['input']) for call in post.call_args_list]
+            self.assertEqual(sent, [[CASE, second], [second]])
+            ledger = load(Path(home) / 'processed/ai_usage.json')
+            self.assertEqual([entry['state'] for entry in ledger], ['invalid_result', 'completed'])
+            self.assertEqual([entry['http_status'] for entry in ledger], [200, 200])
+            self.assertTrue(all(entry['actual_usd'] > 0 for entry in ledger))
+            self.assertNotIn(TEXT, json.dumps(ledger, ensure_ascii=False))
+
+    def test_budget_or_http_error_does_not_retry_and_bad_results_are_bounded(self):
+        with patch('pipeline.ai_quotes.call_model', side_effect=ValueError('openai HTTP 429')) as model:
+            self.assertEqual(recover_model_results('openai', [CASE], time.monotonic() + 30), {})
+            self.assertEqual(model.call_count, 1)
+        with patch('pipeline.ai_quotes.call_model', side_effect=IncompleteModelResult()) as model:
+            self.assertEqual(recover_model_results('openai', [CASE], time.monotonic() + 30), {})
+            self.assertEqual(model.call_count, 2)
+
+    def test_partial_pairs_preserve_pending_proofs_and_skip_completed_occurrences(self):
+        row = article('weekly', '이출연 유튜브 정치 현장 방송 출연')
+        extra = '청년 정책에 관한 공개 설명도 이번에 마련합니다'
+        body = BODY + f' 이출연은 “{extra}”라고 밝혔다.'
+        source = {'body': body, 'sha256': hashlib.sha256(body.encode()).hexdigest()}
+        attempted = []
+
+        def answer(provider, cases, **options):
+            requested = [case['quote_text'] for case in cases]
+            attempted.append((provider, requested))
+            rows = [{**GUEST, 'case_id': case['case_id']} for case in cases]
+            if len(attempted) == 2:
+                raise IncompleteModelResult(rows[:1])
+            if len(attempted) == 3:
+                raise ValueError('openai HTTP 503')
+            return rows
+
+        with TemporaryDirectory() as home, patch.dict('os.environ', {
+            'OPENAI_API_KEY': 'test', 'GEMINI_API_KEY': 'test', 'POLITUBE_AI_LIVE_ENABLED': 'true',
+        }), patch('pipeline.ai_quotes.DATA', Path(home)), patch('pipeline.ai_quotes.channels', return_value=[CHANNEL]), \
+                patch('pipeline.ai_quotes.now', return_value='2026-12-06T10:00:00+09:00') as now, \
+                patch('pipeline.ai_quotes.fetch_body', return_value=source), \
+                patch('pipeline.ai_quotes.call_model', side_effect=answer), patch('pipeline.ai_quotes.status'):
+            root = Path(home)
+            cache_path = root / 'processed/ai_quote_cache.json'
+            save(root / 'raw/articles.json', [row])
+            save(root / 'review/ai_quote_evaluation.json', {'extractor_version': VERSION, 'automatic_publication_enabled': True})
+            save(root / 'review/phase4_holdout_results.json', {'reviewable_articles': 80})
+            run(limit=1, source_limit=1, archive_limit=0)
+            partial = load(cache_path)[row['id']]
+            self.assertEqual(partial['state'], 'partial_complete')
+            self.assertEqual(len(partial['pending_promotion_hashes']), 1)
+            self.assertEqual(len(partial['reviewed_case_ids']), 1)
+            self.assertEqual(load(root / 'review/quotes.json'), [])
+            # An editor resolved the earlier hold. Reviewing a later quote must
+            # preserve the earlier comparison without recreating its pending item.
+            first_hash = partial['pending_promotion_hashes'][0]
+            partial['pending_promotion_hashes'] = []
+            save(cache_path, {row['id']: partial})
+            now.return_value = '2026-12-08T10:00:00+09:00'
+            run(limit=1, source_limit=1, archive_limit=0)
+            finished = load(cache_path)[row['id']]
+            self.assertEqual(finished['state'], 'complete')
+            self.assertEqual(len(finished['reviewed_case_ids']), 2)
+            self.assertIn(first_hash, finished['reviewed_candidate_hashes'])
+            self.assertNotIn(first_hash, finished['pending_promotion_hashes'])
+            self.assertEqual(attempted, [
+                ('gemini', [TEXT, extra]), ('openai', [TEXT, extra]), ('openai', [extra]),
+                ('gemini', [extra]), ('openai', [extra]),
+            ])
 
     def test_source_offsets_supply_literal_evidence(self):
         decision = ground_decision(CASE, GUEST, BODY, [CHANNEL])

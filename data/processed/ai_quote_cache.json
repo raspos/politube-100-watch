@@ -1226,10 +1226,7 @@
       "fdff53931e850c2d75a16670",
       "ff2c9b4586e42579cd52e6f2"
     ],
-    "pending_promotion_hashes": [
-      "490f578abbfe476954eb2a39",
-      "f6450f9d72ce02d9b350f6fc"
-    ]
+    "pending_promotion_hashes": []
   },
   "f924008c87c4c52b19c93c96": {
     "day": "2026-12-07",
@@ -1283,5 +1280,56 @@
       "f5684b43d00a94de904f9042"
     ],
     "pending_promotion_hashes": []
+  },
+  "0400ee89f1e965ff4842aaf0": {
+    "extractor_version": "literal-news-quote-v3",
+    "day": "2026-12-07",
+    "original_body_sha256": "533caf44dc329ad16bd6cf542b2c9558025150c0a2ffd0b686847c698334c2e7",
+    "article_fingerprint": "7f9009ad4b03fea1e87bf81f",
+    "lane": "historical",
+    "body_candidate_hashes": [
+      "0fcdc54c2633f440161ff649",
+      "113cafc9ca52e965c6a62957",
+      "367c88f4b98ccb2cfc1e6eb4",
+      "377cf37a39c1db2029384644",
+      "421c8551d32e554634afd0d1",
+      "4421d76e66cf9c1cdeb3aae3",
+      "8bacd8ed36b54682227875f5",
+      "bdde8f27ab844a2171746292"
+    ],
+    "reviewed_candidate_hashes": [
+      "113cafc9ca52e965c6a62957"
+    ],
+    "reviewed_case_ids": [
+      "e83d7aa95b3bd48834f18ec7"
+    ],
+    "pending_promotion_hashes": [],
+    "state": "partial_complete"
+  },
+  "ffa0984a2024a2b2994b17f6": {
+    "extractor_version": "literal-news-quote-v3",
+    "day": "2026-12-07",
+    "original_body_sha256": "6263a5749c865a09b946c4991cb53855323273798903017d6f66458078b42d26",
+    "article_fingerprint": "ad5f6cb642ab45ac7997b96a",
+    "lane": "historical",
+    "body_candidate_hashes": [
+      "0300a16bee1ef731c560ef97",
+      "2086222b25c670b4adb8047b",
+      "26bbab90985b822925805a8b",
+      "29301f4ee74b98e00de7c26f",
+      "362b2a6bd5f5ad898eca6053",
+      "49ffa2962c9e35dd21f3bfc4",
+      "5cc22419ee639496d0146fee",
+      "828171bba0e63c710f756537",
+      "c70025b7c20b03548aa9aae8"
+    ],
+    "reviewed_candidate_hashes": [
+      "26bbab90985b822925805a8b"
+    ],
+    "reviewed_case_ids": [
+      "aba5f407664b0cbeae1d2a39"
+    ],
+    "pending_promotion_hashes": [],
+    "state": "partial_complete"
   }
 }

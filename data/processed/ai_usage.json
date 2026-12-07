@@ -1042,5 +1042,57 @@
     "state": "completed",
     "input_tokens": 15416,
     "output_tokens": 3709
+  },
+  {
+    "at": "2026-12-07T14:36:29+09:00",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "purpose": "archival_source_review",
+    "cases": 1,
+    "reserved_usd": 0.00488,
+    "actual_usd": 0.0008877000000000001,
+    "state": "completed",
+    "http_status": 200,
+    "input_tokens": 1084,
+    "output_tokens": 225
+  },
+  {
+    "at": "2026-12-07T14:36:30+09:00",
+    "provider": "openai",
+    "model": "gpt-5.4-nano",
+    "purpose": "archival_source_review",
+    "cases": 1,
+    "reserved_usd": 0.00267,
+    "actual_usd": 0.00057965,
+    "state": "completed",
+    "http_status": 200,
+    "input_tokens": 1217,
+    "output_tokens": 269
+  },
+  {
+    "at": "2026-12-07T14:36:36+09:00",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "purpose": "archival_source_review",
+    "cases": 1,
+    "reserved_usd": 0.004883,
+    "actual_usd": 0.001265,
+    "state": "completed",
+    "http_status": 200,
+    "input_tokens": 1025,
+    "output_tokens": 383
+  },
+  {
+    "at": "2026-12-07T14:36:38+09:00",
+    "provider": "openai",
+    "model": "gpt-5.4-nano",
+    "purpose": "archival_source_review",
+    "cases": 1,
+    "reserved_usd": 0.002672,
+    "actual_usd": 0.00061425,
+    "state": "completed",
+    "http_status": 200,
+    "input_tokens": 1190,
+    "output_tokens": 301
   }
 ]

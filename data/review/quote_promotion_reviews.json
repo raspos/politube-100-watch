@@ -1,0 +1,32 @@
+[
+  {
+    "article_id": "649b38db56e9f1f7da20f062",
+    "candidate_hash": "490f578abbfe476954eb2a39",
+    "source_url": "https://www.joseilbo.com/news/news_read.php?uid=581170&class=32&grp=",
+    "original_body_sha256": "09110359741a2a9b2f80584ae966c989bec10bda570fc1cee4393fa84e1c7b85",
+    "decision": "archive_only",
+    "reason": "방송 중 맥락을 잇는 짧은 반응이다. 이어지는 구체적 발언을 공개 인용으로 선택했다.",
+    "reviewed_by": "codex/additional-original-source-review",
+    "reviewed_at": "2026-12-07T14:30:27+09:00"
+  },
+  {
+    "article_id": "649b38db56e9f1f7da20f062",
+    "candidate_hash": "f6450f9d72ce02d9b350f6fc",
+    "source_url": "https://www.joseilbo.com/news/news_read.php?uid=581170&class=32&grp=",
+    "original_body_sha256": "09110359741a2a9b2f80584ae966c989bec10bda570fc1cee4393fa84e1c7b85",
+    "decision": "approve",
+    "reason": "기사에서 해당 채널 출연을 직접 명시하고, 다음 문장에서 같은 발언자의 연속 발언으로 인용했다.",
+    "reviewed_by": "codex/additional-original-source-review",
+    "reviewed_at": "2026-12-07T14:30:27+09:00"
+  },
+  {
+    "article_id": "ffa0984a2024a2b2994b17f6",
+    "candidate_hash": "26bbab90985b822925805a8b",
+    "source_url": "https://www.joseilbo.com/news/news_read.php?uid=532080&class=33&grp=",
+    "original_body_sha256": "6263a5749c865a09b946c4991cb53855323273798903017d6f66458078b42d26",
+    "decision": "approve",
+    "reason": "원문은 김갑수 평론가의 팟빵 매불쇼 출연을 직접 명시하고, 같은 평론가의 이어지는 발언으로 해당 문장을 인용한다. 보도 후단의 다른 사람 메시지는 제외했다.",
+    "reviewed_by": "codex/additional-original-source-review",
+    "reviewed_at": "2026-12-07T14:36:42+09:00"
+  }
+]

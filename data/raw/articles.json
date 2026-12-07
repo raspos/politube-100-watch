@@ -56445,11 +56445,13 @@
     "published": "2024-12-10T21:50:00+09:00",
     "press_id": "joseilbo",
     "source_name": "조세일보",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
     "candidate_channel_ids": [
       "UCMYhq9OyGI5UEz_NTAoHY7A"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-06T11:23:40+09:00",
     "candidate_matches": {
       "UCMYhq9OyGI5UEz_NTAoHY7A": {
@@ -56471,7 +56473,10 @@
         "query": "[팟빵] 최욱의 매불쇼"
       }
     ],
-    "dup_type": "같은 사건"
+    "dup_type": "같은 사건",
+    "reviewed_by": "codex/additional-original-source-review",
+    "reviewed_at": "2026-12-07T14:36:42+09:00",
+    "original_body_sha256": "6263a5749c865a09b946c4991cb53855323273798903017d6f66458078b42d26"
   },
   {
     "id": "62e551edbf4d43a0ac72a9a6",

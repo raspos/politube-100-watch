@@ -7,6 +7,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 from pipeline.ai_quotes import VERSION, article_fingerprint
+from pipeline.collect_news import merge
 from pipeline.common import digest, load, save
 from pipeline.news_volume_scope import SELECTION_ID
 from pipeline.quotes import candidate_inventory, extract, run
@@ -71,11 +72,38 @@ class QuoteInventoryTests(unittest.TestCase):
         ]
         self.assertEqual(list(assignments.values()), expected)
         self.assertEqual(totals["states"], dict.fromkeys(expected, 1))
+        self.assertEqual(totals["exclusions"], {"duplicate_source": 1, "unusable_source_url": 0})
         self.assertEqual(totals["pending"], 5)
         self.assertEqual(totals["total_candidates"], 7)
         self.assertEqual(totals["archive_published"], 1)
         self.assertNotIn(LITERAL, json.dumps(totals, ensure_ascii=False))
         self.assertNotIn(digest(LITERAL), json.dumps(totals))
+
+    def test_same_host_https_repair_recovers_candidate_without_changing_dedup(self):
+        canonical = candidate_article("canonical")
+        duplicate = candidate_article("duplicate")
+        pending = article(
+            "recoverable", title="발표 “이전 주소를 복구해 확인할 직접 인용문입니다”",
+            source_url="http://www.yna.co.kr/view/recoverable", verification_status="pending",
+        )
+        before = merge([], [canonical, duplicate, pending])
+
+        def inventory(records):
+            candidates = [case for item in records for case in extract(item)]
+            return candidate_inventory(candidates, records, [], HOSTS, {})[1]
+
+        baseline = inventory(before)
+        duplicate_links = {item["id"]: item.get("dup_of") for item in before}
+        https_source = {**pending, "source_url": "https://www.yna.co.kr/view/recoverable"}
+        after = merge(before, [https_source])
+        repaired = inventory(after)
+
+        self.assertEqual(duplicate_links, {item["id"]: item.get("dup_of") for item in after})
+        self.assertEqual(baseline["total_candidates"], repaired["total_candidates"])
+        self.assertEqual(baseline["exclusions"], {"duplicate_source": 1, "unusable_source_url": 1})
+        self.assertEqual(repaired["exclusions"], {"duplicate_source": 1, "unusable_source_url": 0})
+        self.assertEqual(repaired["pending"], baseline["pending"] + 1)
+        self.assertEqual(repaired["states"]["duplicate_noncanonical_source"], 1)
 
     def test_unrelated_articles_and_stale_cache_do_not_supply_evidence(self):
         evidence = candidate_article("evidence")

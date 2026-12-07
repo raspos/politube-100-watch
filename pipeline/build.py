@@ -154,6 +154,13 @@ def build():
     payload['quote_evaluation']=load(DATA/'review/ai_quote_evaluation.json',{'sample_size':0,'automatic_publication_enabled':False})
     payload['quote_holdout']=load(DATA/'review/phase4_holdout_results.json')
     payload['quote_auto_publication']=automatic_publication_allowed(payload['quote_holdout'])
+    promotion_reviews=load(DATA/'review/quote_promotion_reviews.json',[])
+    promotion_cache=load(DATA/'processed/ai_quote_cache.json',{})
+    payload['quote_publication_review']={
+        'awaiting':sum(len(row.get('pending_promotion_hashes',[])) for row in promotion_cache.values() if isinstance(row,dict)),
+        'approved':sum(row.get('decision')=='approve' for row in promotion_reviews),
+        'not_published':sum(row.get('decision')=='archive_only' for row in promotion_reviews),
+    }
     payload['quote_backlog']=load(DATA/'processed/quote_review_counts.json',{})
     payload['quote_operations']=load(DATA/'processed/quote_operations.json',[])[-30:]
     payload['weekly']=weekly_report(master,snapshots,ledger,scope,articles,quotes,date,youtube_enabled=aggregate and derived)
@@ -185,6 +192,7 @@ def build():
             'verified_articles':len(valid_articles),'verified_quotes':len(quotes),'pending_articles':payload['pending_articles'],
             'quote_backlog':payload['quote_backlog'],'quote_holdout':payload['quote_holdout'],
             'quote_auto_publication':payload['quote_auto_publication'],
+            'quote_publication_review':payload['quote_publication_review'],
             'quote_operations':payload['quote_operations'],
             'archive_quotes':{'count':sum(q.get('collection_lane')=='historical' for q in quotes),
                               'start':min((q['published_at'] for q in quotes if q.get('collection_lane')=='historical'),default=None),
