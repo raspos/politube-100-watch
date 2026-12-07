@@ -361,6 +361,10 @@ def automatic_publication_allowed(holdout):
         (consensus.get(key,{}).get('rate') or 0)>=threshold for key,threshold in thresholds.items())
 
 
+def publication_mode_allows_automatic(data=DATA):
+    return load(data/'config.json',{}).get('quote_publication_mode')!='operator_review'
+
+
 def run(limit=4, source_limit=8, archive_limit=1):
     if os.getenv('POLITUBE_AI_LIVE_ENABLED') != 'true':
         status('ai_quotes','waiting','자동 모델 검증 연결 대기 · 확인된 인용 유지')
@@ -370,7 +374,7 @@ def run(limit=4, source_limit=8, archive_limit=1):
     evaluation=load(DATA/'review/ai_quote_evaluation.json',{})
     if not evaluation.get('automatic_publication_enabled') or evaluation.get('extractor_version')!=VERSION:
         status('ai_quotes','waiting','100건 이상 원문 평가와 정확도 기준 검증 대기');return
-    automatic = automatic_publication_allowed(load(DATA/'review/phase4_holdout_results.json'))
+    automatic = publication_mode_allows_automatic(DATA) and automatic_publication_allowed(load(DATA/'review/phase4_holdout_results.json'))
     master=channels();articles=load(DATA/'raw/articles.json',[]);quotes=load(DATA/'review/quotes.json',[])
     cache=load(DATA/'processed/ai_quote_cache.json',{})
     processed=accepted=attempts=0

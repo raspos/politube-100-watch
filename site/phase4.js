@@ -73,6 +73,8 @@ export function newsHealth({news_volume: volume}) {
   if (!health) return '';
   const latest = health.original_access_latest ?? {};
   const cohort = health.cohort ?? {};
+  const collected = health.collection_coverage ?? {};
+  const reviewed = health.review_coverage ?? {};
   const labels = {normal:'정상', missing:'미관측', collection_failed:'수집 실패', review_pending:'검토 대기'};
   const scopeFields = {
     query_limit:'검색 결과 한도', query_plan_sha256:'검색어 구성', registry_sha256:'언론사 구성',
@@ -89,6 +91,8 @@ export function newsHealth({news_volume: volume}) {
     ['활성 표본', cohort.id ? `${cohort.id.slice(0,8)} · ${cohort.first_sample_date ?? '첫 수집 대기'}` : 'N/A'],
     ['검토 대기', unit(health.pending_articles,'건')],
     ['원문 접근 대기', unit(health.pending_original_access,'건')],
+    ['최근 7일 수집 성공', num(collected.successful_days)+' / '+num(collected.window_days)+'일'],
+    ['최근 7일 원문 검토', num(reviewed.resolved_candidates)+' / '+num(reviewed.candidates)+'건'],
     ['최근 원문 접근 실패율', unit(latest.failure_rate == null ? null : latest.failure_rate * 100,'%') + ' · ' + unit(latest.requests,'회')],
     ['대상 채널 / 매체', unit(cohort.channel_count,'개') + ' / ' + unit(cohort.outlet_count,'곳')],
     ['검색어 수 / 결과 한도', unit(cohort.query_count,'개') + ' / ' + unit(cohort.query_limit,'건')],

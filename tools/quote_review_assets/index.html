@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>비공개 발언 검수 · 폴리튜브100 WATCH</title>
+  <link rel="stylesheet" href="review.css">
+  <script src="review.js" defer></script>
+</head>
+<body>
+  <a href="#workbench" class="skip">검수 항목으로</a>
+  <header class="top"><strong>databrew</strong><span>WATCHDOG SERIES</span><span>폴리튜브100 WATCH</span></header>
+  <main id="workbench">
+    <div class="heading"><div><h1>비공개 발언 검수</h1><p id="reviewer"></p></div>
+      <button id="export" type="button" disabled>적용 파일 만들기</button></div>
+    <p class="status" id="status" role="status" aria-live="polite"></p>
+    <div class="layout">
+      <aside aria-label="대기 후보">
+        <label class="queue-controls">대기 후보
+          <select id="queue-filter" aria-label="검수 대기열 필터">
+            <option value="all">전체</option><option value="unreviewed">미검토</option><option value="approve">승인</option>
+            <option value="archive_only">제외</option><option value="hold">보류</option>
+          </select>
+        </label>
+        <div id="queue"></div>
+      </aside>
+      <section id="item" hidden>
+        <header class="candidate-head"><div>
+          <h2 id="item-title"></h2><div class="metadata"><span id="item-meta"></span><a id="source" target="_blank" rel="noopener noreferrer">기사 원문</a></div>
+        </div>
+        <div class="step-controls"><button id="previous" type="button" aria-label="이전 후보" aria-keyshortcuts="K">이전</button>
+          <button id="next" type="button" aria-label="다음 후보" aria-keyshortcuts="J">다음</button></div>
+        </header>
+        <p class="notice" id="missing-source" hidden>같은 해시의 원문 자료가 필요합니다. 검수 도구를 종료하고 <kbd>--prepare 8</kbd> 옵션으로 다시 실행하세요.</p>
+        <blockquote id="literal"></blockquote>
+        <div class="model-grid" aria-label="모델 검증 기록">
+          <div><strong>Gemini</strong><span id="gemini"></span></div>
+          <div><strong>OpenAI</strong><span id="openai"></span></div>
+          <div><strong>불일치 사유</strong><span id="disagreement"></span></div>
+        </div>
+        <section id="proof">
+          <div class="section-head"><h3>기사 원문 근거</h3><select id="occurrence" aria-label="인용 등장 위치" hidden></select></div>
+          <pre id="source-context" tabindex="0" aria-label="주변 원문. 근거를 선택한 뒤 근거 복사 버튼을 누르세요."></pre>
+          <div class="copy-controls">
+            <button type="button" data-copy="evidence_excerpt">선택 → 발언 근거</button>
+            <button type="button" data-copy="venue_evidence">선택 → 장소 근거</button>
+            <button type="button" data-copy="context_proof">선택 → 맥락 근거</button>
+            <button type="button" data-copy="date_evidence">선택 → 날짜 근거</button>
+          </div>
+        </section>
+        <form id="form">
+          <div class="fields">
+            <label>발언자<input name="speaker_name" maxlength="80" autocomplete="off"></label>
+            <label>역할<select name="speaker_role">
+              <option value="">선택</option><option value="host">진행자</option><option value="guest">출연자</option>
+            </select></label>
+            <label>채널<select name="channel_id"></select></label>
+            <label>주제<input name="topic" maxlength="60" autocomplete="off"></label>
+            <label>확인 발언일<input name="spoken_date" type="date"></label>
+          </div>
+          <div class="evidence">
+            <label>발언자·직인용 원문<textarea name="evidence_excerpt" maxlength="650" rows="3"></textarea></label>
+            <label>발언 장소 근거<textarea name="venue_evidence" maxlength="650" rows="3" placeholder="등록 채널 방송과 발언자가 함께 나오는 대목"></textarea></label>
+            <label>발언 맥락 원문<textarea name="context_proof" maxlength="650" rows="2" placeholder="직접 발언 맥락을 확인할 수 있는 원문"></textarea></label>
+            <label>날짜 근거<textarea name="date_evidence" maxlength="650" rows="2" placeholder="발언일을 입력했다면 원문 날짜와 방송 단서 필요"></textarea></label>
+            <label>발언 맥락 요약<textarea name="context_summary" maxlength="160" rows="2" placeholder="선택 · 공개 화면에 표시"></textarea></label>
+          </div>
+          <label>검토 사유<textarea name="reason" maxlength="250" rows="2" placeholder="승인·제외 때 필수 · 적용 기록에 남습니다"></textarea></label>
+          <fieldset class="approval-checks"><legend>승인 확인</legend>
+            <label><input name="confirm_broadcast" type="checkbox"> 등록 채널의 해당 방송에서 나온 발언임을 확인했습니다.</label>
+            <label><input name="confirm_direct_original" type="checkbox"> 발언자 본인의 직접 발언이며 다른 사람의 말을 전달한 인용이 아님을 확인했습니다.</label>
+          </fieldset>
+          <p id="channel-hints" class="minor"></p>
+          <div class="actions">
+            <button type="button" data-action="approve" aria-keyshortcuts="A">승인 <kbd>A</kbd></button>
+            <button type="button" data-action="archive_only" aria-keyshortcuts="X">제외 <kbd>X</kbd></button>
+            <button type="button" data-action="hold" aria-keyshortcuts="H">보류 <kbd>H</kbd></button>
+            <label class="shortcut-control"><input id="shortcuts" type="checkbox" checked> 단축키 <small>J 다음 · K 이전</small></label>
+          </div>
+        </form>
+      </section>
+      <section id="empty"><h2>대기열</h2><p id="empty-message">검수 대기열을 읽는 중입니다.</p></section>
+    </div>
+    <section id="apply-guide" hidden>
+      <h2>별도 적용</h2>
+      <p id="apply-count"></p>
+      <code id="apply-command"></code>
+    </section>
+  </main>
+</body>
+</html>

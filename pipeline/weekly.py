@@ -5,7 +5,7 @@ from datetime import date, datetime, timedelta
 
 from .common import day, safe_url, save
 from .metrics import offset, window_dates
-from .phase3_metrics import EXPECTED_CHANNELS, GROUPS, article_topics, keywords, matches_keyword
+from .phase3_metrics import EXPECTED_CHANNELS, GROUPS, article_topics, keywords, matches_keyword, scoped_news_days
 
 API_SOURCE = "youtube_data_api_v3"
 GROUP_LABELS = {"progressive": "진보", "conservative": "보수", "unclassified": "분류 유보"}
@@ -71,8 +71,8 @@ def ranked(members, values, *, limit=10, ascending=False, nonzero=False):
 def weekly_media(ledger, scope, records, members, start, end):
     days = window_dates(start, end)
     journal = {
-        row["date"]: row for row in ledger
-        if row["date"] in days and row.get("cohort_id") == scope
+        date: row for date, row in scoped_news_days(ledger, scope, offset(end, 1)).items()
+        if date >= start
         and row.get("collection_ok") is True and row.get("review_complete") is True
     }
     empty = {"verified_articles": None, "top_channels": None, "issues": None}

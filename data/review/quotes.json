@@ -25,35 +25,8 @@
     "source_type": "news",
     "verification_method": "original_article_literal_and_speaker_crosscheck",
     "speech_event_id": "8724f07a3d6068b9c86756fd-이명수",
-    "speech_venue": "이명수휴먼스토리tv · 2026-08-05 방송"
-  },
-  {
-    "quote_id": "79169c3609fcf2011fe447f9",
-    "speaker_name": "이동형",
-    "speaker_role": "host",
-    "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
-    "quote_text": "하정우와 연락을 주고받거나 출마 결정, 선거운동에 관여한 적 없다",
-    "context_summary": "이동형의 반박. 이명수의 방송 발언에 관한 손해배상 소송에서 나온 입장이다.",
-    "topic": "정치 유튜브·법적 분쟁",
-    "spoken_at": null,
-    "spoken_date_verified": false,
-    "spoken_time_precision": null,
-    "published_at": "2026-12-02T15:57:00+09:00",
-    "source_name": "한국일보",
-    "source_url": "https://www.hankookilbo.com/news/article/A2026120210130004681?did=NA",
-    "related_articles": [
-      "8724f07a3d6068b9c86756fd"
-    ],
-    "evidence_article_id": "8724f07a3d6068b9c86756fd",
-    "evidence_excerpt": "이동형씨는 \"하정우와 연락을 주고받거나 출마 결정, 선거운동에 관여한 적 없다",
-    "attribution_verified": true,
-    "verification_status": "verified",
-    "reviewed_by": "databrew/source-crosscheck-2026-12-06",
-    "reviewed_at": "2026-12-06T11:04:52+09:00",
-    "source_type": "news",
-    "verification_method": "original_article_literal_and_speaker_crosscheck",
-    "speech_event_id": "8724f07a3d6068b9c86756fd-이동형",
-    "speech_venue": "기사에 인용된 소송 관련 입장 · 방송 발언 여부 미확인"
+    "speech_venue": "이명수휴먼스토리tv · 2026-08-05 방송",
+    "phase5_original_source_checked": true
   },
   {
     "quote_id": "3c7372bb44853498e9d44966",
@@ -81,7 +54,8 @@
     "source_type": "news",
     "verification_method": "original_article_literal_and_speaker_alias_crosscheck",
     "speech_event_id": "24f05d1de0d2f2fce5a6c7a5-김세의",
-    "speech_venue": "가로세로연구소 · 2026-12-03 방송"
+    "speech_venue": "가로세로연구소 · 2026-12-03 방송",
+    "phase5_original_source_checked": true
   },
   {
     "quote_id": "a03a11f0e21176cc08075cf5",
@@ -111,7 +85,8 @@
     "verification_method": "two_model_consensus_literal_original",
     "original_body_sha256": "79b8136b91c007675daeb8f8bf75d567bcc57f0657ddd25b0b99e36c58a89b35",
     "speech_event_id": null,
-    "speech_venue": "방송 출연 원문 대조"
+    "speech_venue": "방송 출연 원문 대조",
+    "phase5_original_source_checked": true
   },
   {
     "quote_id": "70b6dde792a6f37cfba5b135",
@@ -141,37 +116,8 @@
     "verification_method": "two_model_consensus_literal_original",
     "original_body_sha256": "2b1d33f8de6011e5dbdeec9b26dcfc0bb1daa76fa0ab915c0ee783c1a4fe1409",
     "speech_event_id": null,
-    "speech_venue": "방송 출연 원문 대조"
-  },
-  {
-    "quote_id": "f6b90707aeacc0b558d938eb",
-    "speaker_name": "우원식",
-    "speaker_role": "guest",
-    "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
-    "quote_text": "민주당의 내부적인 갈등을 최대한 빨리 끝내야 한다",
-    "context_summary": "우원식 의원이 유튜브 방송에 출연해 민주당 내부 갈등의 조속한 종식을 촉구했다.",
-    "topic": "민주당 내부 갈등",
-    "spoken_at": null,
-    "spoken_date_verified": false,
-    "published_at": "2026-12-03T10:08:00+09:00",
-    "source_name": "뉴시스",
-    "source_url": "https://www.newsis.com/view/NISX20261203_0003893804",
-    "related_articles": [
-      "da4ec3b7bc20915939ef7ce4"
-    ],
-    "evidence_article_id": "da4ec3b7bc20915939ef7ce4",
-    "speaker_evidence_sha256": "0365d63eccc77be7a529a781f1c4d261e23e304602e6e68bad5fdb8a3244df6e",
-    "venue_evidence_sha256": "bba18d37e67316c31e2f52c7983c76b72d8f2c8330408b9b743edcd922246ff2",
-    "venue_verified": true,
-    "attribution_verified": true,
-    "verification_status": "verified",
-    "reviewed_by": "codex/original-context-review",
-    "reviewed_at": "2026-12-06T20:44:51+09:00",
-    "source_type": "news",
-    "verification_method": "two_model_consensus_literal_original",
-    "original_body_sha256": "04af6fc848e801ef58dd57636c0a1f3dd11e85393616eee2f1a1ea5bf8aebfb5",
-    "speech_event_id": null,
-    "speech_venue": "방송 출연 원문 대조"
+    "speech_venue": "방송 출연 원문 대조",
+    "phase5_original_source_checked": true
   },
   {
     "quote_id": "4434204c472ae5c3ea9e3fad",
@@ -201,7 +147,8 @@
     "verification_method": "two_model_consensus_literal_original",
     "original_body_sha256": "04af6fc848e801ef58dd57636c0a1f3dd11e85393616eee2f1a1ea5bf8aebfb5",
     "speech_event_id": null,
-    "speech_venue": "방송 출연 원문 대조"
+    "speech_venue": "방송 출연 원문 대조",
+    "phase5_original_source_checked": true
   },
   {
     "quote_id": "51ef011938badadccc7f3c70",
@@ -231,7 +178,8 @@
     "verification_method": "two_model_consensus_literal_original",
     "original_body_sha256": "1b8d90bb6c7b91c124a85e9947aba8b6214ebc9383547246691e1eff16f03ebd",
     "speech_event_id": null,
-    "speech_venue": "기사 직접 인용 · 발언일 미확인"
+    "speech_venue": "기사 직접 인용 · 발언일 미확인",
+    "phase5_original_source_checked": true
   },
   {
     "quote_id": "ededc7a616a31c8a43cfd1c7",
@@ -261,7 +209,8 @@
     "verification_method": "two_model_consensus_literal_original",
     "original_body_sha256": "1b8d90bb6c7b91c124a85e9947aba8b6214ebc9383547246691e1eff16f03ebd",
     "speech_event_id": null,
-    "speech_venue": "기사 직접 인용 · 발언일 미확인"
+    "speech_venue": "기사 직접 인용 · 발언일 미확인",
+    "phase5_original_source_checked": true
   },
   {
     "quote_id": "91509fe30a163d310936192e",
@@ -277,7 +226,8 @@
     "source_name": "뉴시스",
     "source_url": "https://www.newsis.com/view/NISX20261204_0003895483",
     "related_articles": [
-      "58c21490db2e126a4caee283"
+      "58c21490db2e126a4caee283",
+      "61a26621f3db16c54b3c4908"
     ],
     "evidence_article_id": "58c21490db2e126a4caee283",
     "speaker_evidence_sha256": "f962efebc7f49f6073454b2dfa524ab66c6f9a71244f9492d97c4a65f660db1c",
@@ -291,7 +241,8 @@
     "verification_method": "two_model_consensus_literal_original",
     "original_body_sha256": "a1b3b0d83a8095872c56cb24081aeded658e587fc288db0cbb97613e52b1d7a7",
     "speech_event_id": null,
-    "speech_venue": "방송 출연 원문 대조"
+    "speech_venue": "방송 출연 원문 대조",
+    "phase5_original_source_checked": true
   },
   {
     "quote_id": "0ce1af51bdf59fce687f49a3",
@@ -321,7 +272,8 @@
     "verification_method": "two_model_consensus_literal_original",
     "original_body_sha256": "a1b3b0d83a8095872c56cb24081aeded658e587fc288db0cbb97613e52b1d7a7",
     "speech_event_id": null,
-    "speech_venue": "방송 출연 원문 대조"
+    "speech_venue": "방송 출연 원문 대조",
+    "phase5_original_source_checked": true
   },
   {
     "quote_id": "686780119f6993760d342f31",
@@ -351,7 +303,8 @@
     "verification_method": "two_model_consensus_literal_original",
     "original_body_sha256": "a1b3b0d83a8095872c56cb24081aeded658e587fc288db0cbb97613e52b1d7a7",
     "speech_event_id": null,
-    "speech_venue": "방송 출연 원문 대조"
+    "speech_venue": "방송 출연 원문 대조",
+    "phase5_original_source_checked": true
   },
   {
     "quote_id": "4fbd6c066549abb29e930e0d",
@@ -381,7 +334,8 @@
     "verification_method": "two_model_consensus_literal_original",
     "original_body_sha256": "974b4ba86d747ae7774e1f30e9bdd120ab863344ae9126da11de3a996672afd5",
     "speech_event_id": null,
-    "speech_venue": "방송 출연 원문 대조"
+    "speech_venue": "방송 출연 원문 대조",
+    "phase5_original_source_checked": true
   },
   {
     "quote_id": "93c567a6b61c452604152a10",
@@ -411,7 +365,8 @@
     "verification_method": "two_model_consensus_literal_original",
     "original_body_sha256": "974b4ba86d747ae7774e1f30e9bdd120ab863344ae9126da11de3a996672afd5",
     "speech_event_id": null,
-    "speech_venue": "방송 출연 원문 대조"
+    "speech_venue": "방송 출연 원문 대조",
+    "phase5_original_source_checked": true
   },
   {
     "quote_id": "b408d723a73892e86028a44e",
@@ -478,7 +433,8 @@
         "verified_at": "2026-12-06T22:59:40+09:00",
         "verification_method": "same_broadcast_original_quote_review"
       }
-    ]
+    ],
+    "phase5_original_source_checked": true
   },
   {
     "quote_id": "1764d471d2f575724faaddb6",
@@ -508,7 +464,8 @@
     "verification_method": "two_model_consensus_literal_original",
     "original_body_sha256": "1413a9b981576b433c5b1e275c90c13d438f4ddcd49c4a2164135dd344b66db9",
     "speech_event_id": null,
-    "speech_venue": "기사 직접 인용 · 발언일 미확인"
+    "speech_venue": "기사 직접 인용 · 발언일 미확인",
+    "phase5_original_source_checked": true
   },
   {
     "quote_id": "51f0e29cdac01f7446b9b686",
@@ -538,7 +495,8 @@
     "verification_method": "two_model_consensus_literal_original",
     "original_body_sha256": "1413a9b981576b433c5b1e275c90c13d438f4ddcd49c4a2164135dd344b66db9",
     "speech_event_id": null,
-    "speech_venue": "기사 직접 인용 · 발언일 미확인"
+    "speech_venue": "기사 직접 인용 · 발언일 미확인",
+    "phase5_original_source_checked": true
   },
   {
     "quote_id": "2faf29e9718913c7742a2de3",
@@ -568,7 +526,8 @@
     "verification_method": "two_model_consensus_literal_original",
     "original_body_sha256": "1413a9b981576b433c5b1e275c90c13d438f4ddcd49c4a2164135dd344b66db9",
     "speech_event_id": null,
-    "speech_venue": "기사 직접 인용 · 발언일 미확인"
+    "speech_venue": "기사 직접 인용 · 발언일 미확인",
+    "phase5_original_source_checked": true
   },
   {
     "quote_id": "59a936b09aad27dd4f75af14",
@@ -621,7 +580,8 @@
         "verified_at": "2026-12-06T22:59:40+09:00",
         "verification_method": "same_broadcast_original_quote_review"
       }
-    ]
+    ],
+    "phase5_original_source_checked": true
   },
   {
     "quote_id": "177db2e4f21214e4aadacb30",
@@ -652,7 +612,8 @@
     "verification_method": "two_model_consensus_literal_original",
     "original_body_sha256": "43751c247320583af06c2d97d195bfea25ccade4ecf5f88370296334d6845683",
     "speech_event_id": null,
-    "speech_venue": "방송 출연 원문 대조"
+    "speech_venue": "방송 출연 원문 대조",
+    "phase5_original_source_checked": true
   },
   {
     "quote_id": "90f189b4659d2987ddd11449",
@@ -683,40 +644,8 @@
     "verification_method": "two_model_consensus_literal_original",
     "original_body_sha256": "43751c247320583af06c2d97d195bfea25ccade4ecf5f88370296334d6845683",
     "speech_event_id": null,
-    "speech_venue": "방송 출연 원문 대조"
-  },
-  {
-    "quote_id": "9bc0318c1094086e2f84d38a",
-    "speaker_name": "이규연",
-    "speaker_role": "guest",
-    "channel_id": "UCnj0yVadEmXKcUN5ztUY4uw",
-    "quote_text": "'일본의 잃어버린 30년의 모양새로 우리가 가는 것 같다, 부동산 때문에 나라가 휘청거리면서 뒤로 갈 수 있는 것 아니냐'고 걱정하시는 것을 들었다",
-    "context_summary": "이규연 청와대 홍보소통수석이 정어리TV에 출연해 이재명 대통령의 부동산 망국론 우려 발언을 전했다.",
-    "topic": "다주택자 양도세 중과 유예 종료 방침",
-    "spoken_at": null,
-    "spoken_time_precision": null,
-    "spoken_date_verified": false,
-    "published_at": "2026-01-26T16:27:00+09:00",
-    "source_name": "연합뉴스",
-    "source_url": "https://www.yna.co.kr/view/AKR20260126121300001?input=1195m",
-    "related_articles": [
-      "8e867df06bf3b3f48353f911"
-    ],
-    "evidence_article_id": "8e867df06bf3b3f48353f911",
-    "speaker_evidence_sha256": "028680abd6363afcf437fc164784bf04d98fa9911025846b7b0f480b6075aacf",
-    "venue_evidence_sha256": "028680abd6363afcf437fc164784bf04d98fa9911025846b7b0f480b6075aacf",
-    "venue_verified": true,
-    "attribution_verified": true,
-    "verification_status": "verified",
-    "reviewed_by": "pipeline/literal-news-quote-v3",
-    "reviewed_at": "2026-12-07T00:40:39+09:00",
-    "source_type": "news",
-    "verification_method": "two_model_consensus_literal_original",
-    "original_body_sha256": "a22a6474659ec5e5600384c648f9d8fec4c9c81cdbdb013c1a4ccbd9f251d0af",
-    "speech_event_id": null,
     "speech_venue": "방송 출연 원문 대조",
-    "collection_lane": "historical",
-    "review_protocol": "frozen_holdout_plus_original"
+    "phase5_original_source_checked": true
   },
   {
     "quote_id": "ece485fb1a657af53bb30474",
@@ -748,7 +677,8 @@
     "original_body_sha256": "09110359741a2a9b2f80584ae966c989bec10bda570fc1cee4393fa84e1c7b85",
     "speech_event_id": null,
     "speech_venue": "방송 출연 원문 대조",
-    "review_protocol": "explicit_after_cross_model_hold"
+    "review_protocol": "explicit_after_cross_model_hold",
+    "phase5_original_source_checked": true
   },
   {
     "quote_id": "53efd5a0f609186ee21c5459",
@@ -781,6 +711,7 @@
     "speech_event_id": null,
     "speech_venue": "방송 출연 원문 대조",
     "review_protocol": "explicit_after_cross_model_hold",
-    "collection_lane": "historical"
+    "collection_lane": "historical",
+    "phase5_original_source_checked": true
   }
 ]

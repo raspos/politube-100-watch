@@ -9,7 +9,8 @@ from pipeline.news_volume_scope import SELECTION_ID
 from pipeline.verify_news import run as review_originals
 from pipeline.phase3_metrics import (
     cohort_id, enrich_rows, hhi, interval_change, issues, market, news_volume,
-    pearson, pending_volume_review, record_news_day, refresh_news_review, relations,
+    overall_cohort_id, pearson, pending_volume_review, record_news_day, refresh_news_review, relations,
+    volume_health,
 )
 from test_pipeline import CID, article, snap
 
@@ -32,8 +33,68 @@ class NewsVolumeTests(unittest.TestCase):
         cls.scope = cohort_id(cls.master, 'registry', COVERAGE)
 
     def test_scope_changes_when_verification_or_search_changes(self):
+        overall = overall_cohort_id(self.master, 'registry', COVERAGE)
         for change in ({'query_limit': 50}, {'query_plan_sha256': 'different'}, {'volume_selection': 'different'}):
             self.assertNotEqual(self.scope, cohort_id(self.master, 'registry', {**COVERAGE, **change}))
+            self.assertNotEqual(overall, overall_cohort_id(self.master, 'registry', {**COVERAGE, **change}))
+        self.assertNotEqual(overall, overall_cohort_id(self.master, 'other registry', COVERAGE))
+
+    def test_orientation_change_preserves_overall_days_without_reassigning_groups(self):
+        changed, cid = self.changed_orientation()
+        aggregate_scope = overall_cohort_id(self.master, 'registry', COVERAGE)
+        active_orientation = cohort_id(changed, 'registry', COVERAGE)
+        self.assertNotEqual(self.scope, active_orientation)
+        self.assertEqual(aggregate_scope, overall_cohort_id(changed, 'registry', COVERAGE))
+
+        original = record_news_day([], COVERAGE, self.master, 'registry', [], STAMP, set())[0]
+        legacy = {key: value for key, value in original.items()
+                  if key not in ('overall_cohort_id', 'orientation_cohort_id')}
+        # Historic days have the same raw scope, but were collected under the old labels.
+        ledger = [
+            {**legacy, 'date': offset(END, -i), 'channel_article_ids': {cid: [f'old-{i}']}}
+            for i in range(31, 1, -1)
+        ]
+        new = {**original, 'cohort_id': active_orientation, 'orientation_cohort_id': active_orientation,
+               'channel_article_ids': {cid: ['current']}}
+        ledger.append(new)
+        before = [dict(row) for row in ledger]
+        report = news_volume(ledger, aggregate_scope, changed, END, orientation_scope=active_orientation)
+        self.assertEqual(ledger, before)
+        self.assertEqual(report['normal_days'], 31)
+        self.assertEqual(report['baseline_days'], 30)
+        self.assertEqual(report['groups']['all']['days7'], 7)
+        self.assertEqual(report['groups']['all']['index7'], 100)
+        self.assertEqual(report['channels'][cid]['days7'], 7)
+        self.assertEqual(report['orientation_normal_dates'], [COLLECTION_DAY])
+        self.assertEqual(report['orientation_baseline_days'], 1)
+        self.assertIsNone(report['groups'][changed[0]['political_orientation']]['days7'])
+        self.assertIsNone(report['orientation_baseline'])
+
+    def changed_orientation(self):
+        updated = [dict(channel) for channel in self.master]
+        previous = updated[0]['political_orientation']
+        updated[0]['political_orientation'] = 'conservative' if previous != 'conservative' else 'unclassified'
+        return updated, updated[0]['channel_id']
+
+    def test_same_day_relabel_does_not_replace_first_sample(self):
+        changed, cid = self.changed_orientation()
+        source = article('frozen', COLLECTION_DAY, channel_ids=[cid], verification_status='pending')
+        later = article('late', COLLECTION_DAY, channel_ids=[cid], verification_status='pending')
+        originals = [source, later]
+        first = record_news_day([], COVERAGE, self.master, 'registry', originals, STAMP, {'frozen'})
+        rerun = record_news_day(first, COVERAGE, changed, 'registry', originals, STAMP, {'late'})
+        self.assertEqual(rerun, first)
+        self.assertEqual(rerun[0]['orientation_cohort_id'], self.scope)
+        self.assertEqual(pending_volume_review(rerun, overall_cohort_id(changed, 'registry', COVERAGE)), ['frozen'])
+        report = news_volume(
+            rerun, overall_cohort_id(changed, 'registry', COVERAGE), changed, END,
+            orientation_scope=cohort_id(changed, 'registry', COVERAGE),
+        )
+        self.assertEqual(report['baseline_days'], 0)
+        self.assertEqual(report['orientation_baseline_days'], 0)
+        health = volume_health(rerun, overall_cohort_id(changed, 'registry', COVERAGE), originals, END)
+        self.assertEqual(health['collection_coverage']['successful_days'], 1)
+        self.assertEqual(health['review_coverage'], {'resolved_candidates': 0, 'candidates': 1, 'rate': 0})
 
     def test_current_success_empty_and_stale_coverage_are_distinct(self):
         stale = record_news_day([], COVERAGE, self.master, 'registry', [], STAMP, None)[0]

@@ -119,6 +119,23 @@ class ClosedWeekTests(unittest.TestCase):
             self.assertFalse(report_path.exists())
             self.assertFalse(markdown_path.exists())
 
+    def test_weekly_news_prefers_first_overall_sample_across_orientation_changes(self):
+        cid = self.ids[0]
+        ledger = [{
+            "date": observed, "cohort_id": "group-before" if observed < END else "group-after",
+            "overall_cohort_id": SCOPE, "collection_ok": True, "review_complete": True,
+            "channel_article_ids": {cid: ["first"]} if observed == END else {},
+            "collected_at": offset(observed, 1) + "T09:17:00+09:00",
+        } for observed in window_dates(START, END)]
+        ledger.append({
+            **ledger[-1], "cohort_id": "group-most-recent", "channel_article_ids": {cid: ["later"]},
+            "collected_at": MONDAY + "T16:00:00+09:00",
+        })
+        first = article("first", END, title="비상계엄 논란")
+        report = weekly_report(self.master, self.snapshots(), ledger, SCOPE, [first], [], MONDAY)
+        self.assertEqual(report["coverage"]["news_days"], 7)
+        self.assertEqual(report["media"]["verified_articles"], 1)
+
 
 class VolumeHealthTests(unittest.TestCase):
     def test_preserves_existing_deduplication_scope_and_versions_real_changes(self):

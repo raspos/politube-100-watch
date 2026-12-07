@@ -38,7 +38,8 @@ export function volumePanel({news_volume: volume, news = {}}) {
     : '정상 수집 30일 확보 후 산출';
   const rows = Object.entries({all:'전체', ...groups}).map(([group, label]) => {
     const count = (group === 'all' ? news : news.groups?.[group])?.days7;
-    return stat(label, volume.baseline ? num(volume.groups?.[group]?.index7, 1) : quantity(count, '건'));
+    const baseline = group === 'all' ? volume.baseline : volume.orientation_baseline;
+    return stat(label, baseline ? num(volume.groups?.[group]?.index7, 1) : quantity(count, '건'));
   });
   const sample = volume.latest_sample;
   const lastSample = sample ? (
@@ -47,8 +48,8 @@ export function volumePanel({news_volume: volume, news = {}}) {
       : `최근 확인 대상 ${sample.date} · 수집 미완료`
   ) : '';
   return `<section class="section">
-    <div class="section-title"><h2>수집 뉴스언급량 지수 1.0</h2><span class="meta">정상 기준일 ${volume.baseline_days ?? 0} / 30</span></div>
-    <div class="table-note">${volume.baseline ? '최근 종료 7일 지수' : '최근 7일 · 검증 기사 검색 표본'}</div>
+    <div class="section-title"><h2>수집 뉴스언급량 지수 1.0</h2><span class="meta">정상 기준일 · 전체 ${volume.baseline_days ?? 0} / 30 · 성향 ${volume.orientation_baseline_days ?? 0} / 30</span></div>
+    <div class="table-note">${volume.baseline || volume.orientation_baseline ? '기준을 확보한 항목은 최근 종료 7일 지수 · 나머지는 검증 기사 건수' : '최근 7일 · 검증 기사 검색 표본'}</div>
     <div class="volume-grid">${rows.join('')}</div>
     ${lastSample ? `<p class="table-note">${esc(lastSample)}</p>` : ''}
     <details class="volume-method"><summary class="meta">지수 기준·수집 범위</summary>

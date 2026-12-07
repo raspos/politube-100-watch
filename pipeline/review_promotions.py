@@ -10,6 +10,7 @@ import sys
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from pipeline.ai_quotes import article_fingerprint, fetch_body, publication_budget, quote_record, report_quotes, validate_decision
 from pipeline.common import DATA, ROOT, channels, day, digest, load, now, safe_url, save
+from pipeline.quote_evidence import assess
 from pipeline.quotes import verified
 
 
@@ -32,6 +33,7 @@ def apply(decisions, source_dir, reviewer, data=DATA, master=None, stamp=None):
     if not reviewer.strip():
         raise ValueError('named reviewer required')
     stamp = stamp or now()
+    strict_mode = load(data/'config.json',{}).get('quote_publication_mode')=='operator_review'
     master = master if master is not None else channels()
     channel_hosts = {c['channel_id']: c['host_names'] for c in master}
     article_path = data/'raw/articles.json'
@@ -89,6 +91,17 @@ def apply(decisions, source_dir, reviewer, data=DATA, master=None, stamp=None):
             case={'quote_text':literal}
             if not validate_decision(case,reviewed,body,master):
                 raise ValueError('literal attribution or venue proof is missing')
+            if strict_mode:
+                if (decision.get('medium')!='tracked_broadcast' or decision.get('direct') is not True
+                        or decision.get('relay') is not False):
+                    raise ValueError('explicit broadcast, direct-speech and no-relay review required')
+                outcome=assess({**case,'context':body,'channels':master,'published_at':article['published']},{
+                    **reviewed,'speaker_proof':reviewed['speaker_evidence'],'venue_proof':reviewed['venue_evidence'],
+                    'medium':decision['medium'],'direct':True,'relay':False,'literal_exact':True,
+                    'context_proof':decision.get('context_proof',''),
+                })
+                if not outcome['eligible']:
+                    raise ValueError('speaker, broadcast venue or context was not independently established')
             date = anchored_date(decision,body,article)
             quote = quote_record(case,reviewed,article,original_hash,date)
             quote.update(reviewed_by=reviewer,reviewed_at=stamp,

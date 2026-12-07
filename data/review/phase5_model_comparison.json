@@ -1,0 +1,160 @@
+{
+  "version": "phase5-venue-facets-v1",
+  "checked_at": "2026-12-07T17:37:22+09:00",
+  "articles": 24,
+  "positives": 12,
+  "negatives": 12,
+  "press_count": 15,
+  "reference": "AI original-source review; human review not performed",
+  "models": {
+    "gemini": "gemini-3.5-flash-lite",
+    "upper": "gpt-6.2-sol"
+  },
+  "returned_cases": {
+    "gemini": 24,
+    "upper": 24,
+    "confirm": 0
+  },
+  "rule_routed": 14,
+  "cheap_routed": 13,
+  "results": {
+    "gemini": {
+      "precision": {
+        "numerator": 0,
+        "denominator": 0,
+        "rate": null,
+        "wilson_95": null
+      },
+      "recall": {
+        "numerator": 0,
+        "denominator": 12,
+        "rate": 0.0,
+        "wilson_95": [
+          2.7755575615628914e-17,
+          0.24249400665524085
+        ]
+      },
+      "model_cost_usd": 0.0227523,
+      "cost_per_true_eligible_usd": null,
+      "cost_basis": "observed comparison cost"
+    },
+    "gemini_upper_verify": {
+      "precision": {
+        "numerator": 0,
+        "denominator": 0,
+        "rate": null,
+        "wilson_95": null
+      },
+      "recall": {
+        "numerator": 0,
+        "denominator": 12,
+        "rate": 0.0,
+        "wilson_95": [
+          2.7755575615628914e-17,
+          0.24249400665524085
+        ]
+      },
+      "model_cost_usd": 0.0227523,
+      "cost_per_true_eligible_usd": null,
+      "cost_basis": "observed comparison cost"
+    },
+    "upper": {
+      "precision": {
+        "numerator": 4,
+        "denominator": 4,
+        "rate": 1.0,
+        "wilson_95": [
+          0.5101091635454027,
+          1
+        ]
+      },
+      "recall": {
+        "numerator": 4,
+        "denominator": 12,
+        "rate": 0.3333333333333333,
+        "wilson_95": [
+          0.13812009109121315,
+          0.6093779111272004
+        ]
+      },
+      "model_cost_usd": 0.111348,
+      "cost_per_true_eligible_usd": 0.027837,
+      "cost_basis": "observed comparison cost"
+    },
+    "rule_upper": {
+      "precision": {
+        "numerator": 4,
+        "denominator": 4,
+        "rate": 1.0,
+        "wilson_95": [
+          0.5101091635454027,
+          1
+        ]
+      },
+      "recall": {
+        "numerator": 4,
+        "denominator": 12,
+        "rate": 0.3333333333333333,
+        "wilson_95": [
+          0.13812009109121315,
+          0.6093779111272004
+        ]
+      },
+      "model_cost_usd": 0.064953,
+      "cost_per_true_eligible_usd": 0.01623825,
+      "cost_basis": "prorated observed upper-model cost"
+    },
+    "cheap_screen_upper": {
+      "precision": {
+        "numerator": 4,
+        "denominator": 4,
+        "rate": 1.0,
+        "wilson_95": [
+          0.5101091635454027,
+          1
+        ]
+      },
+      "recall": {
+        "numerator": 4,
+        "denominator": 12,
+        "rate": 0.3333333333333333,
+        "wilson_95": [
+          0.13812009109121315,
+          0.6093779111272004
+        ]
+      },
+      "model_cost_usd": 0.0830658,
+      "cost_per_true_eligible_usd": 0.02076645,
+      "cost_basis": "prorated observed upper-model cost"
+    }
+  },
+  "total_comparison_cost_usd": 0.1341003,
+  "automatic_release": false,
+  "limit": "Focused source-reviewed set; small denominators and Wilson intervals, no population claim.",
+  "exploratory_gemini_referral_upper": {
+    "label": "Post hoc routing on the same fixed holdout; not an independent estimate of this routing.",
+    "referred": 13,
+    "returned": 13,
+    "precision": {
+      "numerator": 2,
+      "denominator": 2,
+      "rate": 1.0,
+      "wilson_95": [
+        0.34238022750665303,
+        1
+      ]
+    },
+    "recall": {
+      "numerator": 2,
+      "denominator": 12,
+      "rate": 0.16666666666666666,
+      "wilson_95": [
+        0.04696514218385381,
+        0.4480308622529734
+      ]
+    },
+    "additional_cost_usd": 0.068966,
+    "path_cost_usd": 0.0917183,
+    "released": 0
+  }
+}

@@ -8,6 +8,7 @@
   "collection_timezone": "Asia/Seoul",
   "site_url": "https://politube.databrew.co.kr/",
   "playboard_permission": null,
+  "quote_publication_mode": "operator_review",
   "youtube_exception": {
     "status": "user_confirmed",
     "confirmation_date": "2026-12-06",

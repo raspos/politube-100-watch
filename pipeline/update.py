@@ -12,7 +12,7 @@ from pipeline.build import build
 from pipeline.verify_news import run as verify_news
 from pipeline.youtube_policy import prune
 from pipeline.ai_quotes import run as ai_quotes
-from pipeline.phase3_metrics import cohort_id, pending_volume_review, record_news_day, refresh_news_review
+from pipeline.phase3_metrics import overall_cohort_id, pending_volume_review, record_news_day, refresh_news_review
 
 
 def attempt(name, action):
@@ -42,7 +42,7 @@ def main():
             load(path, []), coverage, master, registry_hash,
             load(DATA / 'raw/articles.json', []), now(), observed_ids,
         )
-        priority = pending_volume_review(ledger, cohort_id(master, registry_hash, coverage))
+        priority = pending_volume_review(ledger, overall_cohort_id(master, registry_hash, coverage))
         attempt('news_review', lambda: verify_news(volume_ids=priority))
         attempt('ai_quotes', ai_quotes)
         save(path, refresh_news_review(ledger, load(DATA / 'raw/articles.json', [])))

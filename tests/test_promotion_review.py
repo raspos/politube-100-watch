@@ -62,3 +62,10 @@ class PromotionReviewTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,'attribution or venue'):
             self.review({**self.decision,'venue_evidence':'이출연은 가상 현장방송에 출연했다.'})
         self.assertIsNone(load(self.root/'review/quotes.json'))
+
+    def test_operator_mode_requires_explicit_broadcast_context_and_no_relay(self):
+        save(self.root/'config.json',{'quote_publication_mode':'operator_review'})
+        with self.assertRaisesRegex(ValueError,'explicit broadcast'):
+            self.review(self.decision)
+        qualified={**self.decision,'medium':'tracked_broadcast','direct':True,'relay':False,'context_proof':BODY}
+        self.assertEqual(self.review(qualified),(1,0))

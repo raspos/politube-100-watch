@@ -14,11 +14,11 @@ from pipeline.quotes import consolidate, verified
 from pipeline.youtube_policy import prune, publication, aggregation_enabled, derived_enabled
 from bokwatch.press import load_outlets, validate_config
 from pipeline.phase3_metrics import (
-    cohort_id, enrich_rows, issues, market, news_days, news_volume, refresh_news_review, relations, volume_health,
+    cohort_id, overall_cohort_id, enrich_rows, issues, market, news_days, news_volume, refresh_news_review, relations, volume_health,
 )
 from pipeline.quote_pages import prepare_quote_pages, write_quote_pages
 from pipeline.weekly import weekly_report, write_weekly_exports
-from pipeline.ai_quotes import automatic_publication_allowed
+from pipeline.ai_quotes import automatic_publication_allowed, publication_mode_allows_automatic
 
 def build():
     prune()
@@ -55,10 +55,12 @@ def build():
     # Targeted keyword results are a sample. No claims of full-period coverage from a single successful call.
     coverage = load(DATA / 'raw/news_coverage.json', {})
     ledger = refresh_news_review(load(DATA / 'processed/news_volume_daily.json', []), articles)
-    scope = cohort_id(master, fingerprint, coverage)
-    volume = news_volume(ledger, scope, master, date)
+    orientation_scope = cohort_id(master, fingerprint, coverage)
+    scope = overall_cohort_id(master, fingerprint, coverage)
+    volume = news_volume(ledger, scope, master, date, orientation_scope=orientation_scope)
     volume['health'] = volume_health(ledger, scope, articles, date, coverage=coverage,
-        review=load(DATA/'processed/news_verification.json', {}), master=master, registry_hash=fingerprint)
+        review=load(DATA/'processed/news_verification.json', {}), master=master,
+        registry_hash=fingerprint, orientation_scope=orientation_scope)
     comparable = all(d in coverage.get('complete_dates', []) for d in window_dates(offset(date, -59), date))
     news_available = bool(valid_articles or coverage.get('observed_at'))
     by_channel = defaultdict(list)
@@ -153,7 +155,10 @@ def build():
             channel[metric] = item[metric]
     payload['quote_evaluation']=load(DATA/'review/ai_quote_evaluation.json',{'sample_size':0,'automatic_publication_enabled':False})
     payload['quote_holdout']=load(DATA/'review/phase4_holdout_results.json')
-    payload['quote_auto_publication']=automatic_publication_allowed(payload['quote_holdout'])
+    payload['quote_auto_publication']=publication_mode_allows_automatic(DATA) and automatic_publication_allowed(payload['quote_holdout'])
+    payload['quote_model_comparison']=load(DATA/'review/phase5_model_comparison.json')
+    quote_reaudit=load(DATA/'review/phase5_published_quote_audit.json',{})
+    payload['quote_source_reaudit']={k:v for k,v in quote_reaudit.items() if k in ('audited_at','counts','publication_counts','review_kind')}
     promotion_reviews=load(DATA/'review/quote_promotion_reviews.json',[])
     promotion_cache=load(DATA/'processed/ai_quote_cache.json',{})
     payload['quote_publication_review']={
@@ -182,6 +187,17 @@ def build():
     save(target/'data/youtube-comparison.json',comparison)
     usage=load(DATA/'processed/usage.json',[])
     ai_usage = load(DATA / 'processed/ai_usage.json', [])
+    monthly_ai = [entry for entry in ai_usage if entry['at'][:7]==date[:7]]
+    model_costs = {model:{
+        'calls':sum(entry['model']==model for entry in monthly_ai),
+        'estimated_usd':sum(entry.get('actual_usd') or 0 for entry in monthly_ai if entry['model']==model),
+    } for model in sorted({entry['model'] for entry in monthly_ai})}
+    last_quote_run = next(iter(reversed(payload['quote_operations'])), {})
+    quote_costs={'by_model_month':model_costs,'maximum_month_usd':10,
+                 'estimated_usd_per_completed_article':(last_quote_run.get('estimated_usd',0)/last_quote_run['articles_completed']
+                     if last_quote_run.get('articles_completed') and not last_quote_run.get('unknown_cost_calls') else None),
+                 'estimated_usd_per_published_quote':(last_quote_run.get('estimated_usd',0)/last_quote_run['quotes_added']
+                     if last_quote_run.get('quotes_added') and not last_quote_run.get('unknown_cost_calls') else None)}
     report={'as_of':date,'youtube_as_of':youtube_date,'built_at':payload['built_at'],'channels':len(included),'target':100,
             'orientations':{g:sum(c['political_orientation']==g for c in included) for g in ['progressive','conservative','unclassified']},
             'identity_verified':sum(c.get('identity_verification',{}).get('verified') is True for c in included),
@@ -192,6 +208,8 @@ def build():
             'verified_articles':len(valid_articles),'verified_quotes':len(quotes),'pending_articles':payload['pending_articles'],
             'quote_backlog':payload['quote_backlog'],'quote_holdout':payload['quote_holdout'],
             'quote_auto_publication':payload['quote_auto_publication'],
+            'quote_model_comparison':payload['quote_model_comparison'],'quote_source_reaudit':payload['quote_source_reaudit'],
+            'quote_costs':quote_costs,
             'quote_publication_review':payload['quote_publication_review'],
             'quote_operations':payload['quote_operations'],
             'archive_quotes':{'count':sum(q.get('collection_lane')=='historical' for q in quotes),

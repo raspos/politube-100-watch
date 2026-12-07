@@ -146,12 +146,10 @@ def market(rows, snapshots, enabled=True):
     }
 
 
-def cohort_id(master, registry_hash, coverage=None):
+def _index_scope(members, registry_hash, coverage=None):
     coverage = coverage or {}
     scope = {
-        "channels": sorted(
-            (row["channel_id"], row["political_orientation"]) for row in master if row["included"]
-        ),
+        "channels": sorted(members),
         "registry": registry_hash,
         "query_plan": coverage.get("query_plan_sha256"),
         "query_limit": coverage.get("query_limit"),
@@ -164,7 +162,59 @@ def cohort_id(master, registry_hash, coverage=None):
     deduplication = coverage.get("deduplication_method") or DEFAULT_DEDUPLICATION
     if deduplication != DEFAULT_DEDUPLICATION:
         scope["deduplication"] = deduplication
+    return scope
+
+
+def _scope_id(scope):
     return hashlib.sha256(json.dumps(scope, sort_keys=True).encode()).hexdigest()
+
+
+def cohort_id(master, registry_hash, coverage=None):
+    """Existing orientation version. Retain its digest for archived subgroup days."""
+    members = [(row["channel_id"], row["political_orientation"]) for row in master if row["included"]]
+    return _scope_id(_index_scope(members, registry_hash, coverage))
+
+
+def _overall_scope_id(members, registry_hash, coverage):
+    return _scope_id({**_index_scope(members, registry_hash, coverage), "basis": "channels_only"})
+
+
+def overall_cohort_id(master, registry_hash, coverage=None):
+    members = [row["channel_id"] for row in master if row["included"]]
+    return _overall_scope_id(members, registry_hash, coverage)
+
+
+def recorded_overall_scope(row):
+    """Recognize compatible pre-split samples without changing their ledger rows."""
+    if row.get("overall_cohort_id"):
+        return row["overall_cohort_id"]
+    if (
+        row.get("method") != VOLUME_METHOD or row.get("volume_selection") != SELECTION_ID
+        or row.get("verification_method") != SELECTION_ID
+        or not row.get("registry_sha256") or not row.get("query_plan_sha256")
+        or not row.get("query_limit") or len(set(row.get("member_ids", ()))) != EXPECTED_CHANNELS
+        or row.get("outlet_count") != EXPECTED_OUTLETS
+    ):
+        return None
+    return _overall_scope_id(row["member_ids"], row["registry_sha256"], row)
+
+
+def scoped_news_days(ledger, scope, date):
+    """Select the first successful sample for each closed date in one scope."""
+    matching = (
+        row for row in ledger
+        if row["date"] < date and (
+            row.get("cohort_id") == scope or row.get("orientation_cohort_id") == scope
+            or recorded_overall_scope(row) == scope
+        )
+    )
+    daily = {}
+    for row in sorted(matching, key=lambda record: (
+        record["date"], record.get("collection_ok") is not True,
+        record.get("collected_at") or "", record.get("cohort_id") or "",
+    )):
+        daily.setdefault(row["date"], row)
+    return daily
 
 
 def classification_sha256(master):
@@ -174,33 +224,41 @@ def classification_sha256(master):
     return hashlib.sha256(json.dumps(groups).encode()).hexdigest()
 
 
-def news_volume(ledger, scope, master, date):
-    daily = {
-        row["date"]: row for row in ledger
-        if row.get("cohort_id") == scope and row["date"] < date
+def news_volume(ledger, scope, master, date, *, orientation_scope=None):
+    orientation_scope = orientation_scope or scope
+    daily = scoped_news_days(ledger, scope, date)
+    orientation_daily = {
+        d: row for d, row in daily.items()
+        if row.get("orientation_cohort_id", row.get("cohort_id")) == orientation_scope
     }
-    valid = {
-        date: row["channel_article_ids"] for date, row in daily.items()
-        if row.get("collection_ok") and row.get("review_complete")
-    }
+
+    def valid_days(samples):
+        return {
+            day: row["channel_article_ids"] for day, row in samples.items()
+            if row.get("collection_ok") is True and row.get("review_complete") is True
+        }
+
+    def baseline_window(dates):
+        if len(dates) != 30:
+            return None
+        return {"start": dates[0], "end": dates[-1], "dates": dates, "value": 100}
+
+    valid = valid_days(daily)
+    orientation_valid = valid_days(orientation_daily)
     baseline_dates = sorted(valid)[:30]
-    baseline = (
-        {"start": baseline_dates[0], "end": baseline_dates[-1], "dates": baseline_dates, "value": 100}
-        if len(baseline_dates) == 30 else None
-    )
+    orientation_baseline_dates = sorted(orientation_valid)[:30]
     recent7 = window_dates(offset(date, -7), offset(date, -1))
     recent14 = window_dates(offset(date, -14), offset(date, -1))
     recent30 = window_dates(offset(date, -30), offset(date, -1))
-    complete7 = all(d in valid for d in recent7)
     complete14 = all(d in valid for d in recent14)
     complete30 = all(d in valid for d in recent30)
 
-    def article_ids(dates, ids):
-        return set().union(*(valid[d].get(cid, []) for d in dates for cid in ids))
+    def article_ids(records, dates, ids):
+        return set().union(*(records[d].get(cid, []) for d in dates for cid in ids))
 
-    def value(ids):
-        baseline_mean = sum(len(article_ids([d], ids)) for d in baseline_dates) / 30 if baseline else None
-        weekly_count = sum(len(article_ids([d], ids)) for d in recent7) if complete7 else None
+    def value(records, dates, ids):
+        baseline_mean = sum(len(article_ids(records, [d], ids)) for d in dates) / 30 if len(dates) == 30 else None
+        weekly_count = sum(len(article_ids(records, [d], ids)) for d in recent7) if all(d in records for d in recent7) else None
         weekly_mean = weekly_count / 7 if weekly_count is not None else None
         return {
             "index7": weekly_mean / baseline_mean * 100
@@ -208,7 +266,7 @@ def news_volume(ledger, scope, master, date):
             "daily_average7": weekly_mean,
             "baseline_daily_average": baseline_mean,
             "days7": weekly_count,
-            "days30": len(article_ids(recent30, ids)) if complete30 else None,
+            "days30": len(article_ids(records, recent30, ids)) if all(d in records for d in recent30) else None,
         }
 
     groups = {group: [] for group in ("all", *GROUPS)}
@@ -232,22 +290,30 @@ def news_volume(ledger, scope, master, date):
     return {
         "name": "수집 뉴스언급량 지수 1.0",
         "cohort_id": scope,
-        "baseline": baseline,
+        "baseline": baseline_window(baseline_dates),
         "baseline_days": len(baseline_dates),
         "normal_days": len(valid),
         "normal_dates": sorted(valid),
+        "orientation_cohort_id": orientation_scope,
+        "orientation_baseline": baseline_window(orientation_baseline_dates),
+        "orientation_baseline_days": len(orientation_baseline_dates),
+        "orientation_normal_dates": sorted(orientation_valid),
+        "orientation_complete_recent7": all(d in orientation_valid for d in recent7),
         "selection": SELECTION_LABEL,
         "latest_sample": latest_sample,
         "complete_recent30": complete30,
         "complete_recent14": complete14,
         "recent_start": recent7[0],
         "recent_end": recent7[-1],
-        "groups": {group: value(ids) for group, ids in groups.items()},
-        "channels": {cid: value([cid]) for cid in groups["all"]},
+        "groups": {
+            "all": value(valid, baseline_dates, groups["all"]),
+            **{group: value(orientation_valid, orientation_baseline_dates, groups[group]) for group in GROUPS},
+        },
+        "channels": {cid: value(valid, baseline_dates, [cid]) for cid in groups["all"]},
         "comparison_article_ids": {
-            cid: sorted(article_ids(recent30, [cid])) for cid in groups["all"]
+            cid: sorted(article_ids(valid, recent30, [cid])) for cid in groups["all"]
         } if complete30 else {},
-        "comparison_14_article_ids": sorted(article_ids(recent14, groups["all"])) if complete14 else [],
+        "comparison_14_article_ids": sorted(article_ids(valid, recent14, groups["all"])) if complete14 else [],
         "method": "최근 종료 7일 검증 기사 일평균 / 최초 정상 수집 30일 일평균 × 100",
         "missing_policy": "실패·미검증일 제외 · 수집 범위 변경 시 새 기준 기간 축적",
     }
@@ -257,6 +323,7 @@ def record_news_day(ledger, coverage, master, registry_hash, articles, stamp, ob
     """Freeze this run's exact channel/program sample for one closed KST date."""
     date = offset(day(stamp), -1)
     scope = cohort_id(master, registry_hash, coverage)
+    overall_scope = overall_cohort_id(master, registry_hash, coverage)
     ids = sorted(row["channel_id"] for row in master if row["included"])
     current_run = day(coverage.get("observed_at")) == day(stamp) and observed_ids is not None
     normal = bool(
@@ -279,6 +346,8 @@ def record_news_day(ledger, coverage, master, registry_hash, articles, stamp, ob
         "date": date,
         "collected_at": stamp,
         "cohort_id": scope,
+        "overall_cohort_id": overall_scope,
+        "orientation_cohort_id": scope,
         "collection_ok": normal,
         "registry_sha256": registry_hash,
         "channel_classification_sha256": classification_sha256(master),
@@ -296,7 +365,8 @@ def record_news_day(ledger, coverage, master, registry_hash, articles, stamp, ob
     }
     results = {(row["cohort_id"], row["date"]): dict(row) for row in ledger}
     existing = results.get((scope, date), {})
-    if not existing.get("collection_ok"):
+    first = scoped_news_days(ledger, overall_scope, day(stamp)).get(date, {})
+    if not first.get("collection_ok") and not existing.get("collection_ok"):
         results[(scope, date)] = current
 
     return refresh_news_review(
@@ -345,12 +415,14 @@ def pending_volume_review(ledger, scope):
     return list(dict.fromkeys(
         aid
         for row in reversed(ledger)
-        if row.get("cohort_id") == scope and row.get("collection_ok") and not row.get("review_complete")
+        if (row.get("cohort_id") == scope or recorded_overall_scope(row) == scope)
+        and row.get("collection_ok") and not row.get("review_complete")
         for aid in row.get("candidate_article_ids", ())
     ))
 
 
-def volume_health(ledger, scope, articles, date, *, coverage=None, review=None, master=None, registry_hash=None):
+def volume_health(ledger, scope, articles, date, *, coverage=None, review=None, master=None, registry_hash=None,
+                  orientation_scope=None):
     """Show why closed days failed to enter the existing news-volume baseline."""
     coverage = coverage or {}
     review = review or {}
@@ -358,7 +430,7 @@ def volume_health(ledger, scope, articles, date, *, coverage=None, review=None, 
         (row for row in ledger if row["date"] < date),
         key=lambda row: (row["date"], row.get("collected_at") or ""),
     )
-    active = {row["date"]: row for row in recorded if row.get("cohort_id") == scope}
+    active = scoped_news_days(recorded, scope, date)
     latest = active[max(active)] if active else {}
 
     def verified_ids(row):
@@ -419,9 +491,10 @@ def volume_health(ledger, scope, articles, date, *, coverage=None, review=None, 
     scope_records = {}
     for row in recorded:
         cohort = row["cohort_id"]
-        scope_records.setdefault(cohort, {"first_date": row["date"]})
+        scope_records.setdefault(cohort, {"first_date": row["date"], "normal_days": 0})
         scope_records[cohort]["last_date"] = row["date"]
         scope_records[cohort]["record"] = row
+        scope_records[cohort]["normal_days"] += int(bool(row.get("collection_ok") and row.get("review_complete")))
     fields = (
         "registry_sha256", "query_plan_sha256", "query_limit",
         "verification_method", "deduplication_method", "method", "member_ids",
@@ -441,7 +514,7 @@ def volume_health(ledger, scope, articles, date, *, coverage=None, review=None, 
     }
     scope_changes = []
     for old_scope, sample in reversed(scope_records.items()):
-        if old_scope == scope:
+        if old_scope in (scope, orientation_scope):
             continue
         record = {"deduplication_method": DEFAULT_DEDUPLICATION, **sample["record"]}
         changes = [
@@ -451,6 +524,8 @@ def volume_health(ledger, scope, articles, date, *, coverage=None, review=None, 
         scope_changes.append({
             "cohort_id": old_scope, "first_date": sample["first_date"], "last_date": sample["last_date"],
             "changes": changes or ["classification_or_older_scope_version"],
+            "normal_days": sample["normal_days"],
+            "overall_scope_unchanged": recorded_overall_scope(record) == scope,
         })
         if len(scope_changes) == 5:
             break
@@ -459,10 +534,15 @@ def volume_health(ledger, scope, articles, date, *, coverage=None, review=None, 
     failures = None
     if review.get("network_errors") is not None and review.get("body_unavailable") is not None:
         failures = review["network_errors"] + review["body_unavailable"]
+    successful_days = sum(row["state"] in ("normal", "review_pending") for row in closed)
+    review_rows = [row for row in closed if row["candidates"] is not None and row["pending"] is not None]
+    candidate_count = sum(row["candidates"] for row in review_rows)
+    resolved_count = sum(row["candidates"] - row["pending"] for row in review_rows)
     return {
         "cohort": {
             **{key: value for key, value in current.items() if key != "member_ids"},
             "id": scope,
+            "orientation_id": orientation_scope,
             "channel_count": len(current["member_ids"]) if current["member_ids"] else coverage.get("channel_count"),
             "outlet_count": coverage.get("outlet_count", latest.get("outlet_count")),
             "query_count": coverage.get("query_count", latest.get("query_count")),
@@ -470,6 +550,14 @@ def volume_health(ledger, scope, articles, date, *, coverage=None, review=None, 
         },
         "scope_changes": scope_changes,
         "recent_days": closed,
+        "collection_coverage": {
+            "successful_days": successful_days, "window_days": len(closed),
+            "rate": successful_days / len(closed) if closed else None,
+        },
+        "review_coverage": {
+            "resolved_candidates": resolved_count, "candidates": candidate_count,
+            "rate": resolved_count / candidate_count if candidate_count else None,
+        },
         "pending_days": len(waiting_rows),
         "pending_articles": sum(row.get("pending_articles") or 0 for row in waiting_rows),
         "pending_original_access": pending_original_access,
