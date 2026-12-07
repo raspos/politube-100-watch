@@ -1,5 +1,2291 @@
 [
   {
+    "id": "8bf5ac1962b88d309787bbad",
+    "title": "희망브리지, 한파 취약이웃 돌봄에 4억5000만원 지원",
+    "summary": "인천은 야외 노동자가 많은 곳에 이동형 쿨버스를 운영했고, 강원에서는 외국인 계절근로자에게 다국어 폭염 예방 안내지를 배부했다. 지난 10월 13일 서울 중구 한국프레스센터에서 열린 성과공유회에서는 복지...",
+    "source_url": "https://www.fnnews.com/news/202612071713526220",
+    "link": "https://www.fnnews.com/news/202612071713526220",
+    "published": "2026-12-07T17:25:00+09:00",
+    "press_id": "fnnews",
+    "source_name": "파이낸셜뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-07T17:26:48+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "0e611b13ee84a9bee359f0cd",
+    "title": "대구의료원장 후보자 \"인센티브 줘서라도 의료진 구해야\"(종합)",
+    "summary": "진보 성향 정당·시민단체 18곳 \"공공의료 경험 부족…내정 철회해야\" 김용민 황수빈 기자 = 차순도 대구의료원장 후보자는 7일 대구시의회 인사청문회에서 \"인센티브를 제공해서라도 의료 인력을 구했으면 한다\"고...",
+    "source_url": "https://www.yna.co.kr/view/AKR20261207138951053?input=1195m",
+    "link": "https://www.yna.co.kr/view/AKR20261207138951053?input=1195m",
+    "published": "2026-12-07T17:14:00+09:00",
+    "press_id": "yna",
+    "source_name": "연합뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-07T17:25:48+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "ae5a267e85da5127bfdcb380",
+    "title": "희망브리지 전국재해구호협회, 전국 기후재난 취약이웃 돌봄에 총 10억 ...",
+    "summary": "인천은 야외노동자가 많은 주요 거점에 이동형 쿨버스를 운영했다. 강원에서는 외국인 계절근로자를 위해 다국어로 제작한 폭염 예방 안내문을 배포하기도 했다. 희망브리지와 한국중앙자원봉사센터는 지난 10월 개최한...",
+    "source_url": "https://www.g-enews.com/view.php?ud=202612071711179775a96f092d0c_1",
+    "link": "https://www.g-enews.com/view.php?ud=202612071711179775a96f092d0c_1",
+    "published": "2026-12-07T17:14:00+09:00",
+    "press_id": "genews",
+    "source_name": "글로벌이코노믹",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-07T17:26:48+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "fa5f21084ed4b37434936e7d",
+    "title": "[속보] ‘쯔양 사건’ 공판 앞두고…공소청, 보석 석방 김세의 대표 재...",
+    "summary": "배우 김수현씨 명예훼손 혐의로 구속기소됐다가 보석으로 석방된 김세의 가로세로연구소(가세연) 대표에 대해 공소청이 다른 사건 재판부에 구속영장 발부를 요청했다. 7일 법조계에 따르면 공소청은 지난 3일 김 대표가...",
+    "source_url": "https://www.seoul.co.kr/news/society/law/2026/12/07/20261207500232?wlog_tag3=naver",
+    "link": "https://www.seoul.co.kr/news/society/law/2026/12/07/20261207500232?wlog_tag3=naver",
+    "published": "2026-12-07T17:13:00+09:00",
+    "press_id": "seoul",
+    "source_name": "서울신문",
+    "channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "candidate_channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "verification_status": "verified",
+    "collected_at": "2026-12-07T17:25:27+09:00",
+    "candidate_matches": {
+      "UC0M-_02RJqMlGTKUjF1WhJg": {
+        "kind": "channel_term",
+        "terms": [
+          "가로세로연구소"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      },
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      }
+    ],
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-07T17:27:29+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-07T17:27:29+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "2eb5029d06252506c56bf78c11894e66c183f3d96ae04c940cbf2fcc1adfbb68",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
+  },
+  {
+    "id": "9753006780b863d65bd72518",
+    "title": "공소청, 법원에 '보석 석방' 김세의 대표 재구속 요청",
+    "summary": "배우 김수현의 명예를 훼손한 혐의로 구속기소됐다가 보석으로 풀려난 김세의 가로세로연구소(가세연) 대표에 대해 공소청이 다른 사건 재판부에 재구속을 요청했다. 7일 법조계에 따르면 공소청은 지난 3일...",
+    "source_url": "https://www.news1.kr/society/court-prosecution/6378766",
+    "link": "https://www.news1.kr/society/court-prosecution/6378766",
+    "published": "2026-12-07T16:57:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "candidate_channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "verification_status": "verified",
+    "collected_at": "2026-12-07T17:25:27+09:00",
+    "candidate_matches": {
+      "UC0M-_02RJqMlGTKUjF1WhJg": {
+        "kind": "channel_term",
+        "terms": [
+          "가로세로연구소"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      },
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      }
+    ],
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-07T17:27:31+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-07T17:27:31+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "edbcab6e6af2707fa0e8e45f425001d859bf0366c48367c83d10cdff6fb38548",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
+  },
+  {
+    "id": "03469593ebbef7655dcf6f6e",
+    "title": "보석 석방 김세의 재구속되나‥공소청, '쯔양 사건'으로 구속영장 발부...",
+    "summary": "배우 김수현 씨의 명예를 훼손한 혐의로 구속됐다가 최근 보석으로 풀려난 김세의 가로세로연구소 대표에 대해, 공소청이 다른 사건으로 구속영장 발부를 요청했습니다. 서울중앙공소청은 지난 3일, 유튜버 쯔양에 대한...",
+    "source_url": "https://imnews.imbc.com/news/2026/society/article/6871547_36918.html",
+    "link": "https://imnews.imbc.com/news/2026/society/article/6871547_36918.html",
+    "published": "2026-12-07T16:54:00+09:00",
+    "press_id": "mbc",
+    "source_name": "MBC",
+    "channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "candidate_channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "verification_status": "verified",
+    "collected_at": "2026-12-07T17:25:27+09:00",
+    "candidate_matches": {
+      "UC0M-_02RJqMlGTKUjF1WhJg": {
+        "kind": "channel_term",
+        "terms": [
+          "가로세로연구소"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      },
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      }
+    ],
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-07T17:27:32+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-07T17:27:32+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "3c5a96f2a789bec606d0399d99cc4e9ab6ba0dc72b766caf8359eaf8723adb6c",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
+  },
+  {
+    "id": "fdbe6f48e70b299a2b3101a1",
+    "title": "차기 대통령감? 김어준 여론조사서 물었더니…여권은 조국·야권은 오세...",
+    "summary": "진보여권 유력 방송인 김어준씨의 여론조사업체가 차기 대권 진보 주자를 물었더니 조국 조국혁신당 혁신정책연구원장의 지지도가 9%라고 밝혔다. 7일 공표된 여론조사꽃 자체 제187차 CATI 주례조사 결과(지난 4~5일...",
+    "source_url": "https://news.tvchosun.com/site/data/html_dir/2026/12/07/2026120790201.html",
+    "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/07/2026120790201.html",
+    "published": "2026-12-07T16:50:00+09:00",
+    "press_id": "tvchosun",
+    "source_name": "TV조선",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-07T17:25:46+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "fec10ae53e997b9bb9f6b17a",
+    "title": "與 '조희대 탄핵' 속도전, 8일 의총서 논의…김민석 \"인용될 것\"",
+    "summary": "전용기 추진단 수석부단장도 이날 방송인 김어준씨의 유튜브 생방송에 출연해 \"추진단에서 하나하나 뜯어보니 (조 대법원장이) 헌법과 법률을 위배한 행위가 너무 많이 나왔다. 이것을 더 이상 방치해서는 안 된다는...",
+    "source_url": "https://www.mt.co.kr/politics/2026/12/07/2026120713241911287",
+    "link": "https://www.mt.co.kr/politics/2026/12/07/2026120713241911287",
+    "published": "2026-12-07T16:43:00+09:00",
+    "press_id": "mt",
+    "source_name": "머니투데이",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-07T17:25:46+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "43d0dd4cfa9e2149704c507e",
+    "title": "원광에스앤티, CES 혁신상·규제 샌드박스로 태양광 자원순환 시장 선도",
+    "summary": "원광에스앤티(대표 이상헌)가 이동형 태양광 폐모듈 재자원화 장비 '솔리본(SolreBorn)'의CES 2026 혁신상 선정과 국내 규제 샌드박스 실증을 발판으로 태양광 폐모듈 재자원화 시장 선도에 나선다. 솔리본은 폐모듈 발생...",
+    "source_url": "https://www.mk.co.kr/article/12227922",
+    "link": "https://www.mk.co.kr/article/12227922",
+    "published": "2026-12-07T16:23:00+09:00",
+    "press_id": "mk",
+    "source_name": "매일경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-07T17:26:48+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "1d3c75d0cf30c9b01f5affc3",
+    "title": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 7일)",
+    "summary": "양사는 휴머노이드와 이동형 로봇에 AI 용접 기술을 접목해 숙련 용접공 부족에 직면한 한국과 캐나다 조선업계를 공략할 계획이다. 자동차 부품과 제조업을 중심으로 추진했던 아이엘의 피지컬 AI 사업이 조선업으로...",
+    "source_url": "https://www.hankyung.com/article/202612074468i",
+    "link": "https://www.hankyung.com/article/202612074468i",
+    "published": "2026-12-07T16:21:00+09:00",
+    "press_id": "hankyung",
+    "source_name": "한국경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-07T17:26:48+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "35ce822d95f0fffb5540b4c0",
+    "title": "괴산군, 농어촌 기본소득 시범사업 선정…내년 매월 20만 원 지급",
+    "summary": "괴산군은 사회연대경제 조직 98곳을 실행 주체로 삼아 교통·먹거리·복지·청년정책 등 기존 사업과 연계하고, 소비 생활권 설정과 이동형 푸드마켓 운영 등을 통해 읍·면 간 소비 쏠림을 방지할 계획이다. 지급 절차를...",
+    "source_url": "https://www.nocutnews.co.kr/news/6618172?utm_source=naver&utm_medium=article&utm_campaign=20261207161438",
+    "link": "https://www.nocutnews.co.kr/news/6618172?utm_source=naver&utm_medium=article&utm_campaign=20261207161438",
+    "published": "2026-12-07T16:15:00+09:00",
+    "press_id": "nocutnews",
+    "source_name": "노컷뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-07T17:26:48+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "ef95b322b9ada947a844ae83",
+    "title": "\"4평이면 충분\"…천장으로 올라가는 K-침대, 일본 주거시장 진출",
+    "summary": "로보톰과 미래세움은 이번 계약에 따라 천장 수납형 자동 침대 씰리와 이동형 수납가구 월리를 조만간 일본에 인도하고, 일본 주요 거점에 로보틱스 가구 쇼룸을 구축해 현지 고객을 대상으로 제품 전시와 시장 확대에...",
+    "source_url": "https://www.mt.co.kr/future/2026/12/07/2026120712121711441",
+    "link": "https://www.mt.co.kr/future/2026/12/07/2026120712121711441",
+    "published": "2026-12-07T15:30:00+09:00",
+    "press_id": "mt",
+    "source_name": "머니투데이",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-07T17:26:48+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "c2483102077a15ceef1e5ad9",
+    "title": "광복로가 거대한 크리스마스 무대로…부산시, 12일 겨울밤 축제 연다",
+    "summary": "특정 무대에 머물지 않고 관람객 가까이에서 음악을 들려주는 이동형 공연으로 축제의 재미를 더할 예정이다. 가족과 연인들이 함께 즐길 수 있는 체험 프로그램도 준비된다. 오후 3시부터 8시까지 은반지와 오르골...",
+    "source_url": "https://www.inews24.com/view/2034619",
+    "link": "http://www.inews24.com/view/2034619",
+    "published": "2026-12-07T15:30:00+09:00",
+    "press_id": "inews24",
+    "source_name": "아이뉴스24",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-07T17:26:48+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "67beb4dd797efa4cc671eb35",
+    "title": "해양경찰교육원, 국제발명전 출품작 6점 모두 수상",
+    "summary": "금상은 갯벌 사고 예방 로봇과 이동형 멀티 윈치, 갯벌 안전 스마트 부이, 자동 팽창식 구명조끼가 받았다.... 이동형 멀티 윈치는 경비정의 로프 작업을 돕는 부착형 장비로 작업 효율을 높이고 작업자의 부상을 줄이는...",
+    "source_url": "https://www.newsis.com/view/NISX20261207_0003898809",
+    "link": "https://www.newsis.com/view/NISX20261207_0003898809",
+    "published": "2026-12-07T14:58:00+09:00",
+    "press_id": "newsis",
+    "source_name": "뉴시스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-07T17:26:48+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "015bc60bf3279f6113ba1134",
+    "title": "[르포]첨단통신, 제조 현장 난제 해결…순찰부터 용접까지 '피지컬AI' 실...",
+    "summary": "이곳에 5G SA와 AI-RAN 기반 실증망을 구축하고 사족보행 순찰로봇과 이동형 CCTV를 연계한 산업안전 관제 서비스를 구현했다. 순찰로봇 1대가 위험 구역을 자율주행하며 설비 상태를 살피고, 이동형 CCTV 4대가 주변 상황을...",
+    "source_url": "https://www.etnews.com/20261207000358",
+    "link": "https://www.etnews.com/20261207000358",
+    "published": "2026-12-07T14:53:00+09:00",
+    "press_id": "etnews",
+    "source_name": "전자신문",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-07T17:26:48+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "278170e1da3b09b6e9196462",
+    "title": "\"더 엄격해진 기준 통과\" BMW 신형 X5, 유로 NCAP 최고 등급",
+    "summary": "이동형 장벽 및 기둥을 활용한 측면 충돌 시험과 센터 에어백을 통한 탑승자 간 충돌 방지 등 측면 충돌 평가의 모든 세부 항목에서 만점을 획득했다. 유로 NCAP은 신형 X5가 4개 평가 부문에서 고른 안전 성능을...",
+    "source_url": "https://www.econovill.com/news/articleView.html?idxno=759854",
+    "link": "https://www.econovill.com/news/articleView.html?idxno=759854",
+    "published": "2026-12-07T14:50:00+09:00",
+    "press_id": "econovill",
+    "source_name": "이코노믹리뷰",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-07T17:26:48+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "1eefb4e093eabc8ea82f64f4",
+    "title": "“할 얘기가 많은데…” 석방된 김세의, ‘함박웃음’으로 등장 [현장영...",
+    "summary": "배우 김수현에 대한 허위사실을 유포해 명예를 훼손한 혐의를 받는 김세의 가로세로연구소 대표가 보석으로 풀려난 뒤 오늘(7일) 처음 법원에 모습을 드러냈습니다. 김 대표는 \"정말 할 얘기가 많다\"면서도 사건 관련...",
+    "source_url": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000563320",
+    "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000563320",
+    "published": "2026-12-07T14:42:00+09:00",
+    "press_id": "channela",
+    "source_name": "채널A",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-07T17:25:27+09:00",
+    "candidate_matches": {
+      "UC0M-_02RJqMlGTKUjF1WhJg": {
+        "kind": "channel_term",
+        "terms": [
+          "가로세로연구소"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      },
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      }
+    ],
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-07T17:27:34+09:00",
+      "state": "not_verified"
+    }
+  },
+  {
+    "id": "be3a292a67a18b1107bcff45",
+    "title": "드론·레이저·우주 AI… ‘K-DEX’서 韓 방산 신기술 한자리에",
+    "summary": "SNT다이내믹스는 자율주행 차량에 함정용 근접방어무기체계와 원격사격통제체계, 정찰·자폭 드론 등을 결합한 이동형 방공무기체계 ‘K-MDS’를 처음 공개한다. 현재 개념설계 단계로, 순항미사일과 드론 등의...",
+    "source_url": "https://biz.chosun.com/industry/company/2026/12/07/G4UAZWCPN5EXPEXZCJOT5I3YXY/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+    "link": "https://biz.chosun.com/industry/company/2026/12/07/G4UAZWCPN5EXPEXZCJOT5I3YXY/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+    "published": "2026-12-07T14:35:00+09:00",
+    "press_id": "chosunbiz",
+    "source_name": "조선비즈",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-07T17:26:48+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "238f309a809d885c86478144",
+    "title": "더 뉴 BMW X5, 개편된 유로 NCAP 안전성 평가서 최고 등급 획득",
+    "summary": "충돌 보호 부문에서도 이동형 장벽 측면 충돌과 측면 기둥 충돌, 센터 에어백 탑승자 간 충돌 보호 등 측면 충돌 평가 전 세부 항목에서 만점을 얻었다. 사고 후 안전 부문에서는 '긴급 호출 시스템(eCall)'의 사고 정보...",
+    "source_url": "https://www.etnews.com/20261207000311",
+    "link": "https://www.etnews.com/20261207000311",
+    "published": "2026-12-07T14:12:00+09:00",
+    "press_id": "etnews",
+    "source_name": "전자신문",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-07T17:26:48+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "같은 사건"
+  },
+  {
+    "id": "fcc81befc6bde8571537fb10",
+    "title": "북미 확산 코로나 새 변이 '페리조브' 국내 1건 확인…\"기존 백신·치료...",
+    "summary": "고재영 질병관리청 대변인은 7일 정례 백브리핑에서 북미 지역 내 페리조브 변이 확산과 관련해 \"기존 유행 변이보다 전파력은 다소 높지만 유사한 항원성을 나타내고 있어 치료제에 특별한 내성이나 회피 능력이...",
+    "source_url": "https://www.news1.kr/bio/general/6378411",
+    "link": "https://www.news1.kr/bio/general/6378411",
+    "published": "2026-12-07T14:10:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-07T17:26:12+09:00",
+    "candidate_matches": {
+      "UCjwnrb7cwSnTBmIxK9EpLyQ": {
+        "kind": "channel_term",
+        "terms": [
+          "백브리핑"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      },
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "1ca720c45775ca3ee7c281be",
+    "title": "서울시 “오세훈 편입 이력 숨긴 적 없다”…민주당 주장 반박",
+    "summary": "서울시는 민주당 원내대변인이 백브리핑에서 사실과 다른 내용을 언급한 데 유감을 표했다. 이어 “민주당은 사실관계가 다른 사례를 끌어들여 물타기할 것이 아니라 한 후보자에게 제기된 의혹에 대해 거짓 없이...",
+    "source_url": "https://www.ekn.kr/web/view.php?key=20261207020079570",
+    "link": "https://www.ekn.kr/web/view.php?key=20261207020079570",
+    "published": "2026-12-07T13:56:00+09:00",
+    "press_id": "ekn",
+    "source_name": "에너지경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-07T17:26:12+09:00",
+    "candidate_matches": {
+      "UCjwnrb7cwSnTBmIxK9EpLyQ": {
+        "kind": "channel_term",
+        "terms": [
+          "백브리핑"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      },
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      }
+    ],
+    "dup_type": "통신사 전재",
+    "dup_of": "351570752cd5ef896418a47b"
+  },
+  {
+    "id": "35061b23f82e789a394c487f",
+    "title": "아이엘, 캐나다 테트라젠과 조선업 피지컬AI 시장 공략",
+    "summary": "아이엘은 캐나다 인공지능(AI) 로봇 기술기업 테트라젠 로보틱스와 조선업 특화 휴머노이드·이동형 로봇의... 양사는 아이엘의 휴머노이드·이동형 로봇 및 운영 데이터 플랫폼과 테트라젠의 AI 용접 기술을 연계해...",
+    "source_url": "https://www.etnews.com/20261207000278",
+    "link": "https://www.etnews.com/20261207000278",
+    "published": "2026-12-07T13:46:00+09:00",
+    "press_id": "etnews",
+    "source_name": "전자신문",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-07T17:26:48+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "같은 사건"
+  },
+  {
+    "id": "2d33c52a704ddef943b74d4c",
+    "title": "‘별 5개 획득’⋯ BMW X5, 강화된 유로 NCAP 안전성 평가서 최고 평가",
+    "summary": "이동형 장벽 측면 충돌 시험, 이보다 강도가 높은 측면 기둥 충돌 시험, 센터 에어백을 통한 탑승자 간 충돌 보호 등 측면 충돌 평가 전 항목에서 만점을 받았다. 다양한 체격의 탑승자를 가정한 추가 시험 데이터와...",
+    "source_url": "https://www.viva100.com/article/20261207500616",
+    "link": "https://www.viva100.com/article/20261207500616",
+    "published": "2026-12-07T13:36:00+09:00",
+    "press_id": "viva100",
+    "source_name": "브릿지경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-07T17:26:48+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "71440a67c29e0f7140c76030",
+    "title": "李대통령 만찬 계기 갈등 봉합될까…'정청래 깃발'에 친명-친청 충돌",
+    "summary": "박주민 의원은 이날 김어준 씨 유튜브에서 \"아이디어 차원\"이라면서 당에 '미래위원회'를 설치해 양측 인사를 참여시키는 방안을 제언했다. 박 의원은 \"너무 양쪽에만 (화해를) 맡겨놓는 건 아닌가 반성이 든다\"며 \"우리가...",
+    "source_url": "https://www.news1.kr/politics/assembly/6378260",
+    "link": "https://www.news1.kr/politics/assembly/6378260",
+    "published": "2026-12-07T13:04:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-07T17:25:46+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "f9b1e107605e04a988ae01a6",
+    "title": "김어준 \"'여론조사꽃'서도 李·민주 지지율 거의 최저치…이건 심각\"",
+    "summary": "김씨는 7일 유튜브 방송 '김어준의 겸손은 힘들다 뉴스공장'에서 자동응답(ARS)에 이어 전화면접 조사에서도 국민의힘 지지율이 더불어민주당보다 높게 나왔다고 밝혔다. 김씨는 여론조사꽃 출범 이후 두 조사에서...",
+    "source_url": "https://news.tvchosun.com/site/data/html_dir/2026/12/07/2026120790135.html",
+    "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/07/2026120790135.html",
+    "published": "2026-12-07T12:11:00+09:00",
+    "press_id": "tvchosun",
+    "source_name": "TV조선",
+    "channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "verified",
+    "collected_at": "2026-12-07T17:25:32+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "channel_term",
+        "terms": [
+          "김어준의 겸손은힘들다 뉴스공장",
+          "겸손은힘들다 뉴스공장"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "겸손은힘들다 뉴스공장"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "김어준의 겸손은힘들다 뉴스공장"
+      }
+    ],
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-07T17:27:40+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-07T17:27:40+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "29d90d66360755f7b751e42c8777ef3349a0c049d590db5d5c8c71f02e4636ae",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
+  },
+  {
+    "id": "00551d8497c5620946f0fcbb",
+    "title": "농어촌기본소득 선정 괴산군 \"인구 1540명 유입 기대\"",
+    "summary": "사회연대경제 조직 98곳과 연계한 소비·유통 체계를 구축하고 이동형 푸드마켓과 읍·면별 생활 서비스 연계로 면 지역까지 소비 효과를 확산한다는 구상이다. 3대 소비생활권을 운영하며 지역 연계 소비 시 결제...",
+    "source_url": "https://www.news1.kr/local/sejong-chungbuk/6378249",
+    "link": "https://www.news1.kr/local/sejong-chungbuk/6378249",
+    "published": "2026-12-07T11:43:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-07T17:26:48+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "같은 사건"
+  },
+  {
+    "id": "9bcf5a9d33bf44899a2804b7",
+    "title": "농어촌 기본소득 선정 괴산군 \"인구 1천500여명 유입 기대\"",
+    "summary": "이동형 푸드마켓을 운영해 상점이 먼 마을의 장보기를 돕고, 11개 읍면의 생활서비스 수요를 조사해 돌봄기관과 사회연대경제 조직에 연결한다는 계획도 포함했다. 군은 기본소득 지급 방식과 소비생활권 등 세부 운영...",
+    "source_url": "https://www.yna.co.kr/view/AKR20261207074000064?input=1195m",
+    "link": "https://www.yna.co.kr/view/AKR20261207074000064?input=1195m",
+    "published": "2026-12-07T11:23:00+09:00",
+    "press_id": "yna",
+    "source_name": "연합뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-07T17:26:48+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "f1c9c9f6e10b9ac416bc4f2a",
+    "title": "김세의, 보석 후 재판 출석… 故 김새론 유족 증인으로",
+    "summary": "배우 김수현에 대한 명예훼손 등의 혐의를 받는 김세의 가로세로연구소 대표가 보석 석방된 후 첫 재판에 출석했다. 이날 재판에는 고 김새론의 유족이 증인으로 나왔다. 서울중앙지법 형사합의26부(부장판사 이현경)...",
+    "source_url": "https://www.mt.co.kr/society/2026/12/07/2026120710445194906",
+    "link": "https://www.mt.co.kr/society/2026/12/07/2026120710445194906",
+    "published": "2026-12-07T11:21:00+09:00",
+    "press_id": "mt",
+    "source_name": "머니투데이",
+    "channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "candidate_channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "verification_status": "verified",
+    "collected_at": "2026-12-07T17:25:27+09:00",
+    "candidate_matches": {
+      "UC0M-_02RJqMlGTKUjF1WhJg": {
+        "kind": "channel_term",
+        "terms": [
+          "가로세로연구소"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      },
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      }
+    ],
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-07T17:27:41+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-07T17:27:41+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "824847353bf47950941c8cdbb279e779f96408ceb85aa55677b48a12c1c63ea0",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
+  },
+  {
+    "id": "bff4867b079395ff4e4cb60c",
+    "title": "인터뷰 전문: 김은혜 “껍데기는 조희대 탄핵인데 내용물은 개딸(개혁의...",
+    "summary": "물론 의원님은 나오셔서 공개적으로 목소리를 내시지만 인터뷰도 안 하시고 백브리핑도 가급적이면 안 하려고 하시고 그런 의원님들이 많이 계시나 봐요. 국민의힘에 숨죽이고 있는 의원들은 숨을 죽이고 있는 겁니까?...",
+    "source_url": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000563272",
+    "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000563272",
+    "published": "2026-12-07T11:02:00+09:00",
+    "press_id": "channela",
+    "source_name": "채널A",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-07T17:26:12+09:00",
+    "candidate_matches": {
+      "UCjwnrb7cwSnTBmIxK9EpLyQ": {
+        "kind": "channel_term",
+        "terms": [
+          "백브리핑"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      },
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "cd82c5e77893af013fc45fdc",
+    "title": "아이엘, 캐나다 테트라젠과 조선업 피지컬 AI 기술 협력 추진",
+    "summary": "- 휴머노이드·이동형 로봇에 3D 비전 기반 AI 용접 기술 접목 검토 - 한국·캐나다 조선산업 대상 공동 사업... 아이엘은 테트라젠과 조선업 특화 휴머노이드 및 이동형 로봇의 산업 현장 적용, 공동 사업 기회 발굴...",
+    "source_url": "https://www.seoul.co.kr/news/economy/2026/12/07/20261207500059?wlog_tag3=naver",
+    "link": "https://www.seoul.co.kr/news/economy/2026/12/07/20261207500059?wlog_tag3=naver",
+    "published": "2026-12-07T10:46:00+09:00",
+    "press_id": "seoul",
+    "source_name": "서울신문",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-07T17:26:48+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "89a3422994e5360f6284b016",
+    "title": "자이노바 이어 테트라젠…아이엘, 피지컬 AI 협력 확대",
+    "summary": "로봇, 이동형 로봇 사업 기회 발굴을 위한 협약을 체결했다. 매니토바주 위니펙에 본사를 둔 테트라젠은... 아이엘 관계자는 \"자사가 보유한 휴머노이드 로봇, 이동형 로봇, 운영 데이터 플랫폼 역량에 테트라젠 3D 비전...",
+    "source_url": "https://www.fnnews.com/news/202612071037300862",
+    "link": "https://www.fnnews.com/news/202612071037300862",
+    "published": "2026-12-07T10:43:00+09:00",
+    "press_id": "fnnews",
+    "source_name": "파이낸셜뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-07T17:26:48+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "09a4716d14c9da4b241f14d5",
+    "title": "용접 인력난 덮친 조선소 뚫는다… 아이엘, 캐나다 로봇사와 피지컬 AI ...",
+    "summary": "및 이동형 로봇의 산업 현장 적용과 공동 사업 기회 발굴을 위한 업무협약(MOU)을 체결했다고 7일 밝혔다.... 양사는 아이엘의 휴머노이드·이동형 로봇 및 운영 데이터 플랫폼 역량과 테트라젠의 3D 비전 기반 AI 용접...",
+    "source_url": "https://www.mt.co.kr/stock/2026/12/07/2026120710365284931",
+    "link": "https://www.mt.co.kr/stock/2026/12/07/2026120710365284931",
+    "published": "2026-12-07T10:42:00+09:00",
+    "press_id": "mt",
+    "source_name": "머니투데이",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-07T17:26:48+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "09570a0a8da3e4927d37f1e2",
+    "title": "괴산에 921억원 풀린다…'월 20만원 기본소득' 소멸 위기 농촌 살릴까",
+    "summary": "상점 접근성이 떨어지는 마을에는 이동형 푸드마켓을 운영하고, 읍·면별 생활서비스 수요를 청년 창업과 일자리로 연결하는 방안도 추진한다. 괴산군청. [사진=괴산군] 2026.12.07 baek3413@newspim.com 다만 지원금 소비가 일부...",
+    "source_url": "https://www.newspim.com/news/view/20261207000387",
+    "link": "https://www.newspim.com/news/view/20261207000387",
+    "published": "2026-12-07T10:27:00+09:00",
+    "press_id": "newspim",
+    "source_name": "뉴스핌",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-07T17:26:48+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "40fe03feb876b92b7bf5daf3",
+    "title": "질문에 답변하는 김세의 가로세로연구소 대표",
+    "summary": "고 김새론의 사망 원인이 배우 김수현의 채무 압박 때문이라는 등 허위 사실을 유포한 혐의로 구속기소 됐다가 보석으로 석방된 김세의 가로세로연구소 대표가 7일 서울 서초구 서울중앙지방법원에서 열린 6차 공판에...",
+    "source_url": "https://www.yna.co.kr/view/PYH20261207058000013?input=1196m",
+    "link": "https://www.yna.co.kr/view/PYH20261207058000013?input=1196m",
+    "published": "2026-12-07T10:24:00+09:00",
+    "press_id": "yna",
+    "source_name": "연합뉴스",
+    "channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "candidate_channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "verification_status": "verified",
+    "collected_at": "2026-12-07T17:25:27+09:00",
+    "candidate_matches": {
+      "UC0M-_02RJqMlGTKUjF1WhJg": {
+        "kind": "channel_term",
+        "terms": [
+          "가로세로연구소"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      },
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      }
+    ],
+    "dup_type": "같은 사건",
+    "original_review": {
+      "checked_at": "2026-12-07T17:27:41+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-07T17:27:41+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "8fd969e04fd7827ba2ac0ee7eba3262a5bfece576525a91711bbb21a5e0c2a02",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
+  },
+  {
+    "id": "3b9b2fcfe704d31f44cfd09a",
+    "title": "공판 출석하는 김세의 가로세로연구소 대표",
+    "summary": "고 김새론의 사망 원인이 배우 김수현의 채무 압박 때문이라는 등 허위 사실을 유포한 혐의로 구속기소 됐다가 보석으로 석방된 김세의 가로세로연구소 대표가 7일 서울 서초구 서울중앙지방법원에서 열린 6차...",
+    "source_url": "https://www.yna.co.kr/view/PYH20261207058200013?input=1196m",
+    "link": "https://www.yna.co.kr/view/PYH20261207058200013?input=1196m",
+    "published": "2026-12-07T10:24:00+09:00",
+    "press_id": "yna",
+    "source_name": "연합뉴스",
+    "channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "candidate_channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "verification_status": "verified",
+    "collected_at": "2026-12-07T17:25:27+09:00",
+    "candidate_matches": {
+      "UC0M-_02RJqMlGTKUjF1WhJg": {
+        "kind": "channel_term",
+        "terms": [
+          "가로세로연구소"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      },
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      }
+    ],
+    "dup_type": "같은 사건",
+    "original_review": {
+      "checked_at": "2026-12-07T17:27:42+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-07T17:27:42+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "9dd268bcf440b454c11ca03fc738fb5496647ad34720a47c7b02662d5782e5fb",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
+  },
+  {
+    "id": "f618a74b139892bac2e1bb87",
+    "title": "질문에 답변하는 김세의 가로세로연구소 대표",
+    "summary": "고 김새론의 사망 원인이 배우 김수현의 채무 압박 때문이라는 등 허위 사실을 유포한 혐의로 구속기소 됐다가 보석으로 석방된 김세의 가로세로연구소 대표가 7일 서울 서초구 서울중앙지방법원에서 열린 6차 공판에...",
+    "source_url": "https://www.yna.co.kr/view/PYH20261207058300013?input=1196m",
+    "link": "https://www.yna.co.kr/view/PYH20261207058300013?input=1196m",
+    "published": "2026-12-07T10:24:00+09:00",
+    "press_id": "yna",
+    "source_name": "연합뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-07T17:25:27+09:00",
+    "candidate_matches": {
+      "UC0M-_02RJqMlGTKUjF1WhJg": {
+        "kind": "channel_term",
+        "terms": [
+          "가로세로연구소"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      },
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      }
+    ],
+    "dup_type": "재수집",
+    "dup_of": "40fe03feb876b92b7bf5daf3"
+  },
+  {
+    "id": "a5de1754f18cda049aa99a30",
+    "title": "공판 출석하는 김세의 가로세로연구소 대표",
+    "summary": "고 김새론의 사망 원인이 배우 김수현의 채무 압박 때문이라는 등 허위 사실을 유포한 혐의로 구속기소 됐다가 보석으로 석방된 김세의 가로세로연구소 대표가 7일 서울 서초구 서울중앙지방법원에서 열린 6차...",
+    "source_url": "https://www.yna.co.kr/view/PYH20261207058100013?input=1196m",
+    "link": "https://www.yna.co.kr/view/PYH20261207058100013?input=1196m",
+    "published": "2026-12-07T10:24:00+09:00",
+    "press_id": "yna",
+    "source_name": "연합뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-07T17:25:27+09:00",
+    "candidate_matches": {
+      "UC0M-_02RJqMlGTKUjF1WhJg": {
+        "kind": "channel_term",
+        "terms": [
+          "가로세로연구소"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      },
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      }
+    ],
+    "dup_type": "재수집",
+    "dup_of": "3b9b2fcfe704d31f44cfd09a"
+  },
+  {
+    "id": "65dbc1aae46c58aa173cc05e",
+    "title": "질문에 답변하는 김세의 가로세로연구소 대표",
+    "summary": "고 김새론의 사망 원인이 배우 김수현의 채무 압박 때문이라는 등 허위 사실을 유포한 혐의로 구속기소 됐다가 보석으로 석방된 김세의 가로세로연구소 대표가 7일 서울 서초구 서울중앙지방법원에서 열린 6차 공판에...",
+    "source_url": "https://www.yna.co.kr/view/PYH20261207058400013?input=1196m",
+    "link": "https://www.yna.co.kr/view/PYH20261207058400013?input=1196m",
+    "published": "2026-12-07T10:24:00+09:00",
+    "press_id": "yna",
+    "source_name": "연합뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-07T17:25:27+09:00",
+    "candidate_matches": {
+      "UC0M-_02RJqMlGTKUjF1WhJg": {
+        "kind": "channel_term",
+        "terms": [
+          "가로세로연구소"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      },
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      }
+    ],
+    "dup_type": "재수집",
+    "dup_of": "40fe03feb876b92b7bf5daf3"
+  },
+  {
+    "id": "41d4d5e40d3da89f4ef16fb8",
+    "title": "질문에 답하는 김세의 가로세로연구소 대표",
+    "summary": "배우 김수현 명예훼손 혐의를 받고 있는 김세의 가로세로연구소 대표가 7일 오전 서울 서초구 서울중앙지법에서 열린 6차 공판에 출석하며 취재진 질문에 답하고 있다. (공동취재) 2026.12.7/뉴스1",
+    "source_url": "https://www.news1.kr/photos/8250440",
+    "link": "https://www.news1.kr/photos/8250440",
+    "published": "2026-12-07T10:23:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "candidate_channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "verification_status": "verified",
+    "collected_at": "2026-12-07T17:25:27+09:00",
+    "candidate_matches": {
+      "UC0M-_02RJqMlGTKUjF1WhJg": {
+        "kind": "channel_term",
+        "terms": [
+          "가로세로연구소"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      },
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      }
+    ],
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-07T17:27:44+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-07T17:27:44+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "fb028b70522ac809be529279638a7e1f403c2e5a8fa7a1640382f43aa42b6280",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
+  },
+  {
+    "id": "571f2281e41d6799888c61aa",
+    "title": "김세의 가로세로연구소 대표, 보석 석방 후 첫 공판 출석",
+    "summary": "배우 김수현 명예훼손 혐의를 받고 있는 김세의 가로세로연구소 대표가 7일 오전 서울 서초구 서울중앙지법에서 열린 6차 공판에 출석하고 있다. (공동취재) 2026.12.7/뉴스1",
+    "source_url": "https://www.news1.kr/photos/8250439",
+    "link": "https://www.news1.kr/photos/8250439",
+    "published": "2026-12-07T10:23:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-07T17:25:27+09:00",
+    "candidate_matches": {
+      "UC0M-_02RJqMlGTKUjF1WhJg": {
+        "kind": "channel_term",
+        "terms": [
+          "가로세로연구소"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      },
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      }
+    ],
+    "dup_type": "통신사 전재",
+    "dup_of": "f428388fd8c58f9d63959815"
+  },
+  {
+    "id": "b842289439aa6e6ba4478ba2",
+    "title": "취재진 질문에 답하는 김세의 가로세로연구소 대표",
+    "summary": "배우 김수현 명예훼손 혐의를 받고 있는 김세의 가로세로연구소 대표가 7일 오전 서울 서초구 서울중앙지법에서 열린 6차 공판에 출석하고 있다. (공동취재) 2026.12.7/뉴스1",
+    "source_url": "https://www.news1.kr/photos/8250444",
+    "link": "https://www.news1.kr/photos/8250444",
+    "published": "2026-12-07T10:23:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-07T17:25:27+09:00",
+    "candidate_matches": {
+      "UC0M-_02RJqMlGTKUjF1WhJg": {
+        "kind": "channel_term",
+        "terms": [
+          "가로세로연구소"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      },
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      }
+    ],
+    "dup_type": "수정·업데이트",
+    "dup_of": "41d4d5e40d3da89f4ef16fb8"
+  },
+  {
+    "id": "b5519ad9a0b8365db9be3184",
+    "title": "보석 석방 후 첫 공판 출석하는 김세의 대표",
+    "summary": "배우 김수현 명예훼손 혐의를 받고 있는 김세의 가로세로연구소 대표가 7일 오전 서울 서초구 서울중앙지법에서 열린 6차 공판에 출석하며 취재진 질문에 답하고 있다. (공동취재) 2026.12.7/뉴스1",
+    "source_url": "https://www.news1.kr/photos/8250441",
+    "link": "https://www.news1.kr/photos/8250441",
+    "published": "2026-12-07T10:23:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "candidate_channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "verification_status": "verified",
+    "collected_at": "2026-12-07T17:25:27+09:00",
+    "candidate_matches": {
+      "UC0M-_02RJqMlGTKUjF1WhJg": {
+        "kind": "channel_term",
+        "terms": [
+          "가로세로연구소"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      },
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      }
+    ],
+    "dup_type": "같은 사건",
+    "original_review": {
+      "checked_at": "2026-12-07T17:27:44+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-07T17:27:44+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "fb028b70522ac809be529279638a7e1f403c2e5a8fa7a1640382f43aa42b6280",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
+  },
+  {
+    "id": "9a5426dabb890b3d2ba66a2d",
+    "title": "법정 향하는 김세의 가로세로연구소 대표",
+    "summary": "배우 김수현 명예훼손 혐의를 받고 있는 김세의 가로세로연구소 대표가 7일 오전 서울 서초구 서울중앙지법에서 열린 6차 공판에 출석하고 있다. (공동취재) 2026.12.7/뉴스1",
+    "source_url": "https://www.news1.kr/photos/8250445",
+    "link": "https://www.news1.kr/photos/8250445",
+    "published": "2026-12-07T10:23:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-07T17:25:27+09:00",
+    "candidate_matches": {
+      "UC0M-_02RJqMlGTKUjF1WhJg": {
+        "kind": "channel_term",
+        "terms": [
+          "가로세로연구소"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      },
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      }
+    ],
+    "dup_type": "수정·업데이트",
+    "dup_of": "41d4d5e40d3da89f4ef16fb8"
+  },
+  {
+    "id": "c48da18bf4741e744dc6ce59",
+    "title": "한준호 의혹 일파만파...'청문 정국' 최대 쟁점 [뉴스퀘어10]",
+    "summary": "그전에 김어준 씨라든가 유시민 씨가 목소리를 냈는데 정청래 의원이 직접 나서는 것은 이것은 내가 중심이 돼서 직접 해결하겠다, 이렇게 해석이 됩니다. 김민석 당대표 당리더십은 좋은 상황이 아니죠. 민주당의...",
+    "source_url": "https://www.ytn.co.kr/_ln/0101_202612071018263941",
+    "link": "https://www.ytn.co.kr/_ln/0101_202612071018263941",
+    "published": "2026-12-07T10:18:00+09:00",
+    "press_id": "ytn",
+    "source_name": "YTN",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-07T17:25:46+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "a3282ef214e36ba3ece4539d",
+    "title": "BMW X5, 속도 보조 시스템 정확도 97%...\"유로 NCAP 별 5개 획득\"",
+    "summary": "충돌 보호 부문에서는 이동형 장벽 측면 충돌 시험, 이보다 가혹한 측면 기둥 충돌 시험, 센터 에어백을 통한 탑승자 간 충돌 보호 등 측면 충돌 평가의 모든 세부 항목에서 만점을 기록했다. 다양한 체격의...",
+    "source_url": "https://www.fnnews.com/news/202612071012207018",
+    "link": "https://www.fnnews.com/news/202612071012207018",
+    "published": "2026-12-07T10:18:00+09:00",
+    "press_id": "fnnews",
+    "source_name": "파이낸셜뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-07T17:26:48+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "f428388fd8c58f9d63959815",
+    "title": "보석 석방 후 첫 공판 출석하는 김세의 가로세로연구소 대표",
+    "summary": "배우 김수현에 대한 명예훼손 등 혐의로 구속기소됐다가 보석으로 석방된 김세의 가로세로연구소 대표가 7일 서울 서초구 서울중앙지방법원에서 열린 6차 공판에 출석하며 취재진 질문에 답하고 있다....",
+    "source_url": "https://www.newsis.com/view/NISI20261207_0021558566",
+    "link": "https://www.newsis.com/view/NISI20261207_0021558566",
+    "published": "2026-12-07T10:17:00+09:00",
+    "press_id": "newsis",
+    "source_name": "뉴시스",
+    "channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "candidate_channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "verification_status": "verified",
+    "collected_at": "2026-12-07T17:25:27+09:00",
+    "candidate_matches": {
+      "UC0M-_02RJqMlGTKUjF1WhJg": {
+        "kind": "channel_term",
+        "terms": [
+          "가로세로연구소"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      },
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      }
+    ],
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-07T17:27:45+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-07T17:27:45+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "0c20ae69396f18ef8c66df26714048ce4572166b16caf09fed8646f88c61f1c7",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
+  },
+  {
+    "id": "50aa05eba74f4afb7fa1135b",
+    "title": "김세의 가로세로연구소 대표, 보석 석방 후 첫 공판 출석",
+    "summary": "배우 김수현에 대한 명예훼손 등 혐의로 구속기소됐다가 보석으로 석방된 김세의 가로세로연구소 대표가 7일 서울 서초구 서울중앙지방법원에서 열린 6차 공판에 출석하며 취재진 질문에 답하고 있다....",
+    "source_url": "https://www.newsis.com/view/NISI20261207_0021558568",
+    "link": "https://www.newsis.com/view/NISI20261207_0021558568",
+    "published": "2026-12-07T10:17:00+09:00",
+    "press_id": "newsis",
+    "source_name": "뉴시스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-07T17:25:27+09:00",
+    "candidate_matches": {
+      "UC0M-_02RJqMlGTKUjF1WhJg": {
+        "kind": "channel_term",
+        "terms": [
+          "가로세로연구소"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      },
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      }
+    ],
+    "dup_type": "수정·업데이트",
+    "dup_of": "f428388fd8c58f9d63959815"
+  },
+  {
+    "id": "2762ad0670dd74e2ec78ab38",
+    "title": "김세의 가로세로연구소 대표, 보석 석방 후 첫 공판 출석",
+    "summary": "배우 김수현에 대한 명예훼손 등 혐의로 구속기소됐다가 보석으로 석방된 김세의 가로세로연구소 대표가 7일 서울 서초구 서울중앙지방법원에서 열린 6차 공판에 출석하고 있다. 보석 석방 이후 첫...",
+    "source_url": "https://www.newsis.com/view/NISI20261207_0021558565",
+    "link": "https://www.newsis.com/view/NISI20261207_0021558565",
+    "published": "2026-12-07T10:17:00+09:00",
+    "press_id": "newsis",
+    "source_name": "뉴시스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-07T17:25:27+09:00",
+    "candidate_matches": {
+      "UC0M-_02RJqMlGTKUjF1WhJg": {
+        "kind": "channel_term",
+        "terms": [
+          "가로세로연구소"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      },
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      }
+    ],
+    "dup_type": "수정·업데이트",
+    "dup_of": "f428388fd8c58f9d63959815"
+  },
+  {
+    "id": "c34e66df8aea53456aefad30",
+    "title": "김세의 가로세로연구소 대표, 보석 석방 후 첫 공판 출석",
+    "summary": "배우 김수현에 대한 명예훼손 등 혐의로 구속기소됐다가 보석으로 석방된 김세의 가로세로연구소 대표가 7일 서울 서초구 서울중앙지방법원에서 열린 6차 공판에 출석하고 있다. 보석 석방 이후 첫...",
+    "source_url": "https://www.newsis.com/view/NISI20261207_0021558564",
+    "link": "https://www.newsis.com/view/NISI20261207_0021558564",
+    "published": "2026-12-07T10:17:00+09:00",
+    "press_id": "newsis",
+    "source_name": "뉴시스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-07T17:25:27+09:00",
+    "candidate_matches": {
+      "UC0M-_02RJqMlGTKUjF1WhJg": {
+        "kind": "channel_term",
+        "terms": [
+          "가로세로연구소"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      },
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      }
+    ],
+    "dup_type": "수정·업데이트",
+    "dup_of": "f428388fd8c58f9d63959815"
+  },
+  {
+    "id": "bec790860e013655583455ea",
+    "title": "보석 석방 후 첫 공판 출석하는 김세의 가로세로연구소 대표",
+    "summary": "배우 김수현에 대한 명예훼손 등 혐의로 구속기소됐다가 보석으로 석방된 김세의 가로세로연구소 대표가 7일 서울 서초구 서울중앙지방법원에서 열린 6차 공판에 출석하며 취재진 질문에 답하고 있다....",
+    "source_url": "https://www.newsis.com/view/NISI20261207_0021558567",
+    "link": "https://www.newsis.com/view/NISI20261207_0021558567",
+    "published": "2026-12-07T10:17:00+09:00",
+    "press_id": "newsis",
+    "source_name": "뉴시스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-07T17:25:27+09:00",
+    "candidate_matches": {
+      "UC0M-_02RJqMlGTKUjF1WhJg": {
+        "kind": "channel_term",
+        "terms": [
+          "가로세로연구소"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      },
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      }
+    ],
+    "dup_type": "재수집",
+    "dup_of": "f428388fd8c58f9d63959815"
+  },
+  {
+    "id": "fba38474c7b9a3009f0868c4",
+    "title": "부산시, 광복로 크리스마스 테마 야간관광 콘텐츠 선보인다",
+    "summary": "건물 발코니를 활용한 공연과 이동형 음악 공연도 진행된다. 동미자전거음악단은 자전거에 악기와 장비를 싣고 광복로를 이동하며 거리 곳곳에서 공연한다. 방문객이 참여할 수 있는 체험 프로그램과 플리마켓은 오후...",
+    "source_url": "https://www.newspim.com/news/view/20261207000043",
+    "link": "https://www.newspim.com/news/view/20261207000043",
+    "published": "2026-12-07T08:20:00+09:00",
+    "press_id": "newspim",
+    "source_name": "뉴스핌",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-07T17:26:48+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "ea837cdc2704535d525aefb3",
+    "title": "[정치뷰] 정청래 '독자노선' 선언에 與 내분 격화…靑 만찬 주목",
+    "summary": "정청래 / 더불어민주당 의원 (유튜브 '새날', 지난 4일) \"전 당원이 아는 사건이거든요. 제가 피해자이고 김민석 대표가 저는 가해자라고 생각하는데. 아, 시끄러우니까 많이 끌었으니까 이제 그냥 퉁치고 덮자, 이렇게는...",
+    "source_url": "https://news.tvchosun.com/site/data/html_dir/2026/12/07/2026120790025.html",
+    "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/07/2026120790025.html",
+    "published": "2026-12-07T08:00:00+09:00",
+    "press_id": "tvchosun",
+    "source_name": "TV조선",
+    "channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "candidate_channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "verification_status": "verified",
+    "collected_at": "2026-12-07T17:26:18+09:00",
+    "candidate_matches": {
+      "UCu1FzjrHosuKGvgIx8oBi8w": {
+        "kind": "short_name_ambiguous",
+        "terms": [
+          "새날"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "새날"
+      }
+    ],
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-07T17:27:46+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-07T17:27:46+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "015aa9df1f28046861bedcff3d11624b7ac1463367237f2588bf35827ad93cae",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
+  },
+  {
+    "id": "e437dde3509d0bdafc0ae789",
+    "title": "한준호 학력 논란에 소환된 오세훈…서울시 “물타기 하지 말라” 민주...",
+    "summary": "또 “간단한 기사 검색만으로도 확인할 수 있는 사실임에도 민주당 원내대변인이 백브리핑에서 사실과 다른 내용을 언급한 것은 매우 유감”이라고 지적했습니다. 서울시는 이어 \"민주당은 사실관계가 다른 사례를...",
+    "source_url": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000563196",
+    "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000563196",
+    "published": "2026-12-07T07:02:00+09:00",
+    "press_id": "channela",
+    "source_name": "채널A",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-07T17:26:12+09:00",
+    "candidate_matches": {
+      "UCjwnrb7cwSnTBmIxK9EpLyQ": {
+        "kind": "channel_term",
+        "terms": [
+          "백브리핑"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      },
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "f915d6c78deb3d8aa115ea50",
+    "title": "“매장 없는 곳 직접 찾아가 유심 바꿔줘요”",
+    "summary": "LG유플러스, 농어촌에 ‘이동형 매장’ 어르신 AI앱 체험·피싱 예방 교육도 지난달 28일 전북 진안군 진안의료원 주차장에 LG유플러스 이동형 매장이 문을 열자 이른 아침부터 스마트폰을 든 주민들이 모여들었다. 이날...",
+    "source_url": "https://www.segye.com/newsView/20261206507920?OutUrl=naver",
+    "link": "https://www.segye.com/newsView/20261206507920?OutUrl=naver",
+    "published": "2026-12-07T06:03:00+09:00",
+    "press_id": "segye",
+    "source_name": "세계일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-07T17:26:48+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "a46915c4b4d7706f8fb281df",
+    "title": "LGU+ ‘5G 단독 모드’ 끊김 없이 야구 즐겨요",
+    "summary": "짐벌 카메라를 활용한 이동형 ‘로닌캠’도 운영해 1만명 이상의 관중이 사진과 영상을 동시에 업로드하면서 데이터 트래픽이 집중되는 야구장 환경에서도 고화질 영상을 안정적으로 전송했다. LG유플러스는 앞서...",
+    "source_url": "https://www.seoul.co.kr/news/economy/industry/2026/12/07/20261207032003?wlog_tag3=naver",
+    "link": "https://www.seoul.co.kr/news/economy/industry/2026/12/07/20261207032003?wlog_tag3=naver",
+    "published": "2026-12-07T05:05:00+09:00",
+    "press_id": "seoul",
+    "source_name": "서울신문",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-07T17:26:48+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "43c5011ac486b53443c2fe41",
+    "title": "강경파 의원 후원금 3억 받을 때 온건파 중진 절반도 못 채웠다",
+    "summary": "검찰개혁 주도 與 의원들 다 채워 김용민, 이미 7월쯤에 계좌 닫아 온건파 중진, 막판까지 후원 호소 일부... 6일 여권에 따르면 검찰개혁 선봉에 섰던 김용민 더불어민주당 의원은 지난 7월쯤 후원금 한도 3억원이 모두 차...",
+    "source_url": "https://www.seoul.co.kr/news/politics/2026/12/07/20261207006006?wlog_tag3=naver",
+    "link": "https://www.seoul.co.kr/news/politics/2026/12/07/20261207006006?wlog_tag3=naver",
+    "published": "2026-12-07T05:02:00+09:00",
+    "press_id": "seoul",
+    "source_name": "서울신문",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-07T17:25:48+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "b2d2c9d3cac2f64a9462a809",
+    "title": "李 “극좌·극우 사익연합 심각… 국민주권 민주공화정 지켜야”",
+    "summary": "다만 유시민 작가가 그 전날 유튜브 채널 새날에 출연해 이 대통령을 향해 “점점 더 윤석열 전 대통령과 닮아가고 있다”고 맹비난한 이후 나온 글이라는 점에서 유 작가를 비판한 것으로 보인다는 해석이 나왔다. 유...",
+    "source_url": "https://www.seoul.co.kr/news/politics/president/2026/12/07/20261207003002?wlog_tag3=naver",
+    "link": "https://www.seoul.co.kr/news/politics/president/2026/12/07/20261207003002?wlog_tag3=naver",
+    "published": "2026-12-07T05:02:00+09:00",
+    "press_id": "seoul",
+    "source_name": "서울신문",
+    "channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "candidate_channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "verification_status": "verified",
+    "collected_at": "2026-12-07T17:26:18+09:00",
+    "candidate_matches": {
+      "UCu1FzjrHosuKGvgIx8oBi8w": {
+        "kind": "short_name_ambiguous",
+        "terms": [
+          "새날"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "새날"
+      }
+    ],
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-07T17:27:47+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-07T17:27:47+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "a94a0dcf26ef96c99c91c508434a47a9d687a14524ef42916ae707567052a5f9",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
+  },
+  {
+    "id": "7540586ea419c9f9a6c06e44",
+    "title": "[오늘의 국회일정] 국회의장·상임위·세미나·기자회견·주요 정당 - 12...",
+    "summary": "19Hz' 국회특별전 개회식 ◆조국혁신당 *신장식 당대표 08:00 김어준의 뉴스공장 출연 09:30 최고위원회 / 본관 회의실 224호 *김준형 원내대표 09:30 최고위원회 / 본관 회의실 224호 14:00 유튜브 매불쇼 출연 18:00...",
+    "source_url": "https://www.newspim.com/news/view/20261206000160",
+    "link": "https://www.newspim.com/news/view/20261206000160",
+    "published": "2026-12-07T05:00:00+09:00",
+    "press_id": "newspim",
+    "source_name": "뉴스핌",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A",
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-07T17:25:46+09:00",
+    "candidate_matches": {
+      "UCMYhq9OyGI5UEz_NTAoHY7A": {
+        "kind": "channel_term",
+        "terms": [
+          "매불쇼"
+        ]
+      },
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      },
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "매불쇼"
+      }
+    ],
+    "dup_type": "재수집",
+    "dup_of": "a9f0942b08bc9058e1810852"
+  },
+  {
+    "id": "b6fdb7c796f7cf8e5a5f0194",
+    "title": "[오늘의 주요일정]정치(12월7일 월요일)",
+    "summary": "19Hz-말없는 물건展 : 국회특별전' 개회식> ◇조국혁신당【당대표】 08:00 김어준의 뉴스공장 출연 09:30 최고위원회(본관 회의실 224호) 【원내대표】 09:30 최고위원회(본관 회의실 224호) 14:00 유튜브 매불쇼 출연 18...",
+    "source_url": "https://www.newsis.com/view/NISX20261206_0003897741",
+    "link": "https://www.newsis.com/view/NISX20261206_0003897741",
+    "published": "2026-12-07T05:00:00+09:00",
+    "press_id": "newsis",
+    "source_name": "뉴시스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A",
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-07T17:25:46+09:00",
+    "candidate_matches": {
+      "UCMYhq9OyGI5UEz_NTAoHY7A": {
+        "kind": "channel_term",
+        "terms": [
+          "매불쇼"
+        ]
+      },
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      },
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "매불쇼"
+      }
+    ],
+    "dup_type": "재수집",
+    "dup_of": "4c6c08d306a9179e39294e80"
+  },
+  {
+    "id": "5c6a3f90f29599050cd395a8",
+    "title": "[오늘의 주요일정] 정치·정부 (7일, 월)",
+    "summary": "19Hz-말없는 물건展 : 국회특별전' 개회식> (국회 의원회관 제2로비) ◇조국혁신당 -당대표 08:00 김어준의 뉴스공장 출연 09:30 최고위원회 (본관 회의실 224호) -원내대표 09:30 최고위원회 (본관 회의실 224호) 14:00...",
+    "source_url": "https://www.news1.kr/politics/assembly/6377674",
+    "link": "https://www.news1.kr/politics/assembly/6377674",
+    "published": "2026-12-07T05:00:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-07T17:25:46+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      },
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "매불쇼"
+      }
+    ],
+    "dup_type": "재수집",
+    "dup_of": "ccefa83323c86bbc79514b44"
+  },
+  {
+    "id": "364953b569ade9978e1c36b7",
+    "title": "[오늘의 정치일정] 12월 7일(월)",
+    "summary": "08:00 김어준의 뉴스공장 출연 09:30 최고위원회(본관 회의실 224호) -김준형 원내대표 09:30 최고위원회(본관 회의실 224호) 14:00 유튜브 매불쇼 출연 18:00 한중문화우호협회 한중연의 밤(신라호텔 영빈관 루비홀)...",
+    "source_url": "https://www.newspim.com/news/view/20261206000171",
+    "link": "https://www.newspim.com/news/view/20261206000171",
+    "published": "2026-12-07T04:00:00+09:00",
+    "press_id": "newspim",
+    "source_name": "뉴스핌",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A",
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-07T17:25:46+09:00",
+    "candidate_matches": {
+      "UCMYhq9OyGI5UEz_NTAoHY7A": {
+        "kind": "channel_term",
+        "terms": [
+          "매불쇼"
+        ]
+      },
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      },
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "매불쇼"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
     "id": "83b8ff0bb864a3df13c1f161",
     "title": "[趙甲濟 칼럼] 설마 김정은이 핵을 쏠까?",
     "summary": "북핵 문제를 이스라엘식으로 해결할 기회는 1994년 김영삼 때 놓쳐버렸고 이제는 나토식 전술핵 재배치나 스위스식 철통 방어책밖에 없다는 생각이 든다. 조갑제 언론인, 조갑제닷컴·TV 대표",
@@ -5486,7 +7772,7 @@
     ],
     "dup_type": "같은 사건",
     "original_review": {
-      "checked_at": "2026-12-06T11:45:26+09:00",
+      "checked_at": "2026-12-07T17:27:48+09:00",
       "state": "not_verified"
     }
   },
@@ -5615,11 +7901,13 @@
     "published": "2026-12-04T14:37:00+09:00",
     "press_id": "hankookilbo",
     "source_name": "한국일보",
-    "channel_ids": [],
+    "channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
     "candidate_channel_ids": [
       "UC0M-_02RJqMlGTKUjF1WhJg"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-06T11:23:41+09:00",
     "candidate_matches": {
       "UC0M-_02RJqMlGTKUjF1WhJg": {
@@ -5643,9 +7931,15 @@
     ],
     "dup_type": "독립 보도",
     "original_review": {
-      "checked_at": "2026-12-06T11:45:27+09:00",
-      "state": "not_verified"
-    }
+      "checked_at": "2026-12-07T17:27:49+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-07T17:27:49+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "94e44995c43cdd81d507c8fa3157a935c429bf8c6aaa934d109a29443e659b72",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
   },
   {
     "id": "906632d543bb4799bf292ea6",
@@ -5656,11 +7950,13 @@
     "published": "2026-12-04T14:31:00+09:00",
     "press_id": "yonhapnewstv",
     "source_name": "연합뉴스TV",
-    "channel_ids": [],
+    "channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
     "candidate_channel_ids": [
       "UC0M-_02RJqMlGTKUjF1WhJg"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-06T11:23:41+09:00",
     "candidate_matches": {
       "UC0M-_02RJqMlGTKUjF1WhJg": {
@@ -5682,7 +7978,17 @@
         "query": "가로세로연구소"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-07T17:27:50+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-07T17:27:50+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "2ea65d28142bee810612f86037e598a7072177d09008d29647efacbcd7ff29d2",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
   },
   {
     "id": "941d630775c369bd7b93123a",
@@ -5884,7 +8190,7 @@
     ],
     "dup_type": "독립 보도",
     "original_review": {
-      "checked_at": "2026-12-06T11:45:30+09:00",
+      "checked_at": "2026-12-07T17:27:51+09:00",
       "state": "not_verified"
     }
   },
@@ -5925,7 +8231,7 @@
     ],
     "dup_type": "독립 보도",
     "original_review": {
-      "checked_at": "2026-12-06T11:45:30+09:00",
+      "checked_at": "2026-12-07T17:27:54+09:00",
       "state": "not_verified"
     }
   },
@@ -6057,7 +8363,11 @@
         "query": "새날"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-07T17:27:55+09:00",
+      "state": "not_verified"
+    }
   },
   {
     "id": "f516492078ac7f07ebe5e4dc",
@@ -6145,7 +8455,7 @@
     ],
     "dup_type": "독립 보도",
     "original_review": {
-      "checked_at": "2026-12-06T11:45:32+09:00",
+      "checked_at": "2026-12-07T17:28:00+09:00",
       "state": "not_verified"
     }
   },

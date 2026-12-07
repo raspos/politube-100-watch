@@ -1,7 +1,7 @@
 {
   "as_of": "2026-12-07",
   "youtube_as_of": "2026-12-07",
-  "built_at": "2026-12-07T14:41:09+09:00",
+  "built_at": "2026-12-07T17:29:01+09:00",
   "channels": 100,
   "target": 100,
   "orientations": {
@@ -13,33 +13,33 @@
   "external_subscriber_observations": 100,
   "youtube_api_subscriber_channels": 100,
   "youtube_api_view_channels": 100,
-  "news_records": 1784,
-  "news_unique_after_dedupe": 1645,
-  "verified_articles": 91,
+  "news_records": 1845,
+  "news_unique_after_dedupe": 1692,
+  "verified_articles": 105,
   "verified_quotes": 24,
-  "pending_articles": 1552,
+  "pending_articles": 1585,
   "quote_backlog": {
     "schema_version": 2,
     "scope": "naver_title_summary_candidates",
-    "total_candidates": 1295,
-    "article_count": 919,
+    "total_candidates": 1312,
+    "article_count": 931,
     "archive_published": 24,
-    "pending": 1221,
+    "pending": 1237,
     "states": {
       "published_verified": 4,
-      "duplicate_noncanonical_source": 70,
-      "source_unavailable": 4,
-      "original_direct_report_not_found": 27,
-      "model_checked_awaiting_verification": 4,
+      "duplicate_noncanonical_source": 71,
+      "source_unavailable": 6,
+      "original_direct_report_not_found": 31,
+      "model_checked_awaiting_verification": 7,
       "original_awaiting_model": 19,
-      "original_unreviewed": 1167
+      "original_unreviewed": 1174
     },
     "exclusions": {
-      "duplicate_source": 70,
+      "duplicate_source": 71,
       "unusable_source_url": 0
     },
     "note": "검색 제목·요약 후보의 검토 상태 · 원문 직접 인용 후보 미확인은 현 규칙의 대조 결과",
-    "checked_at": "2026-12-07T14:41:09+09:00"
+    "checked_at": "2026-12-07T17:29:01+09:00"
   },
   "quote_holdout": {
     "evaluated_at": "2026-12-07T00:38:58+09:00",
@@ -229,7 +229,7 @@
   },
   "quote_auto_publication": false,
   "quote_publication_review": {
-    "awaiting": 0,
+    "awaiting": 3,
     "approved": 2,
     "not_published": 1
   },
@@ -249,6 +249,25 @@
       "awaiting_publication_review": 2,
       "estimated_usd": 0.08249655,
       "source_retrieval_rate": 1.0,
+      "unknown_cost_calls": 0
+    },
+    {
+      "at": "2026-12-07T17:29:01+09:00",
+      "original_requests": 10,
+      "source_unavailable": 1,
+      "originals_without_candidates": 6,
+      "articles_completed": 3,
+      "model_disagreements": 15,
+      "model_errors": 0,
+      "calls": 6,
+      "paired_cases": 21,
+      "unpaired_cases": 0,
+      "quotes_added": 0,
+      "historical_quotes_added": 0,
+      "auto_publication_enabled": false,
+      "awaiting_publication_review": 3,
+      "estimated_usd": 0.0253758,
+      "source_retrieval_rate": 0.9,
       "unknown_cost_calls": 0
     }
   ],
@@ -278,9 +297,9 @@
     }
   },
   "news": {
-    "daily": 1,
-    "days7": 66,
-    "days30": 84,
+    "daily": 13,
+    "days7": 80,
+    "days30": 98,
     "change30": null,
     "outlets30": 25,
     "direct_citations30": 14,
@@ -288,21 +307,21 @@
     "scope": "reviewed_keyword_search_sample",
     "groups": {
       "progressive": {
-        "daily": 1,
-        "days7": 53,
-        "days30": 71,
+        "daily": 4,
+        "days7": 56,
+        "days30": 74,
         "change30": null,
-        "outlets30": 23,
+        "outlets30": 24,
         "direct_citations30": 11,
         "comparison_verified": false,
         "scope": "reviewed_keyword_search_sample"
       },
       "conservative": {
-        "daily": 0,
-        "days7": 15,
-        "days30": 15,
+        "daily": 9,
+        "days7": 26,
+        "days30": 26,
         "change30": null,
-        "outlets30": 10,
+        "outlets30": 15,
         "direct_citations30": 3,
         "comparison_verified": false,
         "scope": "reviewed_keyword_search_sample"
@@ -319,7 +338,7 @@
       }
     },
     "coverage": {
-      "observed_at": "2026-12-07T00:53:07+09:00",
+      "observed_at": "2026-12-07T17:27:29+09:00",
       "method": "NAVER API HUB · 채널명/별칭/검토된 진행자명 검색 · 최신 최대 100건/검색어",
       "query_count": 114,
       "channel_count": 100,
@@ -341,17 +360,17 @@
   },
   "collection_period": {
     "start": "2026-12-05T18:05:17+09:00",
-    "end": "2026-12-07T00:52:46+09:00"
+    "end": "2026-12-07T17:26:48+09:00"
   },
   "verified_news_publication_period": {
     "start": "2024-12-10T21:50:00+09:00",
-    "end": "2026-12-07T00:02:00+09:00"
+    "end": "2026-12-07T17:13:00+09:00"
   },
   "api_calls_today": {
-    "youtube": 203,
-    "news": 114,
-    "news_review": 20,
-    "ai_quotes": 10
+    "youtube": 406,
+    "news": 228,
+    "news_review": 40,
+    "ai_quotes": 16
   },
   "monthly_requests_projection": {
     "news": 3420,
@@ -365,8 +384,8 @@
     "total": null
   },
   "ai_usage": {
-    "calls": 91,
-    "actual_usd": 0.8050197,
+    "calls": 97,
+    "actual_usd": 0.8303955,
     "unknown_cost_calls": 0
   },
   "quote_evaluation": {
@@ -522,10 +541,10 @@
       "oldest_pending_date": "2026-12-06",
       "last_normal_date": null,
       "original_access_latest": {
-        "checked_at": "2026-12-07T00:53:58+09:00",
+        "checked_at": "2026-12-07T17:28:08+09:00",
         "requests": 20,
-        "failures": 3,
-        "failure_rate": 0.15
+        "failures": 6,
+        "failure_rate": 0.3
       },
       "weekday_breakdown": [
         {
@@ -585,40 +604,40 @@
     "youtube": {
       "state": "ok",
       "message": "100/100개 채널 수집 · 오류 0건",
-      "checked_at": "2026-12-07T00:50:45+09:00",
-      "last_success_at": "2026-12-07T00:50:45+09:00"
+      "checked_at": "2026-12-07T17:25:17+09:00",
+      "last_success_at": "2026-12-07T17:25:17+09:00"
     },
     "news": {
       "state": "ok",
-      "message": "검색 114개 · 수집 1753건 · 검토 대기 · 오류 0건",
-      "checked_at": "2026-12-07T00:53:07+09:00",
-      "last_success_at": "2026-12-07T00:53:07+09:00"
+      "message": "검색 114개 · 수집 1754건 · 검토 대기 · 오류 0건",
+      "checked_at": "2026-12-07T17:27:29+09:00",
+      "last_success_at": "2026-12-07T17:27:29+09:00"
     },
     "quotes": {
       "state": "ok",
-      "message": "공개 검증 24건 · 검색 발언 후보 1295건 · 검토 대기 1221건",
-      "checked_at": "2026-12-07T14:41:09+09:00",
-      "last_success_at": "2026-12-07T14:41:09+09:00"
+      "message": "공개 검증 24건 · 검색 발언 후보 1312건 · 검토 대기 1237건",
+      "checked_at": "2026-12-07T17:29:01+09:00",
+      "last_success_at": "2026-12-07T17:29:01+09:00"
     },
     "news_review": {
       "state": "partial",
-      "message": "원문 요청 20건 · 관련성 확인 13건 · 통신 오류 1건 · 본문 미확보 2건",
-      "checked_at": "2026-12-07T00:53:58+09:00",
+      "message": "원문 요청 20건 · 관련성 확인 14건 · 통신 오류 0건 · 본문 미확보 6건",
+      "checked_at": "2026-12-07T17:28:08+09:00",
       "last_success_at": "2026-12-06T20:57:46+09:00"
     },
     "ai_quotes": {
       "state": "partial",
-      "message": "원문 요청 6건 · 후보 없음 1건 · 모델 교차 검증 4건 · 인용 추가 0건 · 원문 미확보 0건 · 모델 처리 오류 1건 · 추가 확인 대기 2건 · 자동 공개 보류",
-      "checked_at": "2026-12-07T00:55:50+09:00",
+      "message": "원문 요청 10건 · 후보 없음 6건 · 모델 교차 검증 3건 · 인용 추가 0건 · 원문 미확보 1건 · 모델 처리 오류 0건 · 추가 확인 대기 3건 · 자동 공개 보류",
+      "checked_at": "2026-12-07T17:29:01+09:00",
       "last_success_at": null
     }
   },
   "site_url": "https://politube.databrew.co.kr/",
   "history_since_2024_available": false,
-  "source_commit": "c680eadd36c555fa51f659c4171e9dbeafc370c3",
-  "workflow_run_url": "https://github.com/raspos/politube-100-watch/actions/runs/47758098668",
+  "source_commit": "2fae6e3d9068161f363868f8a5e31a33bcd914b8",
+  "workflow_run_url": "https://github.com/raspos/politube-100-watch/actions/runs/47779931077",
   "youtube_collection": {
-    "checked_at": "2026-12-07T00:48:56+09:00",
+    "checked_at": "2026-12-07T17:23:48+09:00",
     "authentication_verified": true,
     "scope": "full_collection",
     "channels_requested": 100,
@@ -628,7 +647,7 @@
     "subscribers_observed": 100,
     "views_observed": 100,
     "video_counts_observed": 100,
-    "latest_video_records": 4895,
+    "latest_video_records": 4897,
     "latest_video_channels": 100,
     "unavailable_video_items": 0,
     "unfilled_sample_channels": [

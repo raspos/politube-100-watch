@@ -1094,5 +1094,83 @@
     "http_status": 200,
     "input_tokens": 1190,
     "output_tokens": 301
+  },
+  {
+    "at": "2026-12-07T17:28:15+09:00",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "purpose": "live",
+    "cases": 3,
+    "reserved_usd": 0.0064202999999999994,
+    "actual_usd": 0.0031626,
+    "state": "completed",
+    "http_status": 200,
+    "input_tokens": 2442,
+    "output_tokens": 972
+  },
+  {
+    "at": "2026-12-07T17:28:18+09:00",
+    "provider": "openai",
+    "model": "gpt-5.4-nano",
+    "purpose": "live",
+    "cases": 3,
+    "reserved_usd": 0.0036552,
+    "actual_usd": 0.0014238,
+    "state": "completed",
+    "http_status": 200,
+    "input_tokens": 2544,
+    "output_tokens": 732
+  },
+  {
+    "at": "2026-12-07T17:28:25+09:00",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "purpose": "live",
+    "cases": 11,
+    "reserved_usd": 0.022239699999999998,
+    "actual_usd": 0.0078577,
+    "state": "completed",
+    "http_status": 200,
+    "input_tokens": 7609,
+    "output_tokens": 2230
+  },
+  {
+    "at": "2026-12-07T17:28:30+09:00",
+    "provider": "openai",
+    "model": "gpt-5.4-nano",
+    "purpose": "live",
+    "cases": 11,
+    "reserved_usd": 0.012534799999999999,
+    "actual_usd": 0.0040057,
+    "state": "completed",
+    "http_status": 200,
+    "input_tokens": 7716,
+    "output_tokens": 1970
+  },
+  {
+    "at": "2026-12-07T17:28:46+09:00",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "purpose": "live",
+    "cases": 7,
+    "reserved_usd": 0.0147902,
+    "actual_usd": 0.0060825,
+    "state": "completed",
+    "http_status": 200,
+    "input_tokens": 5475,
+    "output_tokens": 1776
+  },
+  {
+    "at": "2026-12-07T17:28:50+09:00",
+    "provider": "openai",
+    "model": "gpt-5.4-nano",
+    "purpose": "live",
+    "cases": 7,
+    "reserved_usd": 0.0084018,
+    "actual_usd": 0.0028435,
+    "state": "completed",
+    "http_status": 200,
+    "input_tokens": 5530,
+    "output_tokens": 1390
   }
 ]
