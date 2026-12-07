@@ -1,7 +1,7 @@
 {
   "as_of": "2026-12-07",
   "youtube_as_of": "2026-12-07",
-  "built_at": "2026-12-07T17:29:01+09:00",
+  "built_at": "2026-12-07T17:44:48+09:00",
   "channels": 100,
   "target": 100,
   "orientations": {
@@ -16,14 +16,14 @@
   "news_records": 1845,
   "news_unique_after_dedupe": 1692,
   "verified_articles": 105,
-  "verified_quotes": 24,
+  "verified_quotes": 21,
   "pending_articles": 1585,
   "quote_backlog": {
     "schema_version": 2,
     "scope": "naver_title_summary_candidates",
     "total_candidates": 1312,
     "article_count": 931,
-    "archive_published": 24,
+    "archive_published": 21,
     "pending": 1237,
     "states": {
       "published_verified": 4,
@@ -39,7 +39,7 @@
       "unusable_source_url": 0
     },
     "note": "검색 제목·요약 후보의 검토 상태 · 원문 직접 인용 후보 미확인은 현 규칙의 대조 결과",
-    "checked_at": "2026-12-07T17:29:01+09:00"
+    "checked_at": "2026-12-07T17:44:48+09:00"
   },
   "quote_holdout": {
     "evaluated_at": "2026-12-07T00:38:58+09:00",
@@ -228,6 +228,198 @@
     "publication_threshold_changed": false
   },
   "quote_auto_publication": false,
+  "quote_model_comparison": {
+    "version": "phase5-venue-facets-v1",
+    "checked_at": "2026-12-07T17:37:22+09:00",
+    "articles": 24,
+    "positives": 12,
+    "negatives": 12,
+    "press_count": 15,
+    "reference": "AI original-source review; human review not performed",
+    "models": {
+      "gemini": "gemini-3.5-flash-lite",
+      "upper": "gpt-6.2-sol"
+    },
+    "returned_cases": {
+      "gemini": 24,
+      "upper": 24,
+      "confirm": 0
+    },
+    "rule_routed": 14,
+    "cheap_routed": 13,
+    "results": {
+      "gemini": {
+        "precision": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "recall": {
+          "numerator": 0,
+          "denominator": 12,
+          "rate": 0.0,
+          "wilson_95": [
+            2.7755575615628914e-17,
+            0.24249400665524085
+          ]
+        },
+        "model_cost_usd": 0.0227523,
+        "cost_per_true_eligible_usd": null,
+        "cost_basis": "observed comparison cost"
+      },
+      "gemini_upper_verify": {
+        "precision": {
+          "numerator": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "recall": {
+          "numerator": 0,
+          "denominator": 12,
+          "rate": 0.0,
+          "wilson_95": [
+            2.7755575615628914e-17,
+            0.24249400665524085
+          ]
+        },
+        "model_cost_usd": 0.0227523,
+        "cost_per_true_eligible_usd": null,
+        "cost_basis": "observed comparison cost"
+      },
+      "upper": {
+        "precision": {
+          "numerator": 4,
+          "denominator": 4,
+          "rate": 1.0,
+          "wilson_95": [
+            0.5101091635454027,
+            1
+          ]
+        },
+        "recall": {
+          "numerator": 4,
+          "denominator": 12,
+          "rate": 0.3333333333333333,
+          "wilson_95": [
+            0.13812009109121315,
+            0.6093779111272004
+          ]
+        },
+        "model_cost_usd": 0.111348,
+        "cost_per_true_eligible_usd": 0.027837,
+        "cost_basis": "observed comparison cost"
+      },
+      "rule_upper": {
+        "precision": {
+          "numerator": 4,
+          "denominator": 4,
+          "rate": 1.0,
+          "wilson_95": [
+            0.5101091635454027,
+            1
+          ]
+        },
+        "recall": {
+          "numerator": 4,
+          "denominator": 12,
+          "rate": 0.3333333333333333,
+          "wilson_95": [
+            0.13812009109121315,
+            0.6093779111272004
+          ]
+        },
+        "model_cost_usd": 0.064953,
+        "cost_per_true_eligible_usd": 0.01623825,
+        "cost_basis": "prorated observed upper-model cost"
+      },
+      "cheap_screen_upper": {
+        "precision": {
+          "numerator": 4,
+          "denominator": 4,
+          "rate": 1.0,
+          "wilson_95": [
+            0.5101091635454027,
+            1
+          ]
+        },
+        "recall": {
+          "numerator": 4,
+          "denominator": 12,
+          "rate": 0.3333333333333333,
+          "wilson_95": [
+            0.13812009109121315,
+            0.6093779111272004
+          ]
+        },
+        "model_cost_usd": 0.0830658,
+        "cost_per_true_eligible_usd": 0.02076645,
+        "cost_basis": "prorated observed upper-model cost"
+      }
+    },
+    "total_comparison_cost_usd": 0.1341003,
+    "automatic_release": false,
+    "limit": "Focused source-reviewed set; small denominators and Wilson intervals, no population claim.",
+    "exploratory_gemini_referral_upper": {
+      "label": "Post hoc routing on the same fixed holdout; not an independent estimate of this routing.",
+      "referred": 13,
+      "returned": 13,
+      "precision": {
+        "numerator": 2,
+        "denominator": 2,
+        "rate": 1.0,
+        "wilson_95": [
+          0.34238022750665303,
+          1
+        ]
+      },
+      "recall": {
+        "numerator": 2,
+        "denominator": 12,
+        "rate": 0.16666666666666666,
+        "wilson_95": [
+          0.04696514218385381,
+          0.4480308622529734
+        ]
+      },
+      "additional_cost_usd": 0.068966,
+      "path_cost_usd": 0.0917183,
+      "released": 0
+    }
+  },
+  "quote_source_reaudit": {
+    "audited_at": "2026-12-07T17:29:56+09:00",
+    "counts": {
+      "direct_broadcast_proven": 21,
+      "wrong_venue_or_requote": 2,
+      "unresolved": 1
+    },
+    "review_kind": "AI original-source review; no human review",
+    "publication_counts": {
+      "keep": 21,
+      "withdraw": 3
+    }
+  },
+  "quote_costs": {
+    "by_model_month": {
+      "gemini-3.5-flash-lite": {
+        "calls": 49,
+        "estimated_usd": 0.3666549
+      },
+      "gpt-5.4-nano": {
+        "calls": 41,
+        "estimated_usd": 0.1254149
+      },
+      "gpt-6.2-sol": {
+        "calls": 23,
+        "estimated_usd": 0.541392
+      }
+    },
+    "maximum_month_usd": 10,
+    "estimated_usd_per_completed_article": 0.0084586,
+    "estimated_usd_per_published_quote": null
+  },
   "quote_publication_review": {
     "awaiting": 3,
     "approved": 2,
@@ -272,14 +464,14 @@
     }
   ],
   "archive_quotes": {
-    "count": 2,
+    "count": 1,
     "start": "2024-12-10T21:50:00+09:00",
-    "end": "2026-01-26T16:27:00+09:00"
+    "end": "2024-12-10T21:50:00+09:00"
   },
   "search_pages": {
     "channels": 100,
-    "people": 10,
-    "quotes": 24
+    "people": 8,
+    "quotes": 21
   },
   "weekly": {
     "status": "awaiting_observations",
@@ -293,7 +485,7 @@
       "channels": 100,
       "view_channels": 0,
       "subscriber_channels": 0,
-      "news_days": 0
+      "news_days": 1
     }
   },
   "news": {
@@ -312,7 +504,7 @@
         "days30": 74,
         "change30": null,
         "outlets30": 24,
-        "direct_citations30": 11,
+        "direct_citations30": 10,
         "comparison_verified": false,
         "scope": "reviewed_keyword_search_sample"
       },
@@ -384,8 +576,8 @@
     "total": null
   },
   "ai_usage": {
-    "calls": 97,
-    "actual_usd": 0.8303955,
+    "calls": 113,
+    "actual_usd": 1.0334618,
     "unknown_cost_calls": 0
   },
   "quote_evaluation": {
@@ -430,11 +622,18 @@
   },
   "news_volume": {
     "name": "수집 뉴스언급량 지수 1.0",
-    "cohort_id": "c6acedbcbdf39c51e5ab17cb5b42f1d4e9506e8d7b85585df5626630d91f189a",
+    "cohort_id": "9d1fc6a00e88c6141fee214e864f5f4d12f45e487e4e7b2f0e3e16f49fc8059d",
     "baseline": null,
-    "baseline_days": 0,
-    "normal_days": 0,
-    "normal_dates": [],
+    "baseline_days": 1,
+    "normal_days": 1,
+    "normal_dates": [
+      "2026-12-05"
+    ],
+    "orientation_cohort_id": "c6acedbcbdf39c51e5ab17cb5b42f1d4e9506e8d7b85585df5626630d91f189a",
+    "orientation_baseline": null,
+    "orientation_baseline_days": 0,
+    "orientation_normal_dates": [],
+    "orientation_complete_recent7": false,
     "selection": "검색 제목·요약에 채널명 또는 검토된 별칭이 있고 기사 원문에서도 확인된 기사",
     "latest_sample": {
       "date": "2026-12-06",
@@ -459,11 +658,12 @@
         "deduplication_method": "bokwatch-deduplication-v1",
         "method": "verified-news-volume-v2",
         "channel_classification_sha256": "d84283c5011185884ffe6531fd52e5a15766ab02c9f2564c307b4d01b86d83a9",
-        "id": "c6acedbcbdf39c51e5ab17cb5b42f1d4e9506e8d7b85585df5626630d91f189a",
+        "id": "9d1fc6a00e88c6141fee214e864f5f4d12f45e487e4e7b2f0e3e16f49fc8059d",
+        "orientation_id": "c6acedbcbdf39c51e5ab17cb5b42f1d4e9506e8d7b85585df5626630d91f189a",
         "channel_count": 100,
         "outlet_count": 47,
         "query_count": 114,
-        "first_sample_date": "2026-12-06"
+        "first_sample_date": "2026-12-05"
       },
       "scope_changes": [
         {
@@ -472,7 +672,9 @@
           "last_date": "2026-12-05",
           "changes": [
             "classification_or_older_scope_version"
-          ]
+          ],
+          "normal_days": 1,
+          "overall_scope_unchanged": true
         },
         {
           "cohort_id": "f4938aedc7f929eae59b6b06a0560303e205227f44318cb0eca7f7ed2defeb40",
@@ -481,7 +683,9 @@
           "changes": [
             "verification_method",
             "method"
-          ]
+          ],
+          "normal_days": 0,
+          "overall_scope_unchanged": false
         }
       ],
       "recent_days": [
@@ -522,10 +726,10 @@
         },
         {
           "date": "2026-12-05",
-          "state": "missing",
-          "candidates": null,
-          "pending": null,
-          "verified": null
+          "state": "normal",
+          "candidates": 15,
+          "pending": 0,
+          "verified": 14
         },
         {
           "date": "2026-12-06",
@@ -535,11 +739,21 @@
           "verified": 4
         }
       ],
+      "collection_coverage": {
+        "successful_days": 2,
+        "window_days": 7,
+        "rate": 0.2857142857142857
+      },
+      "review_coverage": {
+        "resolved_candidates": 21,
+        "candidates": 22,
+        "rate": 0.9545454545454546
+      },
       "pending_days": 1,
       "pending_articles": 1,
       "pending_original_access": 1,
       "oldest_pending_date": "2026-12-06",
-      "last_normal_date": null,
+      "last_normal_date": "2026-12-05",
       "original_access_latest": {
         "checked_at": "2026-12-07T17:28:08+09:00",
         "requests": 20,
@@ -580,8 +794,8 @@
         {
           "weekday": 5,
           "label": "토",
-          "days": 0,
-          "average_verified_articles": null
+          "days": 1,
+          "average_verified_articles": 14.0
         },
         {
           "weekday": 6,
@@ -615,9 +829,9 @@
     },
     "quotes": {
       "state": "ok",
-      "message": "공개 검증 24건 · 검색 발언 후보 1312건 · 검토 대기 1237건",
-      "checked_at": "2026-12-07T17:29:01+09:00",
-      "last_success_at": "2026-12-07T17:29:01+09:00"
+      "message": "공개 검증 21건 · 검색 발언 후보 1312건 · 검토 대기 1237건",
+      "checked_at": "2026-12-07T17:44:48+09:00",
+      "last_success_at": "2026-12-07T17:44:48+09:00"
     },
     "news_review": {
       "state": "partial",
@@ -634,8 +848,8 @@
   },
   "site_url": "https://politube.databrew.co.kr/",
   "history_since_2024_available": false,
-  "source_commit": "2fae6e3d9068161f363868f8a5e31a33bcd914b8",
-  "workflow_run_url": "https://github.com/raspos/politube-100-watch/actions/runs/47779931077",
+  "source_commit": "4d22a82386a34f2a74612c5426d206a4597ea693",
+  "workflow_run_url": "https://github.com/raspos/politube-100-watch/actions/runs/47783189198",
   "youtube_collection": {
     "checked_at": "2026-12-07T17:23:48+09:00",
     "authentication_verified": true,
