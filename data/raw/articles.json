@@ -1,5 +1,4479 @@
 [
   {
+    "id": "188f4bf83bb58303868e90f9",
+    "title": "초유의 대법원장 탄핵…이르면 10일 본회의서 표결",
+    "summary": "반면 정청래 전 대표와 김용민 의원 등은 시간 지연에 따른 탄핵 동력 약화를 우려하며 즉각 표결 입장을 밝혔다. 법사위 회부가 결정될 경우 청문회 등 조사 절차를 거쳐 이달 말 본회의 표결이 이뤄질 전망이다. 이날...",
+    "source_url": "https://www.hankyung.com/article/2026120876307",
+    "link": "https://www.hankyung.com/article/2026120876307",
+    "published": "2026-12-08T19:55:00+09:00",
+    "press_id": "hankyung",
+    "source_name": "한국경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:10+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "같은 사건"
+  },
+  {
+    "id": "4640fbf5cb7c03bcc2c55092",
+    "title": "'조희대 소추안' 내일 본회의 보고‥탄핵 시간표 가시화",
+    "summary": "[김용민/더불어민주당 의원] \"오히려 (법사위) 조사를 하면 이것이 시간이 지연되면서 '탄핵에 대한 동력이 더 약해질 수도 있다'라는 생각이 들어서‥\" 민주당은 내일 의원총회를 한 번 더 열고 처리 방법을 결정하기로...",
+    "source_url": "https://imnews.imbc.com/replay/2026/nwdesk/article/6871882_37004.html",
+    "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/6871882_37004.html",
+    "published": "2026-12-08T19:45:00+09:00",
+    "press_id": "mbc",
+    "source_name": "MBC",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:10+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "8e2a2cceed824860312d779a",
+    "title": "'조희대 탄핵' 발의 D-1⋯'법관회의 적법성' 놓고 법사위 격돌 [종합 2보...",
+    "summary": "김태규 국민의힘 의원이 과거 전국법관대표회의 설립을 주도한 이들이 이른바 '좌파 판사'였다는 취지로 발언하자 김용민 민주당 의원은 기 차장에게 \"법원의 판사에 좌파 판사가 있고 우파 판사가 있느냐\"고 물었다. 기...",
+    "source_url": "https://www.inews24.com/view/2035271",
+    "link": "http://www.inews24.com/view/2035271",
+    "published": "2026-12-08T19:26:00+09:00",
+    "press_id": "inews24",
+    "source_name": "아이뉴스24",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:10+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "9c3a83f1089432a8dd1e6786",
+    "title": "李 중재로 수습 실마리는 찾았지만…갈등 불씨는 여전한 석·청",
+    "summary": "친청계 한민수 최고위원도 김어준씨의 유튜브 방송에서 “(김 대표가 요구를) 어떻게 수용하는지 볼 것”이라고 말했다. 이날 중앙당 윤리심판원에 재심을 청구한 최민희 최고위원의 징계 결론도 갈등의 불씨로 여전히...",
+    "source_url": "https://www.joongang.co.kr/article/25485744",
+    "link": "https://www.joongang.co.kr/article/25485744",
+    "published": "2026-12-08T19:25:00+09:00",
+    "press_id": "joongang",
+    "source_name": "중앙일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:07+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "c0715b7e244c76cd8c2dfb97",
+    "title": "박지원 \"한준호? 결정적 한방 없어...자아도취로 말 꼬여 거짓말, 결격 ...",
+    "summary": "◇ 이동형 : 그러니까 김어준, 유시민 팬들이 정청래를 지지하고 있는데, 이번에 정청래 의원이 대통령 만나고 나와서 바로 SNS에 그렇게 쓴 거는 혹시 내 지지층을 생각해서 그네들을 염두에 둬서 그렇게 썼을까요?...",
+    "source_url": "https://www.ytn.co.kr/_ln/0101_202612081925024520",
+    "link": "https://www.ytn.co.kr/_ln/0101_202612081925024520",
+    "published": "2026-12-08T19:25:00+09:00",
+    "press_id": "ytn",
+    "source_name": "YTN",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw",
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:07+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      },
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      },
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      },
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "cb5f7c5f9c8fafaa56a4c727",
+    "title": "결국 조희대 탄핵 강행… 9일 발의·본회의 보고",
+    "summary": "원내지도부는 의총에서 법사위 회부 의견을 제시했으나 김용민·김의겸 등 강경파 의원들이 반대하며 ‘즉각 표결’ 방안에 힘이 실린 것으로 전해졌다. 민주당 한 의원은 “‘탄핵 추진이 이미 상수가 된 상황에서 더...",
+    "source_url": "https://www.kmib.co.kr/article/20261208501985",
+    "link": "https://www.kmib.co.kr/article/20261208501985",
+    "published": "2026-12-08T19:08:00+09:00",
+    "press_id": "kmib",
+    "source_name": "국민일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:10+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "a02807803dc160b61ed03034",
+    "title": "민주당, 조희대 탄핵안 처리 시점 고심…강경파는 \"즉시 의결\"",
+    "summary": "김용민 의원은 의원총회 후 기자들과 만나 \"법사위에 공식 통보는 없었고, 원내대표단이 '(탄핵소추안을) 법사위에 회부하기로 했다'고 발표했다\"며 \"저를 포함한 많은 의원이 반대 입장을 내 다시 검토하는 단계로...",
+    "source_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883554&plink=ORI&cooper=NAVER",
+    "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883554&plink=ORI&cooper=NAVER",
+    "published": "2026-12-08T18:50:00+09:00",
+    "press_id": "sbs",
+    "source_name": "SBS",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:10+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "같은 사건"
+  },
+  {
+    "id": "67977cc8229c6ad0b7dcfea2",
+    "title": "與, 초유의 대법원장 탄핵 수순 돌입…이르면 10일 본회의 표결",
+    "summary": "그러나 당내 강경파인 정청래 전 대표와 김용민 의원 등이 \"법사위 조사를 거치면 시간이 지연돼 탄핵 동력이 약해질 수 있다\"며 반대하고 나서면서 더 논의하기로 했다. 전 원내대변인은 \"10~12일 표결을 할지, 법사위에...",
+    "source_url": "https://www.news1.kr/politics/assembly/6380308",
+    "link": "https://www.news1.kr/politics/assembly/6380308",
+    "published": "2026-12-08T18:49:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:10+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "751d2f84de5bfa5ede61ab5d",
+    "title": "與 의총 이례적 생중계로 부정여론 설득… 본회의 직행 기세 [조희대 탄...",
+    "summary": "정청래 전 대표와 김용민 의원 등이 비공개 의총에서 신속한 본회의 처리를 주장했다. 김 의원은 의총장 밖에서 “법사위 회부하면 절대 안 된다”고 말했다. 백혜련 의원은 “빨리하자는 쪽이 제가 볼 때 우세하다”고...",
+    "source_url": "https://www.segye.com/newsView/20261208515566?OutUrl=naver",
+    "link": "https://www.segye.com/newsView/20261208515566?OutUrl=naver",
+    "published": "2026-12-08T18:47:00+09:00",
+    "press_id": "segye",
+    "source_name": "세계일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:10+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "5c1d72a91c2e6d6bdb096d94",
+    "title": "광양항 컨테이너부두 정전…1시간46분 만에 전력 공급 재개",
+    "summary": "공사는 가동이 멈췄던 부두 3·4번 선석에 500㎾급 이동형 비상발전기를 투입해 긴급 화물 양·적하 작업을 지원할 계획이다. 정확한 정전 원인은 현재 조사 중이다. 여수광양항만공사 관계자는 \"현재 예비선로를 통한...",
+    "source_url": "https://www.news1.kr/local/gwangju-jeonnam/6380309",
+    "link": "https://www.news1.kr/local/gwangju-jeonnam/6380309",
+    "published": "2026-12-08T18:46:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:02:15+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "같은 사건"
+  },
+  {
+    "id": "45407082eb50dd552abfd171",
+    "title": "與, 조희대 탄핵 9일 발의… 본회의 직행이냐 법사위 회부냐",
+    "summary": "반면 김기표·김용민·김의겸·이성윤 의원 등 법사위원들은 회부에 반대했다. 김용민 의원은 의총 직후 기자들과 만나 \"법사위에서 여러 차례 청문회와 현안질의를 하면서 탄핵 사유를 충분히 확인했다\"며 \"시간이...",
+    "source_url": "https://www.hankookilbo.com/news/article/A2026120814160005471?did=NA",
+    "link": "https://www.hankookilbo.com/news/article/A2026120814160005471?did=NA",
+    "published": "2026-12-08T18:31:00+09:00",
+    "press_id": "hankookilbo",
+    "source_name": "한국일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:10+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "814b20b8044e22303f231918",
+    "title": "광양항 컨테이너부두 한때 정전…1시간 46분 만에 복구",
+    "summary": "전력이 복구되지 않은 3·4번 선석에는 2천㎾급과 500㎾급 이동형 비상 발전기 2대를 투입해 긴급 화물의 하역을 지원하고 있다. 공사는 전기 검사 전문업체와 함께 정확한 정전 원인을 조사하고 있다. 공사 관계자는...",
+    "source_url": "https://www.yna.co.kr/view/AKR20261208175800054?input=1195m",
+    "link": "https://www.yna.co.kr/view/AKR20261208175800054?input=1195m",
+    "published": "2026-12-08T18:29:00+09:00",
+    "press_id": "yna",
+    "source_name": "연합뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:02:15+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "같은 사건"
+  },
+  {
+    "id": "a617d809f931214a49882a2f",
+    "title": "曺 탄핵안 발의 결정 與, 처리시점 고심…강경파는 \"즉시 의결\"",
+    "summary": "원내지도부는 법사위 회부 후 처리 방안 검토…김용민 \"많은 의원이 반대\" 박경준 오규진 기자... 김용민 의원은 의원총회 후 기자들과 만나 \"법사위에 공식 통보는 없었고, 원내대표단이 '(탄핵소추안을) 법사위에...",
+    "source_url": "https://www.yna.co.kr/view/AKR20261208169900001?input=1195m",
+    "link": "https://www.yna.co.kr/view/AKR20261208169900001?input=1195m",
+    "published": "2026-12-08T18:20:00+09:00",
+    "press_id": "yna",
+    "source_name": "연합뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:10+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "969c07cf305b5e4ecbff58a7",
+    "title": "금융사 해킹 때 ‘매출 3% 과징금’… 면책 이견에 또 불발",
+    "summary": "반면 김용민 민주당 의원이 발의한 법안의 경우 내부 관리계획 수립 등 금융위가 정하는 보안조치를 충실히 이행한 금융사에 대해서는 정보 유출 사고가 발생하더라도 과징금을 부과하지 않도록 명시했다. 이와 관련해...",
+    "source_url": "https://www.fnnews.com/news/202612081813319369",
+    "link": "https://www.fnnews.com/news/202612081813319369",
+    "published": "2026-12-08T18:14:00+09:00",
+    "press_id": "fnnews",
+    "source_name": "파이낸셜뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:10+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "d90fc47d21395931c7c7630f",
+    "title": "'6시간 만찬 중재' 일단 수용...갈등 봉합은 미지수",
+    "summary": "[한민수 / 더불어민주당 최고위원 (유튜브 '김어준의 겸손은힘들다 뉴스공장') : 사과와 재발방지도 약속해야 한다고 했고, 본인이 적극 수용했다고 발표가 된 것 아닙니까? 전 어떻게 수용하는지 또박또박 제대로 내놓는지...",
+    "source_url": "https://www.ytn.co.kr/_ln/0101_202612081813433999",
+    "link": "https://www.ytn.co.kr/_ln/0101_202612081813433999",
+    "published": "2026-12-08T18:13:00+09:00",
+    "press_id": "ytn",
+    "source_name": "YTN",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:00:52+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "channel_term",
+        "terms": [
+          "김어준의 겸손은힘들다 뉴스공장",
+          "겸손은힘들다 뉴스공장"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "겸손은힘들다 뉴스공장"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "김어준의 겸손은힘들다 뉴스공장"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "734861c6ae7a680c44d091a3",
+    "title": "與, 조희대 '정년 D-179'에 탄핵안 발의... 국힘 \"헌정질서 유린 범죄행...",
+    "summary": "그러나 정청래 전 대표, 김용민 의원 등 당내 강경파는 이에 반대한 것으로 전해진다. 대법원장 탄핵소추 의결정족수는 국회 재적의원(299석) 중 과반(150석) 찬성으로, 현재 161석인 민주당은 언제든지 단독 처리가 가능하다....",
+    "source_url": "https://www.joseilbo.com/news/news_read.php?uid=581355&class=32&grp=",
+    "link": "http://www.joseilbo.com/news/news_read.php?uid=581355&class=32&grp=",
+    "published": "2026-12-08T18:04:00+09:00",
+    "press_id": "joseilbo",
+    "source_name": "조세일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:10+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "a83778305bb0ecbd4d256945",
+    "title": "曺탄핵안 '바로 표결·법사위 조사' 결론 못낸 與…혁신당 \"일정 지연 반...",
+    "summary": "김용민 의원은 “민주당에서 이미 탄핵 사유를 충분히 확인했기 때문에 곧바로 가는 것이 맞다”며 “법사위에 회부할 필요가 없다”고 말했다. 조국혁신당도 이날 긴급 기자회견을 열고 신속한 탄핵소추안 의결이...",
+    "source_url": "https://www.edaily.co.kr/News/Read?newsId=04073766645676552&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "link": "https://www.edaily.co.kr/News/Read?newsId=04073766645676552&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "published": "2026-12-08T17:59:00+09:00",
+    "press_id": "edaily",
+    "source_name": "이데일리",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:10+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "54c58bb2ade8b4eeb8d815ae",
+    "title": "조희대 탄핵안 착수…변수는 '법사위 회부'",
+    "summary": "하지만 김용민 의원은 의원총회 이후 \"법사위에 보내면 29일 예정돼 있는 본회의 때 처리를 할 가능성이 높아져서 지금으로부터 또 약 20일 이상 뒤로 미뤄지는 것\"이라고 지적했습니다. 이어 \"오늘 준비했던 탄핵안 자체로...",
+    "source_url": "https://www.newstomato.com/ReadNews.aspx?no=1323469&inflow=N",
+    "link": "http://www.newstomato.com/ReadNews.aspx?no=1323469&inflow=N",
+    "published": "2026-12-08T17:54:00+09:00",
+    "press_id": "newstomato",
+    "source_name": "뉴스토마토",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:10+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "91467b93d9989b99b7354681",
+    "title": "탄핵열차 출발…강경파는 “10일 바로 표결처리”",
+    "summary": "김용민 의원은 “법사위 차원의 조사는 이미 끝났다”며 “법사위로 가면 표결이 이달 29일로 밀려 동력이 약화할 수 있는 만큼 9일 보고, 10일 표결로 가야 한다”고 강조했다. 전은수 원내대변인은 의총 직후 “다양한...",
+    "source_url": "https://www.sedaily.com/article/20124281?ref=naver",
+    "link": "https://www.sedaily.com/article/20124281?ref=naver",
+    "published": "2026-12-08T17:49:00+09:00",
+    "press_id": "sedaily",
+    "source_name": "서울경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:10+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "9a722f52a2ac5ccaf13f1d3f",
+    "title": "與, 9일 조희대 대법원장 탄핵안 발의…법사위 회부 검토에 정청래·김...",
+    "summary": "다만 정청래 전 대표, 법사위 소속 강경파인 김용민 의원 등은 반대 의견을 밝힌 것으로 전해졌다. 김 의원은 의총 이후 취재진과 만나 \"법사위에 사전 공식 통보는 없었고, 의총에서 원내대표단이 '법사위 회부하기로...",
+    "source_url": "https://www.newsis.com/view/NISX20261208_0003900886",
+    "link": "https://www.newsis.com/view/NISX20261208_0003900886",
+    "published": "2026-12-08T17:42:00+09:00",
+    "press_id": "newsis",
+    "source_name": "뉴시스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:10+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "f08f51cc800e5102fe16fc59",
+    "title": "與, 9일 '조희대 탄핵안' 발의한다 … 처리방식엔 의견 갈려",
+    "summary": "반면 법사위 소속인 김용민 민주당 의원은 페이스북에 \"9일 본회의에 보고하고, 10일 본회의에서 곧바로 표결해야 한다\"고 주장했다. 비공개 의총에서도 소추안 처리 방향을 놓고 격론이 오갔다. 당내에선 탄핵안 처리...",
+    "source_url": "https://www.mk.co.kr/article/12229126",
+    "link": "https://www.mk.co.kr/article/12229126",
+    "published": "2026-12-08T17:42:00+09:00",
+    "press_id": "mk",
+    "source_name": "매일경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:10+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "08e7729bdedd40094a015a89",
+    "title": "\"하늘에서 드론 자율비행 구현\"…유비파이, 비전 AI 'xEYE' 공개",
+    "summary": "유비파이는 관련 원천 특허와 연구 논문을 기반으로 자율주행 자동차와 이동형 로봇, 정밀도로지도 제작 등으로 적용 분야를 넓히는 방안도 검토하고 있다. 임현 유비파이 대표는 \"테슬라가 카메라와 AI로 도로 위에서...",
+    "source_url": "https://www.mt.co.kr/future/2026/12/08/2026120810484830119",
+    "link": "https://www.mt.co.kr/future/2026/12/08/2026120810484830119",
+    "published": "2026-12-08T17:30:00+09:00",
+    "press_id": "mt",
+    "source_name": "머니투데이",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:02:15+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "9540c1a4e3d7f8833b3ae908",
+    "title": "법원행정처 차장 \"판사회의, '재판독립에 대한 우려' 때문\"",
+    "summary": "김태규 국민의힘 의원이 \"전국 법관대표회의 설립을 주도한 이들은 좌파 판사\"라는 취지로 발언하고 김용민 민주당 의원이 \"좌파 판사가 무엇인가\"라고 기 차장에게 묻자 \"외람된 말씀이지만 판사들을 편가르기 하는 것은...",
+    "source_url": "https://www.inews24.com/view/2035220",
+    "link": "http://www.inews24.com/view/2035220",
+    "published": "2026-12-08T17:27:00+09:00",
+    "press_id": "inews24",
+    "source_name": "아이뉴스24",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:10+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "abf8a85f913a22ef8a68aa89",
+    "title": "美, 텍사스 발전사업에 76억弗 요구…정부 \"송금 여부 검토\"(종합)",
+    "summary": "재정경제부는 8일 텍사스 CCGT 프로젝트의 2차 캐피탈콜 관련 백브리핑에서 이 같은 내용을 설명했다. 캐피탈콜은 투자에 필요한 자금의 납입을 요청하는 절차다. 미국 측은 미 동부시각으로 지난 10월15일 76억 달러의...",
+    "source_url": "https://www.newsis.com/view/NISX20261208_0003900802",
+    "link": "https://www.newsis.com/view/NISX20261208_0003900802",
+    "published": "2026-12-08T17:25:00+09:00",
+    "press_id": "newsis",
+    "source_name": "뉴시스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:35+09:00",
+    "candidate_matches": {
+      "UCjwnrb7cwSnTBmIxK9EpLyQ": {
+        "kind": "channel_term",
+        "terms": [
+          "백브리핑"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      },
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "7486a5bba5d06391207622c1",
+    "title": "정점식 “탄핵 기각시 與의원 총사퇴·정당 해산 약속하라”",
+    "summary": "정 원내대표는 이날 오후 국회 본청 원내대표실에서 김승수·최은석·박수민 의원 등이 배석한 가운데 백브리핑을 열고 “민주당이 내일(9일) 오전 중 대법원장 탄핵소추안을 발의한다고 한다”며 “전국법관대표회의...",
+    "source_url": "https://www.donga.com/news/Politics/article/all/20261208/135163900/1",
+    "link": "https://www.donga.com/news/Politics/article/all/20261208/135163900/1",
+    "published": "2026-12-08T17:22:00+09:00",
+    "press_id": "donga",
+    "source_name": "동아일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:35+09:00",
+    "candidate_matches": {
+      "UCjwnrb7cwSnTBmIxK9EpLyQ": {
+        "kind": "channel_term",
+        "terms": [
+          "백브리핑"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      },
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "c73d67be73dc49da19d834b9",
+    "title": "광양항컨테이너부두 일대 정전, 1시간40여분 만에 복구",
+    "summary": "공사는 하포일반부두 3·4번 선석에 500㎾ 이동형 비상발전기를 투입해 화물 선적과 하역 작업을 지원할 계획이다. 정전 발생 원인은 현재 조사 중이다. 공사 관계자는 \"광양항 전반에 대한 전기안전진단과 노후시설 교체...",
+    "source_url": "https://www.newsis.com/view/NISX20261208_0003900837",
+    "link": "https://www.newsis.com/view/NISX20261208_0003900837",
+    "published": "2026-12-08T17:21:00+09:00",
+    "press_id": "newsis",
+    "source_name": "뉴시스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:02:15+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "ad955f49043d567ff1e3d847",
+    "title": "미국 ‘대미투자 1호 사업’ 2차 투자비 76억 달러 송금 요청",
+    "summary": "재정경제부와 산업통상자원부는 8일 오후 ‘텍사스주 가스복합화력발전소(CCGT) 프로젝트 2차 캐피탈콜 관련 백브리핑’을 열고 이 같은 논의 현황을 밝혔다. 정부에 따르면 미국 측(상무부)은 지난 10월 15일(현지시간)...",
+    "source_url": "https://www.viva100.com/article/20261208501148",
+    "link": "https://www.viva100.com/article/20261208501148",
+    "published": "2026-12-08T17:18:00+09:00",
+    "press_id": "viva100",
+    "source_name": "브릿지경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:35+09:00",
+    "candidate_matches": {
+      "UCjwnrb7cwSnTBmIxK9EpLyQ": {
+        "kind": "channel_term",
+        "terms": [
+          "백브리핑"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      },
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "b46d2b6f789155be55aadf50",
+    "title": "與, '조희대 탄핵안' 9일 발의…보고 등 처리 시점도 당일 결정[종합]",
+    "summary": "다만 강경파로 분류되는 정청래 의원, 김용민 의원 등이 반대한 것으로 알려졌다. 본회의에서 곧장 표결에 들어가자는 취지다. 김 의원은 의원총회 직전 페이스북을 통해 \"법사위 차원 조사는 이미 끝났다\"며 \"여기서 또...",
+    "source_url": "https://www.inews24.com/view/2035217",
+    "link": "http://www.inews24.com/view/2035217",
+    "published": "2026-12-08T17:12:00+09:00",
+    "press_id": "inews24",
+    "source_name": "아이뉴스24",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:10+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "a8967994c92e676213a4b8b9",
+    "title": "대통령 중재에도 '파열음'…뇌관은 '최민희 징계'",
+    "summary": "친청계 한민수 최고위원은 김어준씨 유튜브 방송 '김어준의 겸손은힘들다 뉴스공장'에서 \"진정성 있는 사과와 재발 방지 약속 요구가 어떻게 수용되는지 또박또박 볼 것\"이라고 했습니다. 박주용 기자 rukaoa@etomato.com",
+    "source_url": "https://www.newstomato.com/ReadNews.aspx?no=1323443&inflow=N",
+    "link": "http://www.newstomato.com/ReadNews.aspx?no=1323443&inflow=N",
+    "published": "2026-12-08T17:06:00+09:00",
+    "press_id": "newstomato",
+    "source_name": "뉴스토마토",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:00:52+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "channel_term",
+        "terms": [
+          "김어준의 겸손은힘들다 뉴스공장",
+          "겸손은힘들다 뉴스공장"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "겸손은힘들다 뉴스공장"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "김어준의 겸손은힘들다 뉴스공장"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "0bbda90b547cd7b895c3e968",
+    "title": "與 '曺 탄핵안' 9일 발의…'법사위 회부'에 정청래·김용민 등 반대(종합...",
+    "summary": "원내지도부는 탄핵소추안의 국회 법제사법위원회 회부를 제안했지만 정청래 전 대표, 김용민 의원 등이... 강경파인 김용민 의원 등이 반대한 것으로 전해졌다. 김 의원은 의총 뒤 \"법사위에 사전 공식 통보는 없었고...",
+    "source_url": "https://www.news1.kr/politics/assembly/6380111",
+    "link": "https://www.news1.kr/politics/assembly/6380111",
+    "published": "2026-12-08T17:01:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:10+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "수정·업데이트",
+    "dup_of": "3ac756a5fb99bbd401411825"
+  },
+  {
+    "id": "a1fc550cd00110cc12c68e43",
+    "title": "한준호 학력 논란에 '오세훈 편입' 소환…서울시 \"물타기 중단하라\"",
+    "summary": "이주희 더불어민주당 원내대변인은 지난 6일 국회 백브리핑에서 한 후보자 논란과 관련해 \"이력 자체를 거짓으로 만들었거나 없는 이력을 지어낸 것이라기보다는 편입 이력을 드러내지 않은 것\"이라며 \"오 시장도 편입...",
+    "source_url": "https://www.hankyung.com/article/2026120871917",
+    "link": "https://www.hankyung.com/article/2026120871917",
+    "published": "2026-12-08T17:01:00+09:00",
+    "press_id": "hankyung",
+    "source_name": "한국경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:35+09:00",
+    "candidate_matches": {
+      "UCjwnrb7cwSnTBmIxK9EpLyQ": {
+        "kind": "channel_term",
+        "terms": [
+          "백브리핑"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      },
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "9b1aeec167fa927d0effe07c",
+    "title": "野 \"與가 쏘아 올린 曺 탄핵, 기각 시 의원직 총사퇴·자진 해산하라\"",
+    "summary": "정점식 원내대표는 8일 민주당 의원총회 종료 후 진행된 현안 관련 백브리핑에서 \"탄핵을 앞장서 부르짖었던 민주당 소속 국회의원 160명 전원이 헌정질서 파괴의 공동정범\"이라고 말했다. 특히 정 원내대표는 \"탄핵은...",
+    "source_url": "https://www.ajunews.com/view/20261208165424445",
+    "link": "https://www.ajunews.com/view/20261208165424445",
+    "published": "2026-12-08T17:00:00+09:00",
+    "press_id": "ajunews",
+    "source_name": "아주경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:35+09:00",
+    "candidate_matches": {
+      "UCjwnrb7cwSnTBmIxK9EpLyQ": {
+        "kind": "channel_term",
+        "terms": [
+          "백브리핑"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      },
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "7b39dff973825fc2e4f273f9",
+    "title": "대구보훈병원, 안동서 5G 이동 진료…보훈가족 42명 진단",
+    "summary": "대구보훈병원과 고려대의료원 이동형병원 개발 연구팀이 협력하는 5G 기반 이동형 의료 플랫폼 시범사업의 일환이다. 병원은 안동 탈춤공원에 재활의학과와 가정의학과 의사를 포함한 인력 15명을 파견해 국가유공자와...",
+    "source_url": "https://www.newsis.com/view/NISX20261208_0003900793",
+    "link": "https://www.newsis.com/view/NISX20261208_0003900793",
+    "published": "2026-12-08T17:00:00+09:00",
+    "press_id": "newsis",
+    "source_name": "뉴시스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:02:15+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "4a3f8c1afa53e1e82d7080a9",
+    "title": "美, 엔시날 발전소 2차 투자금 76억달러 요청",
+    "summary": "민경설 재경부 혁신성장실장은 이날 백브리핑에서 “미국이 76억달러의 항목별 산출 근거를 제시했지만, 요청액을 누적 100억달러에 맞춘 것인지는 확인하기 어렵다”고 밝혔다. 전력 판매처·韓기업 참여 불투명…투자...",
+    "source_url": "https://www.edaily.co.kr/News/Read?newsId=03791686645676552&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "link": "https://www.edaily.co.kr/News/Read?newsId=03791686645676552&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "published": "2026-12-08T16:56:00+09:00",
+    "press_id": "edaily",
+    "source_name": "이데일리",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:35+09:00",
+    "candidate_matches": {
+      "UCjwnrb7cwSnTBmIxK9EpLyQ": {
+        "kind": "channel_term",
+        "terms": [
+          "백브리핑"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      },
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "7f8b5dd1dd9b754361100aef",
+    "title": "호남 반도체 클러스터 ③…무엇을 준비해야 하나?",
+    "summary": "나선 김용민 송원대 교수는 언론 보도와 정책 자료를 분석해 호남권 반도체 클러스터 추진 과정에서 준비된... 김용민 교수는 \"반도체 클러스터 조성 과정에서 해결해야 할 의제와 난제가 계속 나올 수밖에 없다\"며 \"시민과...",
+    "source_url": "https://www.newsprime.co.kr/news/article.html?no=758301",
+    "link": "http://www.newsprime.co.kr/news/article.html?no=758301",
+    "published": "2026-12-08T16:44:00+09:00",
+    "press_id": "newsprime",
+    "source_name": "프라임경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:10+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "db807da13d253631cb5f55fb",
+    "title": "꼬리에 꼬리를 무는 오락가락 거짓말 의혹...일각선 '한청조' 비아냥도...",
+    "summary": "[정성국 / 국민의힘 의원 (YTN라디오 '이동형의 뉴스 정면승부')] 한준호 후보자, 전주 우석고 재학 시절 그리고 연세대학교 원주캠퍼스 재학 시절 수학 경시대회 입상 이력은 없다는 게 확인되었습니다. 우선 원격 육아...",
+    "source_url": "https://www.ytn.co.kr/_ln/0134_202612081644582874",
+    "link": "https://www.ytn.co.kr/_ln/0134_202612081644582874",
+    "published": "2026-12-08T16:44:00+09:00",
+    "press_id": "ytn",
+    "source_name": "YTN",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:02:15+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "140695f4511db389a23ba36e",
+    "title": "\"유일한 통제수단\" 與, 9일 조희대 탄핵안 발의…野 \"질서유린 범죄행위...",
+    "summary": "김용민 의원은 “민주당에서 이미 탄핵 사유를 충분히 확인했기 때문에 곧바로 가는 것이 맞다”며 “법사위에 회부할 필요가 없다”고 말했다. 국회법상 탄핵안은 본회의 보고 뒤 24시간 이후 72시간 이내에 표결해야...",
+    "source_url": "https://www.edaily.co.kr/News/Read?newsId=03699846645676552&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "link": "https://www.edaily.co.kr/News/Read?newsId=03699846645676552&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "published": "2026-12-08T16:39:00+09:00",
+    "press_id": "edaily",
+    "source_name": "이데일리",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:10+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "7088e1068b4a655cf9bb121c",
+    "title": "與, 조희대 탄핵안 9일 발의...법사위 회부 여부는 결론 못 내",
+    "summary": "김용민 민주당 의원은 기자들과 만나 “법사위 회부하면 절대 안 된다”며 “10일까지 본회의 표결을 해야 한다는 입장”이라고 했다. 의원들 사이에서도 원내 지도부의 의견보다는 본회의에 직행하는 방식에 무게가...",
+    "source_url": "https://biz.chosun.com/policy/politics/assembly/2026/12/08/G2JKLFJWG5A3XLJP7P4OBLBUO4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+    "link": "https://biz.chosun.com/policy/politics/assembly/2026/12/08/G2JKLFJWG5A3XLJP7P4OBLBUO4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+    "published": "2026-12-08T16:33:00+09:00",
+    "press_id": "chosunbiz",
+    "source_name": "조선비즈",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:10+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "42b901701336043f8d67929e",
+    "title": "\"아내 따라 편입했다\"…오세훈, 민주당 '학력 비공개' 주장에 과거 영상...",
+    "summary": "앞서 이주희 민주당 원내대변인은 국회 백브리핑에서 한 후보자의 학력 논란과 관련해 \"(한 후보자가) 이력 자체를 거짓으로 만들었거나 없는 이력을 지어낸 것이라기보다는 편입 이력을 드러내지 않은 것\"이라며 \"오...",
+    "source_url": "https://www.fnnews.com/news/202612081603117794",
+    "link": "https://www.fnnews.com/news/202612081603117794",
+    "published": "2026-12-08T16:32:00+09:00",
+    "press_id": "fnnews",
+    "source_name": "파이낸셜뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:35+09:00",
+    "candidate_matches": {
+      "UCjwnrb7cwSnTBmIxK9EpLyQ": {
+        "kind": "channel_term",
+        "terms": [
+          "백브리핑"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      },
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "d0ecdbd4d0df453409d9cafe",
+    "title": "화기애애한 '양장피 만찬'...정청래의 '뒤끝'? [앵커리포트]",
+    "summary": "저는 안 된다고 봅니다.] [한민수 / 더불어민주당 최고위원 (김어준의 뉴스공장) : (김민석 대표가 (사과 요구를) 다 수용하겠다고 했는데) 가해자가 어떻게 수용을 하는지 정말 또박또박 제대로 내놓는지 볼 겁니다.]",
+    "source_url": "https://www.ytn.co.kr/_ln/0101_202612081625441475",
+    "link": "https://www.ytn.co.kr/_ln/0101_202612081625441475",
+    "published": "2026-12-08T16:25:00+09:00",
+    "press_id": "ytn",
+    "source_name": "YTN",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:07+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "4b797182ad45d2637b4e5659",
+    "title": "우주에서 보고 쏜다..한화, 초연결 미래전 구상",
+    "summary": "반대로 드론 공격을 막아내기 위한 대드론체계는 한화시스템이 천광 블록(Block)-II를 최초 공개했다. 블록-I의 레이저 발생기 출력을 높이고, 소형·경량화해 이동형 플랫폼에 탑재할 수 있게 했다.",
+    "source_url": "https://www.fnnews.com/news/202612081619341566",
+    "link": "https://www.fnnews.com/news/202612081619341566",
+    "published": "2026-12-08T16:23:00+09:00",
+    "press_id": "fnnews",
+    "source_name": "파이낸셜뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:02:15+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "73eee9860d0aa4163b429a15",
+    "title": "2027년 예산안 백브리핑하는 이종욱 관세청장",
+    "summary": "이종욱 관세청장이 8일 정부대전청사에서 내년 예산안 백브리핑을 마친 뒤 기자들의 질문에 답하고 있다. 2026.12.8 [관세청 제공. 재판매 및 DB 금지]",
+    "source_url": "https://www.yna.co.kr/view/PYH20261208169100013?input=1196m",
+    "link": "https://www.yna.co.kr/view/PYH20261208169100013?input=1196m",
+    "published": "2026-12-08T16:18:00+09:00",
+    "press_id": "yna",
+    "source_name": "연합뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:35+09:00",
+    "candidate_matches": {
+      "UCjwnrb7cwSnTBmIxK9EpLyQ": {
+        "kind": "channel_term",
+        "terms": [
+          "백브리핑"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      },
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      }
+    ],
+    "dup_type": "재수집",
+    "dup_of": "1e6e0ba4c72b54ebc6bb1e97"
+  },
+  {
+    "id": "0df5137178bd352b0a9cfd45",
+    "title": "與, '曺탄핵 반대' 법관에 \"집단행동 징계해야\"…野 \"정치 탄핵\"(종합)",
+    "summary": "김용민 의원도 \"자기 옆에 있는 동료 판사가 계엄군한테 죽을 뻔했다. 그런데 한마디도 안 했다\"며 \"재판의 독립은 앞으로도 국민들이 지켜줄 것이다. 판사들은 양심을 지키는 노력을 먼저 하고 자성할 필요가 있다\"고 했다....",
+    "source_url": "https://www.yna.co.kr/view/AKR20261208095051001?input=1195m",
+    "link": "https://www.yna.co.kr/view/AKR20261208095051001?input=1195m",
+    "published": "2026-12-08T16:17:00+09:00",
+    "press_id": "yna",
+    "source_name": "연합뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:10+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "1e6e0ba4c72b54ebc6bb1e97",
+    "title": "2027년 예산안 백브리핑하는 이종욱 관세청장",
+    "summary": "이종욱 관세청장이 8일 정부대전청사에서 내년 예산안 백브리핑을 하고 있다. 2026.12.8 [관세청 제공. 재판매 및 DB 금지]",
+    "source_url": "https://www.yna.co.kr/view/PYH20261208168800013?input=1196m",
+    "link": "https://www.yna.co.kr/view/PYH20261208168800013?input=1196m",
+    "published": "2026-12-08T16:17:00+09:00",
+    "press_id": "yna",
+    "source_name": "연합뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:35+09:00",
+    "candidate_matches": {
+      "UCjwnrb7cwSnTBmIxK9EpLyQ": {
+        "kind": "channel_term",
+        "terms": [
+          "백브리핑"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      },
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "3d5af3526ac5f0cf5ec5258e",
+    "title": "최태원 대한상의 회장 대구방문으로 'AI시티, AI인재도시 대구' 부상",
+    "summary": "이런 도전이 성공하면 대구가 'AI 시티'로 도약할 수 있다\"고 내다봤다 ◆센터 건립은 후속 논의…SK, 내년 대구서 AI·반도체 교육 추진 비공개 간담회 뒤 열린 백브리핑에서는 대구시와 대한상의, SK그룹은 협업 계획을...",
+    "source_url": "https://www.hankyung.com/article/202612087069h",
+    "link": "https://www.hankyung.com/article/202612087069h",
+    "published": "2026-12-08T16:16:00+09:00",
+    "press_id": "hankyung",
+    "source_name": "한국경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:35+09:00",
+    "candidate_matches": {
+      "UCjwnrb7cwSnTBmIxK9EpLyQ": {
+        "kind": "channel_term",
+        "terms": [
+          "백브리핑"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      },
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "ee595bdb51edce851e9e56fc",
+    "title": "싱가포르에서 '원격육아'?‥'투포환 전북체전 1등' 스펙 검증도 [앵커리...",
+    "summary": "수학경시대회에서 상도 많이 탄 그는 수학과에 진학하게 된다.) 와, 와, 어떻게 이렇게 자세하게 조사를 하셨어요.] [정성국 / 국민의힘 의원 (YTN라디오 '이동형의 뉴스 정면승부') : 한준호 후보자, 전주 우석고 재학...",
+    "source_url": "https://www.ytn.co.kr/_ln/0101_202612081613141423",
+    "link": "https://www.ytn.co.kr/_ln/0101_202612081613141423",
+    "published": "2026-12-08T16:13:00+09:00",
+    "press_id": "ytn",
+    "source_name": "YTN",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:02:15+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "3ac756a5fb99bbd401411825",
+    "title": "與 '曺 탄핵안' 9일 발의…의총서 '법사위 회부'에 정청래 등 반대(종합...",
+    "summary": "강경파인 김용민 의원 등이 반대한 것으로 전해졌다. 의총 참석자들에 따르면 정 전 대표는 \"법사위에 보내지 말고 탄핵 빨리 해야 한다\"는 취지로 발언했다고 한다. 김용민 의원은 의총 뒤 \"많은 분이 (법사위) 회부하면 안...",
+    "source_url": "https://www.news1.kr/politics/assembly/6380012",
+    "link": "https://www.news1.kr/politics/assembly/6380012",
+    "published": "2026-12-08T16:12:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:10+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "12051f63403c03f9920dc979",
+    "title": "어윤백 제천 세명고 교사, 자원봉사대상 총리 표창 받아",
+    "summary": "어윤백 충북 제천 세명고등학교(교장 박시영) 교사가 대한민국 자원봉사대상 국무총리 표창을 받았다. 시상식은 8일 청주시농업기술센터에서 열린 충북도자원봉사자대회에서 있었다. 충북교육청에 따르면 어윤백...",
+    "source_url": "https://www.inews24.com/view/2035186",
+    "link": "http://www.inews24.com/view/2035186",
+    "published": "2026-12-08T16:11:00+09:00",
+    "press_id": "inews24",
+    "source_name": "아이뉴스24",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCIMv9bOOGWGIfg6wPcRLItQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:30+09:00",
+    "candidate_matches": {
+      "UCIMv9bOOGWGIfg6wPcRLItQ": {
+        "kind": "host_only",
+        "terms": [
+          "박시영"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCIMv9bOOGWGIfg6wPcRLItQ",
+        "kind": "host",
+        "query": "박시영"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "2e9fe3deab779530b312508a",
+    "title": "[법안 톺아보기] 대통령이 밀어준 건보공단 특사경 법안, 與 우려 속에 ...",
+    "summary": "김용민 민주당 의원은 이해충돌 문제를 지적했다. 그는 “사무장 병원이 건강 보험료를 과다 청구해서 재정적 피해가 발생하면 결국 피해자는 건보공단 아니냐”며 “피해자가 수사를 하는 게 이상하지 않느냐”고 했다....",
+    "source_url": "https://biz.chosun.com/policy/politics/assembly/2026/12/08/XESW3JRB5BHZBAMWSU35J7EZGI/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+    "link": "https://biz.chosun.com/policy/politics/assembly/2026/12/08/XESW3JRB5BHZBAMWSU35J7EZGI/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+    "published": "2026-12-08T16:05:00+09:00",
+    "press_id": "chosunbiz",
+    "source_name": "조선비즈",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:10+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "a3f214d4aa9b7dd2b58bdffb",
+    "title": "美, 대미투자 76억불 추가 요청…정부, 22일까지 송금 결정",
+    "summary": "[로이터=연합뉴스 자료사진] 민경설 재정경제부 혁신성장실장은 8일 정부세종청사에서 열린 백브리핑에서 미국 상무부가 지난 10월 15일(현지시간) 텍사스 가스복합화력발전 사업과 관련해 76억달러 규모의 2차...",
+    "source_url": "https://www.edaily.co.kr/News/Read?newsId=03506326645676552&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "link": "https://www.edaily.co.kr/News/Read?newsId=03506326645676552&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "published": "2026-12-08T16:05:00+09:00",
+    "press_id": "edaily",
+    "source_name": "이데일리",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:35+09:00",
+    "candidate_matches": {
+      "UCjwnrb7cwSnTBmIxK9EpLyQ": {
+        "kind": "channel_term",
+        "terms": [
+          "백브리핑"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      },
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "a191f46d73876e1124cfb138",
+    "title": "美 정부 텍사스발전 전력 구매처 접촉…정부 “사업성 문제없다”[거세...",
+    "summary": "민경설 재정경제부 혁신성장실장은 8일 백브리핑에서 미국 측이 한국에 일부 기업을 거론했지만 구매처가 확정되기 전까지 이름을 공개하기는 이르다고 설명했다. 장기 전력구매계약의 판매단가와 계약 기간, 구매...",
+    "source_url": "https://www.etoday.co.kr/news/view/2658378",
+    "link": "https://www.etoday.co.kr/news/view/2658378",
+    "published": "2026-12-08T16:04:00+09:00",
+    "press_id": "etoday",
+    "source_name": "이투데이",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:35+09:00",
+    "candidate_matches": {
+      "UCjwnrb7cwSnTBmIxK9EpLyQ": {
+        "kind": "channel_term",
+        "terms": [
+          "백브리핑"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      },
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "73c79574b920f0f02253ba2a",
+    "title": "추울 땐 편의점에서 잠시 쉬세요…CU 3000여곳에서 ‘라이더 쉼터’ 운...",
+    "summary": "고정된 쉼터를 찾아가기 어려운 노동자를 위한 이동형 공간도 마련된다. 서울시 이동노동자 쉼터. 서울시 제공 서울시는 성동구·동대문구와 협력해 소형버스를 개조한 ‘찾아가는 이동노동자 쉼터’를 올겨울부터...",
+    "source_url": "https://www.segye.com/newsView/20261208513377?OutUrl=naver",
+    "link": "https://www.segye.com/newsView/20261208513377?OutUrl=naver",
+    "published": "2026-12-08T16:04:00+09:00",
+    "press_id": "segye",
+    "source_name": "세계일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:02:15+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "a969e2a29ddebcefd04e9450",
+    "title": "(K-DEX 2026)SNT, 이동형 다중방어체계 구상 첫 공개…무인전술차량도 전...",
+    "summary": "뉴스토마토 = 이석종 기자 | 다중방어체계(K-MDS). (사진=뉴스토마토) SNT다이내믹스가 8일 대한민국 국제지상군방위산업전(K-DEX 2026)에서 함정용 근접방어무기체계를 지상 차량에 적용한 '다중방어체계(K-MDS)' 구상을...",
+    "source_url": "https://www.newstomato.com/ReadNews.aspx?no=1323395&inflow=N",
+    "link": "http://www.newstomato.com/ReadNews.aspx?no=1323395&inflow=N",
+    "published": "2026-12-08T16:02:00+09:00",
+    "press_id": "newstomato",
+    "source_name": "뉴스토마토",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:02:15+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "61daf87bcdf29a21cfc9c0eb",
+    "title": "정부 “대미 투자금 76억弗 추가 송금 여부 이달 중 결정”",
+    "summary": "美, 1차 송금 2주 뒤 “76억弗 더 보내라” 요구 재경부는 이날 ‘텍사스 CCGT(Combined Cycle Gas Turbine·복합화력발전) 프로젝트 2차 캐피탈콜 관련 백브리핑’을 열고 이같이 밝혔다. 재경부는 “미국 측에서 받은...",
+    "source_url": "https://biz.chosun.com/policy/policy_sub/2026/12/08/PSHKCKBLRJEYBISRFBDOQLKEIY/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+    "link": "https://biz.chosun.com/policy/policy_sub/2026/12/08/PSHKCKBLRJEYBISRFBDOQLKEIY/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+    "published": "2026-12-08T16:00:00+09:00",
+    "press_id": "chosunbiz",
+    "source_name": "조선비즈",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:35+09:00",
+    "candidate_matches": {
+      "UCjwnrb7cwSnTBmIxK9EpLyQ": {
+        "kind": "channel_term",
+        "terms": [
+          "백브리핑"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      },
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "593a80e9e8bfd498677dbe43",
+    "title": "美, 텍사스발전소에 76억달러 추가 요청…정부, 이달 22일전 결정[거세...",
+    "summary": "민경설 재정경제부 혁신성장실장은 8일 백브리핑에서 미국 상무부가 10월 15일(미 동부시간) 76억달러 규모의 2차 자금 납입 요청(캐피탈콜)을 보냈다고 밝혔다. 한국이 9월 말 첫 투자금 24억달러를 송금한 지 약 보름...",
+    "source_url": "https://www.etoday.co.kr/news/view/2658367",
+    "link": "https://www.etoday.co.kr/news/view/2658367",
+    "published": "2026-12-08T16:00:00+09:00",
+    "press_id": "etoday",
+    "source_name": "이투데이",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:35+09:00",
+    "candidate_matches": {
+      "UCjwnrb7cwSnTBmIxK9EpLyQ": {
+        "kind": "channel_term",
+        "terms": [
+          "백브리핑"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      },
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "14b0eac53c2df17fb88ecd04",
+    "title": "“AI로 AI 커닝 잡는다”…엘리스, 스마트안경 부정행위 감지 기술 고도...",
+    "summary": "한편, 엘리스그룹은 이동형·모듈형 AI 데이터센터(PMDC)와 AI 전용 클라우드 플랫폼을 주요 비즈니스 모델로 삼고 있는 회사다. 2015년 설립된 엘리스그룹은 지난 10월 코스닥시장에 상장했다. 지난해 매출액과 영업이익은...",
+    "source_url": "https://www.mk.co.kr/article/12228926",
+    "link": "https://www.mk.co.kr/article/12228926",
+    "published": "2026-12-08T15:56:00+09:00",
+    "press_id": "mk",
+    "source_name": "매일경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:02:15+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "be3a9b6f6b0c40f7f4b5b049",
+    "title": "전기차가 움직이는 발전소로… 동서발전, KTX역 에너지공급망 구축",
+    "summary": "이번 협약은 전국 주요 철도역 주차장에 전기차 양방향 충전 설비를 구축하고 주차된 전기차를 이동형 에너지저장장치로 활용하기 위해 마련됐다. 양방향 충전기(V2G·Vehicle to Grid)는 전기차 배터리를 충전하는 것은 물론...",
+    "source_url": "https://www.newsis.com/view/NISX20261208_0003900585",
+    "link": "https://www.newsis.com/view/NISX20261208_0003900585",
+    "published": "2026-12-08T15:49:00+09:00",
+    "press_id": "newsis",
+    "source_name": "뉴시스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:02:15+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "4b43cb33d7de47883a5d60ea",
+    "title": "‘여의도 전청조’ 한준호에 “용혜인보다 심각하다”",
+    "summary": "나타냈고, 김어준씨가 운영하는 딴지일보 자유게시판에도 한 후보자 관련 게시글에 “한준호 = 남자 김건희\"라는 비판 댓글이 달렸다. 여론이 악화하자 청와대와 더불어민주당은 내부적으로는 고심에 들어간 모양새지만...",
+    "source_url": "https://www.ekn.kr/web/view.php?key=20261208021490354",
+    "link": "https://www.ekn.kr/web/view.php?key=20261208021490354",
+    "published": "2026-12-08T15:38:00+09:00",
+    "press_id": "ekn",
+    "source_name": "에너지경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:07+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "cbc084ef092fa84f30ac7489",
+    "title": "건물 유리창용 박막 태양광도 KS 인증 길 열린다…2028년 표준 개정",
+    "summary": "이 밖에도 기업들은 수상·해상 태양광 환경평가 개선, 전고체전지 인증 기준 마련, 재생에너지 인허가 절차 간소화, 이동형 에너지저장장치(ESS) 사용기간 확대, 소듐이온전지 ESS 임시 안전기준 마련, 데이터센터...",
+    "source_url": "https://www.etnews.com/20261208000372",
+    "link": "https://www.etnews.com/20261208000372",
+    "published": "2026-12-08T15:28:00+09:00",
+    "press_id": "etnews",
+    "source_name": "전자신문",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:02:15+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "7e67167ad1fe30bc46a3a666",
+    "title": "軍 “2040년까지 고출력 레이저로 탄도미사일 대응…전투기 엔진도 독자...",
+    "summary": "방사청은 2030년까지 소형·경량화 레이저 기술을 확보해 이동형 레이저 무기를 개발하겠다고 밝혔다. 이어... 출력을 높이고 고정형 외에 이동형 체계까지 개발하는 후속사업 ‘레이저 대공무기 블록-II’는 2027년...",
+    "source_url": "https://www.mk.co.kr/article/12228773",
+    "link": "https://www.mk.co.kr/article/12228773",
+    "published": "2026-12-08T15:02:00+09:00",
+    "press_id": "mk",
+    "source_name": "매일경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:02:15+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "b62396bf270b37bc5f66c33f",
+    "title": "\"건물 유리창 태양광 모듈도 KS 인증 가능해야\"",
+    "summary": "이외에도 참석자들은 △수상·해상 태양광 환경평가 손질 △재생에너지 인허가 절차 줄이기 △이동형 에너지저장장치(ESS) 사용기간 확대와 검사 기준 마련 △소듐이온전지 ESS 임시 안전기준·실증 제도 마련...",
+    "source_url": "https://www.fnnews.com/news/202612081414450800",
+    "link": "https://www.fnnews.com/news/202612081414450800",
+    "published": "2026-12-08T14:53:00+09:00",
+    "press_id": "fnnews",
+    "source_name": "파이낸셜뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:02:15+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "제목 변경",
+    "dup_of": "b80ad032686282053499852c"
+  },
+  {
+    "id": "258df07d7754de0128b915bf",
+    "title": "\"3천만원 잃고 10년 뒤 보려고 했는데\"...주식 폭락에 뜻밖 '조언'",
+    "summary": "사진=유튜브 ‘김어준의 겸손은힘들다 뉴스공장’ 영상 캡처 8일 유튜브 ‘김어준의 겸손은힘들다 뉴스공장’에는 모델이자 공인중개사를 병행하는 차이진 씨가 출연해 “(주식으로) 원금 3000만 원 정도 잃고 나서 거의...",
+    "source_url": "https://www.edaily.co.kr/News/Read?newsId=03194726645676552&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "link": "https://www.edaily.co.kr/News/Read?newsId=03194726645676552&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "published": "2026-12-08T14:47:00+09:00",
+    "press_id": "edaily",
+    "source_name": "이데일리",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:00:52+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "channel_term",
+        "terms": [
+          "김어준의 겸손은힘들다 뉴스공장",
+          "겸손은힘들다 뉴스공장"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "겸손은힘들다 뉴스공장"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "김어준의 겸손은힘들다 뉴스공장"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "b9e41ed8d72eac23a7776602",
+    "title": "인천해양박물관, 교육기부 우수기관 선정…개관 2년 만에 성과",
+    "summary": "인천 도서지역 초등학생과 장기 입원 아동에게 이동형 교육 교구를 보급하고, 장애인 맞춤형 교육과 찾아가는 해양교육도 확대할 방침이다. 우동식 인천해양박물관장은 \"해양문화자원을 교육으로 연결하고 지역사회와...",
+    "source_url": "https://www.newsis.com/view/NISX20261208_0003899935",
+    "link": "https://www.newsis.com/view/NISX20261208_0003899935",
+    "published": "2026-12-08T14:43:00+09:00",
+    "press_id": "newsis",
+    "source_name": "뉴시스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:02:15+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "5dfec3f6620a08d08bf74807",
+    "title": "대통령까지 나섰는데…최민희 재심에 與 갈등 재점화 우려",
+    "summary": "반면 친청(친정청래)계 한민수 최고위원은 친여 성향 방송인 김어준 씨 유튜브 방송 '김어준의 겸손은힘들다 뉴스공장'에서 김 대표가 정 전 대표의 요구를 \"어떻게 수용하는지 또박또박 제대로 내놓는지 볼 것\"이라고...",
+    "source_url": "https://www.hankyung.com/article/202612086593H",
+    "link": "https://www.hankyung.com/article/202612086593H",
+    "published": "2026-12-08T14:38:00+09:00",
+    "press_id": "hankyung",
+    "source_name": "한국경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:00:52+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "channel_term",
+        "terms": [
+          "김어준의 겸손은힘들다 뉴스공장",
+          "겸손은힘들다 뉴스공장"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "겸손은힘들다 뉴스공장"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "김어준의 겸손은힘들다 뉴스공장"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "b503022bb47042ff5b9ea748",
+    "title": "中企 옴부즈만, 에너지 분야 현장간담회 개최…태양광 KS 인증 논의",
+    "summary": "참석자들은 ▲수상·해상 태양광 환경평가 손질 ▲재생에너지 인허가 절차 줄이기 ▲이동형 에너지저장장치(ESS) 사용 기간 확대와 검사 기준 마련 ▲소듐이온전지 ESS 임시 안전 기준·실증 제도 마련 ▲데이터센터...",
+    "source_url": "https://biz.chosun.com/industry/business-venture/2026/12/08/WTTWONEWKZACJCPMJRN2IIVXZ4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+    "link": "https://biz.chosun.com/industry/business-venture/2026/12/08/WTTWONEWKZACJCPMJRN2IIVXZ4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+    "published": "2026-12-08T14:17:00+09:00",
+    "press_id": "chosunbiz",
+    "source_name": "조선비즈",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:02:15+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "87cb74fe09f1169f4e4f7648",
+    "title": "희망브리지, 강원 재난의료에 5억원…이동형 인공호흡기 등 확충",
+    "summary": "두 기관은 노후 장비를 교체하고 응급초음파 장비, 이동형 인공호흡기, 자동심폐소생기 등 현장에서 바로 쓸... 당시 사업에는 이동형 병원을 통한 긴급 의료 지원과 외상·응급환자 치료비 지원 등이 포함됐다. 교육은...",
+    "source_url": "https://www.fnnews.com/news/202612081405564054",
+    "link": "https://www.fnnews.com/news/202612081405564054",
+    "published": "2026-12-08T14:16:00+09:00",
+    "press_id": "fnnews",
+    "source_name": "파이낸셜뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:02:15+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "b80ad032686282053499852c",
+    "title": "\"건물 유리창에 쓰이는 태양광 모듈도 KS 인증 받도록 해야\"",
+    "summary": "이 밖에 참석자들은 ▲ 수상·해상 태양광 환경평가 손질 ▲ 재생에너지 인허가 절차 줄이기 ▲ 이동형 에너지저장장치(ESS) 사용기간 확대와 검사 기준 마련 ▲ 소듐이온전지 ESS 임시 안전기준·실증 제도 마련...",
+    "source_url": "https://www.yna.co.kr/view/AKR20261208091900030?input=1195m",
+    "link": "https://www.yna.co.kr/view/AKR20261208091900030?input=1195m",
+    "published": "2026-12-08T14:00:00+09:00",
+    "press_id": "yna",
+    "source_name": "연합뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:02:15+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "61f2e63f00a2a7833d33faff",
+    "title": "'온실 지붕 태양광' 국토부 가능 vs 농식품부 곤란…발 묶인 스마트팜",
+    "summary": "이날 간담회에서는 온실 태양광 외에도 △카드뮴텔루라이드(CdTe) 박막 모듈의 건물일체형 태양광(BIPV) 국가표준(KS) 인증 대상 포함 △전고체전지 인증 기준 마련 △이동형 에너지저장장치(ESS) 사용기간 확대 및 검사 기준...",
+    "source_url": "https://www.news1.kr/industry/sb-founded/6379131",
+    "link": "https://www.news1.kr/industry/sb-founded/6379131",
+    "published": "2026-12-08T14:00:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:02:15+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "c1eac2127e8dd63975e2bbd7",
+    "title": "김용민 “조희대 탄핵 법사위 회부 반대…10일 본회의서 바로 표결해야...",
+    "summary": "더불어민주당 김용민 의원은 8일 조희대 대법원장 탄핵소추안을 국회 법제사법위원회에 회부하자는 당내... 더불어민주당 김용민 의원. 뉴스1 그는 법원 내부의 잇단 회의와 반발 움직임을 두고도 “시간을 끄는 사이...",
+    "source_url": "https://www.segye.com/newsView/20261208509684?OutUrl=naver",
+    "link": "https://www.segye.com/newsView/20261208509684?OutUrl=naver",
+    "published": "2026-12-08T13:46:00+09:00",
+    "press_id": "segye",
+    "source_name": "세계일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:10+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "8fe7b82db68f79409a146060",
+    "title": "LIG D&A 부스에 전시된 이동형복합근접방호체계",
+    "summary": "8일 경기도 고양시 킨텍스에서 열린 대한민국 국제지상군방위산업전 K-DEX 2026 LIG 디펜스&에어로스페이스 부스에 이동형복합근접방호체계(L-BEAM C-UAS)가 전시돼 있다. 2026.12.8/뉴스1",
+    "source_url": "https://www.news1.kr/photos/8252817",
+    "link": "https://www.news1.kr/photos/8252817",
+    "published": "2026-12-08T13:14:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:02:15+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "6d1b754546515df0ebd28214",
+    "title": "변협, 변호사 비밀유지권 가이드라인 공청회 개최…\"합리적 기준 수립\"",
+    "summary": "개정 변호사법 시행 대비 서영교·김용민·이건태 의원과 공동 진행 연구 성과 정리·각계 의견 수렴…내년... 서영교·김용민·이건태 의원과 공동으로 '변호사 비밀유지권(ACP) 가이드라인 공청회'를 개최한다고 8일...",
+    "source_url": "https://www.ajunews.com/view/20261208102544923",
+    "link": "https://www.ajunews.com/view/20261208102544923",
+    "published": "2026-12-08T12:56:00+09:00",
+    "press_id": "ajunews",
+    "source_name": "아주경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:10+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "68e8acf9c9ab920473c362f9",
+    "title": "법원행정처 차장 \"법관들, 대법원장 옹호하는 것 아냐\"(종합)",
+    "summary": "국민의힘 김태규 의원이 \"전국 법관대표회의 설립을 주도한 이들은 좌파 판사\"라는 취지로 발언하고, 민주당 김용민 의원이 \"좌파 판사가 뭔가\"라고 기 차장에게 묻자 그는 \"외람된 말씀이지만 판사들을 편가르기 하는 것은...",
+    "source_url": "https://www.yna.co.kr/view/AKR20261208084351004?input=1195m",
+    "link": "https://www.yna.co.kr/view/AKR20261208084351004?input=1195m",
+    "published": "2026-12-08T12:27:00+09:00",
+    "press_id": "yna",
+    "source_name": "연합뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:10+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "같은 사건"
+  },
+  {
+    "id": "b1c67abd25d5e807f7c664c2",
+    "title": "법원행정처 차장, 법관 탄핵 반대에 “대법원장 옹호 아냐”",
+    "summary": "국민의힘 김태규 의원이 “전국법관대표회의 설립을 주도한 이들은 좌파 판사”라고 하고, 민주당 김용민 의원이 “좌파 판사가 뭔가”라고 하자 기 차장은 “외람된 말씀이지만 판사들을 편가르기 하는 것은 상당히 듣기...",
+    "source_url": "https://www.chosun.com/national/court_law/2026/12/08/I4BQ6LIISNA7BK2PD7WSAAWYNI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+    "link": "https://www.chosun.com/national/court_law/2026/12/08/I4BQ6LIISNA7BK2PD7WSAAWYNI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+    "published": "2026-12-08T11:47:00+09:00",
+    "press_id": "chosun",
+    "source_name": "조선일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:10+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "b3ec4ec074c2ab0938d648c7",
+    "title": "‘조국 아들 명예훼손’ 김세의, 공판 출석",
+    "summary": "조국 아들에 대한 명예훼손 혐의로 기소된 김세의 가로세로연구소 대표가 8일 오전 서울 서초구 서울중앙지방법원에서 열린 정보통신망법 위반(명예훼손) 혐의 공판에 출석하고 있다. 2026.12.8/뉴스1",
+    "source_url": "https://www.news1.kr/photos/8252716",
+    "link": "https://www.news1.kr/photos/8252716",
+    "published": "2026-12-08T11:45:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:00:47+09:00",
+    "candidate_matches": {
+      "UC0M-_02RJqMlGTKUjF1WhJg": {
+        "kind": "channel_term",
+        "terms": [
+          "가로세로연구소"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      },
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "25adeb01e0f42acc6ed0e0c3",
+    "title": "공판 출석하는 김세의 대표",
+    "summary": "조국 아들에 대한 명예훼손 혐의로 기소된 김세의 가로세로연구소 대표가 8일 오전 서울 서초구 서울중앙지방법원에서 열린 정보통신망법 위반(명예훼손) 혐의 공판에 출석하고 있다. 2026.12.8/뉴스1",
+    "source_url": "https://www.news1.kr/photos/8252712",
+    "link": "https://www.news1.kr/photos/8252712",
+    "published": "2026-12-08T11:45:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:00:47+09:00",
+    "candidate_matches": {
+      "UC0M-_02RJqMlGTKUjF1WhJg": {
+        "kind": "channel_term",
+        "terms": [
+          "가로세로연구소"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      },
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      }
+    ],
+    "dup_type": "수정·업데이트",
+    "dup_of": "b5519ad9a0b8365db9be3184"
+  },
+  {
+    "id": "b75596beb47836e2c713d3e3",
+    "title": "김세의 대표, 공판 출석",
+    "summary": "조국 아들에 대한 명예훼손 혐의로 기소된 김세의 가로세로연구소 대표가 8일 오전 서울 서초구 서울중앙지방법원에서 열린 정보통신망법 위반(명예훼손) 혐의 공판에 출석하고 있다. 2026.12.8/뉴스1",
+    "source_url": "https://www.news1.kr/photos/8252717",
+    "link": "https://www.news1.kr/photos/8252717",
+    "published": "2026-12-08T11:45:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:00:47+09:00",
+    "candidate_matches": {
+      "UC0M-_02RJqMlGTKUjF1WhJg": {
+        "kind": "channel_term",
+        "terms": [
+          "가로세로연구소"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      },
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "37cc218bf676e49096a8ab71",
+    "title": "‘조국 아들 명예훼손’ 김세의, 공판 출석",
+    "summary": "조국 아들에 대한 명예훼손 혐의로 기소된 김세의 가로세로연구소 대표가 8일 오전 서울 서초구 서울중앙지방법원에서 열린 정보통신망법 위반(명예훼손) 혐의 공판에 출석하고 있다. 2026.12.8/뉴스1",
+    "source_url": "https://www.news1.kr/photos/8252714",
+    "link": "https://www.news1.kr/photos/8252714",
+    "published": "2026-12-08T11:45:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:00:47+09:00",
+    "candidate_matches": {
+      "UC0M-_02RJqMlGTKUjF1WhJg": {
+        "kind": "channel_term",
+        "terms": [
+          "가로세로연구소"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      },
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      }
+    ],
+    "dup_type": "재수집",
+    "dup_of": "b3ec4ec074c2ab0938d648c7"
+  },
+  {
+    "id": "2d6b8f827b257a0e29c175d7",
+    "title": "공판 출석하는 김세의 대표",
+    "summary": "조국 아들에 대한 명예훼손 혐의로 기소된 김세의 가로세로연구소 대표가 8일 오전 서울 서초구 서울중앙지방법원에서 열린 정보통신망법 위반(명예훼손) 혐의 공판에 출석하고 있다. 2026.12.8/뉴스1",
+    "source_url": "https://www.news1.kr/photos/8252713",
+    "link": "https://www.news1.kr/photos/8252713",
+    "published": "2026-12-08T11:45:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:00:47+09:00",
+    "candidate_matches": {
+      "UC0M-_02RJqMlGTKUjF1WhJg": {
+        "kind": "channel_term",
+        "terms": [
+          "가로세로연구소"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      },
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      }
+    ],
+    "dup_type": "수정·업데이트",
+    "dup_of": "b5519ad9a0b8365db9be3184"
+  },
+  {
+    "id": "3527c2f4cc255fb282c00a34",
+    "title": "김세의 대표, 공판 출석",
+    "summary": "조국 아들에 대한 명예훼손 혐의로 기소된 김세의 가로세로연구소 대표가 8일 오전 서울 서초구 서울중앙지방법원에서 열린 정보통신망법 위반(명예훼손) 혐의 공판에 출석하고 있다. 2026.12.8/뉴스1",
+    "source_url": "https://www.news1.kr/photos/8252718",
+    "link": "https://www.news1.kr/photos/8252718",
+    "published": "2026-12-08T11:45:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:00:47+09:00",
+    "candidate_matches": {
+      "UC0M-_02RJqMlGTKUjF1WhJg": {
+        "kind": "channel_term",
+        "terms": [
+          "가로세로연구소"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      },
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      }
+    ],
+    "dup_type": "재수집",
+    "dup_of": "b75596beb47836e2c713d3e3"
+  },
+  {
+    "id": "b9634231074b08eb1da9be81",
+    "title": "'조국 아들 명예훼손' 3차 공판 출석하는 김세의 가세연 대표",
+    "summary": "조국 조국혁신당 혁신정책연구원장 아들에 대한 명예를 훼손한 혐의를 받는 김세의 가로세로연구소(가세연) 대표가 8일 서울 서초구 서울중앙지방법원에서 열린 3차 공판에 출석하고 있다. 2026.12.08....",
+    "source_url": "https://www.newsis.com/view/NISI20261208_0021560163",
+    "link": "https://www.newsis.com/view/NISI20261208_0021560163",
+    "published": "2026-12-08T11:34:00+09:00",
+    "press_id": "newsis",
+    "source_name": "뉴시스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:00:47+09:00",
+    "candidate_matches": {
+      "UC0M-_02RJqMlGTKUjF1WhJg": {
+        "kind": "channel_term",
+        "terms": [
+          "가로세로연구소"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      },
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "4bebb48bfe997359f6cac0b9",
+    "title": "김세의 가세연 대표 '조국 아들 명예훼손' 3차 공판 출석",
+    "summary": "조국 조국혁신당 혁신정책연구원장 아들에 대한 명예를 훼손한 혐의를 받는 김세의 가로세로연구소(가세연) 대표가 8일 서울 서초구 서울중앙지방법원에서 열린 3차 공판에 출석하고 있다. 2026.12.08....",
+    "source_url": "https://www.newsis.com/view/NISI20261208_0021560165",
+    "link": "https://www.newsis.com/view/NISI20261208_0021560165",
+    "published": "2026-12-08T11:34:00+09:00",
+    "press_id": "newsis",
+    "source_name": "뉴시스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:00:47+09:00",
+    "candidate_matches": {
+      "UC0M-_02RJqMlGTKUjF1WhJg": {
+        "kind": "channel_term",
+        "terms": [
+          "가로세로연구소"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      },
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      }
+    ],
+    "dup_type": "수정·업데이트",
+    "dup_of": "b9634231074b08eb1da9be81"
+  },
+  {
+    "id": "ed052387ada07001de9a03e1",
+    "title": "법정 향하는 김세의 '조국 아들 명예훼손' 3차 공판",
+    "summary": "조국 조국혁신당 혁신정책연구원장 아들에 대한 명예를 훼손한 혐의를 받는 김세의 가로세로연구소(가세연) 대표가 8일 서울 서초구 서울중앙지방법원에서 열린 3차 공판에 출석하고 있다. 2026.12.08....",
+    "source_url": "https://www.newsis.com/view/NISI20261208_0021560164",
+    "link": "https://www.newsis.com/view/NISI20261208_0021560164",
+    "published": "2026-12-08T11:34:00+09:00",
+    "press_id": "newsis",
+    "source_name": "뉴시스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:00:47+09:00",
+    "candidate_matches": {
+      "UC0M-_02RJqMlGTKUjF1WhJg": {
+        "kind": "channel_term",
+        "terms": [
+          "가로세로연구소"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      },
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      }
+    ],
+    "dup_type": "같은 사건"
+  },
+  {
+    "id": "f3e7d7a596c55e3f6e9f8df2",
+    "title": "李대통령 중재에 金, 鄭 사과요구 수용했지만…갈등 불씨 여전",
+    "summary": "친청계 한민수 최고위원은 유튜브 방송 '김어준의 겸손은힘들다 뉴스공장'에 출연해 \"(김 대표가 정 전 대표 요구를) 어떻게 수용하는지 또박또박 제대로 내놓는지 볼 것\"이라고 말했다. 결국 계파 갈등의 수습 여부는 최...",
+    "source_url": "https://www.yna.co.kr/view/AKR20261208081000001?input=1195m",
+    "link": "https://www.yna.co.kr/view/AKR20261208081000001?input=1195m",
+    "published": "2026-12-08T11:19:00+09:00",
+    "press_id": "yna",
+    "source_name": "연합뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:00:52+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "channel_term",
+        "terms": [
+          "김어준의 겸손은힘들다 뉴스공장",
+          "겸손은힘들다 뉴스공장"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "겸손은힘들다 뉴스공장"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "김어준의 겸손은힘들다 뉴스공장"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "e32a7ea15fd0aab999f9a59a",
+    "title": "李 중재에도 金 \"사과\"·鄭 \"할말해\" 온도차…가시지 않은 계파갈등 앙...",
+    "summary": "친정청래(친청)계 한민수 최고위원도 이날 유튜브 채널 '김어준의 겸손은 힘들다 뉴스공장'에 출연해 \"가해자가 실컷 그래 놓고 난 다음에 잘 지내보자 이걸로는 안 된다\"며 \"진정성 있는 사과와 재발 방지를 약속했다면...",
+    "source_url": "https://www.news1.kr/politics/assembly/6379471",
+    "link": "https://www.news1.kr/politics/assembly/6379471",
+    "published": "2026-12-08T10:55:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:00:52+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "channel_term",
+        "terms": [
+          "김어준의 겸손은힘들다 뉴스공장",
+          "겸손은힘들다 뉴스공장"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "겸손은힘들다 뉴스공장"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "김어준의 겸손은힘들다 뉴스공장"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "f559a124664451b5ec6640b5",
+    "title": "국립인천해양博, '2026 교육기부 우수기관' 신규 선정…전문성·공공성...",
+    "summary": "2027년에는 인천 도서지역 초등학생과 장기 입원 아동에게 이동형 교육 교구를 보급하고, 장애인 맞춤형... 한편 이동형 교육 교구는 박물관 등 교육시설 방문이 어려운 대상을 위해 현장 보급이나 찾아가는 수업에...",
+    "source_url": "https://www.news1.kr/economy/trend/6379501",
+    "link": "https://www.news1.kr/economy/trend/6379501",
+    "published": "2026-12-08T10:52:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:02:15+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "5fcbb6fed7d350ff39a83754",
+    "title": "한준호 저격? 5년 전 인터뷰 올린 오세훈 \"아내 따라 고대 편입\"",
+    "summary": "이에 이주희 더불어민주당 원내대변인은 6일 국회 백브리핑에서 \"(한 후보자가) 이력 자체를 거짓으로 만들었거나, 없는 이력을 지어낸 것이라기보단 편입 이력을 드러내지 않은 것\"이라며 \"오 시장도 (편입) 이력을...",
+    "source_url": "https://www.hankookilbo.com/news/article/A2026120809150001134?did=NA",
+    "link": "https://www.hankookilbo.com/news/article/A2026120809150001134?did=NA",
+    "published": "2026-12-08T10:49:00+09:00",
+    "press_id": "hankookilbo",
+    "source_name": "한국일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:35+09:00",
+    "candidate_matches": {
+      "UCjwnrb7cwSnTBmIxK9EpLyQ": {
+        "kind": "channel_term",
+        "terms": [
+          "백브리핑"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      },
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "58ae1f416f0695e08e7b8d65",
+    "title": "인터뷰 전문: 윤상현 “장동혁, ‘오동석장 연대’ 짱 될 기회인데…정...",
+    "summary": "추미애, 김용민 의원. 당대표를 보고 반발하는 사람이 한두 명이 아니지 않아요? 안 그렇습니까? 정말로 살아 있는 정당이에요. 정말로 실정에 실정을 거듭하고 있는 민주당이지만 할 말을 다 해요. 그 사람들이 자리를...",
+    "source_url": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000563434",
+    "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000563434",
+    "published": "2026-12-08T10:39:00+09:00",
+    "press_id": "channela",
+    "source_name": "채널A",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:10+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "ef55118c824e645893085886",
+    "title": "김민석과 손잡은 사진 공개에…정청래 \"비공식 사진, 유출 유감\"",
+    "summary": "(친정청래)계 지지자들은 김 대표의 해명과 사과를 받아들일 수 없다는 입장이다. 김어준씨가 운영하는 딴지일보 자유게시판에는 '김민석은 사퇴하라!', '행동으로 책임지길', '김민석 개사과' 등 비판글이 다수 올라오고 있다.",
+    "source_url": "https://www.inews24.com/view/2034971",
+    "link": "http://www.inews24.com/view/2034971",
+    "published": "2026-12-08T10:33:00+09:00",
+    "press_id": "inews24",
+    "source_name": "아이뉴스24",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:07+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      },
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "새날"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "e640c83ce138315b57e38852",
+    "title": "현대로템, ‘K-DEX’서 그룹 방산 기술 총집결…차세대 유무인 무기체계...",
+    "summary": "이 밖에도 유무인 복합 전차와 장갑차를 이동형 지휘소로 삼아 여러 무인체계를 통합 제어하는 미래 전장 체험 공간도 마련됐다. 최소 인력으로 최대의 전술 효과를 거두는 유무인 복합 체계 고도화에 주력한다는...",
+    "source_url": "https://www.segye.com/newsView/20261208505451?OutUrl=naver",
+    "link": "https://www.segye.com/newsView/20261208505451?OutUrl=naver",
+    "published": "2026-12-08T10:31:00+09:00",
+    "press_id": "segye",
+    "source_name": "세계일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:02:15+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "0381d57288aef83ef889e160",
+    "title": "\"호빵도 퀵커머스로 즐긴다\" 삼립호빵, 온라인 매출 전년比 31%↑",
+    "summary": "홍대와 성수 등 서울 주요 상권에서는 갓 쪄낸 호빵을 소비자들에게 제공하는 이동형 시식 캠페인 '호빵유랑단'을 운영하고 있다. 한편 삼립은 지난 10월 타코와 불닭, 캐릭터 협업 제품 등 호빵 신제품 20종을 선보였다....",
+    "source_url": "https://www.newsis.com/view/NISX20261208_0003899837",
+    "link": "https://www.newsis.com/view/NISX20261208_0003899837",
+    "published": "2026-12-08T10:10:00+09:00",
+    "press_id": "newsis",
+    "source_name": "뉴시스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:02:15+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "19b679061d55199d739046f9",
+    "title": "서용주 \"정청래, 靑만찬에서도 유시민 김어준 눈치보나?\"[뉴스연구소]",
+    "summary": "그게 김어준 씨나 아니면 유시민 씨나 이렇게 본인을 둘러싸고 있는 그 사람들의 눈치를 보는 거 아닌가라는 거예요. 그래서 지난 극장에서의 해프닝 같은, 자리에 오세요 했는데 안 앉고 뒤에 앉았던 것들 이유가 설명되는...",
+    "source_url": "https://www.nocutnews.co.kr/news/6618470?utm_source=naver&utm_medium=article&utm_campaign=20261208104347",
+    "link": "https://www.nocutnews.co.kr/news/6618470?utm_source=naver&utm_medium=article&utm_campaign=20261208104347",
+    "published": "2026-12-08T10:00:00+09:00",
+    "press_id": "nocutnews",
+    "source_name": "노컷뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:07+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      },
+      {
+        "channel_id": "UC0b7pdHf7Bs2DA9OVUe0XQA",
+        "kind": "channel",
+        "query": "뉴스반장"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "25926343e0757967de653d7c",
+    "title": "[오늘의 국회]2026년 12월8일",
+    "summary": "[농정 현안 관련 기자회견] 14:40 정혜경 의원, [한국산업단지공단 자회사 노무비 착복 규탄 및 직접고용 촉구 기자회견] 15:40 김용민 의원, [정치 현안 관련 기자회견] ※ 상기 일정은 사정에 따라 변경될 수 있습니다.",
+    "source_url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612080955465820371",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612080955465820371",
+    "published": "2026-12-08T10:00:00+09:00",
+    "press_id": "dnews",
+    "source_name": "대한경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:10+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "3db555973bbeea94b26ca636",
+    "title": "\"30분만에 배달받고 '호호'\"…삼립호빵 온라인 매출 31% 증가",
+    "summary": "오프라인에서는 이동형 시식 캠페인 '호빵유랑단'을 운영하고 있다. 홍대와 성수 등 서울 주요 상권에서 갓 쪄낸 호빵을 소비자들에게 제공하며 젊은 고객층을 만나고 있다. 삼립 관계자는 \"호빵을 구매하고 선물하는...",
+    "source_url": "https://www.mt.co.kr/living/2026/12/08/2026120809253146171",
+    "link": "https://www.mt.co.kr/living/2026/12/08/2026120809253146171",
+    "published": "2026-12-08T09:39:00+09:00",
+    "press_id": "mt",
+    "source_name": "머니투데이",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:02:15+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "cd47a2ef98660dbafb6f5004",
+    "title": "김종혁 \"靑 빈손회동, 李대통령 인내심 한계 도달한 듯...권력분점 없이...",
+    "summary": "김어준, 최욱, 박시영, 이종원 많잖아요. 최강욱도 있고. ● 하헌기 : 총선은 국민의힘이랑 이렇게 보수 진보 총결집해서 붙는 건데 이기는 쪽으로 보통 수렴을 하거든요. ◇ 신인규 : 밴드왜건 효과가 있죠. ● 하헌기...",
+    "source_url": "https://www.ytn.co.kr/_ln/0101_202612080747265661",
+    "link": "https://www.ytn.co.kr/_ln/0101_202612080747265661",
+    "published": "2026-12-08T07:47:00+09:00",
+    "press_id": "ytn",
+    "source_name": "YTN",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A",
+      "UCAAvO0ehWox1bbym3rXKBZw",
+      "UCIMv9bOOGWGIfg6wPcRLItQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:07+09:00",
+    "candidate_matches": {
+      "UCMYhq9OyGI5UEz_NTAoHY7A": {
+        "kind": "host_only",
+        "terms": [
+          "최욱"
+        ]
+      },
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      },
+      "UCIMv9bOOGWGIfg6wPcRLItQ": {
+        "kind": "host_only",
+        "terms": [
+          "박시영"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      },
+      {
+        "channel_id": "UCIMv9bOOGWGIfg6wPcRLItQ",
+        "kind": "host",
+        "query": "박시영"
+      },
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "host",
+        "query": "최욱"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "f2cf172fee930810df1b5ad5",
+    "title": "[오늘의 국회일정](8일·화)",
+    "summary": "(11:20) 강승규 의원, [농정 현안 관련 기자회견](11:40) 정혜경 의원, [한국산업단지공단 자회사 노무비 착복 규탄 및 직접고용 촉구 기자회견](14:40) 김용민 의원, [정치 현안 관련 기자회견](15:40) (서울=연합뉴스)",
+    "source_url": "https://www.yna.co.kr/view/AKR20261207161400001?input=1195m",
+    "link": "https://www.yna.co.kr/view/AKR20261207161400001?input=1195m",
+    "published": "2026-12-08T07:00:00+09:00",
+    "press_id": "yna",
+    "source_name": "연합뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:10+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "bb5d0a10465023a77d7467b7",
+    "title": "[오늘의 정치일정] 12월 8일(화)",
+    "summary": "3개 군 공동 정책세미나(국회의원회관 제1소회의실) -김준형 원내대표 09:30 의원총회(본관 224호) 15:50 유튜브 매불쇼 출연 19:00 북한대학원대학교 통일미래최고위과정 강연(북한대학원대학교 평화관 대회의실)",
+    "source_url": "https://www.newspim.com/news/view/20261208000013",
+    "link": "https://www.newspim.com/news/view/20261208000013",
+    "published": "2026-12-08T06:05:00+09:00",
+    "press_id": "newspim",
+    "source_name": "뉴스핌",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:28+09:00",
+    "candidate_matches": {
+      "UCMYhq9OyGI5UEz_NTAoHY7A": {
+        "kind": "channel_term",
+        "terms": [
+          "매불쇼"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "매불쇼"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "ebfc8419ece6f8171d430093",
+    "title": "‘보석 석방’ 김세의, 이번엔 ‘쯔양 명예훼손’으로 재구속 기로",
+    "summary": "배우 김수현씨를 명예훼손한 혐의로 구속됐다 지난 3일 보석으로 풀려난 가로세로연구소 대표 김세의씨가 다시 구속될 위기다. 공소청이 먹방 유튜버 쯔양(본명 박정원) 명예훼손 사건 재판부에 김씨에 대한 구속영장을...",
+    "source_url": "https://www.kmib.co.kr/article/20261208500045",
+    "link": "https://www.kmib.co.kr/article/20261208500045",
+    "published": "2026-12-08T05:54:00+09:00",
+    "press_id": "kmib",
+    "source_name": "국민일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:00:47+09:00",
+    "candidate_matches": {
+      "UC0M-_02RJqMlGTKUjF1WhJg": {
+        "kind": "channel_term",
+        "terms": [
+          "가로세로연구소"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      },
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "14ce148744f22af7bd1f833f",
+    "title": "[오늘의 국회일정] (8일, 화)",
+    "summary": "의원, [현안 관련 기자회견] 11:40 강승규 의원, [농정 현안 관련 기자회견] 14:40 정혜경 의원, [한국산업단지공단 자회사 노무비 착복 규탄 및 직접고용 촉구 기자회견] 15:40 김용민 의원, [정치 현안 관련 기자회견]",
+    "source_url": "https://www.news1.kr/politics/assembly/6378971",
+    "link": "https://www.news1.kr/politics/assembly/6378971",
+    "published": "2026-12-08T05:00:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:10+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "a0955578c90d7bbf9629a64e",
+    "title": "[오늘의 주요일정]국회(12월8일 화요일)",
+    "summary": "의원, [현안 관련 기자회견] 11:40 강승규 의원, [농정 현안 관련 기자회견] 14:40 정혜경 의원, [한국산업단지공단 자회사 노무비 착복 규탄 및 직접고용 촉구 기자회견] 15:40 김용민 의원, [정치 현안 관련 기자회견]",
+    "source_url": "https://www.newsis.com/view/NISX20261208_0003899425",
+    "link": "https://www.newsis.com/view/NISX20261208_0003899425",
+    "published": "2026-12-08T05:00:00+09:00",
+    "press_id": "newsis",
+    "source_name": "뉴시스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:10+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "756b16eae4bd2ad342f1456a",
+    "title": "[오늘의 국회일정] 국회의장·상임위·세미나·기자회견·주요 정당 - 12...",
+    "summary": "15:40 김용민 의원, [정치 현안 관련 기자회견] ◆더불어민주당 *김민석 당대표 07:00 [유튜브 생중계] '민티07' 출연 14:00 의원총회 / 국회 본관 246호 *한병도 원내대표 09:30 원내대책회의 / 국회 본관 원내대표회의실 14...",
+    "source_url": "https://www.newspim.com/news/view/20261207001190",
+    "link": "https://www.newspim.com/news/view/20261207001190",
+    "published": "2026-12-08T05:00:00+09:00",
+    "press_id": "newspim",
+    "source_name": "뉴스핌",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:10+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      },
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "매불쇼"
+      }
+    ],
+    "dup_type": "재수집",
+    "dup_of": "a9f0942b08bc9058e1810852"
+  },
+  {
+    "id": "8ffb7a4d03f4bb0c21a83e02",
+    "title": "[오늘의 주요일정] 정치·정부 (8일, 화)",
+    "summary": "유튜브 매불쇼 출연 19:00 북한대학원대학교 통일미래최고위과정 강연 (북한대학원대학교 평화관 대회의실) ◇진보당 -당대표 10:00 일요시사 인터뷰 (진보당 회의실, 국회 본관 222호) -원내대표 09:20 진보당...",
+    "source_url": "https://www.news1.kr/politics/president/6378973",
+    "link": "https://www.news1.kr/politics/president/6378973",
+    "published": "2026-12-08T05:00:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:28+09:00",
+    "candidate_matches": {
+      "UCMYhq9OyGI5UEz_NTAoHY7A": {
+        "kind": "channel_term",
+        "terms": [
+          "매불쇼"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "매불쇼"
+      }
+    ],
+    "dup_type": "재수집",
+    "dup_of": "ccefa83323c86bbc79514b44"
+  },
+  {
+    "id": "994a88d03374f3b4205213f2",
+    "title": "[오늘의 주요일정]정치(12월8일 화요일)",
+    "summary": "유튜브 매불쇼 출연 19:00 북한대학원대학교 통일미래최고위과정 강연(북한대학원대학교 평화관 대회의실) ◇개혁신당【비상대책위원장】 조희대 대법원장 탄핵 중간 촉구 단식 투쟁(9일차) 【원내대표】 18...",
+    "source_url": "https://www.newsis.com/view/NISX20261208_0003899424",
+    "link": "https://www.newsis.com/view/NISX20261208_0003899424",
+    "published": "2026-12-08T05:00:00+09:00",
+    "press_id": "newsis",
+    "source_name": "뉴시스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:28+09:00",
+    "candidate_matches": {
+      "UCMYhq9OyGI5UEz_NTAoHY7A": {
+        "kind": "channel_term",
+        "terms": [
+          "매불쇼"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "매불쇼"
+      }
+    ],
+    "dup_type": "재수집",
+    "dup_of": "4c6c08d306a9179e39294e80"
+  },
+  {
+    "id": "2d57f24a37b7494045739447",
+    "title": "李대통령, 김민석·정청래와 6시간 심야 회동",
+    "summary": "정 전 대표와 방송인 김어준씨 등 이른바 반명그룹이 여권 지지층에서 일정 지분을 보유하고 있는 현실을 받아들일 수밖에 없다는 것이다. 앞서 이 대통령은 계파 갈등이 고조됐던 8·17 민주당 전당대회 직후인 지난 8월...",
+    "source_url": "https://www.mk.co.kr/article/12228344",
+    "link": "https://www.mk.co.kr/article/12228344",
+    "published": "2026-12-08T02:21:00+09:00",
+    "press_id": "mk",
+    "source_name": "매일경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:07+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "87d1766313d6461e2bbb4857",
+    "title": "오전까지 으르렁대던 석·청, 대통령과 ‘이례적 4시간 만찬’",
+    "summary": "정 의원 역시 지난 4일 유튜브 ‘새날’에서 “청와대 쪽에서 먼저 전화가 왔다”며 “‘온다고 해야 이 모임을 잡지 않겠냐’(고 해서) ‘간다’고 답했다”고 말했다. 다만 최민희 최고위원 징계를 시작으로 당내 갈등이...",
+    "source_url": "https://www.joongang.co.kr/article/25485460",
+    "link": "https://www.joongang.co.kr/article/25485460",
+    "published": "2026-12-08T00:21:00+09:00",
+    "press_id": "joongang",
+    "source_name": "중앙일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:42+09:00",
+    "candidate_matches": {
+      "UCu1FzjrHosuKGvgIx8oBi8w": {
+        "kind": "short_name_ambiguous",
+        "terms": [
+          "새날"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "새날"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "3c542b5add49afa4b1a46822",
+    "title": "李, 4개월 만에 김민석·정청래 한자리 4시간 30분 ‘마라톤 만찬",
+    "summary": "여권 성향 방송인 김어준 씨가 운영하는 여론조사꽃의 전화면접(CATI) 조사에서도 민주당은 36.1%를 기록해 국민의힘(36.6%)에 오차범위 내에서 뒤처졌다. 자동응답(ARS) 조사에서는 민주당 36.4%, 국민의힘 40.7%로 격차가 더...",
+    "source_url": "https://www.sedaily.com/article/20123884?ref=naver",
+    "link": "https://www.sedaily.com/article/20123884?ref=naver",
+    "published": "2026-12-07T23:37:00+09:00",
+    "press_id": "sedaily",
+    "source_name": "서울경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:07+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "ac8292a581e69213f9eb775b",
+    "title": "공소청, '쯔양 명예훼손' 김세의 구속영장 발부 요청",
+    "summary": "배우 김수현 씨의 명예를 훼손한 혐의로 구속됐다가 최근 보석 석방된 가로세로연구소 대표 김 씨에 대해, 공소청이 다른 사건으로 구속영장 발부를 요청했습니다. 서울중앙지방공소청은 지난 3일, 김 씨의 명예훼손...",
+    "source_url": "https://www.ytn.co.kr/_ln/0103_202612072316074226",
+    "link": "https://www.ytn.co.kr/_ln/0103_202612072316074226",
+    "published": "2026-12-07T23:16:00+09:00",
+    "press_id": "ytn",
+    "source_name": "YTN",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:00:47+09:00",
+    "candidate_matches": {
+      "UC0M-_02RJqMlGTKUjF1WhJg": {
+        "kind": "channel_term",
+        "terms": [
+          "가로세로연구소"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      },
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      }
+    ],
+    "dup_type": "재수집",
+    "dup_of": "991ef78f17260f85f025f3ce"
+  },
+  {
+    "id": "4b056988c908cd5413887b6e",
+    "title": "일촉즉발 김민석·정청래…이 대통령과 ‘이례적 4시간 만찬’",
+    "summary": "정 의원 역시 지난 4일 유튜브 ‘새날’에서 “청와대 쪽에서 먼저 전화가 왔다”며 “‘온다고 해야 이 모임을 잡지 않겠냐’(고 해서) ‘간다’고 답했다”고 말했다. 다만 최민희 최고위원 징계를 시작으로 당내 갈등이...",
+    "source_url": "https://www.joongang.co.kr/article/25485389",
+    "link": "https://www.joongang.co.kr/article/25485389",
+    "published": "2026-12-07T22:53:00+09:00",
+    "press_id": "joongang",
+    "source_name": "중앙일보",
+    "channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "candidate_channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "verification_status": "verified",
+    "collected_at": "2026-12-08T20:01:42+09:00",
+    "candidate_matches": {
+      "UCu1FzjrHosuKGvgIx8oBi8w": {
+        "kind": "short_name_ambiguous",
+        "terms": [
+          "새날"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "새날"
+      }
+    ],
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-08T20:03:19+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-08T20:03:19+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCu1FzjrHosuKGvgIx8oBi8w"
+      ],
+      "original_body_sha256": "47de67c62560ed96b66d83ccb914c45428723fa7404047897cd0e2b8c4f56927"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-08T20:03:19+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "47de67c62560ed96b66d83ccb914c45428723fa7404047897cd0e2b8c4f56927",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
+  },
+  {
+    "id": "8d4d9fd0ea3780c9f7b5b1e1",
+    "title": "한준호 또 '거짓말 의혹'...'깃발' 든 정청래 [포커스]",
+    "summary": "그 배경에는 최근에 등판한 유시민 작가라든가 방송인 김어준 씨라든가 그리고 지난 당대표 선거 과정에서 본인을 지지했던 그래도 절반 가까운 민주당의 구주류 지지층들이 있다고 판단하고 있는 것 같습니다. 더군다나...",
+    "source_url": "https://www.ytn.co.kr/_ln/0101_202612072225258705",
+    "link": "https://www.ytn.co.kr/_ln/0101_202612072225258705",
+    "published": "2026-12-07T22:25:00+09:00",
+    "press_id": "ytn",
+    "source_name": "YTN",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:07+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "a07e9e6a335132290c63b3df",
+    "title": "[김종석의 왜]한준호 ‘파묘’ 챌린지…왜?",
+    "summary": "[박지원 / 더불어민주당 의원 (지난달 24일) 영상출처 유튜브 ([팟빵] 최욱의 매불쇼)] 한준호 행안부 장관 후보자는 천재예요. IQ가 160 넘어간다…. [박지원 / 더불어민주당 의원 (지난달 24일) 영상출처 유튜브 ([팟빵] 최욱의...",
+    "source_url": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000563395",
+    "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000563395",
+    "published": "2026-12-07T21:58:00+09:00",
+    "press_id": "channela",
+    "source_name": "채널A",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:00:46+09:00",
+    "candidate_matches": {
+      "UCMYhq9OyGI5UEz_NTAoHY7A": {
+        "kind": "channel_term",
+        "terms": [
+          "최욱의 매불쇼",
+          "매불쇼",
+          "[팟빵] 최욱의 매불쇼"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "[팟빵] 최욱의 매불쇼"
+      },
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "[팟빵] 최욱의 매불쇼"
+      },
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "매불쇼"
+      },
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "host",
+        "query": "최욱"
+      },
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "최욱의 매불쇼"
+      }
+    ],
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-08T20:03:26+09:00",
+      "state": "not_verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-08T20:03:26+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "unavailable"
+    }
+  },
+  {
+    "id": "84cc67b289f833ee6035dfb0",
+    "title": "기습 우박에 축구장 8000개 면적 초토화…엘니뇨발 '기상 이변'",
+    "summary": "이봉규 / 전남 함평 \"우박이 워낙 커서 이렇게 손상이 될줄 누가 알았겠어요. 조그맣게 왔다가고 그러는데... 정부는 피해 농가에 복구비를 지원하고 재난지원금 지급을 검토할 방침입니다. TV조선 강석입니다.",
+    "source_url": "https://news.tvchosun.com/site/data/html_dir/2026/12/07/2026120790255.html",
+    "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/07/2026120790255.html",
+    "published": "2026-12-07T21:28:00+09:00",
+    "press_id": "tvchosun",
+    "source_name": "TV조선",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCxuf3GXK290vcpFW0lxm0Uw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:02:18+09:00",
+    "candidate_matches": {
+      "UCxuf3GXK290vcpFW0lxm0Uw": {
+        "kind": "host_only",
+        "terms": [
+          "이봉규"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCxuf3GXK290vcpFW0lxm0Uw",
+        "kind": "channel",
+        "query": "이봉규TV"
+      },
+      {
+        "channel_id": "UCxuf3GXK290vcpFW0lxm0Uw",
+        "kind": "channel",
+        "query": "이봉규TV"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "ac94b9ab81768bdc37692a35",
+    "title": "보석금 5천만원 내고 풀려났는데…김세의 또 구속 갈림길",
+    "summary": "김세의 가로세로연구소(가세연) 대표가 재구속 위기에 놓였다. 7일 법조계에 따르면 서울중앙공소청은 지난 3일 김세의의 쯔양 명예훼손 사건을 심리하는 서울중앙지법 형사20단독 재판부에 구속영장 발부 요청서를...",
+    "source_url": "https://www.hankyung.com/article/2026120751387",
+    "link": "https://www.hankyung.com/article/2026120751387",
+    "published": "2026-12-07T21:17:00+09:00",
+    "press_id": "hankyung",
+    "source_name": "한국경제",
+    "channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "candidate_channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "verification_status": "verified",
+    "collected_at": "2026-12-08T20:00:47+09:00",
+    "candidate_matches": {
+      "UC0M-_02RJqMlGTKUjF1WhJg": {
+        "kind": "channel_term",
+        "terms": [
+          "가로세로연구소"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      },
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      }
+    ],
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-08T20:03:37+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-08T20:03:37+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UC0M-_02RJqMlGTKUjF1WhJg"
+      ],
+      "original_body_sha256": "4fdede057661ed63894d399fa24112fe421c5ae08f832508c58147289fd80c05"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-08T20:03:37+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "4fdede057661ed63894d399fa24112fe421c5ae08f832508c58147289fd80c05",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
+  },
+  {
+    "id": "a9f4354e15d087456cc49ef0",
+    "title": "공소청, 김세의 재구속 시도…'쯔양 재판부' 제출",
+    "summary": "배우 김수현 씨의 명예를 훼손한 혐의로 구속됐다가 최근 보석으로 풀려난 김세의 가로세로연구소 대표가 다시 구속 기로에 놓였습니다. 서울중앙지방공소청은 김 대표가 풀려난 지난 3일, 유튜버 쯔양에 대한 명예훼손과...",
+    "source_url": "https://www.yonhapnewstv.co.kr/news/MYH20261207210644CYg",
+    "link": "http://www.yonhapnewstv.co.kr/news/MYH20261207210644CYg",
+    "published": "2026-12-07T21:07:00+09:00",
+    "press_id": "yonhapnewstv",
+    "source_name": "연합뉴스TV",
+    "channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "candidate_channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "verification_status": "verified",
+    "collected_at": "2026-12-08T20:00:47+09:00",
+    "candidate_matches": {
+      "UC0M-_02RJqMlGTKUjF1WhJg": {
+        "kind": "channel_term",
+        "terms": [
+          "가로세로연구소"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      },
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      }
+    ],
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-08T20:03:35+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-08T20:03:35+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UC0M-_02RJqMlGTKUjF1WhJg"
+      ],
+      "original_body_sha256": "c68384072b11f80cdd27e90474d3067c5044d179f165022c1c642504dd73a06f"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-08T20:03:35+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "c68384072b11f80cdd27e90474d3067c5044d179f165022c1c642504dd73a06f",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
+  },
+  {
+    "id": "8adba512cef04840edd9a021",
+    "title": "[단독] “떳떳하면 감출 이유 없다”던 강유정, 9건 중 8건 자료 제공 거...",
+    "summary": "연합뉴스 국세청 지급처별 내역에 따르면 강 후보자는 이 기간 서울교통방송(TBS)와 한국방송공사(KBS), 문화방송(MBC), 방송인 김어준씨가 대표로 있는 딴지그룹·주식회사 명랑사회 등으로부터 사업소득 및 기타소득을...",
+    "source_url": "https://www.segye.com/newsView/20261207517228?OutUrl=naver",
+    "link": "https://www.segye.com/newsView/20261207517228?OutUrl=naver",
+    "published": "2026-12-07T19:52:00+09:00",
+    "press_id": "segye",
+    "source_name": "세계일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:07+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "90eee770b7b451f0a1bed970",
+    "title": "김세의 나오자마자 또 구속되나…이번엔 '쯔양 사건'",
+    "summary": "공소청이 배우 김수현을 명예훼손한 혐의로 구속기소됐다가 보석으로 풀려난 김세의 가로세로연구소 대표를 다시 구속해 달라고 법원에 요청했다. 7일 법조계에 따르면 공소청은 3일 서울중앙지법 형사20단독 정이영...",
+    "source_url": "https://news.tvchosun.com/site/data/html_dir/2026/12/07/2026120790226.html",
+    "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/07/2026120790226.html",
+    "published": "2026-12-07T19:06:00+09:00",
+    "press_id": "tvchosun",
+    "source_name": "TV조선",
+    "channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "candidate_channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "verification_status": "verified",
+    "collected_at": "2026-12-08T20:00:47+09:00",
+    "candidate_matches": {
+      "UC0M-_02RJqMlGTKUjF1WhJg": {
+        "kind": "channel_term",
+        "terms": [
+          "가로세로연구소"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      },
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      }
+    ],
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-08T20:03:21+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-08T20:03:21+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UC0M-_02RJqMlGTKUjF1WhJg"
+      ],
+      "original_body_sha256": "30768cc62e0f3f180abe3721fe8d37c919e37e04db3bea185cab0951544e20ee"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-08T20:03:21+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "30768cc62e0f3f180abe3721fe8d37c919e37e04db3bea185cab0951544e20ee",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
+  },
+  {
+    "id": "0b41742f9c413f05919f718b",
+    "title": "공소청 “보석 석방 김세의, 다시 구속해달라” 법원에 요청",
+    "summary": "공소청이 배우 김수현(38)을 명예훼손한 혐의로 구속 기소됐다가 최근 보석으로 풀려난 김세의 가로세로연구소(가세연) 대표를 별도 사건으로 다시 구속해 달라고 법원에 요청했다. 7일 법조계에 따르면 공소청은 지난 3일...",
+    "source_url": "https://www.donga.com/news/Society/article/all/20261207/135158168/1",
+    "link": "https://www.donga.com/news/Society/article/all/20261207/135158168/1",
+    "published": "2026-12-07T18:35:00+09:00",
+    "press_id": "donga",
+    "source_name": "동아일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:00:47+09:00",
+    "candidate_matches": {
+      "UC0M-_02RJqMlGTKUjF1WhJg": {
+        "kind": "channel_term",
+        "terms": [
+          "가로세로연구소"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      },
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      }
+    ],
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-08T20:03:02+09:00",
+      "state": "not_verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-08T20:03:02+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "no_match",
+      "channel_ids": [],
+      "original_body_sha256": "19b8f55b8e21387c8098dc3e9ad2b0077343c269ef5b46448e14da4b42fbe3d0"
+    }
+  },
+  {
+    "id": "fc3da633513f9b60d76fde81",
+    "title": "김세의, 보석 석방 나흘 만에 또 구속 위기…공소청, ‘쯔양 명예훼손’...",
+    "summary": "배우 김수현에 대한 명예훼손 혐의로 구속기소됐다가 보석으로 풀려난 김세의 가로세로연구소 대표에 대해 공소청이 다른 사건으로 구속영장 발부를 요청했습니다. '먹방' 유튜버로 유명한 쯔양에 대한 명예훼손...",
+    "source_url": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000563349",
+    "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000563349",
+    "published": "2026-12-07T18:30:00+09:00",
+    "press_id": "channela",
+    "source_name": "채널A",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:00:47+09:00",
+    "candidate_matches": {
+      "UC0M-_02RJqMlGTKUjF1WhJg": {
+        "kind": "channel_term",
+        "terms": [
+          "가로세로연구소"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      },
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "7be572cbca1661fccc650ad1",
+    "title": "풀려나자마자 방송 재개한 김세의… 공소청, '쯔양 사건'으로 다시 구속...",
+    "summary": "공소청이 배우 김수현을 명예훼손한 혐의로 구속기소됐다가 보석으로 풀려난 김세의 가로세로연구소 대표를 별도 사건으로 다시 구속해 달라고 법원에 요청했다. 7일 법조계에 따르면 공소청은 3일 서울중앙지법...",
+    "source_url": "https://www.hankookilbo.com/news/article/A2026120717210002082?did=NA",
+    "link": "https://www.hankookilbo.com/news/article/A2026120717210002082?did=NA",
+    "published": "2026-12-07T18:08:00+09:00",
+    "press_id": "hankookilbo",
+    "source_name": "한국일보",
+    "channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "candidate_channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "verification_status": "verified",
+    "collected_at": "2026-12-08T20:00:47+09:00",
+    "candidate_matches": {
+      "UC0M-_02RJqMlGTKUjF1WhJg": {
+        "kind": "channel_term",
+        "terms": [
+          "가로세로연구소"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      },
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      }
+    ],
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-08T20:03:21+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-08T20:03:21+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UC0M-_02RJqMlGTKUjF1WhJg"
+      ],
+      "original_body_sha256": "3760a1bfb100f97506815ae190fb40e21357810c54571a2ecc4b9c33881f3add"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-08T20:03:21+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "3760a1bfb100f97506815ae190fb40e21357810c54571a2ecc4b9c33881f3add",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
+  },
+  {
+    "id": "991ef78f17260f85f025f3ce",
+    "title": "공소청, '쯔양 명예훼손' 김세의 구속영장 발부 요청",
+    "summary": "배우 김수현 씨의 명예를 훼손한 혐의로 구속됐다가 최근 보석 석방된 가로세로연구소 대표 김 씨에 대해, 공소청이 다른 사건으로 구속영장 발부를 요청했습니다. 서울중앙지방공소청은 지난 3일, 김 씨의 명예훼손...",
+    "source_url": "https://www.ytn.co.kr/_ln/0103_202612071802191279",
+    "link": "https://www.ytn.co.kr/_ln/0103_202612071802191279",
+    "published": "2026-12-07T18:02:00+09:00",
+    "press_id": "ytn",
+    "source_name": "YTN",
+    "channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "candidate_channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "verification_status": "verified",
+    "collected_at": "2026-12-08T20:00:47+09:00",
+    "candidate_matches": {
+      "UC0M-_02RJqMlGTKUjF1WhJg": {
+        "kind": "channel_term",
+        "terms": [
+          "가로세로연구소"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      },
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      }
+    ],
+    "dup_type": "같은 사건",
+    "original_review": {
+      "checked_at": "2026-12-08T20:03:26+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-08T20:03:26+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UC0M-_02RJqMlGTKUjF1WhJg"
+      ],
+      "original_body_sha256": "07f5793551a473145a695c2bfc719bd36f7cf7661c68fd3f409a6f4717c6b3d2"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-08T20:03:26+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "07f5793551a473145a695c2bfc719bd36f7cf7661c68fd3f409a6f4717c6b3d2",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
+  },
+  {
+    "id": "61842bcc967a58455e45a192",
+    "title": "[뉴스이용자위원회] 사진·그래픽의 생명은 명료한 메시지 전달… 취약...",
+    "summary": "'[정한울의 한국사람탐구] 유시민·김어준 따라가면, 대통령 지지율 더 내려간다'(11월 5일 자)는 여론조사 결과를 잘못 해석해 보도했다는 지적을 받았다. 민 위원장은 \"기사 내용과 시각물이 제목을 뒷받침하지 않고...",
+    "source_url": "https://www.hankookilbo.com/news/article/A2026120411210003520?did=NA",
+    "link": "https://www.hankookilbo.com/news/article/A2026120411210003520?did=NA",
+    "published": "2026-12-07T18:00:00+09:00",
+    "press_id": "hankookilbo",
+    "source_name": "한국일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:07+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "a0fe62cbb6342f01b6a7804f",
+    "title": "‘보석 석방’ 김세의 재구속 기로‥공소청, ‘쯔양 사건’ 재판부에 구...",
+    "summary": "공소청이 법원에 배우 김수현씨의 명예를 훼손한 혐의로 구속기소됐다가 보석으로 풀려난 김세의 가로세로연구소 대표에 대해 재구속을 요청했다. 7일 법조계에 따르면 서울중앙지방공소청은 지난 3일 서울중앙지법...",
+    "source_url": "https://www.seoul.co.kr/news/society/law/2026/12/07/20261207500247?wlog_tag3=naver",
+    "link": "https://www.seoul.co.kr/news/society/law/2026/12/07/20261207500247?wlog_tag3=naver",
+    "published": "2026-12-07T17:50:00+09:00",
+    "press_id": "seoul",
+    "source_name": "서울신문",
+    "channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "candidate_channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "verification_status": "verified",
+    "collected_at": "2026-12-08T20:00:47+09:00",
+    "candidate_matches": {
+      "UC0M-_02RJqMlGTKUjF1WhJg": {
+        "kind": "channel_term",
+        "terms": [
+          "가로세로연구소"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      },
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      }
+    ],
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-08T20:03:33+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-08T20:03:33+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UC0M-_02RJqMlGTKUjF1WhJg"
+      ],
+      "original_body_sha256": "991ff7040ac6223ff8a0529c5c3926da803e163a79afa23595d4c7730ac8d260"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-08T20:03:33+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "991ff7040ac6223ff8a0529c5c3926da803e163a79afa23595d4c7730ac8d260",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
+  },
+  {
+    "id": "a7e63da1b6ece2eaf9f1ba46",
+    "title": "정청래 직격에…김민석 \"분열적 태도 금물\"",
+    "summary": "정 의원과 방송인 김어준 씨 등 이른바 반명그룹이 여권 지지층에서 일정 지분을 보유하고 있는 현실을 받아들일 수밖에 없다는 것이다. 청와대 핵심 관계자는 \"이들 그룹의 요구는 단순한 공천 지분이나 당권이 아니다\"며...",
+    "source_url": "https://www.mk.co.kr/article/12228119",
+    "link": "https://www.mk.co.kr/article/12228119",
+    "published": "2026-12-07T17:41:00+09:00",
+    "press_id": "mk",
+    "source_name": "매일경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:07+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "171e00b5177d9743cd6c42b0",
+    "title": "김세의, 보석 석방 나흘 만에 쯔양 사건으로 재구속 기로",
+    "summary": "배우 김수현 관련 허위사실을 유포한 혐의로 구속기소됐다가 보석으로 석방된 김세의 가로세로연구소(가세연) 대표가 다시 구속될 위기에 놓였다. 7일 법조계에 따르면 공소청은 지난 3일 서울중앙지법 형사20단독 정아영...",
+    "source_url": "https://www.mk.co.kr/article/12228080",
+    "link": "https://www.mk.co.kr/article/12228080",
+    "published": "2026-12-07T17:33:00+09:00",
+    "press_id": "mk",
+    "source_name": "매일경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:00:47+09:00",
+    "candidate_matches": {
+      "UC0M-_02RJqMlGTKUjF1WhJg": {
+        "kind": "channel_term",
+        "terms": [
+          "가로세로연구소"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      },
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      }
+    ],
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-08T20:03:05+09:00",
+      "state": "not_verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-08T20:03:05+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "unavailable"
+    }
+  },
+  {
+    "id": "b700003ece8b6db9c98e125a",
+    "title": "공소청, 김세의 '쯔양 명예훼손' 사건으로 구속영장 발부 요청",
+    "summary": "공소청이 김세의 가로세로연구소(가세연) 대표가 최근 보석 석방되자, 유명 먹방 유튜버 쯔양(본명 박정원) 명예훼손 사건을 심리하는 재판부에 구속영장을 발부해달라고 요청했다. 7일 법조계에 따르면 공소청은 지난...",
+    "source_url": "https://www.newsis.com/view/NISX20261207_0003899171",
+    "link": "https://www.newsis.com/view/NISX20261207_0003899171",
+    "published": "2026-12-07T17:32:00+09:00",
+    "press_id": "newsis",
+    "source_name": "뉴시스",
+    "channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "candidate_channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "verification_status": "verified",
+    "collected_at": "2026-12-08T20:00:47+09:00",
+    "candidate_matches": {
+      "UC0M-_02RJqMlGTKUjF1WhJg": {
+        "kind": "channel_term",
+        "terms": [
+          "가로세로연구소"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      },
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      }
+    ],
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-08T20:03:39+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-08T20:03:39+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UC0M-_02RJqMlGTKUjF1WhJg"
+      ],
+      "original_body_sha256": "1b180a342ee9d310593af13f848aa602f5bc416815942e97951a83e898ec45d8"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-08T20:03:39+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "1b180a342ee9d310593af13f848aa602f5bc416815942e97951a83e898ec45d8",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
+  },
+  {
     "id": "8bf5ac1962b88d309787bbad",
     "title": "희망브리지, 한파 취약이웃 돌봄에 4억5000만원 지원",
     "summary": "인천은 야외 노동자가 많은 곳에 이동형 쿨버스를 운영했고, 강원에서는 외국인 계절근로자에게 다국어 폭염 예방 안내지를 배부했다. 지난 10월 13일 서울 중구 한국프레스센터에서 열린 성과공유회에서는 복지...",
@@ -183,7 +4657,7 @@
     ],
     "dup_type": "독립 보도",
     "original_review": {
-      "checked_at": "2026-12-07T17:27:31+09:00",
+      "checked_at": "2026-12-08T20:03:22+09:00",
       "state": "verified"
     },
     "reviewed_by": "pipeline/original-body-channel-literal-v2",
@@ -191,7 +4665,16 @@
     "review_method": "semantic_article_body",
     "original_body_sha256": "edbcab6e6af2707fa0e8e45f425001d859bf0366c48367c83d10cdff6fb38548",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조",
+    "volume_original_review": {
+      "checked_at": "2026-12-08T20:03:22+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UC0M-_02RJqMlGTKUjF1WhJg"
+      ],
+      "original_body_sha256": "0abbc2742ce6bbe3d29e63006c0de54e5585b1128a7a6bab0e96a613f03ae46f"
+    }
   },
   {
     "id": "03469593ebbef7655dcf6f6e",
@@ -232,7 +4715,7 @@
     ],
     "dup_type": "독립 보도",
     "original_review": {
-      "checked_at": "2026-12-07T17:27:32+09:00",
+      "checked_at": "2026-12-08T20:02:59+09:00",
       "state": "verified"
     },
     "reviewed_by": "pipeline/original-body-channel-literal-v2",
@@ -240,7 +4723,16 @@
     "review_method": "semantic_article_body",
     "original_body_sha256": "3c5a96f2a789bec606d0399d99cc4e9ab6ba0dc72b766caf8359eaf8723adb6c",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조",
+    "volume_original_review": {
+      "checked_at": "2026-12-08T20:02:59+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UC0M-_02RJqMlGTKUjF1WhJg"
+      ],
+      "original_body_sha256": "3c5a96f2a789bec606d0399d99cc4e9ab6ba0dc72b766caf8359eaf8723adb6c"
+    }
   },
   {
     "id": "fdbe6f48e70b299a2b3101a1",
@@ -305,6 +4797,39 @@
       }
     ],
     "dup_type": "독립 보도"
+  },
+  {
+    "id": "abe21872493517b1070aa220",
+    "title": "與 '조희대 탄핵' 속도전, 8일 의총서 논의…김민석 \"인용될 것\"",
+    "summary": "전용기 추진단 수석부단장도 이날 방송인 김어준씨의 유튜브 생방송에 출연해 \"추진단에서 하나하나 뜯어보니 (조 대법원장이) 헌법과 법률을 위배한 행위가 너무 많이 나왔다. 이것을 더 이상 방치해서는 안 된다는...",
+    "source_url": "https://www.mt.co.kr/politics/2026/12/08/2026120713241911287",
+    "link": "https://www.mt.co.kr/politics/2026/12/08/2026120713241911287",
+    "published": "2026-12-07T16:43:00+09:00",
+    "press_id": "mt",
+    "source_name": "머니투데이",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-08T20:01:07+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      }
+    ],
+    "dup_type": "재수집",
+    "dup_of": "fec10ae53e997b9bb9f6b17a"
   },
   {
     "id": "43d0dd4cfa9e2149704c507e",
@@ -599,8 +5124,13 @@
     ],
     "dup_type": "독립 보도",
     "original_review": {
-      "checked_at": "2026-12-07T17:27:34+09:00",
+      "checked_at": "2026-12-08T20:03:08+09:00",
       "state": "not_verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-08T20:03:08+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "unavailable"
     }
   },
   {
@@ -1210,7 +5740,7 @@
     ],
     "dup_type": "같은 사건",
     "original_review": {
-      "checked_at": "2026-12-07T17:27:41+09:00",
+      "checked_at": "2026-12-08T20:03:16+09:00",
       "state": "verified"
     },
     "reviewed_by": "pipeline/original-body-channel-literal-v2",
@@ -1218,7 +5748,16 @@
     "review_method": "semantic_article_body",
     "original_body_sha256": "8fd969e04fd7827ba2ac0ee7eba3262a5bfece576525a91711bbb21a5e0c2a02",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조",
+    "volume_original_review": {
+      "checked_at": "2026-12-08T20:03:16+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UC0M-_02RJqMlGTKUjF1WhJg"
+      ],
+      "original_body_sha256": "8fd969e04fd7827ba2ac0ee7eba3262a5bfece576525a91711bbb21a5e0c2a02"
+    }
   },
   {
     "id": "3b9b2fcfe704d31f44cfd09a",
@@ -1259,7 +5798,7 @@
     ],
     "dup_type": "같은 사건",
     "original_review": {
-      "checked_at": "2026-12-07T17:27:42+09:00",
+      "checked_at": "2026-12-08T20:03:15+09:00",
       "state": "verified"
     },
     "reviewed_by": "pipeline/original-body-channel-literal-v2",
@@ -1267,7 +5806,16 @@
     "review_method": "semantic_article_body",
     "original_body_sha256": "9dd268bcf440b454c11ca03fc738fb5496647ad34720a47c7b02662d5782e5fb",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조",
+    "volume_original_review": {
+      "checked_at": "2026-12-08T20:03:15+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UC0M-_02RJqMlGTKUjF1WhJg"
+      ],
+      "original_body_sha256": "9dd268bcf440b454c11ca03fc738fb5496647ad34720a47c7b02662d5782e5fb"
+    }
   },
   {
     "id": "f618a74b139892bac2e1bb87",
@@ -1422,7 +5970,7 @@
     ],
     "dup_type": "독립 보도",
     "original_review": {
-      "checked_at": "2026-12-07T17:27:44+09:00",
+      "checked_at": "2026-12-08T20:03:18+09:00",
       "state": "verified"
     },
     "reviewed_by": "pipeline/original-body-channel-literal-v2",
@@ -1430,7 +5978,16 @@
     "review_method": "semantic_article_body",
     "original_body_sha256": "fb028b70522ac809be529279638a7e1f403c2e5a8fa7a1640382f43aa42b6280",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조",
+    "volume_original_review": {
+      "checked_at": "2026-12-08T20:03:18+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UC0M-_02RJqMlGTKUjF1WhJg"
+      ],
+      "original_body_sha256": "0c2a3d0d39c8035cc9899a86b05da1465fca2badede92fd117719fd732eed2f4"
+    }
   },
   {
     "id": "571f2281e41d6799888c61aa",
@@ -1547,7 +6104,7 @@
     ],
     "dup_type": "같은 사건",
     "original_review": {
-      "checked_at": "2026-12-07T17:27:44+09:00",
+      "checked_at": "2026-12-08T20:03:39+09:00",
       "state": "verified"
     },
     "reviewed_by": "pipeline/original-body-channel-literal-v2",
@@ -1555,7 +6112,16 @@
     "review_method": "semantic_article_body",
     "original_body_sha256": "fb028b70522ac809be529279638a7e1f403c2e5a8fa7a1640382f43aa42b6280",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조",
+    "volume_original_review": {
+      "checked_at": "2026-12-08T20:03:39+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UC0M-_02RJqMlGTKUjF1WhJg"
+      ],
+      "original_body_sha256": "0c2a3d0d39c8035cc9899a86b05da1465fca2badede92fd117719fd732eed2f4"
+    }
   },
   {
     "id": "9a5426dabb890b3d2ba66a2d",
@@ -2103,7 +6669,7 @@
     ],
     "dup_type": "독립 보도",
     "original_review": {
-      "checked_at": "2026-12-07T17:27:47+09:00",
+      "checked_at": "2026-12-08T20:03:37+09:00",
       "state": "verified"
     },
     "reviewed_by": "pipeline/original-body-channel-literal-v2",
@@ -2111,7 +6677,16 @@
     "review_method": "explicit_article_body_v2",
     "original_body_sha256": "a94a0dcf26ef96c99c91c508434a47a9d687a14524ef42916ae707567052a5f9",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조",
+    "volume_original_review": {
+      "checked_at": "2026-12-08T20:03:37+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCu1FzjrHosuKGvgIx8oBi8w"
+      ],
+      "original_body_sha256": "a94a0dcf26ef96c99c91c508434a47a9d687a14524ef42916ae707567052a5f9"
+    }
   },
   {
     "id": "7540586ea419c9f9a6c06e44",
@@ -2356,7 +6931,7 @@
     ],
     "dup_type": "독립 보도",
     "original_review": {
-      "checked_at": "2026-12-07T00:53:18+09:00",
+      "checked_at": "2026-12-08T20:03:04+09:00",
       "state": "verified"
     },
     "reviewed_by": "pipeline/original-body-channel-literal-v2",
@@ -2364,7 +6939,16 @@
     "review_method": "explicit_article_body_v2",
     "original_body_sha256": "5d84ce1f2300a067979fb1780c2cf82b5d6f74edcecb68a3fd0947c195ce7c83",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조",
+    "volume_original_review": {
+      "checked_at": "2026-12-08T20:03:04+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCu1FzjrHosuKGvgIx8oBi8w"
+      ],
+      "original_body_sha256": "5d84ce1f2300a067979fb1780c2cf82b5d6f74edcecb68a3fd0947c195ce7c83"
+    }
   },
   {
     "id": "1f1689dc243d13613670fe79",
