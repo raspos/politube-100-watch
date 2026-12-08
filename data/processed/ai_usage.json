@@ -1380,5 +1380,83 @@
     "http_status": 200,
     "input_tokens": 1214,
     "output_tokens": 365
+  },
+  {
+    "at": "2026-12-08T16:34:55+09:00",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "purpose": "phase5_pilot_screen",
+    "cases": 4,
+    "reserved_usd": 0.0077957,
+    "actual_usd": 0.0037202,
+    "state": "completed",
+    "http_status": 200,
+    "input_tokens": 2359,
+    "output_tokens": 1205
+  },
+  {
+    "at": "2026-12-08T16:34:59+09:00",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "purpose": "phase5_pilot_screen",
+    "cases": 4,
+    "reserved_usd": 0.0076679,
+    "actual_usd": 0.0039808000000000005,
+    "state": "completed",
+    "http_status": 200,
+    "input_tokens": 2211,
+    "output_tokens": 1327
+  },
+  {
+    "at": "2026-12-08T16:35:02+09:00",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "purpose": "phase5_pilot_confirm",
+    "cases": 4,
+    "reserved_usd": 0.03985,
+    "actual_usd": 0.025468,
+    "state": "completed",
+    "http_status": 200,
+    "input_tokens": 2739,
+    "output_tokens": 1999
+  },
+  {
+    "at": "2026-12-08T16:35:30+09:00",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "purpose": "phase5_pilot_confirm",
+    "cases": 3,
+    "reserved_usd": 0.03029,
+    "actual_usd": 0.014902,
+    "state": "completed",
+    "http_status": 200,
+    "input_tokens": 2146,
+    "output_tokens": 1061
+  },
+  {
+    "at": "2026-12-08T16:39:27+09:00",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "purpose": "phase5_pilot_confirm",
+    "cases": 4,
+    "reserved_usd": 0.038412,
+    "actual_usd": 0.024518,
+    "state": "completed",
+    "http_status": 200,
+    "input_tokens": 2504,
+    "output_tokens": 1951
+  },
+  {
+    "at": "2026-12-08T16:39:55+09:00",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "purpose": "phase5_pilot_confirm",
+    "cases": 3,
+    "reserved_usd": 0.029166,
+    "actual_usd": 0.014614,
+    "state": "completed",
+    "http_status": 200,
+    "input_tokens": 1962,
+    "output_tokens": 1069
   }
 ]

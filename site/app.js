@@ -210,7 +210,7 @@ function quoteScreen() {
       `<button data-quick="${value}" aria-pressed="${quote.quick===value}">${label}</button>`).join('')}</div>
     <div class="toolbar-right"><span class="meta">검증 ${num(total)}건 · 검토 대기 ${num(pending)}건${data.quote_auto_publication===false?' · 자동 공개 보류':''}</span>
     ${data.quote_tracker?.rss_path ? `<a class="meta" href="${esc(data.quote_tracker.rss_path)}">RSS</a>` : ''}</div></div>
-    ${exclusions ? `<p class="table-note">검토 제외 · 중복 출처 ${num(exclusions.duplicate_source)}건 · 사용 불가 링크 ${num(exclusions.unusable_source_url)}건</p>` : ''}
+    ${exclusions ? `<p class="table-note">검토 제외 · 중복 출처 ${num(exclusions.duplicate_source)}건 · 사용 불가 링크 ${num(exclusions.unusable_source_url)}건${data.quote_backlog?.states?.review_excluded ? ` · 원문 검수 제외 ${num(data.quote_backlog.states.review_excluded)}건` : ''}</p>` : ''}
     <div class="quote-filters"><input type="search" id="quote-query" placeholder="발언·인물·키워드 검색" aria-label="발언 검색" value="${esc(quote.query)}">
       ${options('sort','정렬',[['latest','최신순'],['articles','관련 기사 수'],['outlets','인용 언론사 수']])}
       ${options('speaker','전체 인물',choices('speaker_name'))}

@@ -1373,11 +1373,7 @@
       "4e267dbb629980ccabd1b97d",
       "eb86936f5ab3a9a8703f9809"
     ],
-    "pending_promotion_hashes": [
-      "37e6e79275bf8dc8d31cc562",
-      "4e267dbb629980ccabd1b97d",
-      "eb86936f5ab3a9a8703f9809"
-    ]
+    "pending_promotion_hashes": []
   },
   "ea837cdc2704535d525aefb3": {
     "day": "2026-12-07",

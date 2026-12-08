@@ -28,5 +28,35 @@
     "reason": "원문은 김갑수 평론가의 팟빵 매불쇼 출연을 직접 명시하고, 같은 평론가의 이어지는 발언으로 해당 문장을 인용한다. 보도 후단의 다른 사람 메시지는 제외했다.",
     "reviewed_by": "codex/additional-original-source-review",
     "reviewed_at": "2026-12-07T14:36:42+09:00"
+  },
+  {
+    "article_id": "f9b1e107605e04a988ae01a6",
+    "candidate_hash": "37e6e79275bf8dc8d31cc562",
+    "source_url": "https://news.tvchosun.com/site/data/html_dir/2026/12/07/2026120790135.html",
+    "original_body_sha256": "29d90d66360755f7b751e42c8777ef3349a0c049d590db5d5c8c71f02e4636ae",
+    "decision": "approve",
+    "reason": "본문은 7일 뉴스공장 방송과 진행자 실명을 특정한다. 여론조사 결과에 대한 김어준 본인의 직접 평가이며, 제목의 축약 문구와 구분했다.",
+    "reviewed_by": "codex/additional-original-source-review",
+    "reviewed_at": "2026-12-08T16:34:32+09:00"
+  },
+  {
+    "article_id": "f9b1e107605e04a988ae01a6",
+    "candidate_hash": "eb86936f5ab3a9a8703f9809",
+    "source_url": "https://news.tvchosun.com/site/data/html_dir/2026/12/07/2026120790135.html",
+    "original_body_sha256": "29d90d66360755f7b751e42c8777ef3349a0c049d590db5d5c8c71f02e4636ae",
+    "decision": "approve",
+    "reason": "앞의 7일 뉴스공장 설명이 이어진다. 본문이 해석에 선을 긋는 김어준의 의견이라고 직접 인용하며 다른 화자·방송·서면 출처는 없다.",
+    "reviewed_by": "codex/additional-original-source-review",
+    "reviewed_at": "2026-12-08T16:34:32+09:00"
+  },
+  {
+    "article_id": "f9b1e107605e04a988ae01a6",
+    "candidate_hash": "4e267dbb629980ccabd1b97d",
+    "source_url": "https://news.tvchosun.com/site/data/html_dir/2026/12/07/2026120790135.html",
+    "original_body_sha256": "29d90d66360755f7b751e42c8777ef3349a0c049d590db5d5c8c71f02e4636ae",
+    "decision": "archive_only",
+    "reason": "김어준의 같은 방송 직접 발언이다. 다만 앞의 탄핵 추진 관련 평가를 이어 말한 문구로 단독 인용 시 지시 대상이 불명확하다.",
+    "reviewed_by": "codex/additional-original-source-review",
+    "reviewed_at": "2026-12-08T16:34:32+09:00"
   }
 ]

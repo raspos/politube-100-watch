@@ -10,6 +10,7 @@ from pipeline.common import DATA, channels, digest, load, now, save, safe_url, s
 INVENTORY_STATES = (
     'published_verified',
     'duplicate_noncanonical_source',
+    'review_excluded',
     'source_unavailable',
     'original_direct_report_not_found',
     'model_checked_awaiting_verification',
@@ -88,7 +89,7 @@ def inventory_exclusion(article):
     return None
 
 
-def review_state(candidate, article, published, cached):
+def review_state(candidate, article, published, cached, decisions):
     from pipeline.ai_quotes import VERSION, article_fingerprint
     from pipeline.news_volume_scope import SELECTION_ID
 
@@ -102,6 +103,11 @@ def review_state(candidate, article, published, cached):
     same_revision = fingerprint == article_fingerprint(article)
     extraction_current = cache.get('extractor_version') == VERSION
     body_hash = cache.get('original_body_sha256')
+    decision = decisions.get((article['id'], literal))
+    if (decision and same_revision and decision['source_url'] == article.get('source_url')
+            and isinstance(body_hash, str) and re.fullmatch(r'[a-f0-9]{64}', body_hash)
+            and decision['original_body_sha256'] == body_hash):
+        return 'review_excluded'
     body_candidates = cache.get('body_candidate_hashes')
     has_original_comparison = (
         same_revision and extraction_current
@@ -125,7 +131,7 @@ def review_state(candidate, article, published, cached):
     return 'original_unreviewed'
 
 
-def candidate_inventory(candidates, articles, archive, channel_hosts, ai_cache):
+def candidate_inventory(candidates, articles, archive, channel_hosts, ai_cache, reviews=()):
     """Classify every current API excerpt without exporting candidate text or case IDs."""
     index = {article['id']: article for article in articles}
     publishable_articles = {
@@ -138,24 +144,29 @@ def candidate_inventory(candidates, articles, archive, channel_hosts, ai_cache):
     # Related coverage does not prove that every linked article printed the exact
     # same string. Match only the source article attached to the reviewed excerpt.
     published = {(q['evidence_article_id'], digest(q['quote_text'])) for q in approved}
+    exclusions_by_candidate = {
+        (row.get('article_id'), row.get('candidate_hash')): row for row in reviews
+        if row.get('decision') == 'archive_only' and all(row.get(field) for field in (
+            'reviewed_by', 'reviewed_at', 'source_url', 'original_body_sha256'))
+    }
     assignments = {}
     exclusions = Counter()
     for candidate in candidates:
         aid = candidate['evidence_article_id']
         article = index[aid]
-        state = review_state(candidate, article, published, ai_cache.get(aid))
+        state = review_state(candidate, article, published, ai_cache.get(aid), exclusions_by_candidate)
         assignments[candidate['quote_id']] = state
         if state == 'duplicate_noncanonical_source':
             exclusions[inventory_exclusion(article)] += 1
     counts = Counter(assignments.values())
     total = len(assignments)
     return assignments, {
-        'schema_version': 2,
+        'schema_version': 3,
         'scope': 'naver_title_summary_candidates',
         'total_candidates': total,
         'article_count': len({q['evidence_article_id'] for q in candidates}),
         'archive_published': len(consolidate(approved, publishable_articles)),
-        'pending': total - counts['published_verified'] - counts['duplicate_noncanonical_source'],
+        'pending': total - counts['published_verified'] - counts['duplicate_noncanonical_source'] - counts['review_excluded'],
         'states': {state: counts[state] for state in INVENTORY_STATES},
         'exclusions': {reason: exclusions[reason] for reason in ('duplicate_source', 'unusable_source_url')},
         'note': '검색 제목·요약 후보의 검토 상태 · 원문 직접 인용 후보 미확인은 현 규칙의 대조 결과',
@@ -175,7 +186,8 @@ def run():
     candidates = [q for article in articles for q in extract(article)]
     channel_hosts = {channel['channel_id']: channel['host_names'] for channel in channels()}
     ai_cache = load(DATA / 'processed/ai_quote_cache.json', {})
-    assignments, inventory = candidate_inventory(candidates, articles, archive, channel_hosts, ai_cache)
+    reviews = load(DATA / 'review/quote_promotion_reviews.json', [])
+    assignments, inventory = candidate_inventory(candidates, articles, archive, channel_hosts, ai_cache, reviews)
     checked_at = now()
     for candidate in candidates:
         qid = candidate['quote_id']

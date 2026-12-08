@@ -71,7 +71,7 @@ class QuoteInventoryTests(unittest.TestCase):
             "original_awaiting_model", "original_unreviewed",
         ]
         self.assertEqual(list(assignments.values()), expected)
-        self.assertEqual(totals["states"], dict.fromkeys(expected, 1))
+        self.assertEqual(totals["states"], {**dict.fromkeys(expected, 1), "review_excluded": 0})
         self.assertEqual(totals["exclusions"], {"duplicate_source": 1, "unusable_source_url": 0})
         self.assertEqual(totals["pending"], 5)
         self.assertEqual(totals["total_candidates"], 7)
@@ -127,6 +127,28 @@ class QuoteInventoryTests(unittest.TestCase):
             "original_unreviewed", "source_unavailable",
         ])
         self.assertEqual(totals["archive_published"], 1)
+
+    def test_documented_exclusion_applies_only_to_the_exact_current_source(self):
+        row = candidate_article("reviewed")
+        cache = {row["id"]: model_proof(row, body_candidates=[LITERAL], model_checked=[LITERAL])}
+        review = {
+            "article_id": row["id"], "candidate_hash": digest(LITERAL),
+            "source_url": row["source_url"], "original_body_sha256": "a" * 64,
+            "decision": "archive_only", "reviewed_at": STAMP, "reviewed_by": "test",
+        }
+        for changes, excluded in (
+            ({}, 1), ({"candidate_hash": "b" * 24}, 0), ({"original_body_sha256": "b" * 64}, 0),
+            ({"source_url": "https://www.yna.co.kr/view/other"}, 0), ({"decision": "approve"}, 0),
+            ({"reviewed_by": ""}, 0),
+        ):
+            with self.subTest(changes=changes):
+                _, totals = candidate_inventory(extract(row), [row], [], HOSTS, cache, [{**review, **changes}])
+                self.assertEqual(totals["states"]["review_excluded"], excluded)
+                self.assertEqual(totals["pending"], 1 - excluded)
+        revised = {**row, "summary": "원문 대조 후 갱신된 기사"}
+        _, totals = candidate_inventory(extract(revised), [revised], [], HOSTS, cache, [review])
+        self.assertEqual(totals["pending"], 1)
+        self.assertEqual(totals["states"]["original_unreviewed"], 1)
 
     def test_regeneration_preserves_private_queue_and_does_not_rewrite_verified_archive(self):
         with tempfile.TemporaryDirectory(prefix="politube-quote-inventory-") as tmp:
