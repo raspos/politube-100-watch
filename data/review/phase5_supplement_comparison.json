@@ -1,0 +1,87 @@
+{
+  "checked_at": "2026-12-08T16:47:36+09:00",
+  "reference_sha256": "e2e840ac2fe961e5a80e401493d87caaef835da0a04a261623d5e1f39aa35c1d",
+  "reference_kind": "AI original-source review; no human review",
+  "articles": 17,
+  "positive": 6,
+  "negative": 11,
+  "returned": {
+    "gemini": 17,
+    "gpt_upper": 17
+  },
+  "gpt_routed_in_screened_lane": 8,
+  "model_calls": 11,
+  "cost_usd": {
+    "screen": 0.0162109,
+    "confirm": 0.082096
+  },
+  "unknown_cost_calls": 0,
+  "complete": true,
+  "released": 0,
+  "score": {
+    "gemini": {
+      "precision": {
+        "numerator": 0,
+        "denominator": 0,
+        "rate": null,
+        "wilson_95": null
+      },
+      "recall": {
+        "numerator": 0,
+        "denominator": 6,
+        "rate": 0.0,
+        "wilson_95": [
+          2.7755575615628914e-17,
+          0.3903342879021653
+        ]
+      }
+    },
+    "gpt_upper": {
+      "precision": {
+        "numerator": 1,
+        "denominator": 2,
+        "rate": 0.5,
+        "wilson_95": [
+          0.09453120573423074,
+          0.9054687942657693
+        ]
+      },
+      "recall": {
+        "numerator": 1,
+        "denominator": 6,
+        "rate": 0.16666666666666666,
+        "wilson_95": [
+          0.030053369748306635,
+          0.5635028221864702
+        ]
+      }
+    },
+    "gemini_screen_gpt_upper": {
+      "precision": {
+        "numerator": 1,
+        "denominator": 2,
+        "rate": 0.5,
+        "wilson_95": [
+          0.09453120573423074,
+          0.9054687942657693
+        ]
+      },
+      "recall": {
+        "numerator": 1,
+        "denominator": 6,
+        "rate": 0.16666666666666666,
+        "wilson_95": [
+          0.030053369748306635,
+          0.5635028221864702
+        ]
+      }
+    }
+  },
+  "evaluation": "source_disjoint_purposeful_sample",
+  "models": {
+    "gemini": "gemini-3.5-flash-lite",
+    "gpt_upper": "gpt-6.2-sol"
+  },
+  "settlement_retry_calls": 1,
+  "publication_mode": "operator_review"
+}

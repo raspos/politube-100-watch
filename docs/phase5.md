@@ -13,6 +13,8 @@
 - [Gemini 3.5 Flash-Lite 요금](https://ai.google.dev/gemini-api/docs/pricing)
 - [GPT-6.2 Sol 요금 및 구조화 출력](https://developers.openai.com/api/docs/models/gpt-6.2-sol)
 
+12월 8일에는 기존 평가와 파일럿에서 사용한 기사를 제외한 표본 17건(방송 발언 6건, 혼동 사례 11건)을 추가 평가했다. GPT-6.2 Sol 단독과 Gemini 선별 후 독립 GPT 검증은 정밀도 1/2, 재현율 1/6이었다. Gemini 단독은 원문 근거 검증을 통과한 제안이 0건이었다. 추가 표본도 AI 원문 검토로 만들었으며 사람 검수는 미수행이다. 평가비 $0.0983069에는 장부 저장 오류로 재호출한 1건이 포함됐다. [추가 평가 집계](../data/review/phase5_supplement_comparison.json)
+
 ## 비공개 검수
 
 원문 자료는 기존 `review_promotions.py --prepare`로 무시 폴더 하위에 준비한다. `tools/quote_review_ui.py`는 로컬 주소에서만 검수표를 열고 승인·제외·보류를 작성한다. 브라우저에서는 검수 결정만 저장한다. 명시적으로 `review_promotions.py`를 실행할 때 원문 해시와 발언자·방송·맥락을 다시 확인해 기록한다. 이 결정 파일과 미검증 발언은 공개 저장소와 배포 파일에서 제외된다.
