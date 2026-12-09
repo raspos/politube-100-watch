@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08T19:58:58+09:00",
+  "checked_at": "2026-12-09T20:34:08+09:00",
   "authentication_verified": true,
   "scope": "full_collection",
   "channels_requested": 100,
@@ -9,7 +9,7 @@
   "subscribers_observed": 100,
   "views_observed": 100,
   "video_counts_observed": 100,
-  "latest_video_records": 4899,
+  "latest_video_records": 4901,
   "latest_video_channels": 100,
   "unavailable_video_items": 0,
   "unfilled_sample_channels": [

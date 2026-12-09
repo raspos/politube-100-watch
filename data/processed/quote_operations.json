@@ -53,5 +53,24 @@
     "estimated_usd": 0.0607583,
     "source_retrieval_rate": 1.0,
     "unknown_cost_calls": 0
+  },
+  {
+    "at": "2026-12-09T20:40:20+09:00",
+    "original_requests": 8,
+    "source_unavailable": 1,
+    "originals_without_candidates": 2,
+    "articles_completed": 5,
+    "model_disagreements": 27,
+    "model_errors": 0,
+    "calls": 10,
+    "paired_cases": 48,
+    "unpaired_cases": 0,
+    "quotes_added": 0,
+    "historical_quotes_added": 0,
+    "auto_publication_enabled": false,
+    "awaiting_publication_review": 5,
+    "estimated_usd": 0.05289025,
+    "source_retrieval_rate": 0.875,
+    "unknown_cost_calls": 0
   }
 ]
