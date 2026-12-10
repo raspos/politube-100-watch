@@ -654,5 +654,45 @@
     "calls": 0,
     "quota_units": 0,
     "cost_krw": 0
+  },
+  {
+    "at": "2026-12-10T23:34:21+09:00",
+    "component": "youtube",
+    "state": "ok",
+    "calls": 203,
+    "quota_units": 203,
+    "cost_krw": 0
+  },
+  {
+    "at": "2026-12-10T23:36:25+09:00",
+    "component": "news",
+    "state": "ok",
+    "calls": 114,
+    "quota_units": 0,
+    "cost_krw": 0
+  },
+  {
+    "at": "2026-12-10T23:37:47+09:00",
+    "component": "news_review",
+    "state": "partial",
+    "calls": 20,
+    "quota_units": 0,
+    "cost_krw": 0
+  },
+  {
+    "at": "2026-12-10T23:39:12+09:00",
+    "component": "ai_quotes",
+    "state": "partial",
+    "calls": 8,
+    "quota_units": 0,
+    "cost_krw": 0
+  },
+  {
+    "at": "2026-12-10T23:39:12+09:00",
+    "component": "quotes",
+    "state": "ok",
+    "calls": 0,
+    "quota_units": 0,
+    "cost_krw": 0
   }
 ]
