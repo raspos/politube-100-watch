@@ -1915,7 +1915,6 @@
       "ca984526ff4ef27c937fa5e1"
     ],
     "pending_promotion_hashes": [
-      "30b43484eb96c8d5d44a26a8",
       "8add4d4b4c4a7184dcfc12e3"
     ]
   },
@@ -1998,11 +1997,7 @@
       "f0674ff980617f5002ed4aee",
       "ff9acb8656a9dda099d80ff2"
     ],
-    "pending_promotion_hashes": [
-      "395c7b4408fca435f0375d4e",
-      "482e8cd9a1102b6c258fa23d",
-      "a98534f45acf7e9368bb13fb"
-    ]
+    "pending_promotion_hashes": []
   },
   "78f7dd583fc5132ad943a9d7": {
     "day": "2026-12-09",

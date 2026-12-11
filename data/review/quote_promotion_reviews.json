@@ -58,5 +58,45 @@
     "reason": "김어준의 같은 방송 직접 발언이다. 다만 앞의 탄핵 추진 관련 평가를 이어 말한 문구로 단독 인용 시 지시 대상이 불명확하다.",
     "reviewed_by": "codex/additional-original-source-review",
     "reviewed_at": "2026-12-08T16:34:32+09:00"
+  },
+  {
+    "article_id": "511f67af9fa01b9d8f92d131",
+    "candidate_hash": "395c7b4408fca435f0375d4e",
+    "source_url": "https://news.tvchosun.com/site/data/html_dir/2026/12/09/2026120990178.html",
+    "original_body_sha256": "dee46d0d6be5df33154194a66c0a46e7e32dd1e2f0cd1f9397fec73a780f17bf",
+    "decision": "archive_only",
+    "reason": "기사 서두가 뒤에 나오는 청문회 전망을 축약해 전한다. 실제 발언의 유보적 어미까지 담은 본문 인용으로 기록한다.",
+    "reviewed_by": "codex/additional-original-source-review",
+    "reviewed_at": "2026-12-11T20:23:07+09:00"
+  },
+  {
+    "article_id": "511f67af9fa01b9d8f92d131",
+    "candidate_hash": "482e8cd9a1102b6c258fa23d",
+    "source_url": "https://news.tvchosun.com/site/data/html_dir/2026/12/09/2026120990178.html",
+    "original_body_sha256": "dee46d0d6be5df33154194a66c0a46e7e32dd1e2f0cd1f9397fec73a780f17bf",
+    "decision": "approve",
+    "reason": "방송명·진행자 실명과 직접 인용이 같은 본문 단락에 있고, 기사에서 해당 발언을 진행자의 판단으로 귀속한다.",
+    "reviewed_by": "codex/additional-original-source-review",
+    "reviewed_at": "2026-12-11T20:23:07+09:00"
+  },
+  {
+    "article_id": "511f67af9fa01b9d8f92d131",
+    "candidate_hash": "a98534f45acf7e9368bb13fb",
+    "source_url": "https://news.tvchosun.com/site/data/html_dir/2026/12/09/2026120990178.html",
+    "original_body_sha256": "dee46d0d6be5df33154194a66c0a46e7e32dd1e2f0cd1f9397fec73a780f17bf",
+    "decision": "approve",
+    "reason": "방송명·진행자 실명과 직접 인용이 같은 본문 단락에 있고, 기사에서 해당 발언을 진행자의 판단으로 귀속한다.",
+    "reviewed_by": "codex/additional-original-source-review",
+    "reviewed_at": "2026-12-11T20:23:07+09:00"
+  },
+  {
+    "article_id": "6f185510aee0689dc8dadb04",
+    "candidate_hash": "30b43484eb96c8d5d44a26a8",
+    "source_url": "https://www.edaily.co.kr/News/Read?newsId=03949126645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "original_body_sha256": "e6187395efad6c69bb1116c7489d18db20a0e42068fbf35c5ebf9ecebd3effea",
+    "decision": "archive_only",
+    "reason": "질문의 내용을 지시어로 되받는 답변이라 단독 발언으로 인용할 경우 무엇을 오해했다는 것인지 불분명하다.",
+    "reviewed_by": "codex/additional-original-source-review",
+    "reviewed_at": "2026-12-11T20:23:07+09:00"
   }
 ]
