@@ -2001,11 +2001,13 @@
     "published": "2026-12-10T12:17:00+09:00",
     "press_id": "inews24",
     "source_name": "아이뉴스24",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
     "candidate_channel_ids": [
       "UCMYhq9OyGI5UEz_NTAoHY7A"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-10T23:35:07+09:00",
     "candidate_matches": {
       "UCMYhq9OyGI5UEz_NTAoHY7A": {
@@ -2033,7 +2035,10 @@
         "query": "최욱의 매불쇼"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "reviewed_by": "codex/additional-original-source-review",
+    "reviewed_at": "2026-12-11T22:55:51+09:00",
+    "original_body_sha256": "4317376ca67b315b45609e3c7e3bb70d13a83c486e7edb04c009a9f8db3b5795"
   },
   {
     "id": "d8de5f97119451fef0a1e6b2",
@@ -2087,11 +2092,13 @@
     "published": "2026-12-10T11:04:00+09:00",
     "press_id": "joongang",
     "source_name": "중앙일보",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
     "candidate_channel_ids": [
       "UCMYhq9OyGI5UEz_NTAoHY7A"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-10T23:35:07+09:00",
     "candidate_matches": {
       "UCMYhq9OyGI5UEz_NTAoHY7A": {
@@ -2119,7 +2126,10 @@
         "query": "최욱의 매불쇼"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "reviewed_by": "codex/additional-original-source-review",
+    "reviewed_at": "2026-12-11T22:55:51+09:00",
+    "original_body_sha256": "020d54f7847a1866e485f022a132dc5b5b1b1c7b435ee28c24f63440f468d2df"
   },
   {
     "id": "2b0bcc9bd469cb515f126754",
@@ -3141,11 +3151,13 @@
     "published": "2026-12-10T06:17:00+09:00",
     "press_id": "tvchosun",
     "source_name": "TV조선",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
     "candidate_channel_ids": [
       "UCMYhq9OyGI5UEz_NTAoHY7A"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-10T23:35:07+09:00",
     "candidate_matches": {
       "UCMYhq9OyGI5UEz_NTAoHY7A": {
@@ -3173,7 +3185,10 @@
         "query": "최욱의 매불쇼"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "reviewed_by": "codex/additional-original-source-review",
+    "reviewed_at": "2026-12-11T22:55:51+09:00",
+    "original_body_sha256": "6d03e34d55b293d4167eac6209cc77823baff83690a0bd5eec41f24d12537fe8"
   },
   {
     "id": "20e437a83912c4182e4d57a2",
@@ -6840,11 +6855,13 @@
     "published": "2026-12-09T09:38:00+09:00",
     "press_id": "kmib",
     "source_name": "국민일보",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
     "candidate_channel_ids": [
       "UCAAvO0ehWox1bbym3rXKBZw"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-09T20:35:51+09:00",
     "candidate_matches": {
       "UCAAvO0ehWox1bbym3rXKBZw": {
@@ -6867,7 +6884,10 @@
         "query": "김어준의 겸손은힘들다 뉴스공장"
       }
     ],
-    "dup_type": "같은 사건"
+    "dup_type": "같은 사건",
+    "reviewed_by": "codex/additional-original-source-review",
+    "reviewed_at": "2026-12-11T22:55:51+09:00",
+    "original_body_sha256": "8c8f5f4ddffc63182837c5edef8d0ffc63ef75f21d7a91567a0899817c974eab"
   },
   {
     "id": "a54a9b6552c2fc13a97a5453",
