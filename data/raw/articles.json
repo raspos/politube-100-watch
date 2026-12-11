@@ -40080,11 +40080,13 @@
     "published": "2026-10-16T13:04:00+09:00",
     "press_id": "joongang",
     "source_name": "중앙일보",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCAVVxLmPDFkSTROPue8ZrRA"
+    ],
     "candidate_channel_ids": [
       "UCAVVxLmPDFkSTROPue8ZrRA"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-06T11:24:35+09:00",
     "candidate_matches": {
       "UCAVVxLmPDFkSTROPue8ZrRA": {
@@ -40106,7 +40108,10 @@
         "query": "장윤선의 취재편의점"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "reviewed_by": "codex/additional-original-source-review",
+    "reviewed_at": "2026-12-11T20:49:44+09:00",
+    "original_body_sha256": "3291c19c3c4fc7eb3a219550cf14ec2690d47040c121e30fba8d4081296abf8f"
   },
   {
     "id": "82fc93f83b960ab6a6f9fc96",
@@ -42629,11 +42634,13 @@
     "published": "2026-09-30T19:41:00+09:00",
     "press_id": "joseilbo",
     "source_name": "조세일보",
-    "channel_ids": [],
+    "channel_ids": [
+      "UC9mEeE55q4PCfGERt_PNYbg"
+    ],
     "candidate_channel_ids": [
       "UC9mEeE55q4PCfGERt_PNYbg"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-06T11:24:08+09:00",
     "candidate_matches": {
       "UC9mEeE55q4PCfGERt_PNYbg": {
@@ -42655,7 +42662,10 @@
         "query": "봉지욱의 오프더레코드"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "reviewed_by": "codex/additional-original-source-review",
+    "reviewed_at": "2026-12-11T20:49:44+09:00",
+    "original_body_sha256": "6ddd1ed58f4f7cb1bf768748bc070a400c04de1dd3a22aa2f4bd174ff2851967"
   },
   {
     "id": "0b1b97c7d0220099fe07b430",
@@ -46588,11 +46598,13 @@
     "published": "2026-08-15T09:11:00+09:00",
     "press_id": "hankyung",
     "source_name": "한국경제",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCIvwdx6nCpysQto1gzVm4Rw"
+    ],
     "candidate_channel_ids": [
       "UCIvwdx6nCpysQto1gzVm4Rw"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-06T11:24:32+09:00",
     "candidate_matches": {
       "UCIvwdx6nCpysQto1gzVm4Rw": {
@@ -46614,7 +46626,10 @@
         "query": "이정주의 질문하는 기자"
       }
     ],
-    "dup_type": "같은 사건"
+    "dup_type": "같은 사건",
+    "reviewed_by": "codex/additional-original-source-review",
+    "reviewed_at": "2026-12-11T20:49:44+09:00",
+    "original_body_sha256": "0e2bd8e381b12eac7d06bc72871f0356cfd2fb7eccf84ee51f813dddd21c617f"
   },
   {
     "id": "a3d92555d996e0199e4b64e4",
@@ -48802,11 +48817,13 @@
     "published": "2026-07-29T17:49:00+09:00",
     "press_id": "newsis",
     "source_name": "뉴시스",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCnj0yVadEmXKcUN5ztUY4uw"
+    ],
     "candidate_channel_ids": [
       "UCnj0yVadEmXKcUN5ztUY4uw"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-06T11:24:07+09:00",
     "candidate_matches": {
       "UCnj0yVadEmXKcUN5ztUY4uw": {
@@ -48828,7 +48845,10 @@
         "query": "백운기의 정어리TV"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "reviewed_by": "codex/additional-original-source-review",
+    "reviewed_at": "2026-12-11T20:49:44+09:00",
+    "original_body_sha256": "6833e8ceae701875f05b597050010b1d3122766670d27971dc4a348be92aae39"
   },
   {
     "id": "6fe0ef19051b96a05c3202ea",
@@ -58603,11 +58623,13 @@
     "published": "2026-02-21T15:12:00+09:00",
     "press_id": "etoday",
     "source_name": "이투데이",
-    "channel_ids": [],
+    "channel_ids": [
+      "UC-U6-u6w-zNM_w6ilDVYqHQ"
+    ],
     "candidate_channel_ids": [
       "UC-U6-u6w-zNM_w6ilDVYqHQ"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-06T11:24:16+09:00",
     "candidate_matches": {
       "UC-U6-u6w-zNM_w6ilDVYqHQ": {
@@ -58629,7 +58651,10 @@
         "query": "송국건의 혼술"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "reviewed_by": "codex/additional-original-source-review",
+    "reviewed_at": "2026-12-11T20:49:44+09:00",
+    "original_body_sha256": "f331c8f53b36237ed16162fd99f6caff1f18199b987105a60812b6a1e6c202b3"
   },
   {
     "id": "857576af5cbf6d3ef7bc3611",
@@ -60297,11 +60322,13 @@
     "published": "2026-01-26T17:23:00+09:00",
     "press_id": "tvchosun",
     "source_name": "TV조선",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCnj0yVadEmXKcUN5ztUY4uw"
+    ],
     "candidate_channel_ids": [
       "UCnj0yVadEmXKcUN5ztUY4uw"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-06T11:24:07+09:00",
     "candidate_matches": {
       "UCnj0yVadEmXKcUN5ztUY4uw": {
@@ -60323,7 +60350,10 @@
         "query": "백운기의 정어리TV"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "reviewed_by": "codex/additional-original-source-review",
+    "reviewed_at": "2026-12-11T20:49:44+09:00",
+    "original_body_sha256": "09ff0b852b168b5e82e94915061ad5ea8d853274015d5a9b5b27e2151d05cc42"
   },
   {
     "id": "41f50bc5004fc4bfae49bf11",
@@ -60334,11 +60364,13 @@
     "published": "2026-01-26T17:15:00+09:00",
     "press_id": "mbc",
     "source_name": "MBC",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCnj0yVadEmXKcUN5ztUY4uw"
+    ],
     "candidate_channel_ids": [
       "UCnj0yVadEmXKcUN5ztUY4uw"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-06T11:24:07+09:00",
     "candidate_matches": {
       "UCnj0yVadEmXKcUN5ztUY4uw": {
@@ -60360,7 +60392,10 @@
         "query": "백운기의 정어리TV"
       }
     ],
-    "dup_type": "같은 사건"
+    "dup_type": "같은 사건",
+    "reviewed_by": "codex/additional-original-source-review",
+    "reviewed_at": "2026-12-11T20:49:44+09:00",
+    "original_body_sha256": "84bea71f9b4380fb7a5f87ff22d34aa05e8b4ae0e3d7fa1a963c8add7dbb4fb0"
   },
   {
     "id": "fc2a10b151e842c63b3f22a3",
@@ -60408,11 +60443,13 @@
     "published": "2026-01-26T16:51:00+09:00",
     "press_id": "joongang",
     "source_name": "중앙일보",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCnj0yVadEmXKcUN5ztUY4uw"
+    ],
     "candidate_channel_ids": [
       "UCnj0yVadEmXKcUN5ztUY4uw"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-06T11:24:07+09:00",
     "candidate_matches": {
       "UCnj0yVadEmXKcUN5ztUY4uw": {
@@ -60434,7 +60471,10 @@
         "query": "백운기의 정어리TV"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "reviewed_by": "codex/additional-original-source-review",
+    "reviewed_at": "2026-12-11T20:49:44+09:00",
+    "original_body_sha256": "da2eeeb252e150de85333896e9bb0eff331152c3193471c2754e6b1b979cdcb3"
   },
   {
     "id": "c67009c6ca8a811697bd9bf2",

@@ -58,6 +58,25 @@ class PromotionReviewTest(unittest.TestCase):
         self.assertIsNone(load(self.root/'review/quotes.json'))
         self.assertEqual(load(self.cache_path)[ARTICLE_ID]['pending_promotion_hashes'],[self.literal_hash])
 
+    def test_revised_source_can_receive_a_new_editorial_verdict(self):
+        exclusion={**self.decision,'action':'archive_only'}
+        self.assertEqual(self.review(exclusion),(0,1))
+        self.assertEqual(self.review(exclusion),(0,0))
+        path=self.source/(ARTICLE_ID+'.json')
+        packet=load(path)
+        packet['body']+=' 매체가 후속 설명을 보완했다.'
+        save(path,packet)
+        cache=load(self.cache_path)
+        cache[ARTICLE_ID].update(original_body_sha256=hashlib.sha256(packet['body'].encode()).hexdigest(),
+                                 pending_promotion_hashes=[self.literal_hash])
+        save(self.cache_path,cache)
+        with self.assertRaisesRegex(ValueError,'previously checked original'):
+            self.review({**exclusion,'original_body_sha256':hashlib.sha256(BODY.encode()).hexdigest()})
+        self.assertEqual(self.review(self.decision),(1,0))
+        self.assertEqual(self.review(self.decision),(0,0))
+        self.assertEqual([row['decision'] for row in load(self.root/'review/quote_promotion_reviews.json')],
+                         ['archive_only','approve'])
+
     def test_additional_context_cannot_replace_original_evidence(self):
         with self.assertRaisesRegex(ValueError,'attribution or venue'):
             self.review({**self.decision,'venue_evidence':'이출연은 가상 현장방송에 출연했다.'})

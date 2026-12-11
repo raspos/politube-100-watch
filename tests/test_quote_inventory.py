@@ -139,7 +139,7 @@ class QuoteInventoryTests(unittest.TestCase):
         for changes, excluded in (
             ({}, 1), ({"candidate_hash": "b" * 24}, 0), ({"original_body_sha256": "b" * 64}, 0),
             ({"source_url": "https://www.yna.co.kr/view/other"}, 0), ({"decision": "approve"}, 0),
-            ({"reviewed_by": ""}, 0),
+            ({"reviewed_by": ""}, 0), ({"article_fingerprint": "b" * 24}, 0),
         ):
             with self.subTest(changes=changes):
                 _, totals = candidate_inventory(extract(row), [row], [], HOSTS, cache, [{**review, **changes}])

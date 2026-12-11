@@ -49,6 +49,19 @@ def article_fingerprint(article):
     return digest('|'.join(str(article.get(key,'')) for key in ('title','summary','source_url')))
 
 
+def reviewed_literals(reviews, article, body_hash, fingerprint, actions=('archive_only',)):
+    """Return editorial decisions bound to this article and its original text."""
+    if not isinstance(body_hash, str) or not re.fullmatch(r'[a-f0-9]{64}', body_hash):
+        return set()
+    return {
+        row['candidate_hash'] for row in reviews
+        if row.get('decision') in actions and row.get('article_id') == article['id']
+        and row.get('source_url') == article['source_url'] and row.get('original_body_sha256') == body_hash
+        and row.get('article_fingerprint', fingerprint) == fingerprint
+        and row.get('reviewed_by') and row.get('reviewed_at') and isinstance(row.get('candidate_hash'), str)
+    }
+
+
 def candidate_articles(articles, master, cache, today, historical=False):
     """Prioritize program evidence and confirmed relevance within the active archive window."""
     today_date = dt.date.fromisoformat(today)
@@ -377,6 +390,7 @@ def run(limit=4, source_limit=8, archive_limit=1):
     automatic = publication_mode_allows_automatic(DATA) and automatic_publication_allowed(load(DATA/'review/phase4_holdout_results.json'))
     master=channels();articles=load(DATA/'raw/articles.json',[]);quotes=load(DATA/'review/quotes.json',[])
     cache=load(DATA/'processed/ai_quote_cache.json',{})
+    editorial_reviews=load(DATA/'review/quote_promotion_reviews.json',[])
     processed=accepted=attempts=0
     source_failures=model_failures=empty_sources=0
     disagreements=historical_added=pending_publication=0
@@ -425,8 +439,13 @@ def run(limit=4, source_limit=8, archive_limit=1):
         original_hash=source['sha256']
         same_original = previous.get('original_body_sha256') == original_hash
         same_extractor = same_original and previous.get('extractor_version') == VERSION
-        if same_extractor and previous.get('state') in ('complete','no_candidates'):
+        excluded = reviewed_literals(editorial_reviews, article, original_hash, fingerprint)
+        if (same_extractor and previous.get('state') in ('complete','no_candidates')
+                and not (set(previous.get('excluded_candidate_hashes', ())) - excluded)):
             cache[article_id]={**previous,**info}
+            prior_pending = set(previous.get('pending_promotion_hashes', ()))
+            if prior_pending & excluded:
+                cache[article_id]['pending_promotion_hashes'] = sorted(prior_pending - excluded)
             continue
         all_candidates=candidates(article,source['body'],master)
         by_id = {case['case_id']: case for case in all_candidates}
@@ -437,14 +456,18 @@ def run(limit=4, source_limit=8, archive_limit=1):
             occurrences = Counter(literals.values())
             reviewed_ids.update(cid for cid, literal in literals.items()
                                 if literal in old_reviewed and occurrences[literal] == 1)
-        cases = [case for case in all_candidates if case['case_id'] not in reviewed_ids][:20]
         body_hashes = set(literals.values())
+        reviewable_ids = {cid for cid, literal in literals.items() if literal not in excluded}
+        cases = [case for cid, case in by_id.items() if cid in reviewable_ids and cid not in reviewed_ids][:20]
         pending = set(previous.get('pending_promotion_hashes', ())) & body_hashes if same_original else set()
+        pending.difference_update(excluded)
         proof={'original_body_sha256':original_hash,
                'body_candidate_hashes':sorted(body_hashes)}
+        if excluded & body_hashes:
+            proof['excluded_candidate_hashes'] = sorted(excluded & body_hashes)
         if not cases:
-            empty_sources+=1
-            cache[article_id]={**info,**proof,'state':'complete' if reviewed_ids else 'no_candidates',
+            empty_sources+=not all_candidates
+            cache[article_id]={**info,**proof,'state':'complete' if all_candidates else 'no_candidates',
                                'reviewed_candidate_hashes':sorted(old_reviewed & body_hashes),
                                'reviewed_case_ids':sorted(reviewed_ids),
                                'pending_promotion_hashes':sorted(pending)}
@@ -501,7 +524,7 @@ def run(limit=4, source_limit=8, archive_limit=1):
             historical_added+=len(approved) if lane=='historical' else 0
         reviewed_ids.update(completed)
         reviewed_hashes = (old_reviewed & body_hashes) | {literals[cid] for cid in reviewed_ids}
-        state = 'complete' if by_id.keys() <= reviewed_ids else 'partial_complete' if reviewed_ids else 'model_or_result_failed'
+        state = 'complete' if reviewable_ids <= reviewed_ids else 'partial_complete' if reviewed_ids else 'model_or_result_failed'
         cache[article_id]={**info,**proof,'state':state,
                            'reviewed_case_ids':sorted(reviewed_ids),
                            'reviewed_candidate_hashes':sorted(reviewed_hashes),

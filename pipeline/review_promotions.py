@@ -8,7 +8,7 @@ import re
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from pipeline.ai_quotes import article_fingerprint, fetch_body, publication_budget, quote_record, report_quotes, validate_decision
+from pipeline.ai_quotes import article_fingerprint, fetch_body, publication_budget, quote_record, report_quotes, reviewed_literals, validate_decision
 from pipeline.common import DATA, ROOT, channels, day, digest, load, now, safe_url, save
 from pipeline.quote_evidence import assess
 from pipeline.quotes import verified
@@ -45,26 +45,30 @@ def apply(decisions, source_dir, reviewer, data=DATA, master=None, stamp=None):
     cache = load(cache_path, {})
     quotes = load(quote_path, [])
     audit = load(audit_path, [])
-    seen = {(r['article_id'], r['candidate_hash']) for r in audit}
     accepted = excluded = resolved = 0
     for decision in decisions:
         aid = decision['article_id']
         proof = decision['candidate_hash']
-        if (aid,proof) in seen:
-            continue
         if not all(isinstance(key,str) and re.fullmatch(r'[a-f0-9]{24}',key) for key in (aid,proof)):
             raise ValueError('invalid article or quotation identifier')
         article = by_id.get(aid)
         record = cache.get(aid)
+        fingerprint = article_fingerprint(article) if article else None
+        if article and isinstance(record, dict) and proof in reviewed_literals(
+            audit, article, record.get('original_body_sha256'), fingerprint, ('approve', 'archive_only')
+        ):
+            continue
         if (not article or article.get('dup_of') or not safe_url(article.get('source_url'))
                 or not isinstance(record,dict) or proof not in record.get('pending_promotion_hashes',[])
-                or record.get('article_fingerprint')!=article_fingerprint(article)):
+                or record.get('article_fingerprint')!=fingerprint):
             raise ValueError('candidate no longer matches the held article revision')
         snapshot = load(source_dir/(aid+'.json'), {})
         body = snapshot.get('body','')
         original_hash = hashlib.sha256(body.encode()).hexdigest()
         if (not body or snapshot.get('source_url')!=article['source_url']
-                or original_hash!=record.get('original_body_sha256')):
+                or original_hash!=record.get('original_body_sha256')
+                or decision.get('original_body_sha256', original_hash)!=original_hash
+                or decision.get('article_fingerprint', fingerprint)!=fingerprint):
             raise ValueError('review source does not match the previously checked original')
         quotes_by_hash = {digest(match.group(1) or match.group(2)):match.group(1) or match.group(2)
                           for match in report_quotes(body)}
@@ -119,10 +123,10 @@ def apply(decisions, source_dir, reviewer, data=DATA, master=None, stamp=None):
         else:
             excluded += 1
         audit.append({'article_id':aid,'candidate_hash':proof,'source_url':article['source_url'],
+                      'article_fingerprint':fingerprint,
                       'original_body_sha256':original_hash,'decision':action,'reason':reason,
                       'reviewed_by':reviewer,'reviewed_at':stamp})
         record['pending_promotion_hashes']=[key for key in record['pending_promotion_hashes'] if key!=proof]
-        seen.add((aid,proof))
         resolved += 1
     if resolved:
         for path,rows in ((article_path,articles),(quote_path,quotes),(cache_path,cache),(audit_path,audit)):

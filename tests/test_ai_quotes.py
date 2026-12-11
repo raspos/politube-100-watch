@@ -8,10 +8,10 @@ from unittest.mock import Mock, patch
 
 from pipeline.ai_quotes import (
     VERSION, IncompleteModelResult, agreement, automatic_publication_allowed, broadcast_date, call_model, candidate_articles, candidates,
-    recover_model_results,
+    article_fingerprint, recover_model_results, reviewed_literals,
     ground_decision, publication_budget, quote_record, run, validate_decision,
 )
-from pipeline.common import load, save
+from pipeline.common import digest, load, save
 from pipeline.quotes import consolidate, verified
 from pipeline.verify_news import literal_channel_ids, original_body
 
@@ -104,6 +104,57 @@ class ExtractorTest(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, expected):
                     call_model('openai', [CASE], path)
             post.assert_not_called()
+
+    def test_only_signed_exclusions_of_this_source_revision_match(self):
+        row = article('source', '유튜브 정치 현장 방송')
+        fingerprint, sha, literal = article_fingerprint(row), hashlib.sha256(BODY.encode()).hexdigest(), digest(TEXT)
+        exclusion = {'decision':'archive_only', 'source_url':row['source_url'], 'article_id':row['id'],
+                     'original_body_sha256':sha, 'candidate_hash':literal, 'reviewed_by':'editor', 'reviewed_at':'2026-12-06'}
+        self.assertEqual(reviewed_literals([exclusion], row, sha, fingerprint), {literal})
+        for stale in ({'article_id':'other'}, {'article_fingerprint':'old'}, {'source_url':'https://example.com/other'},
+                      {'original_body_sha256':'0'*64}, {'reviewed_by':''}, {'reviewed_at':''}, {'decision':'hold'}):
+            with self.subTest(stale=stale):
+                self.assertEqual(reviewed_literals([{**exclusion, **stale}], row, sha, fingerprint), set())
+
+    def test_excluded_literals_skip_both_models_and_return_after_revision(self):
+        row = article('edition', '이출연 유튜브 정치 현장 방송 출연')
+        extra = '청년 정책을 공개적으로 설명하겠습니다'
+        body = BODY + f' 이출연은 “{extra}”라고 말했다.'
+        sha = hashlib.sha256(body.encode()).hexdigest()
+        sent = []
+
+        def answer(provider, cases, **options):
+            sent.append((provider, [c['quote_text'] for c in cases]))
+            return [{**GUEST, 'case_id': c['case_id']} for c in cases]
+
+        with TemporaryDirectory() as tmp, patch.dict('os.environ', {
+            'OPENAI_API_KEY':'test', 'GEMINI_API_KEY':'test', 'POLITUBE_AI_LIVE_ENABLED':'true',
+        }), patch('pipeline.ai_quotes.DATA', Path(tmp)), patch('pipeline.ai_quotes.channels', return_value=[CHANNEL]), \
+                patch('pipeline.ai_quotes.now', return_value='2026-12-06T12:00:00+09:00') as clock, \
+                patch('pipeline.ai_quotes.fetch_body', return_value={'body':body, 'sha256':sha}), \
+                patch('pipeline.ai_quotes.call_model', side_effect=answer), patch('pipeline.ai_quotes.status'):
+            root = Path(tmp)
+            article_path, cache_path = root / 'raw/articles.json', root / 'processed/ai_quote_cache.json'
+            save(article_path, [row])
+            save(root / 'config.json', {'quote_publication_mode':'operator_review'})
+            save(root / 'review/ai_quote_evaluation.json', {'extractor_version':VERSION, 'automatic_publication_enabled':True})
+            save(root / 'review/quote_promotion_reviews.json', [{
+                'article_id':row['id'], 'candidate_hash':digest(TEXT), 'source_url':row['source_url'],
+                'article_fingerprint':article_fingerprint(row), 'original_body_sha256':sha, 'decision':'archive_only',
+                'reviewed_by':'editor', 'reviewed_at':'2026-12-06',
+            }])
+            run(limit=1, source_limit=1, archive_limit=0)
+            current = load(cache_path)[row['id']]
+            self.assertEqual(current['state'], 'complete')
+            self.assertEqual(set(current['body_candidate_hashes']), {digest(TEXT),digest(extra)})
+            self.assertEqual(current['reviewed_candidate_hashes'], [digest(extra)])
+            self.assertEqual(current['pending_promotion_hashes'], [digest(extra)])
+            self.assertEqual(sent, [('gemini',[extra]), ('openai',[extra])])
+            save(article_path, [{**row, 'summary':'수정한 검색 요약'}])
+            clock.return_value='2026-12-08T12:00:00+09:00'
+            run(limit=1, source_limit=1, archive_limit=0)
+            self.assertEqual(sent[2:], [('gemini',[TEXT]), ('openai',[TEXT])])
+            self.assertEqual(set(load(cache_path)[row['id']]['pending_promotion_hashes']), {digest(TEXT),digest(extra)})
 
     def test_malformed_http_success_is_billed_and_only_the_missing_case_retries(self):
         def response(rows):

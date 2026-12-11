@@ -104,7 +104,8 @@ def review_state(candidate, article, published, cached, decisions):
     extraction_current = cache.get('extractor_version') == VERSION
     body_hash = cache.get('original_body_sha256')
     decision = decisions.get((article['id'], literal))
-    if (decision and same_revision and decision['source_url'] == article.get('source_url')
+    if (decision and same_revision and decision.get('article_fingerprint', fingerprint) == fingerprint
+            and decision['source_url'] == article.get('source_url')
             and isinstance(body_hash, str) and re.fullmatch(r'[a-f0-9]{64}', body_hash)
             and decision['original_body_sha256'] == body_hash):
         return 'review_excluded'
