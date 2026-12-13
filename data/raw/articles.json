@@ -1,5 +1,1272 @@
 [
   {
+    "id": "affeb68412ed585fba8811d4",
+    "title": "‘겨울연가’, 영상과 라이브 음악으로 서울 무대에 다시 선다",
+    "summary": "약 80분 분량으로 편집한 드라마 영상과 40분가량의 라이브 공연을 중심으로 정면 LED와 객석 좌우 벽면을 활용한 3면 미디어아트, 조명, 회전무대와 이동형 오브제 등을 결합해 몰입감을 높였다. 제작사에 따르면...",
+    "source_url": "https://www.segye.com/newsView/20261213509615?OutUrl=naver",
+    "link": "https://www.segye.com/newsView/20261213509615?OutUrl=naver",
+    "published": "2026-12-13T20:31:00+09:00",
+    "press_id": "segye",
+    "source_name": "세계일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-13T22:35:38+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "c5bb8063233b94adfd97f188",
+    "title": "26분 간격 '허위사실 경고'…임명 강행 수순?",
+    "summary": "최근 유튜브에서 나온 의혹들을 반박한 건데, [이종원/유튜버 (그제, 유튜브 '시사타파TV') : 한준호 동영상, 유흥업소 동영상이 존재한대요. 그런 지라시가 있어요.] 범여권 안에서도 나오는 자진사퇴 요구를 받아들이지...",
+    "source_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890743&plink=ORI&cooper=NAVER",
+    "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890743&plink=ORI&cooper=NAVER",
+    "published": "2026-12-13T20:16:00+09:00",
+    "press_id": "sbs",
+    "source_name": "SBS",
+    "channel_ids": [
+      "UCzQJmmpZjqzJe96CwlrwlHQ"
+    ],
+    "candidate_channel_ids": [
+      "UCzQJmmpZjqzJe96CwlrwlHQ"
+    ],
+    "verification_status": "verified",
+    "collected_at": "2026-12-13T22:35:23+09:00",
+    "candidate_matches": {
+      "UCzQJmmpZjqzJe96CwlrwlHQ": {
+        "kind": "channel_term",
+        "terms": [
+          "시사타파TV"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCzQJmmpZjqzJe96CwlrwlHQ",
+        "kind": "channel",
+        "query": "시사타파TV"
+      },
+      {
+        "channel_id": "UCzQJmmpZjqzJe96CwlrwlHQ",
+        "kind": "channel",
+        "query": "시사타파TV"
+      }
+    ],
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-13T22:38:52+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-13T22:38:52+09:00",
+    "review_method": "jsonld_article_body",
+    "original_body_sha256": "8803b2d0b18f74c9a6c087dc2a89cfb6e30ac13d16d53808015917b3f04f0e85",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
+  },
+  {
+    "id": "2522c4a4576f39480ad9d98f",
+    "title": "정청래·김용민 정조준?…이 대통령 “허위적시 엄벌”",
+    "summary": "이 대통령 \"허위사실 기초한 선동 행위, 사회악\" 정청래 \"파병 아니라지만 기뢰 처리 포함될 땐 위험\" (9일) 김용민 \"청해부대 연장 수정 동의안 철회해야\" (8일) 인터뷰 자료의 저작권은 채널A에 있습니다. 전문 게재나...",
+    "source_url": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000564302",
+    "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000564302",
+    "published": "2026-12-13T18:38:00+09:00",
+    "press_id": "channela",
+    "source_name": "채널A",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-13T22:34:45+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "07a32e175a13cce05cef4967",
+    "title": "李 엑스→한준호 응답→與 임명 요청→靑 문자 부인... ‘한준호 지키기...",
+    "summary": "청해부대 파견 연장 동의안에 담긴 특정 문구를 두고 ‘우회 파병’이라는 주장을 내놓은 정청래 전 대표와 김용민 의원을 겨냥했다는 분석도 나왔지만, 이내 한 후보자를 염두에 둔 것이라는 해석에 더 힘이 실렸다. 오전...",
+    "source_url": "https://biz.chosun.com/policy/politics/president_office/2026/12/13/TRINN2W7TBH4PNQ7CA2DTBWKUM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+    "link": "https://biz.chosun.com/policy/politics/president_office/2026/12/13/TRINN2W7TBH4PNQ7CA2DTBWKUM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+    "published": "2026-12-13T18:12:00+09:00",
+    "press_id": "chosunbiz",
+    "source_name": "조선비즈",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-13T22:34:45+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "173f262d2d0a361e082507ea",
+    "title": "경기테크노파크, 설비 안바꾸고 납기 절반으로… 中企 144곳 혁신",
+    "summary": "또 현장 작업자들이 새로운 시스템에 쉽게 적응할 수 있도록 이동형 태블릿을 도입하고 현장 교육을 병행했다. 이에 종전 58.5%였던 설비 가동률은 75.3%로 높아졌다. 경기 성남의 전자부품 실장기판(PCBA) 제조기업...",
+    "source_url": "https://www.mk.co.kr/article/12232903",
+    "link": "https://www.mk.co.kr/article/12232903",
+    "published": "2026-12-13T16:06:00+09:00",
+    "press_id": "mk",
+    "source_name": "매일경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-13T22:35:38+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "314b1647714142fda7b0d0cc",
+    "title": "김민석, 곽상언·정청래 겨냥...\"당인 자유 의견, 지켜야 할 선 있어\"",
+    "summary": "곽상언 반대 표결에 \"각자 입장보다 공동과제 집중\" 정청래·김용민 겨냥해 \"정부 정책 비판도 선 있다... 이에 대해선 청해부대 파견 연장 동의안과 관련해 이란전쟁 우회 파병 가능성을 제기한 정청래 전 대표와 김용민...",
+    "source_url": "https://www.ajunews.com/view/20261213152201283",
+    "link": "https://www.ajunews.com/view/20261213152201283",
+    "published": "2026-12-13T15:54:00+09:00",
+    "press_id": "ajunews",
+    "source_name": "아주경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-13T22:34:45+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "c9ff3cd068c661c78242bc4d",
+    "title": "[인사] 고용노동부 외",
+    "summary": "서희경 △도로계획과 김용민 △교량안전과 송병훈 △도시공간전략과 고경곤 △도시계획과 서준원 △도시재창조과 문보성 △치수안전과 장기철 △도시기반시설본부 장승권 △영등포구 정종우 △미래공간담당관 송인희...",
+    "source_url": "https://www.viva100.com/article/20261213500446",
+    "link": "https://www.viva100.com/article/20261213500446",
+    "published": "2026-12-13T14:46:00+09:00",
+    "press_id": "viva100",
+    "source_name": "브릿지경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-13T22:34:45+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      },
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "channel",
+        "query": "김용민TV"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "3c9226adc1bfc961a64a57a9",
+    "title": "내부 단속 나선 김민석 \"당론은 당론‥지켜야 할 선 있다\"",
+    "summary": "책임 있는 분들일수록 비판도 정확한 사실에 기초해야 한다\"고 밝혔습니다. 이 또한 파견 연장 동의안에 담긴 특정 문구를 놓고 '우회 파병'이라는 취지로 주장한 정청래 전 대표와 김용민 의원을 비판한 것으로 풀이됩니다.",
+    "source_url": "https://imnews.imbc.com/news/2026/politics/article/10000179_36911.html",
+    "link": "https://imnews.imbc.com/news/2026/politics/article/10000179_36911.html",
+    "published": "2026-12-13T14:34:00+09:00",
+    "press_id": "mbc",
+    "source_name": "MBC",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-13T22:34:45+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "78d85c39fa8c51a160bccedf",
+    "title": "李 “허위 선동 사회악” 26분 뒤…한준호 “허위사실 유포 책임 묻겠다...",
+    "summary": "같은 당 김용민 의원도 8일 기자회견을 열고 청해부대의 작전구역 확대가 우회 파병 우려를 낳을 수 있다며 수정 동의안 철회를 촉구했다. 이에 이 대통령은 11일 X에 “호르무즈 해협에서 기뢰 제거 활동을 허용하고 정부가...",
+    "source_url": "https://www.donga.com/news/Politics/article/all/20261213/135190002/1",
+    "link": "https://www.donga.com/news/Politics/article/all/20261213/135190002/1",
+    "published": "2026-12-13T14:22:00+09:00",
+    "press_id": "donga",
+    "source_name": "동아일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-13T22:34:45+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "같은 사건"
+  },
+  {
+    "id": "cd86ed731c70f563685ff57d",
+    "title": "\"당론은 당론\" 다잡는 김민석…\"자유 의견, 지켜야 할 선 있다\"",
+    "summary": "앞서 김용민 의원은 8일 청해부대 작전구역이 넓어지면 우회 파병 우려가 생길 수 있다며 수정 동의안 철회를 촉구했다. 정청래 전 대표도 9일 \"(동의안에) '국제 해상 교통로에 설치한 이란 기뢰 처리' 내용이 포함됐다면...",
+    "source_url": "https://www.nocutnews.co.kr/news/6620899?utm_source=naver&utm_medium=article&utm_campaign=20261213141049",
+    "link": "https://www.nocutnews.co.kr/news/6620899?utm_source=naver&utm_medium=article&utm_campaign=20261213141049",
+    "published": "2026-12-13T14:11:00+09:00",
+    "press_id": "nocutnews",
+    "source_name": "노컷뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-13T22:34:45+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      },
+      {
+        "channel_id": "UCgOLQwRv1r2m9mhE1tfsn3Q",
+        "kind": "channel",
+        "query": "신의한수"
+      }
+    ],
+    "dup_type": "같은 사건"
+  },
+  {
+    "id": "e6d984a9b63acb3c24f2f39f",
+    "title": "대통령 만찬에도…김민석, '조희대·한준호' 내우외환에 돌파구 고심",
+    "summary": "정청래 전 대표는 만찬 이튿 날 자신이 김 대표와 손을 잡고 있는 사진을 청와대가 공개한 데 대해 '유감'을 표명한 데 이어 지난 9일엔 김어준 씨 유튜브에 나가 '반명·분열주의·신천지 3자 비밀연합' 발언이 정 전...",
+    "source_url": "https://www.news1.kr/politics/assembly/6385069",
+    "link": "https://www.news1.kr/politics/assembly/6385069",
+    "published": "2026-12-13T13:48:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-13T22:34:43+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "caf8899de6bfa3d2ae6f7ed4",
+    "title": "‘조희대 탄핵 반대’ 곽상언 겨냥했나…김민석 “지켜야 할 선 있다”",
+    "summary": "이는 청해부대 작전구역 확대를 두고 이란전쟁 우회 파병 가능성을 제기한 정청래 전 대표와 김용민 의원 등을 겨냥한 발언으로 해석된다. 앞서 정 전 대표는 지난 9일 페이스북에서 청해부대 파견 연장 동의안과 관련해...",
+    "source_url": "https://www.mk.co.kr/article/12232830",
+    "link": "https://www.mk.co.kr/article/12232830",
+    "published": "2026-12-13T13:17:00+09:00",
+    "press_id": "mk",
+    "source_name": "매일경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-13T22:34:45+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "e1fca07b6eadb9141bcc2b96",
+    "title": "김민석 “당론은 당론…당인 자유의견엔 지켜야 할 선 있다”",
+    "summary": "김용민 민주당 의원도 지난 8일 기자회견에서 청해부대의 작전구역 확대가 우회 파병 우려를 낳을 수 있다며 수정동의안 철회를 촉구했다. 이에 김 대표는 지난 11일 X(엑스)에서도 “정부 제출 자료에 ‘허용적 환경(종전...",
+    "source_url": "https://www.joongang.co.kr/article/25487047",
+    "link": "https://www.joongang.co.kr/article/25487047",
+    "published": "2026-12-13T13:03:00+09:00",
+    "press_id": "joongang",
+    "source_name": "중앙일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-13T22:34:45+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "같은 사건"
+  },
+  {
+    "id": "baaab4fbb4c0e90e62af232f",
+    "title": "광화문서 피켓 든 오세훈 \"대법원장 탄핵 신속 기각해야\"",
+    "summary": "\"성난 민심이 파도 만들면 나룻배는 가라앉아\" 시위 직후 백브리핑에서는 대학가 시국선언과 더불어민주당의 반론에 관한 질문이 이어졌다. 오 시장은 청년들이 강하게 의사를 표현하는 일이 자주 있는 것은 아니라며...",
+    "source_url": "https://www.ajunews.com/view/20261213122541153",
+    "link": "https://www.ajunews.com/view/20261213122541153",
+    "published": "2026-12-13T12:54:00+09:00",
+    "press_id": "ajunews",
+    "source_name": "아주경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-13T22:35:05+09:00",
+    "candidate_matches": {
+      "UCjwnrb7cwSnTBmIxK9EpLyQ": {
+        "kind": "channel_term",
+        "terms": [
+          "백브리핑"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      },
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "7c21f49fd0354c1f04dbfd34",
+    "title": "김민석 \"당론에 대한 자유 의견 선 지켜야\"…당내 단결 강조",
+    "summary": "김용민 민주당 의원도 지난 8일 기자회견에서 청해부대 작전구역 확대가 우회 파병 우려를 낳을 수 있다며 수정 동의안 철회를 요구했다. 이와 관련 김 대표는 지난 11일 \"정부 제출 자료에 '허용적 환경(종전 등) 조성 시...",
+    "source_url": "https://www.newspim.com/news/view/20261213000051",
+    "link": "https://www.newspim.com/news/view/20261213000051",
+    "published": "2026-12-13T12:52:00+09:00",
+    "press_id": "newspim",
+    "source_name": "뉴스핌",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-13T22:34:45+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "d163fa34c2c0f2a667e4114a",
+    "title": "하루키 신작 '가호', 7주 연속 베스트셀러 1위…'동물농장' 68계단 급등",
+    "summary": "유 작가는 지난 1일 유튜브 채널 '새날'에 출연해 최근 더불어민주당의 상황을 '동물농장'에 빗대 언급했다. 구매자 가운데서는 50대 남성의 비중이 두드러진 것으로 집계됐다. 인공지능(AI) 시대의 교육과 학습을 다룬...",
+    "source_url": "https://www.segye.com/newsView/20261213505264?OutUrl=naver",
+    "link": "https://www.segye.com/newsView/20261213505264?OutUrl=naver",
+    "published": "2026-12-13T12:41:00+09:00",
+    "press_id": "segye",
+    "source_name": "세계일보",
+    "channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "candidate_channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "verification_status": "verified",
+    "collected_at": "2026-12-13T22:35:11+09:00",
+    "candidate_matches": {
+      "UCu1FzjrHosuKGvgIx8oBi8w": {
+        "kind": "short_name_ambiguous",
+        "terms": [
+          "새날"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "새날"
+      }
+    ],
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-13T22:38:52+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-13T22:38:52+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "3996de4d62e18db690ac3ce9bc6a3539bfdcde65dd8bebc87d837d79610e3f48",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
+  },
+  {
+    "id": "f8640982f2a5479402f2f9d4",
+    "title": "김민석 \"당론은 당론…자유의견에 지켜야 할 선 있어\"",
+    "summary": "같은 당 김용민 의원도 8일 기자회견을 열어 청해부대의 작전구역 확대가 우회 파병 우려를 낳을 수 있다며 수정 동의안 철회를 촉구했다. 이와 관련 김 대표는 지난 11일 \"정부 제출 자료에 '허용적 환경(종전 등) 조성 시...",
+    "source_url": "https://www.yna.co.kr/view/AKR20261213027700001?input=1195m",
+    "link": "https://www.yna.co.kr/view/AKR20261213027700001?input=1195m",
+    "published": "2026-12-13T12:25:00+09:00",
+    "press_id": "yna",
+    "source_name": "연합뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-13T22:34:45+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "59168f03d918c7c564da5ce4",
+    "title": "이재명·한준호, 나란히 ‘허위 선동’에 경고글",
+    "summary": "여권 일각에서는 국회에 본회의 의결을 앞둔 청해부대 파견 연장 동의안의 문구를 놓고 ‘우회 파병’이 아니냐는 주장을 했던 정청래 전 더불어민주당 대표, 김용민 민주당 의원 등에게 경고한 게 아니냐는 해석도 있다....",
+    "source_url": "https://www.kmib.co.kr/article/20261213500173",
+    "link": "https://www.kmib.co.kr/article/20261213500173",
+    "published": "2026-12-13T11:59:00+09:00",
+    "press_id": "kmib",
+    "source_name": "국민일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-13T22:34:45+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "3291676347a71bb3504d0531",
+    "title": "李대통령 \"허위 선동은 사회악\"…26분 뒤 한준호 \"책임 묻겠다\"(종합)",
+    "summary": "정청래·김용민 겨냥한 듯…명예훼손도 언급 일각서 '한준호 염두' 해석도…韓 \"피부과·유흥업소 등 주장... 같은 당 김용민 의원도 8일 기자회견을 열어 청해부대의 작전구역 확대가 우회 파병 우려를 낳을 수 있다며 수정...",
+    "source_url": "https://www.yna.co.kr/view/AKR20261213016251001?input=1195m",
+    "link": "https://www.yna.co.kr/view/AKR20261213016251001?input=1195m",
+    "published": "2026-12-13T11:59:00+09:00",
+    "press_id": "yna",
+    "source_name": "연합뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-13T22:34:45+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "0c19256b560a39434782223e",
+    "title": "‘독재 타도’ 푯말 든 오세훈, 휴일 아침 광화문 광장서 1인 시위",
+    "summary": "오 시장은 시위 직후 백브리핑에서 민주당이 이번 탄핵소추를 국회의 정당한 견제라고 보는 데 대해 “이번 탄핵소추 이유를 보면 무논리와 무지성이라는 것을 본인 스스로 잘 알 것”이라며 “그러한 강변으로 합리화될...",
+    "source_url": "https://www.joongang.co.kr/article/25487034",
+    "link": "https://www.joongang.co.kr/article/25487034",
+    "published": "2026-12-13T11:51:00+09:00",
+    "press_id": "joongang",
+    "source_name": "중앙일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-13T22:35:05+09:00",
+    "candidate_matches": {
+      "UCjwnrb7cwSnTBmIxK9EpLyQ": {
+        "kind": "channel_term",
+        "terms": [
+          "백브리핑"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      },
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "2e9e93420c84a0db9bf6952b",
+    "title": "김민석 \"당론은 당론…비판에도 선 있다\"",
+    "summary": "앞서 김용민 의원과 정청래 전 대표는 동의안 첨부 보고서에 호르무즈 해협의 이란 기뢰 처리 내용이 담긴 점을 문제 삼으며, 각각 철회와 재검토를 주장했습니다. 반면 정부는 기뢰 처리가 종전 등 여건 조성을 전제로 한...",
+    "source_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890485&plink=ORI&cooper=NAVER",
+    "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890485&plink=ORI&cooper=NAVER",
+    "published": "2026-12-13T11:39:00+09:00",
+    "press_id": "sbs",
+    "source_name": "SBS",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-13T22:34:45+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "6545973ac72a5e94fb56e08b",
+    "title": "李대통령 \"허위사실 기초한 선동행위, 반드시 엄벌해야 할 중대 사회악...",
+    "summary": "SNS 통해 허위사실 선동 비판…형법상 명예훼손죄 언급 한준호·김용민 논란 겨냥 해석…韓도 26분 뒤 의혹... 김용민 더불어민주당 의원 등의 ‘호르무즈 우회 파병’ 비판과 한준호 행정안전부 장관 후보자 임명을...",
+    "source_url": "https://www.ajunews.com/view/20261213112751131",
+    "link": "https://www.ajunews.com/view/20261213112751131",
+    "published": "2026-12-13T11:32:00+09:00",
+    "press_id": "ajunews",
+    "source_name": "아주경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-13T22:34:45+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "같은 사건"
+  },
+  {
+    "id": "87cdb06e77b2fc2eac03a62e",
+    "title": "김민석 “조희대 탄핵 당론…각자 입장보다 공동과제 집중할 때”",
+    "summary": "김 대표는 이달 11일에도 청해부대 파견 연장 동의안을 두고 정청래 전 대표와 김용민 의원이 이란 전쟁 우회 파병 우려를 제기하자 “‘종전 등’이라는 핵심 문구를 생략한 채 우회 파병 가능성을 제기하는 것은 정부...",
+    "source_url": "https://www.sedaily.com/article/20125985?ref=naver",
+    "link": "https://www.sedaily.com/article/20125985?ref=naver",
+    "published": "2026-12-13T11:29:00+09:00",
+    "press_id": "sedaily",
+    "source_name": "서울경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-13T22:34:45+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "0c77f9f49a9622f60aeec23c",
+    "title": "李대통령 “허위 사실에 기초한 선동 행위, 엄벌해야 할 중대 사회악”",
+    "summary": "이 대통령은 ‘허위 사실에 기초한 선동 행위’에 대해 구체적으로 밝히진 않았지만 정치권 일각에서는 청해부대 파견 연장 동의안을 놓고 우회 파병이라고 주장하는 더불어민주당 정청래 전 대표와 김용민 의원 등을...",
+    "source_url": "https://www.seoul.co.kr/news/politics/2026/12/13/20261213500033?wlog_tag3=naver",
+    "link": "https://www.seoul.co.kr/news/politics/2026/12/13/20261213500033?wlog_tag3=naver",
+    "published": "2026-12-13T11:02:00+09:00",
+    "press_id": "seoul",
+    "source_name": "서울신문",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-13T22:34:45+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "같은 사건"
+  },
+  {
+    "id": "2dcbaec6b6f65697a350ab40",
+    "title": "강유정 “목표보다 연민의 힘을 믿고 가는 장관 될 것”(종합)",
+    "summary": "강 후보자는 김어준 씨 진행 방송에 고정 출연해 후원 계좌를 홍보하고 8000만 원이 넘는 후원금을 모았다는... 강 후보자 측이 청문회 자료에서 김어준 씨 방송 출연 이력을 축소했던 것과 관련해 김정훈 인사청문회...",
+    "source_url": "https://www.sedaily.com/article/20125971?ref=naver",
+    "link": "https://www.sedaily.com/article/20125971?ref=naver",
+    "published": "2026-12-13T10:52:00+09:00",
+    "press_id": "sedaily",
+    "source_name": "서울경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-13T22:34:43+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "bc52f8438be45e3a9c8299c6",
+    "title": "李 “허위사실 선동은 사회악”… 26분 뒤 한준호 “모두 사실무근, 책...",
+    "summary": "‘청해부대 우회 파병 주장’ 정청래·김용민 겨냥 해석 이 대통령은 이날 X에 “‘A가 도둑질을 했다는... 같은 당 김용민 의원도 8일 기자회견을 열어 비슷한 견해를 밝혔다. 李·한준호, 26분 간격 ‘허위 사실 경고’...",
+    "source_url": "https://www.chosun.com/politics/politics_general/2026/12/13/XKEYOIISTRGPBBIG52CNUQAZN4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+    "link": "https://www.chosun.com/politics/politics_general/2026/12/13/XKEYOIISTRGPBBIG52CNUQAZN4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+    "published": "2026-12-13T10:52:00+09:00",
+    "press_id": "chosun",
+    "source_name": "조선일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-13T22:34:45+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "3f727e6fc32eb6dc0a6c41ac",
+    "title": "이 대통령 \"허위사실 기초 선동, 엄벌해야 할 사회악\"",
+    "summary": "같은 당 김용민 의원도 8일 기자회견을 열어 청해부대의 작전구역 확대가 우회 파병 우려를 낳을 수 있다며 수정 동의안 철회를 촉구했습니다. 이에 이 대통령은 11일에도 X에 올린 글에서 \"종전 등 전쟁에 휘말리지 않고...",
+    "source_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890407&plink=ORI&cooper=NAVER",
+    "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890407&plink=ORI&cooper=NAVER",
+    "published": "2026-12-13T10:49:00+09:00",
+    "press_id": "sbs",
+    "source_name": "SBS",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-13T22:34:45+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "제목 변경",
+    "dup_of": "7f823b950859949e1a27ac0e"
+  },
+  {
+    "id": "eb47d172df99eb67894cfcb8",
+    "title": "한국유럽학회, 2028년 회장에 김용민 소장 선출",
+    "summary": "한국유럽학회가 2028년 회장으로 김용민 시대전환인간안보연구소장을 선출했다. 13일 한국유럽학회에... 이날 열린 정기총회에서는 김용민 소장이 2028년 회장으로 선출됐다. 내년에는 김연준 충북대 교수가 회장직을...",
+    "source_url": "https://www.fnnews.com/news/202612131033114573",
+    "link": "https://www.fnnews.com/news/202612131033114573",
+    "published": "2026-12-13T10:48:00+09:00",
+    "press_id": "fnnews",
+    "source_name": "파이낸셜뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-13T22:34:45+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "9d73091863aeb957afd67b76",
+    "title": "李 “허위사실 기초한 선동행위, 반드시 엄벌해야 할 중대 사회악”",
+    "summary": "‘우회 파병’ 정청래·김용민 겨냥 해석 李 엑스 올리자... 한준호, 허위 사실 유포 대응 예고 이재명... ‘청해부대 우회 파병’ 정청래·김용민 겨냥 이 대통령은 이날 소셜미디어(SNS) 엑스(X, 옛 트위터)에서 “‘A가...",
+    "source_url": "https://biz.chosun.com/policy/politics/president_office/2026/12/13/EVWVYB4BJ5D3NEN5AR262ERUHQ/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+    "link": "https://biz.chosun.com/policy/politics/president_office/2026/12/13/EVWVYB4BJ5D3NEN5AR262ERUHQ/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+    "published": "2026-12-13T10:36:00+09:00",
+    "press_id": "chosunbiz",
+    "source_name": "조선비즈",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-13T22:34:45+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "같은 사건"
+  },
+  {
+    "id": "d1f18bc91f66ece67b049811",
+    "title": "李 \"허위사실 선동은 중대 사회악\"…정청래·김용민 겨냥했나",
+    "summary": "대표와 김용민 의원 등을 겨냥한 것 아니냐는 해석이 나온다. 이 대통령은 이날 자신의 엑스(X·옛 트위터)에... 같은 당 김용민 의원도 지난 8일 기자회견을 열고 청해부대의 작전구역 확대가 우회 파병 우려를 낳을 수...",
+    "source_url": "https://news.tvchosun.com/site/data/html_dir/2026/12/13/2026121390028.html",
+    "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/13/2026121390028.html",
+    "published": "2026-12-13T10:33:00+09:00",
+    "press_id": "tvchosun",
+    "source_name": "TV조선",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-13T22:34:45+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "ba4272bab8ea7954bb5f3171",
+    "title": "이 대통령 “허위 사실 기초한 선동, 엄벌해야 할 중대 사회악”",
+    "summary": "민주당 김용민 의원도 8일 기자회견을 열어, 청해부대의 작전 구역 확대가 우회 파병 우려를 낳을 수 있다며 파견 동의안 철회를 촉구했습니다. 이에 이 대통령은 지난 11일 SNS에서 “‘종전 등 전쟁에 휘말리지 않고...",
+    "source_url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737287&ref=A",
+    "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737287&ref=A",
+    "published": "2026-12-13T10:24:00+09:00",
+    "press_id": "kbs",
+    "source_name": "KBS",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-13T22:34:45+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "통신사 전재",
+    "dup_of": "466a20e8401632b3bdf90816"
+  },
+  {
+    "id": "7f823b950859949e1a27ac0e",
+    "title": "李대통령 \"허위사실 기초한 선동행위, 중대 사회악\"",
+    "summary": "같은 당 김용민 의원도 8일 기자회견을 열어 청해부대의 작전구역 확대가 우회 파병 우려를 낳을 수 있다며 수정 동의안 철회를 촉구했습니다. 이에 이 대통령은 11일에도 X에 올린 글에서 \"종전 등 전쟁에 휘말리지 않고...",
+    "source_url": "https://biz.sbs.co.kr/article_hub/20000352411?division=NAVER",
+    "link": "https://biz.sbs.co.kr/article_hub/20000352411?division=NAVER",
+    "published": "2026-12-13T10:13:00+09:00",
+    "press_id": "sbsbiz",
+    "source_name": "SBS비즈",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-13T22:34:45+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "같은 사건"
+  },
+  {
+    "id": "466a20e8401632b3bdf90816",
+    "title": "李대통령 \"허위사실 기초한 선동행위, 엄벌해야 할 중대 사회악\"",
+    "summary": "정청래·김용민 겨냥한 듯…명예훼손도 언급 이재명 대통령은 13일 \"허위사실에 기초한 선동행위는 반드시... 같은 당 김용민 의원도 8일 기자회견을 열어 청해부대의 작전구역 확대가 우회 파병 우려를 낳을 수 있다며 수정...",
+    "source_url": "https://www.yna.co.kr/view/AKR20261213016200001?input=1195m",
+    "link": "https://www.yna.co.kr/view/AKR20261213016200001?input=1195m",
+    "published": "2026-12-13T10:06:00+09:00",
+    "press_id": "yna",
+    "source_name": "연합뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-13T22:34:45+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "931c10e6a3818a7178e4cbd1",
+    "title": "공장 출근 시작한 휴머노이드…내년 승부는 ‘실전’",
+    "summary": "국내 로봇기업들도 제조·물류용 휴머노이드와 이동형 양팔로봇, 액추에이터와 로봇핸드 등 핵심 부품 개발을 확대하고 있다. 한국이 가진 강점은 로봇을 실제로 일하게 할 제조 현장이 많다는 점이다. 자동차와 전자...",
+    "source_url": "https://www.edaily.co.kr/News/Read?newsId=01243126645678192&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "link": "https://www.edaily.co.kr/News/Read?newsId=01243126645678192&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "published": "2026-12-13T09:17:00+09:00",
+    "press_id": "edaily",
+    "source_name": "이데일리",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-13T22:35:38+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "927494e93e557f698a582cf6",
+    "title": "무인포탑 전차에 KF-21 전자전기까지…K방산의 진화 [박수찬의 軍]",
+    "summary": "전시된 이동형복합근접방호체계를 보고 있다. 고양=뉴스1 한화에어로스페이스는 장거리 자폭드론의 대당... LIG D&A는 대드론 장비인 이동형복합근접방호체계와 유도탄대드론체계를 제시했다....",
+    "source_url": "https://www.segye.com/newsView/20261212503329?OutUrl=naver",
+    "link": "https://www.segye.com/newsView/20261212503329?OutUrl=naver",
+    "published": "2026-12-13T09:02:00+09:00",
+    "press_id": "segye",
+    "source_name": "세계일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-13T22:35:38+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "619174fa7bb52755f069b763",
+    "title": "대학가 '릴레이 대자보'에 몸 낮춘 與…일각에선 '언론 탓' [여의도는 지...",
+    "summary": "김용민 민주당 의원은 \"앞으로 만약 누군가 비상계엄으로 내란을 저지른다면 대법원장은 즉각 내란임을 선언할 것\"이라며 \"이게 이번 조희대 탄핵의 가장 큰 효과\"라고 강조했다. 범여권의 조국혁신당은 한 발 더 나아갔다....",
+    "source_url": "https://www.hankyung.com/article/202612125973i",
+    "link": "https://www.hankyung.com/article/202612125973i",
+    "published": "2026-12-13T08:01:00+09:00",
+    "press_id": "hankyung",
+    "source_name": "한국경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-13T22:34:45+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "23ee4f2306352902886f29ac",
+    "title": "범여 '曺탄핵' 헌재심판 대비 본격 돌입…소추위원단·대리인단 누구",
+    "summary": "신장식 혁신당 대표는 지난 11일 김어준 씨 유튜브에서 \"같이 상의하는 건 대리인단을 잘 구성해 빠르게 주말(12~13일) 간 구성해야 한다는 것\"이라고 언급했다. 한편 민주당은 오는 14일로 지정된 이상민 전 행정안전부...",
+    "source_url": "https://www.news1.kr/politics/assembly/6384790",
+    "link": "https://www.news1.kr/politics/assembly/6384790",
+    "published": "2026-12-13T06:30:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-13T22:34:43+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "bea5bc3025c2f65bd731de0f",
+    "title": "反김민석 깃발 든 정청래…李대통령 중재에도 與 내홍 계속",
+    "summary": "이 대통령과 만찬을 진행한 이틀 뒤인 9일에도 유튜브 '김어준의 뉴스공장'에 출연해 \"지금도 3자 비밀 연합으로 피해를 보고 있는 당원과 지지자들의 심정이라는 게 있다\"고 했다. 또 조 대법원장 탄핵 국면에서 '탄핵안을...",
+    "source_url": "https://www.newsis.com/view/NISX20261211_0003906012",
+    "link": "https://www.newsis.com/view/NISX20261211_0003906012",
+    "published": "2026-12-13T06:00:00+09:00",
+    "press_id": "newsis",
+    "source_name": "뉴시스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-13T22:34:43+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
     "id": "6a6a25ed30b1f821e5928698",
     "title": "[포커스] 한겨울 우박에 장맛비까지…기후재앙된 '슈퍼 엘니뇨'",
     "summary": "이봉규 / 전남 함평 \"우박이 워낙 커서 이렇게 손상이 될 줄 누가 알았겠어요. 이렇게 큰 우박이 떨어진 건... 계절의 공식을 깨트리는 지구의 경고. 그동안 우리가 외면한 대가 아닐까요. TV조선 이승훈입니다.",
@@ -190,11 +1457,13 @@
     "published": "2026-12-12T11:04:00+09:00",
     "press_id": "edaily",
     "source_name": "이데일리",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
     "candidate_channel_ids": [
       "UCAAvO0ehWox1bbym3rXKBZw"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-12T23:54:33+09:00",
     "candidate_matches": {
       "UCAAvO0ehWox1bbym3rXKBZw": {
@@ -227,7 +1496,26 @@
         "query": "매불쇼"
       }
     ],
-    "dup_type": "같은 사건"
+    "dup_type": "같은 사건",
+    "original_review": {
+      "checked_at": "2026-12-13T22:36:15+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-13T22:36:15+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCAAvO0ehWox1bbym3rXKBZw"
+      ],
+      "original_body_sha256": "4de17f421f68745274d5ce7583addba8e419414421076a929a78dd4438365f27"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-13T22:36:15+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "4de17f421f68745274d5ce7583addba8e419414421076a929a78dd4438365f27",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
   },
   {
     "id": "c3390adf1a406e4fb1f823b9",
@@ -340,11 +1628,13 @@
     "published": "2026-12-12T05:14:00+09:00",
     "press_id": "ytn",
     "source_name": "YTN",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
     "candidate_channel_ids": [
       "UCAAvO0ehWox1bbym3rXKBZw"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-12T23:54:33+09:00",
     "candidate_matches": {
       "UCAAvO0ehWox1bbym3rXKBZw": {
@@ -372,7 +1662,26 @@
         "query": "김어준의 겸손은힘들다 뉴스공장"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-13T22:36:18+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-13T22:36:18+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCAAvO0ehWox1bbym3rXKBZw"
+      ],
+      "original_body_sha256": "d5e11b73191ae3e9c558ec2a3c8aaa45239ae831439c57ec31fc84f332903cc8"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-13T22:36:18+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "d5e11b73191ae3e9c558ec2a3c8aaa45239ae831439c57ec31fc84f332903cc8",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
   },
   {
     "id": "57e381717d63f9415187aa2a",
@@ -2009,11 +3318,11 @@
     ],
     "dup_type": "독립 보도",
     "original_review": {
-      "checked_at": "2026-12-12T00:19:43+09:00",
+      "checked_at": "2026-12-13T22:36:20+09:00",
       "state": "not_verified"
     },
     "volume_original_review": {
-      "checked_at": "2026-12-12T00:19:43+09:00",
+      "checked_at": "2026-12-13T22:36:20+09:00",
       "method": "search-literal-program-original-v1",
       "state": "unavailable"
     }
@@ -3874,11 +5183,11 @@
     ],
     "dup_type": "독립 보도",
     "original_review": {
-      "checked_at": "2026-12-12T00:19:48+09:00",
+      "checked_at": "2026-12-13T22:36:20+09:00",
       "state": "not_verified"
     },
     "volume_original_review": {
-      "checked_at": "2026-12-12T00:19:48+09:00",
+      "checked_at": "2026-12-13T22:36:20+09:00",
       "method": "search-literal-program-original-v1",
       "state": "unavailable"
     }
@@ -4271,11 +5580,11 @@
     ],
     "dup_type": "독립 보도",
     "original_review": {
-      "checked_at": "2026-12-12T00:19:30+09:00",
+      "checked_at": "2026-12-13T22:36:18+09:00",
       "state": "not_verified"
     },
     "volume_original_review": {
-      "checked_at": "2026-12-12T00:19:30+09:00",
+      "checked_at": "2026-12-13T22:36:18+09:00",
       "method": "search-literal-program-original-v1",
       "state": "unavailable"
     }
@@ -8789,11 +10098,11 @@
     ],
     "dup_type": "독립 보도",
     "original_review": {
-      "checked_at": "2026-12-12T23:56:56+09:00",
+      "checked_at": "2026-12-13T22:37:25+09:00",
       "state": "not_verified"
     },
     "volume_original_review": {
-      "checked_at": "2026-12-12T23:56:56+09:00",
+      "checked_at": "2026-12-13T22:37:25+09:00",
       "method": "search-literal-program-original-v1",
       "state": "unavailable"
     }
@@ -8841,11 +10150,11 @@
     ],
     "dup_type": "같은 사건",
     "original_review": {
-      "checked_at": "2026-12-12T23:56:42+09:00",
+      "checked_at": "2026-12-13T22:36:42+09:00",
       "state": "not_verified"
     },
     "volume_original_review": {
-      "checked_at": "2026-12-12T23:56:42+09:00",
+      "checked_at": "2026-12-13T22:36:42+09:00",
       "method": "search-literal-program-original-v1",
       "state": "unavailable"
     }
@@ -8999,11 +10308,11 @@
     ],
     "dup_type": "같은 사건",
     "original_review": {
-      "checked_at": "2026-12-12T23:56:50+09:00",
+      "checked_at": "2026-12-13T22:37:03+09:00",
       "state": "not_verified"
     },
     "volume_original_review": {
-      "checked_at": "2026-12-12T23:56:50+09:00",
+      "checked_at": "2026-12-13T22:37:03+09:00",
       "method": "search-literal-program-original-v1",
       "state": "unavailable"
     }
@@ -10575,11 +11884,11 @@
     ],
     "dup_type": "독립 보도",
     "original_review": {
-      "checked_at": "2026-12-12T23:56:34+09:00",
+      "checked_at": "2026-12-13T22:36:21+09:00",
       "state": "not_verified"
     },
     "volume_original_review": {
-      "checked_at": "2026-12-12T23:56:34+09:00",
+      "checked_at": "2026-12-13T22:36:21+09:00",
       "method": "search-literal-program-original-v1",
       "state": "unavailable"
     }
@@ -10627,11 +11936,11 @@
     ],
     "dup_type": "독립 보도",
     "original_review": {
-      "checked_at": "2026-12-12T23:57:06+09:00",
+      "checked_at": "2026-12-13T22:37:45+09:00",
       "state": "not_verified"
     },
     "volume_original_review": {
-      "checked_at": "2026-12-12T23:57:06+09:00",
+      "checked_at": "2026-12-13T22:37:45+09:00",
       "method": "search-literal-program-original-v1",
       "state": "unavailable"
     }
@@ -11778,11 +13087,11 @@
     ],
     "dup_type": "독립 보도",
     "original_review": {
-      "checked_at": "2026-12-12T23:56:37+09:00",
+      "checked_at": "2026-12-13T22:36:21+09:00",
       "state": "not_verified"
     },
     "volume_original_review": {
-      "checked_at": "2026-12-12T23:56:37+09:00",
+      "checked_at": "2026-12-13T22:36:21+09:00",
       "method": "search-literal-program-original-v1",
       "state": "unavailable"
     }
@@ -12049,11 +13358,11 @@
     ],
     "dup_type": "독립 보도",
     "original_review": {
-      "checked_at": "2026-12-12T23:57:05+09:00",
+      "checked_at": "2026-12-13T22:37:45+09:00",
       "state": "not_verified"
     },
     "volume_original_review": {
-      "checked_at": "2026-12-12T23:57:05+09:00",
+      "checked_at": "2026-12-13T22:37:45+09:00",
       "method": "search-literal-program-original-v1",
       "state": "unavailable"
     }
@@ -16181,11 +17490,11 @@
     ],
     "dup_type": "독립 보도",
     "original_review": {
-      "checked_at": "2026-12-12T23:57:20+09:00",
+      "checked_at": "2026-12-13T22:37:45+09:00",
       "state": "not_verified"
     },
     "volume_original_review": {
-      "checked_at": "2026-12-12T23:57:20+09:00",
+      "checked_at": "2026-12-13T22:37:45+09:00",
       "method": "search-literal-program-original-v1",
       "state": "unavailable"
     }
@@ -16995,11 +18304,11 @@
     ],
     "dup_type": "독립 보도",
     "original_review": {
-      "checked_at": "2026-12-09T20:38:15+09:00",
+      "checked_at": "2026-12-13T22:38:07+09:00",
       "state": "not_verified"
     },
     "volume_original_review": {
-      "checked_at": "2026-12-09T20:38:15+09:00",
+      "checked_at": "2026-12-13T22:38:07+09:00",
       "method": "search-literal-program-original-v1",
       "state": "unavailable"
     }
@@ -17332,11 +18641,11 @@
     ],
     "dup_type": "독립 보도",
     "original_review": {
-      "checked_at": "2026-12-09T20:38:28+09:00",
+      "checked_at": "2026-12-13T22:38:30+09:00",
       "state": "not_verified"
     },
     "volume_original_review": {
-      "checked_at": "2026-12-09T20:38:28+09:00",
+      "checked_at": "2026-12-13T22:38:30+09:00",
       "method": "search-literal-program-original-v1",
       "state": "unavailable"
     }
@@ -17616,11 +18925,11 @@
     ],
     "dup_type": "독립 보도",
     "original_review": {
-      "checked_at": "2026-12-12T23:57:20+09:00",
+      "checked_at": "2026-12-13T22:37:46+09:00",
       "state": "not_verified"
     },
     "volume_original_review": {
-      "checked_at": "2026-12-12T23:57:20+09:00",
+      "checked_at": "2026-12-13T22:37:46+09:00",
       "method": "search-literal-program-original-v1",
       "state": "unavailable"
     }
@@ -18343,11 +19652,11 @@
     ],
     "dup_type": "독립 보도",
     "original_review": {
-      "checked_at": "2026-12-12T23:57:20+09:00",
+      "checked_at": "2026-12-13T22:37:46+09:00",
       "state": "not_verified"
     },
     "volume_original_review": {
-      "checked_at": "2026-12-12T23:57:20+09:00",
+      "checked_at": "2026-12-13T22:37:46+09:00",
       "method": "search-literal-program-original-v1",
       "state": "unavailable"
     }
@@ -20624,11 +21933,11 @@
     ],
     "dup_type": "독립 보도",
     "original_review": {
-      "checked_at": "2026-12-09T20:38:35+09:00",
+      "checked_at": "2026-12-13T22:38:51+09:00",
       "state": "not_verified"
     },
     "volume_original_review": {
-      "checked_at": "2026-12-09T20:38:35+09:00",
+      "checked_at": "2026-12-13T22:38:51+09:00",
       "method": "search-literal-program-original-v1",
       "state": "unavailable"
     }
