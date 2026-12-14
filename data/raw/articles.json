@@ -1,5 +1,1253 @@
 [
   {
+    "id": "0c69523c0196cf4852b52888",
+    "title": "리트 만점자 2024학년도 고려대 입학 수능시험지…경찰 확보해 수사 중",
+    "summary": "법무부 교정본부가 더불어민주당 김용민 의윈실에 제출한 자료에 따르면 이 씨와 생년월일과 개명 전 이름이 같은 남성은 2022년 9월∼2023년 5월 교도소에 복역했습니다. 이 남성이 이 씨라면 출소 6개월 만에 수능을 치러...",
+    "source_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008891838&plink=ORI&cooper=NAVER",
+    "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008891838&plink=ORI&cooper=NAVER",
+    "published": "2026-12-14T13:26:00+09:00",
+    "press_id": "sbs",
+    "source_name": "SBS",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-14T13:32:57+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "제목 변경",
+    "dup_of": "26daac48f23f9cf76f9a190f"
+  },
+  {
+    "id": "b00ca782400f55ccf5f14cde",
+    "title": "대학생들 잇단 시국선언에 민주당 \"오해 풀겠다\"…대대적 여론전 착수",
+    "summary": "이용우 대변인도 유튜브 ‘김어준의 뉴스공장’에 출연해 “조만간 열리는 당원송년회에서 탄핵 특강을 잡아놨다”며 “이런 방식으로 전방위적으로, 전국적으로 (설득을) 해야 한다”고 했다. 민주당은 이날...",
+    "source_url": "https://news.tvchosun.com/site/data/html_dir/2026/12/14/2026121490133.html",
+    "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/14/2026121490133.html",
+    "published": "2026-12-14T12:37:00+09:00",
+    "press_id": "tvchosun",
+    "source_name": "TV조선",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-14T13:32:55+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "6f95b38b98ee42bf30bdb8e1",
+    "title": "남양주시, 하반기 특교세 69억원 확보",
+    "summary": "[사진=남양주시] 시에 따르면 지역 국회의원인 최민희 남양주갑 의원과 김병주 남양주을 의원, 김용민 남양주병 의원과 협의하며 지역 현안과 재난안전 분야를 중심으로 특별교부세 확보에 주력해왔다. 이번에...",
+    "source_url": "https://www.newspim.com/news/view/20261214000735",
+    "link": "https://www.newspim.com/news/view/20261214000735",
+    "published": "2026-12-14T12:32:00+09:00",
+    "press_id": "newspim",
+    "source_name": "뉴스핌",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-14T13:32:57+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "82536ef6e255ec58f6388b68",
+    "title": "리트 만점자 고려대 입학 수능시험지 남아있었다",
+    "summary": "법무부 교정본부가 더불어민주당 김용민 의윈실에 제출한 자료에 따르면 이씨와 생년월일과 개명 전 이름이 같은 남성은 2022년 9월∼2023년 5월 교도소에 복역했습니다. 이 남성이 이씨라면 출소 6개월 만에 수능을...",
+    "source_url": "https://biz.sbs.co.kr/article_hub/20000352579?division=NAVER",
+    "link": "https://biz.sbs.co.kr/article_hub/20000352579?division=NAVER",
+    "published": "2026-12-14T12:16:00+09:00",
+    "press_id": "sbsbiz",
+    "source_name": "SBS비즈",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-14T13:32:57+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "통신사 전재",
+    "dup_of": "26daac48f23f9cf76f9a190f"
+  },
+  {
+    "id": "87b490452414b2e3607cb4eb",
+    "title": "'잇단 사망사고' HD현대중공업…노동부, 과태료 약 6억 부과",
+    "summary": "또 이동형 작업대의 안전난간 높이 기준 미달, 중량물 인양 장비의 훅 변형, 전기설비 안전조치 미흡 등 추락·낙하·화재·감전 위험을 초래할 수 있는 위반 사항이 다수 적발됐습니다. 과태료 부과 대상 305건 가운데는...",
+    "source_url": "https://www.newstomato.com/ReadNews.aspx?no=1324018&inflow=N",
+    "link": "http://www.newstomato.com/ReadNews.aspx?no=1324018&inflow=N",
+    "published": "2026-12-14T12:02:00+09:00",
+    "press_id": "newstomato",
+    "source_name": "뉴스토마토",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-14T13:33:56+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "3d7b041754608796082c6ab0",
+    "title": "노동부, HD현대중공업 울산·군산조선소 특별감독…위반 798건 적발",
+    "summary": "주요 위반사항은 곤돌라 설치 프레임 미고정, 지브크레인 과부하방지장치 미설치, 이동형 계단식 작업대 난간대 높이 기준(90㎝) 미달, 가연성 물질이 있는 곳에서의 용접 불티 비산방지조치 미실시 등이다. 인양용...",
+    "source_url": "https://www.ajunews.com/view/20261214105118717",
+    "link": "https://www.ajunews.com/view/20261214105118717",
+    "published": "2026-12-14T12:02:00+09:00",
+    "press_id": "ajunews",
+    "source_name": "아주경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-14T13:33:56+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "26daac48f23f9cf76f9a190f",
+    "title": "리트 만점자 고려대 입학 수능시험지 남아있었다…경찰 확보",
+    "summary": "법무부 교정본부가 더불어민주당 김용민 의윈실에 제출한 자료에 따르면 이씨와 생년월일과 개명 전 이름이 같은 남성은 2022년 9월∼2023년 5월 교도소에 복역했다. 이 남성이 이씨라면 출소 6개월 만에 수능을 치러...",
+    "source_url": "https://www.yna.co.kr/view/AKR20261214083300004?input=1195m",
+    "link": "https://www.yna.co.kr/view/AKR20261214083300004?input=1195m",
+    "published": "2026-12-14T12:00:00+09:00",
+    "press_id": "yna",
+    "source_name": "연합뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-14T13:32:57+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "fbf5d3c83763896ea901ba50",
+    "title": "'5명 사망' HD현대重 안전 위반 798건 적발⋯493건 사법처리",
+    "summary": "곤돌라 설치 프레임을 고정하지 않아 추락 위험에 노출되거나 지브크레인에 과부하방지 장치를 설치하지 않은 사례, 이동형 계단식 작업대의 상부난간대 높이가 기준(90cm)에 미달한 사례 등이 적발됐다. 이 밖에도...",
+    "source_url": "https://www.etoday.co.kr/news/view/2660336",
+    "link": "https://www.etoday.co.kr/news/view/2660336",
+    "published": "2026-12-14T12:00:00+09:00",
+    "press_id": "etoday",
+    "source_name": "이투데이",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-14T13:33:56+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "14a0117c10a378eefacef458",
+    "title": "노동자 5명 숨진 HD현대중, 안전·보건 규칙 위반 798건 적발",
+    "summary": "이동형 계단식 작업대는 난간 높이가 기준(90㎝)보다 낮아 작업자가 균형을 잃었을 때 떨어질 위험이 있었다. 가연성 물질이 있는 장소에서 용접 작업 중 불티 등 비산방지조치가 돼 있지 않았고, 무거운 물건을 들어...",
+    "source_url": "https://www.yna.co.kr/view/AKR20261214045000530?input=1195m",
+    "link": "https://www.yna.co.kr/view/AKR20261214045000530?input=1195m",
+    "published": "2026-12-14T12:00:00+09:00",
+    "press_id": "yna",
+    "source_name": "연합뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-14T13:33:56+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "91b49f6242645897fbfeaae9",
+    "title": "HD현대중공업 5명 사망 뒤 특별감독…798건 위반, 493건 사법처리",
+    "summary": "주요 위반사항은 곤돌라 설치 프레임 미고정, 지브크레인 과부하방지장치 미설치, 이동형 계단식 작업대 상부난간대 높이 기준(90cm) 미달, 가연성 물질이 있는 장소에서 용접 중 불티 비산방지조치 미실시 등이다....",
+    "source_url": "https://www.news1.kr/economy/employment-labor/6385617",
+    "link": "https://www.news1.kr/economy/employment-labor/6385617",
+    "published": "2026-12-14T12:00:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-14T13:33:56+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "d64a105ba517285b3091d498",
+    "title": "與, '曺탄핵' 시국선언 확산에 \"소통 확대\"…대대적 여론전 착수",
+    "summary": "이용우 대변인도 '김어준의 뉴스공장' 유튜브에 나와 \"조만간 열리는 당원송년회에서 탄핵 특강을 잡아놨다\"며 \"이런 방식으로 전방위적으로, 전국적으로 (설득을) 해야 한다\"고 강조했다. 민주당은 이날 최고위원회의에서...",
+    "source_url": "https://www.yna.co.kr/view/AKR20261214081700001?input=1195m",
+    "link": "https://www.yna.co.kr/view/AKR20261214081700001?input=1195m",
+    "published": "2026-12-14T11:54:00+09:00",
+    "press_id": "yna",
+    "source_name": "연합뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-14T13:32:55+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "c8a635b922f174c0ff2c3547",
+    "title": "119 빨라지고, 돌봄은 경계 넘고…전남광주 '통합 시너지'",
+    "summary": "복지 분야에선 이동형 복지플랫폼인 '찾아가는 행복버스'가 광산구 평동 봉정마을에서 기초검진과 이·미용 서비스를 제공하며 기존 전남권에서 광주권으로 운행을 넓혔다 북구 효령노인복지타운은 담양까지 돌봄 협력...",
+    "source_url": "https://www.newsis.com/view/NISX20261214_0003907699",
+    "link": "https://www.newsis.com/view/NISX20261214_0003907699",
+    "published": "2026-12-14T11:36:00+09:00",
+    "press_id": "newsis",
+    "source_name": "뉴시스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-14T13:33:56+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "5f45573f0c75249ffac01f12",
+    "title": "與, 曺탄핵 역풍에 여론전·내부 단속…강경파 '사법개혁' 주장에 우려...",
+    "summary": "이용우 민주당 대변인도 이날 유튜브 '김어준의 겸손은 힘들다 뉴스공장'에서 \"탄핵심판은 법정 내에서만 이뤄지는 게 아니다\"라며 \"국민에게 탄핵소추 사유를 충분히 설명하고 설득하는 방향으로 당이 움직이고 있다\"고...",
+    "source_url": "https://www.news1.kr/politics/assembly/6385769",
+    "link": "https://www.news1.kr/politics/assembly/6385769",
+    "published": "2026-12-14T11:32:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-14T13:32:41+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "channel_term",
+        "terms": [
+          "김어준의 겸손은힘들다 뉴스공장",
+          "겸손은힘들다 뉴스공장"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "겸손은힘들다 뉴스공장"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "김어준의 겸손은힘들다 뉴스공장"
+      }
+    ],
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-14T13:37:24+09:00",
+      "state": "not_verified"
+    }
+  },
+  {
+    "id": "d5f485a17b86485824da514c",
+    "title": "[무등의 아침] “고향사랑기부금 거액 횡령, 행정 신뢰 무너져…행안부...",
+    "summary": "양부남 의원은 아시겠지만 이른바 당내 강경파, 친청계까지는 아니지만 김어준의 뉴스 공장에 자주 출연해서 당 주류와 다른 의견들도 피력하시는 분입니다. 그런데 왜 이런 논란에도 불구하고 장관이 되려고 하느냐고...",
+    "source_url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737897&ref=A",
+    "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737897&ref=A",
+    "published": "2026-12-14T11:11:00+09:00",
+    "press_id": "kbs",
+    "source_name": "KBS",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-14T13:32:55+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "4a651b82baec348c85def858",
+    "title": "충남도, 논산·부여에 AI 통합 돌봄 경로당 조성",
+    "summary": "AI 로봇과 이동형 인지훈련 장비를 활용해 치매 예방 및 인지 기능 저하 방지를 지원하고, AI 보행 보조 로봇을 통해 개인별 보행·재활훈련과 근력 운동을 돕는다. AI를 활용한 이동 수요 분석을 토대로 병원과 보건소...",
+    "source_url": "https://www.newspim.com/news/view/20261214000468",
+    "link": "https://www.newspim.com/news/view/20261214000468",
+    "published": "2026-12-14T10:54:00+09:00",
+    "press_id": "newspim",
+    "source_name": "뉴스핌",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-14T13:33:56+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "같은 사건"
+  },
+  {
+    "id": "99c86dad812dd5816e8bb7aa",
+    "title": "與, 겉으로는 한준호 엄호…지지율 추락에 의원들은 전전긍긍",
+    "summary": "이용우 대변인은 14일 '김어준의 뉴스공장' 유튜브에 나와 \"(당내 분위기는) 한 후보자가 개별 사안에 대한 지적은 무겁게 받아들여야 한다는 기류\"라면서도 \"현재로서 사퇴나 낙마는 아닌 것 같다\"고 말했다. 이런 기류는...",
+    "source_url": "https://www.yna.co.kr/view/AKR20261214060100001?input=1195m",
+    "link": "https://www.yna.co.kr/view/AKR20261214060100001?input=1195m",
+    "published": "2026-12-14T10:40:00+09:00",
+    "press_id": "yna",
+    "source_name": "연합뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-14T13:32:55+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "5184863eb0ec79187c825b45",
+    "title": "위로보틱스, CES 2027서 이동형 휴머노이드 '알렉스-02' 최초 공개",
+    "summary": "국내 로봇 기업 위로보틱스가 내년 1월 미국 라스베이거스에서 열리는 CES 2027에서 이동형 휴머노이드... 위로보틱스의 이동형 휴머노이드 알렉스-02. (사진=위로보틱스) 양산을 고려해 상체는 슬림화·경량화했고, 팔은...",
+    "source_url": "https://zdnet.co.kr/view/?no=20261214101904",
+    "link": "https://zdnet.co.kr/view/?no=20261214101904",
+    "published": "2026-12-14T10:40:00+09:00",
+    "press_id": "zdnet",
+    "source_name": "ZD넷코리아",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-14T13:33:56+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "8d8f0330b5caa10facdb8f4d",
+    "title": "[티조챗] 시국선언에 당황한 민주?…'사법부 전체' 겨냥하다 이젠 \"조희...",
+    "summary": "그러나 불과 열흘 전인 지난 4일 전용기 민주당 최고위원 겸 탄핵소추추진단 수석부단장은 김어준의 '겸손은 힘들다 뉴스공장'에 출연해 “이것(탄핵소추안)을 기각시키면 헌법재판소도 문 닫아야 한다”고 했다. 당내...",
+    "source_url": "https://news.tvchosun.com/site/data/html_dir/2026/12/14/2026121490099.html",
+    "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/14/2026121490099.html",
+    "published": "2026-12-14T10:38:00+09:00",
+    "press_id": "tvchosun",
+    "source_name": "TV조선",
+    "channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "verified",
+    "collected_at": "2026-12-14T13:32:41+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "channel_term",
+        "terms": [
+          "겸손은힘들다 뉴스공장"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "겸손은힘들다 뉴스공장"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "김어준의 겸손은힘들다 뉴스공장"
+      }
+    ],
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-14T13:37:25+09:00",
+      "state": "verified"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-14T13:37:25+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "e6b1759ba7fe3651ca8d7b3c1210688480d1d51cfe86bb74793b303f07366f47",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
+  },
+  {
+    "id": "d14e80fe1b0001c403a97eb3",
+    "title": "충남도, ‘AI 경로당’ 만든다",
+    "summary": "AI 로봇과 ICT 인지 훈련 이동형 장비 보급해 인지 기능 저하를 예방하고 치매 중증화를 지연시키게 된다. AI 보행 보조 로봇 보급을 통해서는 맞춤형 보행·재활 훈련 서비스와 근력 운동을 돕는다. 아울러 AI로 이동...",
+    "source_url": "https://www.sedaily.com/article/20126295?ref=naver",
+    "link": "https://www.sedaily.com/article/20126295?ref=naver",
+    "published": "2026-12-14T10:35:00+09:00",
+    "press_id": "sedaily",
+    "source_name": "서울경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-14T13:33:56+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "2639e9a96e95baf75196339f",
+    "title": "논산 양촌곶감축제 13만5000명 방문…농가 33곳 5억1000만원 판매",
+    "summary": "마지막 날에는 동미자전거음악단이 자전거를 타고 축제장 곳곳을 누비며 이동형 라이브 공연을 펼쳤다. 백성현 논산시장은 \"양촌의 아름다운 정취와 곶감의 달콤함을 즐겨주신 모든 분께 감사드린다\"며 \"양촌곶감을...",
+    "source_url": "https://www.newsprime.co.kr/news/article.html?no=759027",
+    "link": "http://www.newsprime.co.kr/news/article.html?no=759027",
+    "published": "2026-12-14T10:24:00+09:00",
+    "press_id": "newsprime",
+    "source_name": "프라임경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-14T13:33:56+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "acb244257a9733df86683aa3",
+    "title": "김영진 \"한준호 청문보고서 채택, '업무능력 떨어진다' 비판은 과해\"",
+    "summary": "◇ 박성태> 민주당의 일부 의원들은 예를 들어 뭐 김용민 의원 등입니다. 탄핵 여론이 안 좋아진 건 언론이 왜곡 편파 보도를 하고 있어서 그렇다라고 지적을 하고 있습니다. 이 부분은 또 어떻게 보시는지요? ◆ 김영진...",
+    "source_url": "https://www.nocutnews.co.kr/news/6621084?utm_source=naver&utm_medium=article&utm_campaign=20261214101859",
+    "link": "https://www.nocutnews.co.kr/news/6621084?utm_source=naver&utm_medium=article&utm_campaign=20261214101859",
+    "published": "2026-12-14T10:19:00+09:00",
+    "press_id": "nocutnews",
+    "source_name": "노컷뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-14T13:32:57+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "028ef278e70aaa20945677dc",
+    "title": "'논산 양촌곶감, 고향을 잇다' 13만5000명 몰린 곶감축제",
+    "summary": "'주민이 함께 만들고 즐기는 축제'답게 지역 예술인들과 주민들이 직접 꾸미는 다채로운 공연이 축제 분위기를 흥겹게 했고, 특히 마지막 날에는 자전거를 타고 축제장 곳곳을 누비는 '동미자전거음악단'의 이동형 라이브...",
+    "source_url": "https://www.newsis.com/view/NISX20261214_0003907388",
+    "link": "https://www.newsis.com/view/NISX20261214_0003907388",
+    "published": "2026-12-14T10:02:00+09:00",
+    "press_id": "newsis",
+    "source_name": "뉴시스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-14T13:33:56+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "df094018bf2a1b72ecb55b83",
+    "title": "정미정 남양주시의원, 이석영광장 야외무대 건립 ‘청신호’…행안부 ...",
+    "summary": "정미정 남양주시의원이 주민 숙원사업인 이석영광장 야외무대 건립을 위해 김용민 국회의원과 협력해... 이와 함께 김용민 국회의원과 협력해 행정안전부 특별교부세 확보에 힘을 쏟았다. 이번 특별교부세 확정으로 공사...",
+    "source_url": "https://www.viva100.com/article/20261214500254",
+    "link": "https://www.viva100.com/article/20261214500254",
+    "published": "2026-12-14T09:56:00+09:00",
+    "press_id": "viva100",
+    "source_name": "브릿지경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-14T13:32:57+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "재수집",
+    "dup_of": "013f0b171292c251014a5a3b"
+  },
+  {
+    "id": "7186b98f3a6c776ec9c20a7f",
+    "title": "위로보틱스, 바퀴 달린 휴머노이드 로봇 공개 [로보 인사이트]",
+    "summary": "위로보틱스는 내년 1월 6일부터 9일까지 나흘간 미국 라스베이거스에서 열리는 CES 2027에서 이동형 휴머노이드 로봇 ‘알렉스-02’를 처음 공개한다고 14일 밝혔다. 이번에 공개하는 알렉스-02는 새롭게 설계된 알렉스의...",
+    "source_url": "https://www.sedaily.com/article/20126239?ref=naver",
+    "link": "https://www.sedaily.com/article/20126239?ref=naver",
+    "published": "2026-12-14T09:47:00+09:00",
+    "press_id": "sedaily",
+    "source_name": "서울경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-14T13:33:57+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "013f0b171292c251014a5a3b",
+    "title": "정미정 남양주시의원, 이석영광장 야외무대 건립 ‘청신호’…행안부 ...",
+    "summary": "정미정 남양주시의원이 주민 숙원사업인 이석영광장 야외무대 건립을 위해 김용민 국회의원과 협력해... 이와 함께 김용민 국회의원과 협력해 행정안전부 특별교부세 확보에 힘을 쏟았다. 이번 특별교부세 확정으로 공사...",
+    "source_url": "https://www.viva100.com/article/20261214500231",
+    "link": "https://www.viva100.com/article/20261214500231",
+    "published": "2026-12-14T09:40:00+09:00",
+    "press_id": "viva100",
+    "source_name": "브릿지경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-14T13:32:57+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "39ce62d4aefd010c1cd4c522",
+    "title": "충남도, 논산·부여 ‘AI 돌봄 경로당’ 조성···농촌 통합 돌봄 모델...",
+    "summary": "AI 로봇과 이동형 ICT 인지 훈련 장비를 보급해 어르신들의 인지 기능 저하를 막고 치매 중증화를 늦추는 한편, AI 보행 보조 로봇을 활용해 개인별 신체 상태에 맞춘 보행·재활 훈련과 근력 운동을 지원한다. 농촌...",
+    "source_url": "https://www.viva100.com/article/20261214500141",
+    "link": "https://www.viva100.com/article/20261214500141",
+    "published": "2026-12-14T09:26:00+09:00",
+    "press_id": "viva100",
+    "source_name": "브릿지경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-14T13:33:57+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "b49b2a031925fe4aef813b45",
+    "title": "위로보틱스, 바퀴 달린 휴머노이드 '알렉스 02' CES서 첫선",
+    "summary": "위로보틱스는 내년 1월 6일부터 9일까지(현지시간) 미국 라스베이거스에서 열리는 세계 최대 IT·가전 전시회 ‘CES 2027’에서 이동형 휴머노이드 플랫폼 ‘알렉스 02’를 공개한다고 14일 밝혔다. 위로보틱스 이동형...",
+    "source_url": "https://www.edaily.co.kr/News/Read?newsId=01594086645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "link": "https://www.edaily.co.kr/News/Read?newsId=01594086645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "published": "2026-12-14T09:20:00+09:00",
+    "press_id": "edaily",
+    "source_name": "이데일리",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-14T13:33:57+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "4be218430f47deb1e9b47f44",
+    "title": "충남도, 농촌 경로당 'AI 통합 돌봄 거점'으로 탈바꿈",
+    "summary": "AI로봇과 이동형 ICT인지 훈련 장비를 보급해 어르신들의 인지 기능 저하를 예방하고 치매 중증화를 늦춘다. 또 AI 보행 보조 로봇을 활용해 개인별 신체 상태에 맞춘 보행·재활 훈련과 근력 운동을 지원한다. 교통...",
+    "source_url": "https://www.fnnews.com/news/202612140844041375",
+    "link": "https://www.fnnews.com/news/202612140844041375",
+    "published": "2026-12-14T08:54:00+09:00",
+    "press_id": "fnnews",
+    "source_name": "파이낸셜뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-14T13:33:57+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "1df7a0f6c3eb3faf85058d46",
+    "title": "충남 경로당 AI 기반 통합 돌봄 거점으로 변모",
+    "summary": "AI 로봇과 ICT 인지 훈련 이동형 장비를 보급해 인지 기능 저하를 예방하고 치매 중증화를 늦춘다. AI 보행 보조 로봇 보급을 통해서는 맞춤형 보행·재활 훈련 서비스와 근력 운동을 돕는다. 이와 함께 AI로 이동 수요를...",
+    "source_url": "https://www.news1.kr/local/daejeon-chungnam/6385328",
+    "link": "https://www.news1.kr/local/daejeon-chungnam/6385328",
+    "published": "2026-12-14T08:12:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-14T13:33:57+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "239958e00883fcd743558b55",
+    "title": "\"허위사실 책임 묻겠다\"…임명 강행하나",
+    "summary": "최근 유튜브에서 나온 의혹들을 반박한 건데, [이종원/유튜버 (지난 11일, 유튜브 '시사타파TV') : 한준호 동영상, 유흥업소 동영상이 존재한대요. 그런 찌라시가 있어요.] 범여권 안에서도 나오는 자진사퇴 요구를...",
+    "source_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890939&plink=ORI&cooper=NAVER",
+    "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890939&plink=ORI&cooper=NAVER",
+    "published": "2026-12-14T06:33:00+09:00",
+    "press_id": "sbs",
+    "source_name": "SBS",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCzQJmmpZjqzJe96CwlrwlHQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-14T13:33:41+09:00",
+    "candidate_matches": {
+      "UCzQJmmpZjqzJe96CwlrwlHQ": {
+        "kind": "channel_term",
+        "terms": [
+          "시사타파TV"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCzQJmmpZjqzJe96CwlrwlHQ",
+        "kind": "channel",
+        "query": "시사타파TV"
+      },
+      {
+        "channel_id": "UCzQJmmpZjqzJe96CwlrwlHQ",
+        "kind": "channel",
+        "query": "시사타파TV"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "4c0b884ef7d9544ae61ae53f",
+    "title": "“가성비 좋은 스마트 안전 장비 쓰세요”",
+    "summary": "이동형 AI CCTV는 하루 8시간 이상, 웨어러블 카메라는 하루 2시간 이상 사용할 수 있는 배터리 성능을 갖추도록 했다. 실시간 영상 전송과 안전관리 시스템 또는 앱(App) 연동 기능도 권장했다. 화재와 건설기계 사고 예방을...",
+    "source_url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612131717131560079",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612131717131560079",
+    "published": "2026-12-14T06:22:00+09:00",
+    "press_id": "dnews",
+    "source_name": "대한경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-14T13:33:57+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "8e45fe5ed196fff7bb9a611d",
+    "title": "최민희 재심까지 D-7…석·청 갈등 '최고조'",
+    "summary": "이 대통령과의 만찬 이후인 지난 9일 유튜브 채널 '김어준의 겸손은힘들다 뉴스공장'에 출연해 \"'반명·분열주의·신천지 3자 비밀 연합'은 그냥 독백이었느냐\"며 \"정청래를 지목하지 않았다는 것으로 빠져나갈 수 없는 일...",
+    "source_url": "https://www.newstomato.com/ReadNews.aspx?no=1323996&inflow=N",
+    "link": "http://www.newstomato.com/ReadNews.aspx?no=1323996&inflow=N",
+    "published": "2026-12-14T06:02:00+09:00",
+    "press_id": "newstomato",
+    "source_name": "뉴스토마토",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-14T13:32:41+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "channel_term",
+        "terms": [
+          "김어준의 겸손은힘들다 뉴스공장",
+          "겸손은힘들다 뉴스공장"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "겸손은힘들다 뉴스공장"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "김어준의 겸손은힘들다 뉴스공장"
+      },
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "8a2d37875d8eaec745fe8611",
+    "title": "[오늘의 국회일정] 국회의장·상임위·세미나·기자회견·주요 정당 - 12...",
+    "summary": "유튜브 매불쇼 출연 *김준형 원내대표 09:30 최고위원회 / 본관 224호 10:00 외교통일위원회 통일부장관 인사청문회 / 본관 401호 ◆개혁신당 *이기인 비상대책위원장 단식 회복 *천하람 원내대표 18:10 KBC...",
+    "source_url": "https://www.newspim.com/news/view/20261213000149",
+    "link": "https://www.newspim.com/news/view/20261213000149",
+    "published": "2026-12-14T05:00:00+09:00",
+    "press_id": "newspim",
+    "source_name": "뉴스핌",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-14T13:33:14+09:00",
+    "candidate_matches": {
+      "UCMYhq9OyGI5UEz_NTAoHY7A": {
+        "kind": "channel_term",
+        "terms": [
+          "매불쇼"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "매불쇼"
+      }
+    ],
+    "dup_type": "재수집",
+    "dup_of": "a9f0942b08bc9058e1810852"
+  },
+  {
+    "id": "fe00418b35cf68ab31d45c4e",
+    "title": "[오늘의 주요일정]정치(12월14일 월요일)",
+    "summary": "유튜브 매불쇼 출연 【원내대표】 09:30, 최고위원회 (본관 224호) 10:00, 외교통일위원회 통일부장관 인사청문회(본관 401호) ◇개혁신당【비상대책위원장】 단식회복 【원내대표】 18:10 KBC 여의도초대석 출연 19...",
+    "source_url": "https://www.newsis.com/view/NISX20261213_0003907001",
+    "link": "https://www.newsis.com/view/NISX20261213_0003907001",
+    "published": "2026-12-14T05:00:00+09:00",
+    "press_id": "newsis",
+    "source_name": "뉴시스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-14T13:33:14+09:00",
+    "candidate_matches": {
+      "UCMYhq9OyGI5UEz_NTAoHY7A": {
+        "kind": "channel_term",
+        "terms": [
+          "매불쇼"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "매불쇼"
+      }
+    ],
+    "dup_type": "재수집",
+    "dup_of": "4c6c08d306a9179e39294e80"
+  },
+  {
+    "id": "0f125b566f9d0ca700782ca8",
+    "title": "[오늘의 주요일정] 정치·정부 (14일, 월)",
+    "summary": "유튜브 매불쇼 출연 -원내대표 09:30 최고위원회 (국회 본관 224호) 10:00 외교통일위원회 통일부장관 인사청문회 (국회 본관 401호) ◇진보당 -당대표 10:00 진보당 최고위원회 (국회 본관 222호) -원내대표 10:00...",
+    "source_url": "https://www.news1.kr/politics/president/6385226",
+    "link": "https://www.news1.kr/politics/president/6385226",
+    "published": "2026-12-14T05:00:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-14T13:33:14+09:00",
+    "candidate_matches": {
+      "UCMYhq9OyGI5UEz_NTAoHY7A": {
+        "kind": "channel_term",
+        "terms": [
+          "매불쇼"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "매불쇼"
+      }
+    ],
+    "dup_type": "재수집",
+    "dup_of": "ccefa83323c86bbc79514b44"
+  },
+  {
+    "id": "dd01f76b402b4f0abd419d5a",
+    "title": "[오늘의 정치일정] 12월 14일(월)",
+    "summary": "유튜브 매불쇼 출연 -김준형 원내대표 09:30 최고위원회(본관 224호) 10:00 외교통일위원회 통일부장관 인사청문회(본관 401호) -이기인 비상대책위원장 단식 회복 -천하람 원내대표 18:10 KBC...",
+    "source_url": "https://www.newspim.com/news/view/20261213000152",
+    "link": "https://www.newspim.com/news/view/20261213000152",
+    "published": "2026-12-14T04:00:00+09:00",
+    "press_id": "newspim",
+    "source_name": "뉴스핌",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-14T13:33:14+09:00",
+    "candidate_matches": {
+      "UCMYhq9OyGI5UEz_NTAoHY7A": {
+        "kind": "channel_term",
+        "terms": [
+          "매불쇼"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "매불쇼"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "73700b0e3e6896a038407286",
+    "title": "12·3 민주공화의 날 선포를[MT시평/채진원]",
+    "summary": "유 작가는 지난 1일 유튜브 방송 '새날'에서 \"이 대통령이 점점 더 윤석열 전 대통령과 닮아가고 있다\"고 비판했다. 대통령의 말처럼 누구도 내란을 꿈꿀 수 없는 나라는 어떻게 가능할까? 12월 3일은 헌정 질서의 취약성과...",
+    "source_url": "https://www.mt.co.kr/opinion/2026/12/14/2026121313121548197",
+    "link": "https://www.mt.co.kr/opinion/2026/12/14/2026121313121548197",
+    "published": "2026-12-14T02:00:00+09:00",
+    "press_id": "mt",
+    "source_name": "머니투데이",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-14T13:33:26+09:00",
+    "candidate_matches": {
+      "UCu1FzjrHosuKGvgIx8oBi8w": {
+        "kind": "short_name_ambiguous",
+        "terms": [
+          "새날"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCu1FzjrHosuKGvgIx8oBi8w",
+        "kind": "channel",
+        "query": "새날"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
     "id": "affeb68412ed585fba8811d4",
     "title": "‘겨울연가’, 영상과 라이브 음악으로 서울 무대에 다시 선다",
     "summary": "약 80분 분량으로 편집한 드라마 영상과 40분가량의 라이브 공연을 중심으로 정면 LED와 객석 좌우 벽면을 활용한 3면 미디어아트, 조명, 회전무대와 이동형 오브제 등을 결합해 몰입감을 높였다. 제작사에 따르면...",
@@ -70,7 +1318,7 @@
     ],
     "dup_type": "독립 보도",
     "original_review": {
-      "checked_at": "2026-12-13T22:38:52+09:00",
+      "checked_at": "2026-12-14T13:34:38+09:00",
       "state": "verified"
     },
     "reviewed_by": "pipeline/original-body-channel-literal-v2",
@@ -78,7 +1326,16 @@
     "review_method": "jsonld_article_body",
     "original_body_sha256": "8803b2d0b18f74c9a6c087dc2a89cfb6e30ac13d16d53808015917b3f04f0e85",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조",
+    "volume_original_review": {
+      "checked_at": "2026-12-14T13:34:38+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCzQJmmpZjqzJe96CwlrwlHQ"
+      ],
+      "original_body_sha256": "288fb2cf867da8421b84e10ea738229b0c09dcfb533530678507c9703b6c118d"
+    }
   },
   {
     "id": "2522c4a4576f39480ad9d98f",
@@ -545,7 +1802,7 @@
     ],
     "dup_type": "독립 보도",
     "original_review": {
-      "checked_at": "2026-12-13T22:38:52+09:00",
+      "checked_at": "2026-12-14T13:34:38+09:00",
       "state": "verified"
     },
     "reviewed_by": "pipeline/original-body-channel-literal-v2",
@@ -553,7 +1810,16 @@
     "review_method": "explicit_article_body_v2",
     "original_body_sha256": "3996de4d62e18db690ac3ce9bc6a3539bfdcde65dd8bebc87d837d79610e3f48",
     "mention_kind": "channel_name",
-    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조",
+    "volume_original_review": {
+      "checked_at": "2026-12-14T13:34:38+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCu1FzjrHosuKGvgIx8oBi8w"
+      ],
+      "original_body_sha256": "3996de4d62e18db690ac3ce9bc6a3539bfdcde65dd8bebc87d837d79610e3f48"
+    }
   },
   {
     "id": "f8640982f2a5479402f2f9d4",
@@ -3318,11 +4584,11 @@
     ],
     "dup_type": "독립 보도",
     "original_review": {
-      "checked_at": "2026-12-13T22:36:20+09:00",
+      "checked_at": "2026-12-14T13:34:43+09:00",
       "state": "not_verified"
     },
     "volume_original_review": {
-      "checked_at": "2026-12-13T22:36:20+09:00",
+      "checked_at": "2026-12-14T13:34:43+09:00",
       "method": "search-literal-program-original-v1",
       "state": "unavailable"
     }
@@ -5183,11 +6449,11 @@
     ],
     "dup_type": "독립 보도",
     "original_review": {
-      "checked_at": "2026-12-13T22:36:20+09:00",
+      "checked_at": "2026-12-14T13:34:44+09:00",
       "state": "not_verified"
     },
     "volume_original_review": {
-      "checked_at": "2026-12-13T22:36:20+09:00",
+      "checked_at": "2026-12-14T13:34:44+09:00",
       "method": "search-literal-program-original-v1",
       "state": "unavailable"
     }
@@ -5580,11 +6846,11 @@
     ],
     "dup_type": "독립 보도",
     "original_review": {
-      "checked_at": "2026-12-13T22:36:18+09:00",
+      "checked_at": "2026-12-14T13:34:40+09:00",
       "state": "not_verified"
     },
     "volume_original_review": {
-      "checked_at": "2026-12-13T22:36:18+09:00",
+      "checked_at": "2026-12-14T13:34:40+09:00",
       "method": "search-literal-program-original-v1",
       "state": "unavailable"
     }
@@ -10098,11 +11364,11 @@
     ],
     "dup_type": "독립 보도",
     "original_review": {
-      "checked_at": "2026-12-13T22:37:25+09:00",
+      "checked_at": "2026-12-14T13:35:51+09:00",
       "state": "not_verified"
     },
     "volume_original_review": {
-      "checked_at": "2026-12-13T22:37:25+09:00",
+      "checked_at": "2026-12-14T13:35:51+09:00",
       "method": "search-literal-program-original-v1",
       "state": "unavailable"
     }
@@ -10150,11 +11416,11 @@
     ],
     "dup_type": "같은 사건",
     "original_review": {
-      "checked_at": "2026-12-13T22:36:42+09:00",
+      "checked_at": "2026-12-14T13:35:07+09:00",
       "state": "not_verified"
     },
     "volume_original_review": {
-      "checked_at": "2026-12-13T22:36:42+09:00",
+      "checked_at": "2026-12-14T13:35:07+09:00",
       "method": "search-literal-program-original-v1",
       "state": "unavailable"
     }
@@ -10308,11 +11574,11 @@
     ],
     "dup_type": "같은 사건",
     "original_review": {
-      "checked_at": "2026-12-13T22:37:03+09:00",
+      "checked_at": "2026-12-14T13:35:29+09:00",
       "state": "not_verified"
     },
     "volume_original_review": {
-      "checked_at": "2026-12-13T22:37:03+09:00",
+      "checked_at": "2026-12-14T13:35:29+09:00",
       "method": "search-literal-program-original-v1",
       "state": "unavailable"
     }
@@ -11884,11 +13150,11 @@
     ],
     "dup_type": "독립 보도",
     "original_review": {
-      "checked_at": "2026-12-13T22:36:21+09:00",
+      "checked_at": "2026-12-14T13:34:45+09:00",
       "state": "not_verified"
     },
     "volume_original_review": {
-      "checked_at": "2026-12-13T22:36:21+09:00",
+      "checked_at": "2026-12-14T13:34:45+09:00",
       "method": "search-literal-program-original-v1",
       "state": "unavailable"
     }
@@ -11936,11 +13202,11 @@
     ],
     "dup_type": "독립 보도",
     "original_review": {
-      "checked_at": "2026-12-13T22:37:45+09:00",
+      "checked_at": "2026-12-14T13:36:15+09:00",
       "state": "not_verified"
     },
     "volume_original_review": {
-      "checked_at": "2026-12-13T22:37:45+09:00",
+      "checked_at": "2026-12-14T13:36:15+09:00",
       "method": "search-literal-program-original-v1",
       "state": "unavailable"
     }
@@ -13087,11 +14353,11 @@
     ],
     "dup_type": "독립 보도",
     "original_review": {
-      "checked_at": "2026-12-13T22:36:21+09:00",
+      "checked_at": "2026-12-14T13:34:45+09:00",
       "state": "not_verified"
     },
     "volume_original_review": {
-      "checked_at": "2026-12-13T22:36:21+09:00",
+      "checked_at": "2026-12-14T13:34:45+09:00",
       "method": "search-literal-program-original-v1",
       "state": "unavailable"
     }
@@ -13358,11 +14624,11 @@
     ],
     "dup_type": "독립 보도",
     "original_review": {
-      "checked_at": "2026-12-13T22:37:45+09:00",
+      "checked_at": "2026-12-14T13:36:14+09:00",
       "state": "not_verified"
     },
     "volume_original_review": {
-      "checked_at": "2026-12-13T22:37:45+09:00",
+      "checked_at": "2026-12-14T13:36:14+09:00",
       "method": "search-literal-program-original-v1",
       "state": "unavailable"
     }
@@ -17490,11 +18756,11 @@
     ],
     "dup_type": "독립 보도",
     "original_review": {
-      "checked_at": "2026-12-13T22:37:45+09:00",
+      "checked_at": "2026-12-14T13:36:15+09:00",
       "state": "not_verified"
     },
     "volume_original_review": {
-      "checked_at": "2026-12-13T22:37:45+09:00",
+      "checked_at": "2026-12-14T13:36:15+09:00",
       "method": "search-literal-program-original-v1",
       "state": "unavailable"
     }
@@ -18304,11 +19570,11 @@
     ],
     "dup_type": "독립 보도",
     "original_review": {
-      "checked_at": "2026-12-13T22:38:07+09:00",
+      "checked_at": "2026-12-14T13:36:38+09:00",
       "state": "not_verified"
     },
     "volume_original_review": {
-      "checked_at": "2026-12-13T22:38:07+09:00",
+      "checked_at": "2026-12-14T13:36:38+09:00",
       "method": "search-literal-program-original-v1",
       "state": "unavailable"
     }
@@ -18641,11 +19907,11 @@
     ],
     "dup_type": "독립 보도",
     "original_review": {
-      "checked_at": "2026-12-13T22:38:30+09:00",
+      "checked_at": "2026-12-14T13:37:01+09:00",
       "state": "not_verified"
     },
     "volume_original_review": {
-      "checked_at": "2026-12-13T22:38:30+09:00",
+      "checked_at": "2026-12-14T13:37:01+09:00",
       "method": "search-literal-program-original-v1",
       "state": "unavailable"
     }
@@ -18925,11 +20191,11 @@
     ],
     "dup_type": "독립 보도",
     "original_review": {
-      "checked_at": "2026-12-13T22:37:46+09:00",
+      "checked_at": "2026-12-14T13:36:15+09:00",
       "state": "not_verified"
     },
     "volume_original_review": {
-      "checked_at": "2026-12-13T22:37:46+09:00",
+      "checked_at": "2026-12-14T13:36:15+09:00",
       "method": "search-literal-program-original-v1",
       "state": "unavailable"
     }
@@ -19652,11 +20918,11 @@
     ],
     "dup_type": "독립 보도",
     "original_review": {
-      "checked_at": "2026-12-13T22:37:46+09:00",
+      "checked_at": "2026-12-14T13:36:15+09:00",
       "state": "not_verified"
     },
     "volume_original_review": {
-      "checked_at": "2026-12-13T22:37:46+09:00",
+      "checked_at": "2026-12-14T13:36:15+09:00",
       "method": "search-literal-program-original-v1",
       "state": "unavailable"
     }
@@ -21933,11 +23199,11 @@
     ],
     "dup_type": "독립 보도",
     "original_review": {
-      "checked_at": "2026-12-13T22:38:51+09:00",
+      "checked_at": "2026-12-14T13:37:23+09:00",
       "state": "not_verified"
     },
     "volume_original_review": {
-      "checked_at": "2026-12-13T22:38:51+09:00",
+      "checked_at": "2026-12-14T13:37:23+09:00",
       "method": "search-literal-program-original-v1",
       "state": "unavailable"
     }
