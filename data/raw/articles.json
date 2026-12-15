@@ -1,5 +1,5756 @@
 [
   {
+    "id": "c363e12f28424058f8844def",
+    "title": "'조희대 탄핵'으로 뭉치나 했는데... '한준호 임명'에 두 쪽 난 與 지지...",
+    "summary": "김어준 \"갈등 2라운드 시작될 수도\" '여권 빅스피커' 김어준씨는 15일 한 장관 임명을 계기로 지지층 분열이 격화할 것이라고 내다봤다. 김씨는 자신의 유튜브 방송에서 \"'(한 장관 임명) 결정은 지지 못해'라고 하는 민주...",
+    "source_url": "https://www.hankookilbo.com/news/article/A2026121514090002869?did=NA",
+    "link": "https://www.hankookilbo.com/news/article/A2026121514090002869?did=NA",
+    "published": "2026-12-16T04:31:00+09:00",
+    "press_id": "hankookilbo",
+    "source_name": "한국일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:38+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "b61c855d95fd452db9c1f5cf",
+    "title": "尹정부 땐 \"국회 무시\"라더니… 李 정부, '야당 패싱' 총리·장관 13명째",
+    "summary": "김용민 민주당 의원은 2022년 5월 윤 전 대통령이 청문보고서 채택 없이 한동훈 당시 법무부 장관 후보자를 임명하려 하자 \"국회를 무시하는 처사가 아니냐\"고 따졌다. 이듬해 10월 신원식 국방부 장관과 유인촌 문체부 장관...",
+    "source_url": "https://www.hankookilbo.com/news/article/A2026121515320005816?did=NA",
+    "link": "https://www.hankookilbo.com/news/article/A2026121515320005816?did=NA",
+    "published": "2026-12-16T04:30:00+09:00",
+    "press_id": "hankookilbo",
+    "source_name": "한국일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:40+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "aae4624cad64141f6516c6c9",
+    "title": "토스트집·PC방 알바… 땀흘린 노동에 ‘좋아요’",
+    "summary": "시청자, 성실한 노동에 공감·경의 김어준 폄훼 발언에 비판 쏟아져 서울 종로구에서 근무하는 3년 차 직장인... 방송인 김어준씨는 전날 자신의 유튜브 채널에서 해당 토스트 전문점 아르바이트생을 두고 “저것보다...",
+    "source_url": "https://www.seoul.co.kr/news/society/2026/12/16/20261216010007?wlog_tag3=naver",
+    "link": "https://www.seoul.co.kr/news/society/2026/12/16/20261216010007?wlog_tag3=naver",
+    "published": "2026-12-16T01:23:00+09:00",
+    "press_id": "seoul",
+    "source_name": "서울신문",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:38+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "5ddd9cb1fe7c7aa40179debe",
+    "title": "“청와대가 유시민 멀리하면 자리 준다더라”",
+    "summary": "그는 ‘유시민 작가님을 존경한다고 말하지 말라’는 취지의 요구와 함께 ‘김어준의 겸손은 힘들다 뉴스공장’과 ‘매불쇼’에 출연하지 말라는 말을 들었다고 주장했다. 친노·친문 등 민주당 전통 지지층 지지를 받는...",
+    "source_url": "https://www.chosun.com/politics/politics_general/2026/12/16/V4SLUIAAYFGHVISO4NKO3F6RUQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+    "link": "https://www.chosun.com/politics/politics_general/2026/12/16/V4SLUIAAYFGHVISO4NKO3F6RUQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+    "published": "2026-12-16T00:50:00+09:00",
+    "press_id": "chosun",
+    "source_name": "조선일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A",
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:25+09:00",
+    "candidate_matches": {
+      "UCMYhq9OyGI5UEz_NTAoHY7A": {
+        "kind": "channel_term",
+        "terms": [
+          "매불쇼"
+        ]
+      },
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "channel_term",
+        "terms": [
+          "김어준의 겸손은힘들다 뉴스공장",
+          "겸손은힘들다 뉴스공장"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "겸손은힘들다 뉴스공장"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "김어준의 겸손은힘들다 뉴스공장"
+      },
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "매불쇼"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "ea3aa8928465d3856065c68a",
+    "title": "유튜브로 돈 번 김어준, 서울 아현동 땅 145억에 샀다",
+    "summary": "작년 매출 455억, 영업이익 60억 李정부 들어선 뒤 사업 급성장 친여 유튜버 김어준씨가 대표로 있는 딴지그룹이 최근 서울 마포구 아현동 토지를 145억원에 매입했다. 지난해 매출이 455억원으로 전년 대비 2.5배로...",
+    "source_url": "https://www.chosun.com/politics/assembly/2026/12/16/YEFOUEGFQJADZNRPHR4WLTN46U/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+    "link": "https://www.chosun.com/politics/assembly/2026/12/16/YEFOUEGFQJADZNRPHR4WLTN46U/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+    "published": "2026-12-16T00:50:00+09:00",
+    "press_id": "chosun",
+    "source_name": "조선일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:38+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "34bd6b847efeaaabbb741873",
+    "title": "임명돼도 논란 계속… 친명조차 “이해 안돼” 공무원노조 “신뢰 추락...",
+    "summary": "친여 유튜버 김어준씨는 유튜브에서 대통령의 한 장관 임명 강행에 대해 “‘이 결정은 지지 못 해’라고 하는 민주 진영 지지층이 이번엔 적지 않을 수 있다”며 “2라운드가 시작될 수 있다”고 말했다. 한 장관을 둘러싼...",
+    "source_url": "https://www.chosun.com/politics/politics_general/2026/12/16/MFVXLPR53VESBM3XY4IH7C7XJA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+    "link": "https://www.chosun.com/politics/politics_general/2026/12/16/MFVXLPR53VESBM3XY4IH7C7XJA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+    "published": "2026-12-16T00:50:00+09:00",
+    "press_id": "chosun",
+    "source_name": "조선일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:38+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "00b1b19cd410cd45ef6163bb",
+    "title": "이동형TV 비교해보니…가성비 1등은 와이드뷰",
+    "summary": "시중 이동형TV의 화질과 편의기능 등 전반적인 성능은 삼성전자와 LG전자 등 대기업 제품이 우수했다.... 한국소비자원은 15일 삼성전자·LG전자·더함·와이드뷰·유맥스 등 5개 브랜드 이동형TV 비교 시험 결과를...",
+    "source_url": "https://www.joongang.co.kr/article/25487853",
+    "link": "https://www.joongang.co.kr/article/25487853",
+    "published": "2026-12-16T00:03:00+09:00",
+    "press_id": "joongang",
+    "source_name": "중앙일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:35+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "channel_term",
+        "terms": [
+          "이동형TV"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      },
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "1f8731589c0150f6cb2fe9f1",
+    "title": "민주 \"박상용 면직, 진상규명 출발점...수사 제대로 받길\"",
+    "summary": "조작 기소 특검의 수사를 통해 검찰의 어두운 과거를 밝혀야 한다고 촉구했습니다. 김용민 의원도 SNS에 면직은 끝이 아니라 시작이라며, 조작수사와 기소의 진실을 끝까지 밝히고, 그 책임을 반드시 묻겠다고 적었습니다.",
+    "source_url": "https://www.ytn.co.kr/_ln/0101_202612160001031367",
+    "link": "https://www.ytn.co.kr/_ln/0101_202612160001031367",
+    "published": "2026-12-16T00:01:00+09:00",
+    "press_id": "ytn",
+    "source_name": "YTN",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:40+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "753f0029697698add3956f79",
+    "title": "'연개소문' 장혁, 논현동 빌딩 286억 대박…비결은 '용적률'",
+    "summary": "'신의 한 수' 된 용적률 293%…\"2개 층 공짜로 얻은 효과\" 이 건물이 높은 가치 상승을 기록한 핵심 요인으로는 '용적률 이득'이 꼽힌다. 해당 빌딩은 293%의 용적률을 적용받았다. 이는 현재 기준보다 훨씬 높은 수준으로...",
+    "source_url": "https://www.newsis.com/view/NISX20261215_0003909672",
+    "link": "https://www.newsis.com/view/NISX20261215_0003909672",
+    "published": "2026-12-16T00:00:00+09:00",
+    "press_id": "newsis",
+    "source_name": "뉴시스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCgOLQwRv1r2m9mhE1tfsn3Q"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:22+09:00",
+    "candidate_matches": {
+      "UCgOLQwRv1r2m9mhE1tfsn3Q": {
+        "kind": "channel_term",
+        "terms": [
+          "신의한수"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCgOLQwRv1r2m9mhE1tfsn3Q",
+        "kind": "channel",
+        "query": "신의한수"
+      },
+      {
+        "channel_id": "UCgOLQwRv1r2m9mhE1tfsn3Q",
+        "kind": "channel",
+        "query": "신의한수"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "b8d50d7b5648b4ac1a7d2e89",
+    "title": "[정우상 칼럼] 한총련 단죄한 검사, 30년 뒤 그들의 ‘법 기술자’로",
+    "summary": "그런데도 김어준 유튜브에 나가 후원 계좌를 공개했다. 한총련을 단죄하고 지존파를 엄벌하고 대구 지하철 방화를 수사한 검사 양부남을 기대하는 건 아니다. 민주당에서 어른 노릇을 할 분이 청소년기도 아닌데...",
+    "source_url": "https://www.chosun.com/opinion/column/2026/12/15/A3MHQTK4F5EBFEECA73HY7BJVQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+    "link": "https://www.chosun.com/opinion/column/2026/12/15/A3MHQTK4F5EBFEECA73HY7BJVQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+    "published": "2026-12-15T23:56:00+09:00",
+    "press_id": "chosun",
+    "source_name": "조선일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:38+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "35a3eea96e0ee78c84ab5612",
+    "title": "[포인트뉴스] '모두의 AI'라더니…최태원 이혼 검열 논란 外",
+    "summary": "▶ 이동형TV, 화질은 삼성·LG…중소바이미도 음질은 좋아 요즘 바퀴 달린 이동식 TV 찾는 분들 많습니다. 140만 원이 넘는 대기업 제품부터 30만 원대 저가형 상품까지, 브랜드에 따라 가격은 천차만별이었는데요. 과연 비싼...",
+    "source_url": "https://www.yonhapnewstv.co.kr/news/MYH20261215232343wHA",
+    "link": "http://www.yonhapnewstv.co.kr/news/MYH20261215232343wHA",
+    "published": "2026-12-15T23:24:00+09:00",
+    "press_id": "yonhapnewstv",
+    "source_name": "연합뉴스TV",
+    "channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "verified",
+    "collected_at": "2026-12-16T04:39:35+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "channel_term",
+        "terms": [
+          "이동형TV"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      },
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      }
+    ],
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-16T04:40:23+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-16T04:40:23+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCd4BxCKyMHG2J0X1SerTPaQ"
+      ],
+      "original_body_sha256": "0b82de9924d52dee718fbd896f3fe0453b9c15dd7f1797e99a20cae09bfa976a"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-16T04:40:23+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "0b82de9924d52dee718fbd896f3fe0453b9c15dd7f1797e99a20cae09bfa976a",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
+  },
+  {
+    "id": "c96e728d39db5a5236f17d1d",
+    "title": "민심 못 읽는 황당한 여당… 대학가 시국선언에 “경위 의심”",
+    "summary": "여권 스피커 김어준씨는 이날 자신의 유튜브에서 “탄핵에 찬성하는 학생들이 참 똑똑하다”며 “탄핵에 반대하는 쪽은 맨날 삼권분립, 법관 독립밖에 얘기를 안 한다. 그게 (머리에) 든 게 전부”라고 주장했다. 시국선언...",
+    "source_url": "https://www.kmib.co.kr/article/20261215502097",
+    "link": "https://www.kmib.co.kr/article/20261215502097",
+    "published": "2026-12-15T23:11:00+09:00",
+    "press_id": "kmib",
+    "source_name": "국민일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:38+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "05af10ec8f9c29a04d5ef1f9",
+    "title": "박상용 면직에 與 “조작검사 설 자리 없다”…野 “광란의 보복 정치”",
+    "summary": "김용민 민주당 의원실도 이날 사회관계망서비스(SNS)를 통해 “이제 대한민국에 정치검사·조작검사가 설 자리는 없다”며 “면직은 끝이 아니라 시작이다. 조작수사·조작기소의 진실을 끝까지 밝히고 그 책임을 반드시...",
+    "source_url": "https://www.edaily.co.kr/News/Read?newsId=04903606645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "link": "https://www.edaily.co.kr/News/Read?newsId=04903606645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "published": "2026-12-15T22:59:00+09:00",
+    "press_id": "edaily",
+    "source_name": "이데일리",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:40+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "6845d24290e70bca3752e5a5",
+    "title": "[사설] 대학가 시국선언을 ‘복붙’으로 폄훼하는 민주당",
+    "summary": "탄핵소추추진단장인 양부남 의원은 9일 김어준씨 유튜브에 출연해 탄핵 추진 과정을 설명한 뒤 “후원계좌가 한 번도 찬 적이 없다”고 운을 띄웠다. 곁에 있던 김씨가 “물 들어올 때 노를 저어야 한다”며 시청자들에게...",
+    "source_url": "https://www.segye.com/newsView/20261215515843?OutUrl=naver",
+    "link": "https://www.segye.com/newsView/20261215515843?OutUrl=naver",
+    "published": "2026-12-15T22:49:00+09:00",
+    "press_id": "segye",
+    "source_name": "세계일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:38+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      },
+      {
+        "channel_id": "UC8xHNXhilYE5P954901h_QA",
+        "kind": "channel",
+        "query": "촛불청년"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "5f1652e2b1cb1d36bc78bab7",
+    "title": "[포커스] 한준호 공식 업무 시작...탄핵 여론전 격화",
+    "summary": "그리고 김어준 씨는 2라운드의 시작일 수도 있다고 했습니다. 여기에서 끝나지 않을 거라는 얘기죠. [김상일] 오늘만 봐도 그런 조짐들이 있잖아요. 그래서 한준호 장관이 정말 잘해야 된다는 얘기를 제가 거듭 강조하는...",
+    "source_url": "https://www.ytn.co.kr/_ln/0101_202612152248374649",
+    "link": "https://www.ytn.co.kr/_ln/0101_202612152248374649",
+    "published": "2026-12-15T22:48:00+09:00",
+    "press_id": "ytn",
+    "source_name": "YTN",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:38+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      },
+      {
+        "channel_id": "UCSZ1P1wJZdulg8pYMO9uXhg",
+        "kind": "channel",
+        "query": "영상으로 보는 세상"
+      },
+      {
+        "channel_id": "UCuCECsh_wb-C4loI4xboWVw",
+        "kind": "channel",
+        "query": "젊은시각"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "79c9539939d6faea54fa330e",
+    "title": "박상용 검사 면직에 與 \"진상규명 출발점\" vs 野 \"명백한 정치보복\"",
+    "summary": "김용민 의원은 페이스북에 \"이제 대한민국에 정치검사·조작검사가 설 자리는 없다\"며 \"면직은 끝이 아니라 시작이다. 조작수사·조작기소의 진실을 끝까지 밝히고 책임을 반드시 묻겠다\"고 적었다. 김동아 의원은...",
+    "source_url": "https://www.fnnews.com/news/202612152218138534",
+    "link": "https://www.fnnews.com/news/202612152218138534",
+    "published": "2026-12-15T22:21:00+09:00",
+    "press_id": "fnnews",
+    "source_name": "파이낸셜뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:40+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "제목 변경",
+    "dup_of": "0bcbff0deda03bfe477dc6e6"
+  },
+  {
+    "id": "dd28c32c18b21cfeebe6bf07",
+    "title": "‘춘천 그냥드림’ 최상위 ‘S’ 등급…강원도 유일",
+    "summary": "전국에서 7곳이 받았고, 강원도에선 춘천이 유일합니다. 춘천시는 지난해 '그냥 드림' 시범 사업을 시작해 3천여 명에게 식료품을 지원했습니다. 특히, 차량을 이용한 이동형 그냥드림 사업이 좋은 평가를 받았습니다.",
+    "source_url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739761&ref=A",
+    "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739761&ref=A",
+    "published": "2026-12-15T22:03:00+09:00",
+    "press_id": "kbs",
+    "source_name": "KBS",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:35+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "재수집",
+    "dup_of": "dff2734471237fc16e34ab7c"
+  },
+  {
+    "id": "48c42ac3c7152de65de45b20",
+    "title": "[김종석의 왜]“제2의 조국 사태 될라” 與 속앓이?",
+    "summary": "[김어준 / 방송인] 생각보다 훨씬 더 빨리 임명됐잖아요. 당내에서도 우려가 없지 않잖아요. [박주민 / 더불어민주당 의원] 맞습니다. 우려가 있죠. 어젯밤에 상당히 존경하는 중진 의원님이 갑자기 밤에 전화를 하셨더라고....",
+    "source_url": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000564681",
+    "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000564681",
+    "published": "2026-12-15T22:00:00+09:00",
+    "press_id": "channela",
+    "source_name": "채널A",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:38+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "0bcbff0deda03bfe477dc6e6",
+    "title": "박상용 면직에 與 \"진상규명 출발점\"·국힘 \"정치보복\"(종합)",
+    "summary": "같은 당 김용민 의원도 페이스북에 \"이제 대한민국에 정치검사·조작검사가 설 자리는 없다\"며 \"면직은 끝이 아니라 시작이다. 조작수사·조작기소의 진실을 끝까지 밝히고, 그 책임을 반드시 묻겠다\"고 적었다. 반면...",
+    "source_url": "https://www.yna.co.kr/view/AKR20261215178051001?input=1195m",
+    "link": "https://www.yna.co.kr/view/AKR20261215178051001?input=1195m",
+    "published": "2026-12-15T22:00:00+09:00",
+    "press_id": "yna",
+    "source_name": "연합뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:40+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "26f2eb464fb514dc8f799073",
+    "title": "박지원 “한준호, 숨소리·이름 외에 다 거짓말 아니냐\"",
+    "summary": "박 의원은 이날 유튜브 방송 ‘매불쇼’에 출연해 “중진 의원으로서 제가 그래도 가장 강력하게 한 장관을 옹호·방어했다”며 이같이 밝혔다. 박 의원은 한 장관 임명 과정에서 민주당이나 청와대 내부의 문제 제기가...",
+    "source_url": "https://www.chosun.com/politics/politics_general/2026/12/15/KDKKNN4EQJFTZFHH4G2C37SFPQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+    "link": "https://www.chosun.com/politics/politics_general/2026/12/15/KDKKNN4EQJFTZFHH4G2C37SFPQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+    "published": "2026-12-15T21:55:00+09:00",
+    "press_id": "chosun",
+    "source_name": "조선일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:55+09:00",
+    "candidate_matches": {
+      "UCMYhq9OyGI5UEz_NTAoHY7A": {
+        "kind": "channel_term",
+        "terms": [
+          "매불쇼"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "매불쇼"
+      }
+    ],
+    "dup_type": "제목 변경",
+    "dup_of": "8253dfe6d4af6fce36460747"
+  },
+  {
+    "id": "5b87ed3acca5ede99945daf0",
+    "title": "박지원 “한준호, 이름 외엔 다 거짓말 아니냐지만…개과천선하길”",
+    "summary": "박지원 더불어민주당 의원 (사진=연합뉴스) 박 의원은 15일 유튜브 채널 ‘최욱의 매불쇼’에 출연해 “중진 의원으로서 제가 그래도 가장 강력하게 한준호 장관을 옹호했다. 방어했다”며 이같이 말했다. 그는 “한 장관이...",
+    "source_url": "https://www.edaily.co.kr/News/Read?newsId=04778966645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "link": "https://www.edaily.co.kr/News/Read?newsId=04778966645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "published": "2026-12-15T21:18:00+09:00",
+    "press_id": "edaily",
+    "source_name": "이데일리",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:55+09:00",
+    "candidate_matches": {
+      "UCMYhq9OyGI5UEz_NTAoHY7A": {
+        "kind": "channel_term",
+        "terms": [
+          "최욱의 매불쇼",
+          "매불쇼"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "매불쇼"
+      },
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "host",
+        "query": "최욱"
+      },
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "최욱의 매불쇼"
+      }
+    ],
+    "dup_type": "같은 사건"
+  },
+  {
+    "id": "da2ef61beac7998c1ee76461",
+    "title": "[정치더] 한준호 계산법",
+    "summary": "김어준씨도 오늘 \"청문회 이슈는 임명 이후엔 통상 사라지는데, 이번엔 2라운드가 시작될 수 있다\"고 했습니다. 공무원 노조도 \"깊은 유감과 우려를 표명한다\"고 했습니다. 야당은 자체 조사를 들어 한 장관 임명 반대 응답이...",
+    "source_url": "https://news.tvchosun.com/site/data/html_dir/2026/12/15/2026121590257.html",
+    "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/15/2026121590257.html",
+    "published": "2026-12-15T21:12:00+09:00",
+    "press_id": "tvchosun",
+    "source_name": "TV조선",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:38+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "ca3c916d5f7683ead73a3d93",
+    "title": "\"한준호 임명, 끝 아냐...지켜볼 것\" [앵커리포트]",
+    "summary": "주경야독(晝耕夜讀)] [김어준 / 방송인 (유튜브 '김어준의 겸손은힘들다 뉴스공장') : 다시 2라운드가 시작되지 않을까? 이게 '임명하면 끝난다'라고 생각하시면 안 될 것 같고 임명 후에 2라운드까지 갈 수 있다. 혹은...",
+    "source_url": "https://www.ytn.co.kr/_ln/0101_202612152042212704",
+    "link": "https://www.ytn.co.kr/_ln/0101_202612152042212704",
+    "published": "2026-12-15T20:42:00+09:00",
+    "press_id": "ytn",
+    "source_name": "YTN",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:25+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "channel_term",
+        "terms": [
+          "김어준의 겸손은힘들다 뉴스공장",
+          "겸손은힘들다 뉴스공장"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "겸손은힘들다 뉴스공장"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "김어준의 겸손은힘들다 뉴스공장"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "b17b9ed79d027f2f4b8ed391",
+    "title": "박지원, 한준호 장관 향해 “이름 외에는 다 거짓말?…개과천선해 신뢰...",
+    "summary": "5선 중진인 박 의원은 이날 유튜브 방송 ‘매불쇼’에 출연해 “가장 강력하게 한 장관을 옹호·방어했다”면서도 “숨소리하고 자기 이름 외에는 다 거짓말 아니냐, 이것을 어떻게 설명할 것이냐 하는 아쉬움을 갖고 발을...",
+    "source_url": "https://www.sedaily.com/article/20127140?ref=naver",
+    "link": "https://www.sedaily.com/article/20127140?ref=naver",
+    "published": "2026-12-15T20:27:00+09:00",
+    "press_id": "sedaily",
+    "source_name": "서울경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:55+09:00",
+    "candidate_matches": {
+      "UCMYhq9OyGI5UEz_NTAoHY7A": {
+        "kind": "channel_term",
+        "terms": [
+          "매불쇼"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "매불쇼"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "8253dfe6d4af6fce36460747",
+    "title": "박지원 \"한준호, 숨소리·이름 외엔 다 거짓말 아니냐…개과천선하길\"",
+    "summary": "박 의원은 이날 유튜브 방송 '매불쇼'에 출연해 \"중진 의원으로서 제가 그래도 가장 강력하게 한 장관을 옹호·방어했다\"며 이같이 밝혔다. 박 의원은 한 장관 임명 과정에서 민주당이나 청와대 내부의 문제 제기가 없었던 데...",
+    "source_url": "https://www.news1.kr/politics/assembly/6388025",
+    "link": "https://www.news1.kr/politics/assembly/6388025",
+    "published": "2026-12-15T19:52:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:55+09:00",
+    "candidate_matches": {
+      "UCMYhq9OyGI5UEz_NTAoHY7A": {
+        "kind": "channel_term",
+        "terms": [
+          "매불쇼"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "매불쇼"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "56d5f4de3e234915c4f2ea3c",
+    "title": "박지원 “직언한 사람 한 명도 없어…뼈저리게 반성”",
+    "summary": "박 의원은 이날 유튜브 채널 매불쇼에 출연해 이재명 대통령의 한 장관 임명 재가 후 민주당 의원 중 실명으로 우려를 드러낸 사람이 없다는 지적을 받고 이같이 답했다. 그는 “아침신문을 보고 가장 부끄럽게 생각하고...",
+    "source_url": "https://www.kmib.co.kr/article/20261215501979",
+    "link": "https://www.kmib.co.kr/article/20261215501979",
+    "published": "2026-12-15T19:43:00+09:00",
+    "press_id": "kmib",
+    "source_name": "국민일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:55+09:00",
+    "candidate_matches": {
+      "UCMYhq9OyGI5UEz_NTAoHY7A": {
+        "kind": "channel_term",
+        "terms": [
+          "매불쇼"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "매불쇼"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "dff2734471237fc16e34ab7c",
+    "title": "‘춘천 그냥드림’ 최상위 ‘S’등급…강원도 유일",
+    "summary": "전국에서 7곳이 받았고, 강원도에선 춘천이 유일합니다. 춘천시는 지난해 '그냥 드림' 시범 사업을 시작해 3천여 명에게 식료품을 지원했습니다. 특히, 차량을 이용한 이동형 그냥드림 사업이 좋은 평가를 받았습니다.",
+    "source_url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739447&ref=A",
+    "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739447&ref=A",
+    "published": "2026-12-15T19:16:00+09:00",
+    "press_id": "kbs",
+    "source_name": "KBS",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:35+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "32c08c21c41a14689533bc48",
+    "title": "친명도 “실망 넘어 절망”…잇단 지지 철회",
+    "summary": "[박주민 / 더불어민주당 의원 (유튜브 '겸손은 힘들다 김어준의 뉴스공장')] \"중진 의원님이 갑자기 밤에 전화를 하셨더라고요. 본인이 너무 답답하다고.\" 친명계 의원들 사이에선 \"제2의 조국 사태가 될 수 있다\"는 목소리도...",
+    "source_url": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000564642",
+    "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000564642",
+    "published": "2026-12-15T19:13:00+09:00",
+    "press_id": "channela",
+    "source_name": "채널A",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:25+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "겸손은힘들다 뉴스공장"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "김어준의 겸손은힘들다 뉴스공장"
+      },
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "매불쇼"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "3d0e16e042f48f41af24f26b",
+    "title": "이동형TV, 화질은 삼성·LG…중소바이미도 음질은 좋아",
+    "summary": "연합뉴스TV 김도헌입니다. [영상취재 이덕훈] [영상편집 고종필] [그래픽 남진희] #한국소비자원 #삼성전자 #LG전자 #스탠바이미 #이동형TV #유맥스 #더함 #와이드뷰 #무빙스타일",
+    "source_url": "https://www.yonhapnewstv.co.kr/news/MYH20261215185725XIZ",
+    "link": "http://www.yonhapnewstv.co.kr/news/MYH20261215185725XIZ",
+    "published": "2026-12-15T18:58:00+09:00",
+    "press_id": "yonhapnewstv",
+    "source_name": "연합뉴스TV",
+    "channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "verified",
+    "collected_at": "2026-12-16T04:39:35+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "channel_term",
+        "terms": [
+          "이동형TV"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      },
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      }
+    ],
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-16T04:40:27+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-16T04:40:27+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCd4BxCKyMHG2J0X1SerTPaQ"
+      ],
+      "original_body_sha256": "43eae213a089b8abc797f152a959fd2b8b5de37c4608752a3a128e35722580d8"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-16T04:40:27+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "43eae213a089b8abc797f152a959fd2b8b5de37c4608752a3a128e35722580d8",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
+  },
+  {
+    "id": "88f822660884c9f217f96bf6",
+    "title": "이건태 \"법률 대리인단 구성 중요, 간판급으로 헌법재판관 출신 1~2명 모...",
+    "summary": "■ 방송 : FM 94.5 (17:00~19:00) ■ 방송일 : 2026년 12월 15일 (화) ■ 진행 : 이동형 작가 ■ 대담 : ☎이건태... ◇ 이동형 : YTN 라디오 이동형의 뉴스 정면 승부> 3부 시작하겠습니다. 헌정사 초유의 대법원장 탄핵 심판 시계가...",
+    "source_url": "https://www.ytn.co.kr/_ln/0101_202612151857024940",
+    "link": "https://www.ytn.co.kr/_ln/0101_202612151857024940",
+    "published": "2026-12-15T18:57:00+09:00",
+    "press_id": "ytn",
+    "source_name": "YTN",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:35+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "8e0074682f9c2f21bc3c6c23",
+    "title": "연극 티켓 판매액 73% 급증...대극장 뮤지컬은 주춤",
+    "summary": "예술경영지원센터는 오늘 트윈트리타워 아고라에서 '2026년 공연예술 데이터포럼'을 열고 이 같은 내용의 티켓판매 동향을 발표했습니다. 1∼11월 연극 티켓 판매액은 전년 동기 대비 72.6% 늘어난 것으로 조사됐습니다....",
+    "source_url": "https://www.ytn.co.kr/_ln/0106_202612151848469456",
+    "link": "https://www.ytn.co.kr/_ln/0106_202612151848469456",
+    "published": "2026-12-15T18:48:00+09:00",
+    "press_id": "ytn",
+    "source_name": "YTN",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCavKamt3zRQ0hyoj9ClbnKw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:24+09:00",
+    "candidate_matches": {
+      "UCavKamt3zRQ0hyoj9ClbnKw": {
+        "kind": "channel_term",
+        "terms": [
+          "아고라"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCavKamt3zRQ0hyoj9ClbnKw",
+        "kind": "channel",
+        "query": "아고라"
+      },
+      {
+        "channel_id": "UCavKamt3zRQ0hyoj9ClbnKw",
+        "kind": "channel",
+        "query": "아고라"
+      }
+    ],
+    "dup_type": "통신사 전재",
+    "dup_of": "b66f771bb680a20dc6359574"
+  },
+  {
+    "id": "47277b919824d9cde37bd577",
+    "title": "'방공망 현대화' 美 IBCS, 주한미군에 최초 도입…방어 능력 높였다",
+    "summary": "이동형 통신 및 화력통제차량인 EOC에는 병사 2명이 상주하면서 일선의 레이더가 탐지한 비행체 정보를 차량에 탑재된 안테나를 활용해 취합하고, 분석 및 발사 기능을 모두 담당한다. EOC에 유선으로 연결하는...",
+    "source_url": "https://www.news1.kr/diplomacy/defense-diplomacy/6387961",
+    "link": "https://www.news1.kr/diplomacy/defense-diplomacy/6387961",
+    "published": "2026-12-15T18:25:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:35+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "bbc40fe2a7d4e30034da6843",
+    "title": "박지원 \"한준호는 다 거짓말?…논란 있지만 잘해주길 바랄 뿐\"",
+    "summary": "박 의원은 오늘(15일) 유튜브 '매불쇼'에 출연해 \"오늘 아침 신문을 보고 가장 부끄럽게 생각하고 당혹스러운 게 청와대건 민주당이건 직언한 사람이 하나도 없었다(는 것)\"이라며 \"과연 우리가 그 역할을 하고 있는가에...",
+    "source_url": "https://news.tvchosun.com/site/data/html_dir/2026/12/15/2026121590233.html",
+    "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/15/2026121590233.html",
+    "published": "2026-12-15T18:21:00+09:00",
+    "press_id": "tvchosun",
+    "source_name": "TV조선",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:55+09:00",
+    "candidate_matches": {
+      "UCMYhq9OyGI5UEz_NTAoHY7A": {
+        "kind": "channel_term",
+        "terms": [
+          "매불쇼"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "매불쇼"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "123aaebea1419a8dc6d14313",
+    "title": "[CAR 브리프] 르노코리아ㆍ한국타이어ㆍ팅크웨어ㆍ볼보ㆍ혼다ㆍ지커ㆍ...",
+    "summary": "연휴처럼 충전 수요가 몰릴 때는 배터리를 실은 이동형 충전 차량을 투입한다. ◆EVSIS, 480㎾ 초급속 충전기 미국 현지 검증 롯데이노베이트의 전기차 충전 자회사 이브이시스(EVSIS)가 480㎾ 초급속 충전기를 미국...",
+    "source_url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612151752264020456",
+    "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612151752264020456",
+    "published": "2026-12-15T18:20:00+09:00",
+    "press_id": "dnews",
+    "source_name": "대한경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:35+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "bf0ff13e2dbd3c7b0696decc",
+    "title": "김어준 \"저것보다 못하면 잘려야\"…3500만뷰 '이삭토스트 알바' 영상 폄...",
+    "summary": "방송인 김어준 씨가 이삭토스트 알바생 영상을 두고 \"저것보다 못하는 알바가 있나? 그럼 잘려야 되는 거 아닌가?\"라고 말해 논란이 일고 있습니다. 한 네티즌은 \"자기 경험을 잣대로 청년 노동을 깎아내렸다\"며 '공감 부족...",
+    "source_url": "https://www.nocutnews.co.kr/news/6622321?utm_source=naver&utm_medium=article&utm_campaign=20261215181615",
+    "link": "https://www.nocutnews.co.kr/news/6622321?utm_source=naver&utm_medium=article&utm_campaign=20261215181615",
+    "published": "2026-12-15T18:17:00+09:00",
+    "press_id": "nocutnews",
+    "source_name": "노컷뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:38+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      }
+    ],
+    "dup_type": "같은 사건"
+  },
+  {
+    "id": "1e744f916b7b3e0a6665477a",
+    "title": "CU가 대통령상 받은 이유…편의점은 왜 AI와 일자리에 투자하나",
+    "summary": "BGF리테일은 소매점이 부족한 지역에 이동형 편의점을 보내고 있다. 취약계층의 자립을 돕는 ‘새싹가게’, 고령층 일자리를 지원하는 ‘이음가게’, 장애인의 경제활동 참여를 돕는 ‘함께가게’도 운영한다. 이동...",
+    "source_url": "https://www.segye.com/newsView/20261215517474?OutUrl=naver",
+    "link": "https://www.segye.com/newsView/20261215517474?OutUrl=naver",
+    "published": "2026-12-15T17:49:00+09:00",
+    "press_id": "segye",
+    "source_name": "세계일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:35+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "b66f771bb680a20dc6359574",
+    "title": "연극 티켓 판매액 73% 급증…대극장 뮤지컬은 주춤",
+    "summary": "예술경영지원센터는 15일 오후 서울 종로구 트윈트리타워 아고라에서 '2026년 공연예술 데이터포럼'(KODaF)을 열고 공연예술통합전산망(KOPIS) 분석을 토대로 이러한 내용의 공연시장 티켓판매 동향을 발표했다. 올해 1...",
+    "source_url": "https://www.yna.co.kr/view/AKR20261215170500005?input=1195m",
+    "link": "https://www.yna.co.kr/view/AKR20261215170500005?input=1195m",
+    "published": "2026-12-15T17:46:00+09:00",
+    "press_id": "yna",
+    "source_name": "연합뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCavKamt3zRQ0hyoj9ClbnKw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:24+09:00",
+    "candidate_matches": {
+      "UCavKamt3zRQ0hyoj9ClbnKw": {
+        "kind": "channel_term",
+        "terms": [
+          "아고라"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCavKamt3zRQ0hyoj9ClbnKw",
+        "kind": "channel",
+        "query": "아고라"
+      },
+      {
+        "channel_id": "UCavKamt3zRQ0hyoj9ClbnKw",
+        "kind": "channel",
+        "query": "아고라"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "e3a956c8244b9835dff7bcf0",
+    "title": "조희대 탄핵심판, 대법원 안까지 들여다보나…대법관 증인 채택 변수",
+    "summary": "박 의원은 이날 유튜브 방송 '김어준의 겸손은 힘들다 뉴스공장'에서 \"사실 법조계만큼 인적 네트워크가 강하게 작용하는 데가 없다\"며 대리인 섭외의 어려움을 언급했다. 서 위원장은 \"대리인단 구성은 제가 잘 하고 있다...",
+    "source_url": "https://www.ajunews.com/view/20261215170718173",
+    "link": "https://www.ajunews.com/view/20261215170718173",
+    "published": "2026-12-15T17:42:00+09:00",
+    "press_id": "ajunews",
+    "source_name": "아주경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:25+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "channel_term",
+        "terms": [
+          "김어준의 겸손은힘들다 뉴스공장",
+          "겸손은힘들다 뉴스공장"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "겸손은힘들다 뉴스공장"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "김어준의 겸손은힘들다 뉴스공장"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "3782e0e4f97f61e5bfb8fefd",
+    "title": "남 일 같지 않은 ‘남의 일’… 퇴근 후에도 노동에 빠지다",
+    "summary": "방송인 김어준씨는 전날 자신의 유튜브 채널에서 해당 토스트 전문점 아르바이트생을 두고 “저것보다 못하는 알바가 있나”라며 “노동에 익숙하지 않은 세대라서 그런가 싶다”고 했다. 이후 소셜미디어(SNS)에서는...",
+    "source_url": "https://www.seoul.co.kr/news/society/2026/12/15/20261215500210?wlog_tag3=naver",
+    "link": "https://www.seoul.co.kr/news/society/2026/12/15/20261215500210?wlog_tag3=naver",
+    "published": "2026-12-15T17:40:00+09:00",
+    "press_id": "seoul",
+    "source_name": "서울신문",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:38+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "c934c099c0f410b7600ff295",
+    "title": "'굿즈 공장' 김어준, 마포 145억 사옥 터 전액 현금으로 매입",
+    "summary": "방송인 김어준 씨가 대표로 있는 딴지그룹이 서울 마포구에 145억원 규모 신사옥 부지를 매입했다. 3년 전 충정로 사옥을 매입할 당시 70억원가량을 금융권에서 빌린 것과 달리 이번에는 전액 현금으로 매입한 것으로...",
+    "source_url": "https://www.hankyung.com/article/2026121519011",
+    "link": "https://www.hankyung.com/article/2026121519011",
+    "published": "2026-12-15T17:37:00+09:00",
+    "press_id": "hankyung",
+    "source_name": "한국경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:38+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "8562cae5a21e07dd4ee09d06",
+    "title": "한준호 첫 국무회의서 “영광”…친명 의원 “대통령 뜻 이해 못해”",
+    "summary": "친여 성향 방송인 김어준 씨는 유튜브 방송에서 “국무위원 청문회 이슈는 임명과 동시에 사라지는 게 통상이지만 이번에는 2라운드가 시작될 수도 있다”고 내다봤다. 그러면서 “지지층이 원망하더라도 ‘반명’ 딱지를...",
+    "source_url": "https://www.sedaily.com/article/20127042?ref=naver",
+    "link": "https://www.sedaily.com/article/20127042?ref=naver",
+    "published": "2026-12-15T17:37:00+09:00",
+    "press_id": "sedaily",
+    "source_name": "서울경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:38+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "4b43ec26003a3405deda78ac",
+    "title": "공급 충격에 수요 압력까지…물가안정 '험로'",
+    "summary": "송병호 한은 조사국 물가동향팀장은 백브리핑에서 \"원가가 뛰었지만 일정 수준의 구매력이 뒷받침되면서 기업들이 원가 상승분을 가격에 반영할 수 있었던 것으로 평가된다\"며 \"판매가 좋다고 할 수는 없더라도 설정한...",
+    "source_url": "https://www.newstomato.com/ReadNews.aspx?no=1324297&inflow=N",
+    "link": "http://www.newstomato.com/ReadNews.aspx?no=1324297&inflow=N",
+    "published": "2026-12-15T17:36:00+09:00",
+    "press_id": "newstomato",
+    "source_name": "뉴스토마토",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:02+09:00",
+    "candidate_matches": {
+      "UCjwnrb7cwSnTBmIxK9EpLyQ": {
+        "kind": "channel_term",
+        "terms": [
+          "백브리핑"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      },
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "b19d7546dff43007410684d2",
+    "title": "\"진보가 노동자 비하?\"…김어준 '토스트 알바 발언' 뭇매",
+    "summary": "김씨는 지난 14일 유튜브 채널 '김어준의 겸손은 힘들다 뉴스공장'에서 이삭토스트 아르바이트생의 유튜브 채널 '이순채'가 인기를 얻는 이유를 출연자들과 이야기했다. 함께 출연한 구정우 성균관대 사회학과 교수는 작은...",
+    "source_url": "https://www.hankyung.com/article/2026121518777",
+    "link": "https://www.hankyung.com/article/2026121518777",
+    "published": "2026-12-15T17:34:00+09:00",
+    "press_id": "hankyung",
+    "source_name": "한국경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:25+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "channel_term",
+        "terms": [
+          "김어준의 겸손은힘들다 뉴스공장",
+          "겸손은힘들다 뉴스공장"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "겸손은힘들다 뉴스공장"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "김어준의 겸손은힘들다 뉴스공장"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "9ad0de64099444dd64a82499",
+    "title": "‘대북송금 수사’ 박상용 검사 면직…“역사 믿고 끝까지 싸울 것“",
+    "summary": "정 원내대표는 이날 현안 관련 백브리핑에서 “보복의 광기가 온 나라를 뒤덮고 있다. 법무부는 이 대통령을 수사·기소한 괘씸죄로 박 검사를 면직했다”며 이같이 말했다. 그는 “이러한 보복을 가하고도 국민들이...",
+    "source_url": "https://www.donga.com/news/Society/article/all/20261215/135205904/2",
+    "link": "https://www.donga.com/news/Society/article/all/20261215/135205904/2",
+    "published": "2026-12-15T17:29:00+09:00",
+    "press_id": "donga",
+    "source_name": "동아일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:02+09:00",
+    "candidate_matches": {
+      "UCjwnrb7cwSnTBmIxK9EpLyQ": {
+        "kind": "channel_term",
+        "terms": [
+          "백브리핑"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      },
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "c04e19911dda0f078aa91422",
+    "title": "“시국선언문 복붙·경위 의심” 민심 동떨어진 민주당, 황당한 국민",
+    "summary": "여권 스피커 김어준씨는 이날 자신의 유튜브에서 “탄핵에 찬성하는 학생들이 참 똑똑하다”며 “탄핵에 반대하는 쪽은 맨날 삼권분립, 법관 독립밖에 얘기를 안 한다. 그게 (머리에) 든 게 전부”라고 주장했다. 시국선언...",
+    "source_url": "https://www.kmib.co.kr/article/20261215501552",
+    "link": "https://www.kmib.co.kr/article/20261215501552",
+    "published": "2026-12-15T17:28:00+09:00",
+    "press_id": "kmib",
+    "source_name": "국민일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:38+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "3aa574757374140b46fe028c",
+    "title": "[자막뉴스] 김어준 \"토스트 알바생이 뭐가 대단하냐\"…'청년 노동' 폄훼...",
+    "summary": "김 씨는 어제(14일) 자신의 유튜브 방송 '김어준의 겸손은 힘들다 뉴스공장'에서 최근 크게 회자가 된 이삭토스트 아르바이트생 영상을 언급했습니다. 이 영상엔 아르바이트생의 1인칭 시점에서 밀려드는 주문 속...",
+    "source_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894209&plink=ORI&cooper=NAVER",
+    "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894209&plink=ORI&cooper=NAVER",
+    "published": "2026-12-15T17:12:00+09:00",
+    "press_id": "sbs",
+    "source_name": "SBS",
+    "channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "verified",
+    "collected_at": "2026-12-16T04:38:25+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "channel_term",
+        "terms": [
+          "김어준의 겸손은힘들다 뉴스공장",
+          "겸손은힘들다 뉴스공장"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "겸손은힘들다 뉴스공장"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "김어준의 겸손은힘들다 뉴스공장"
+      }
+    ],
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-16T04:40:24+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-16T04:40:24+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCAAvO0ehWox1bbym3rXKBZw"
+      ],
+      "original_body_sha256": "5e1606ceb8eb284c499b04c042e912151e3be0e8925dfa9f47b6f6626bcdb7e3"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-16T04:40:24+09:00",
+    "review_method": "jsonld_article_body",
+    "original_body_sha256": "5e1606ceb8eb284c499b04c042e912151e3be0e8925dfa9f47b6f6626bcdb7e3",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
+  },
+  {
+    "id": "e0b6f009ce51679bcffb5d38",
+    "title": "박지원 \"직언 없다는 비판 부끄러워‥한준호 잘 해줘야\"",
+    "summary": "박 의원은 오늘 유튜브 '매불쇼'에 출연해 \"오늘 아침 신문을 보고 가장 부끄럽게 생각하고 당혹스러운 것이, 청와대고 당이고 직언하는 사람이 하나도 없었다는 것\"이라며 \"과연 우리가 그 역할을 하고 있느냐\"고...",
+    "source_url": "https://imnews.imbc.com/news/2026/politics/article/10000762_36911.html",
+    "link": "https://imnews.imbc.com/news/2026/politics/article/10000762_36911.html",
+    "published": "2026-12-15T17:08:00+09:00",
+    "press_id": "mbc",
+    "source_name": "MBC",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:55+09:00",
+    "candidate_matches": {
+      "UCMYhq9OyGI5UEz_NTAoHY7A": {
+        "kind": "channel_term",
+        "terms": [
+          "매불쇼"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "매불쇼"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "b1d7c8d31de553ede938a514",
+    "title": "한준호 첫 일성...\"하루하루 실적으로 국민께 보답\" [정치 ON]",
+    "summary": "임명 후에 2라운드, 3라운드까 펼쳐질 수 있다고 김어준 씨가 해석했는데 우선 원광보건대학교 학생들과... 김어준 씨는 2라운드, 3라운드가 예고돼 있다고 했거든요. 앞으로 어떻게 예상하십니까? [김형주] 실제로 2라운드...",
+    "source_url": "https://www.ytn.co.kr/_ln/0101_202612151653412927",
+    "link": "https://www.ytn.co.kr/_ln/0101_202612151653412927",
+    "published": "2026-12-15T16:53:00+09:00",
+    "press_id": "ytn",
+    "source_name": "YTN",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:38+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      },
+      {
+        "channel_id": "UCSZ1P1wJZdulg8pYMO9uXhg",
+        "kind": "channel",
+        "query": "영상으로 보는 세상"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "45e4a5214bea85ebdd6ba81d",
+    "title": "이동형 TV 비교해보니…화질은 삼성·LG, 배터리는 와이드뷰",
+    "summary": "한국소비자원, 시중 이동형 TV 5개 제품 품질·안전성 비교 영상 품질 삼성·LG 우수…음향은 더함·와이드뷰 뛰어나 배터리 사용 시간 최대 2.3배 격차…가격·성능 종합 고려해야 이동형 TV 제품별 가격이 약 40만원에서...",
+    "source_url": "https://www.segye.com/newsView/20261215515907?OutUrl=naver",
+    "link": "https://www.segye.com/newsView/20261215515907?OutUrl=naver",
+    "published": "2026-12-15T16:51:00+09:00",
+    "press_id": "segye",
+    "source_name": "세계일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:35+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "channel_term",
+        "terms": [
+          "이동형TV"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      },
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      }
+    ],
+    "dup_type": "같은 사건"
+  },
+  {
+    "id": "46e7d43138e5eaf3d54b7652",
+    "title": "이삭토스트 ‘이순채’ 영상 조회수 2400만회 넘어... 조회수 신기록",
+    "summary": "한편, 방송인 김어준씨는 지난 14일 유튜브 방송 ‘김어준의 겸손은힘들다 뉴스공장’에서 ‘이순채’ 영상을 언급하며 “저 정도도 못 하는 알바가 있나. 그럼 잘라야 되는 거 아닌가”라고 말했다. 또 “저 정도...",
+    "source_url": "https://www.chosun.com/national/national_general/2026/12/15/D33GRG2ZBFGTHDWS3FQ2Q4KOOE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+    "link": "https://www.chosun.com/national/national_general/2026/12/15/D33GRG2ZBFGTHDWS3FQ2Q4KOOE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+    "published": "2026-12-15T16:46:00+09:00",
+    "press_id": "chosun",
+    "source_name": "조선일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:25+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "channel_term",
+        "terms": [
+          "김어준의 겸손은힘들다 뉴스공장",
+          "겸손은힘들다 뉴스공장"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "겸손은힘들다 뉴스공장"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "김어준의 겸손은힘들다 뉴스공장"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "640f04b713fc5bef25902bb1",
+    "title": "실종자 건물 몇 층에 있는지까지 찾는다…긴급구조 위치추적 개선 논의",
+    "summary": "조영수 한국전자통신연구원(ETRI) AI항법통신연구실장은 기압과 지형의 높이 정보를 활용해 수직 위치를 파악하는 기술과 이동형 와이파이(Wi-Fi)를 활용한 정밀탐색 기술의 개발 성과를 소개했다. 통신사와 휴대전화...",
+    "source_url": "https://www.news1.kr/politics/assembly/6387791",
+    "link": "https://www.news1.kr/politics/assembly/6387791",
+    "published": "2026-12-15T16:45:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:35+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "88c8a68ee23d4e6ad257fd2d",
+    "title": "소비자원 \"이동형TV 5종 안전성 전 품목 적합\"",
+    "summary": "한국소비자원은 주요 제조사 이동형TV 5개 제품 품질과 안전성 시험평가 결과를 15일 발표했다. 감전·누전 등 안전성과 법정표시사항은 전 제품이 기준에 적합했다. 영상·음향 품질은 제품별로 '상대적 우수...",
+    "source_url": "https://zdnet.co.kr/view/?no=20261215162039",
+    "link": "https://zdnet.co.kr/view/?no=20261215162039",
+    "published": "2026-12-15T16:32:00+09:00",
+    "press_id": "zdnet",
+    "source_name": "ZD넷코리아",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:35+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "channel_term",
+        "terms": [
+          "이동형TV"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      },
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "1cfcb6ecdd3b424e5faeddd8",
+    "title": "채비, 인도네시아 고속도로 53개 휴게소 충전망 '통합 관제' 맡는다",
+    "summary": "채비는 국내에서도 한국도로공사의 고속도로 휴게소 충전소 구축 사업을 통해 전국 24개 휴게소에 급속충전기 117기를 설치·운영하고 있으며 기후에너지환경부 위탁사업으로 이동형 충전 차량 38대를 운용한 경험을...",
+    "source_url": "https://www.mt.co.kr/future/2026/12/15/2026121513115021131",
+    "link": "https://www.mt.co.kr/future/2026/12/15/2026121513115021131",
+    "published": "2026-12-15T16:30:00+09:00",
+    "press_id": "mt",
+    "source_name": "머니투데이",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:35+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "d4b0e324405f8f9b286d0d74",
+    "title": "박홍근 \"미래기금, 금방 사라질 돈 아냐\"…좋으면 100조~200조 적립 전망...",
+    "summary": "박 장관은 이날 유튜브 방송 '매불쇼'에 출연해 \"가장 좋은 경우와 나쁜 경우를 내부적으로 시뮬레이션해 본다\"며 좋은 경우에는 \"향후 이 기금에 최소 100조원에서 많게는 200조원이 꾸준히 계속 적립된다\"고 말했다. 이어...",
+    "source_url": "https://www.newsis.com/view/NISX20261215_0003910043",
+    "link": "https://www.newsis.com/view/NISX20261215_0003910043",
+    "published": "2026-12-15T16:20:00+09:00",
+    "press_id": "newsis",
+    "source_name": "뉴시스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:55+09:00",
+    "candidate_matches": {
+      "UCMYhq9OyGI5UEz_NTAoHY7A": {
+        "kind": "channel_term",
+        "terms": [
+          "매불쇼"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "매불쇼"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "b5b79dddb49ec46df00db53c",
+    "title": "\"한준호 흉흉한 소문…가족에 씻을 수 없는 상처 줄 수도\" 김재원, 자진...",
+    "summary": "같은 날 YTN 라디오 '이동형의 뉴스 정면 승부'에서는 '한 장관의 유흥업소 동영상이 존재한다고 이야기한 것이냐'는 진행자의 질문에 \"유튜버(시사타파)가 주장하는 내용을 그대로 읽어줬다\"고 답했다. 그러면서 \"직접...",
+    "source_url": "https://www.fnnews.com/news/202612151510556267",
+    "link": "https://www.fnnews.com/news/202612151510556267",
+    "published": "2026-12-15T16:20:00+09:00",
+    "press_id": "fnnews",
+    "source_name": "파이낸셜뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:35+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "7da451fc69fc997a9203341a",
+    "title": "한준호 장관, 임명 전날 원광보건대 찾아 \"송구\" [앵커리포트]",
+    "summary": "주경야독(晝耕夜讀)] [김 어 준 / 방송인 (유튜브 '김어준의 겸손은힘들다 뉴스공장') : 다시 2라운드가 시작되지 않을까? 이게 임명하면 끝난다 라고 생각하시면 안 될 것 같고 임명 후에 2라운드까지 갈 수 있다. 혹은...",
+    "source_url": "https://www.ytn.co.kr/_ln/0101_202612151616159502",
+    "link": "https://www.ytn.co.kr/_ln/0101_202612151616159502",
+    "published": "2026-12-15T16:16:00+09:00",
+    "press_id": "ytn",
+    "source_name": "YTN",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:25+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "channel_term",
+        "terms": [
+          "김어준의 겸손은힘들다 뉴스공장",
+          "겸손은힘들다 뉴스공장"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "겸손은힘들다 뉴스공장"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "김어준의 겸손은힘들다 뉴스공장"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "0f7ab62c259538ca398e1833",
+    "title": "위험 감지하면 로봇 출동…인텔리빅스, 피지컬 AI 실증",
+    "summary": "로봇과 이동형 카메라가 촬영한 영상은 AI 네트워크를 거쳐 분석 서버로 전송된다. 인텔리빅스 AI는... 이동형 카메라에서 이상 징후가 발견되면 영상 속 위치를 실제 지도 좌표로 변환해 순찰로봇을 출동시키는 기능도...",
+    "source_url": "https://zdnet.co.kr/view/?no=20261215155346",
+    "link": "https://zdnet.co.kr/view/?no=20261215155346",
+    "published": "2026-12-15T15:56:00+09:00",
+    "press_id": "zdnet",
+    "source_name": "ZD넷코리아",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:35+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "f1459fd1fa7a849d162801b5",
+    "title": "조회수 3500만 이삭토스트 알바생 깎아내린 김어준",
+    "summary": "김 씨는 14일 유튜브 채널 ‘김어준의 겸손은 힘들다 뉴스공장’의 ‘트렌드를 읽어주마’ 코너에서 최근 인기를 끈 유튜브 채널 ‘이순채’의 영상을 언급했다. 해당 영상에는 이삭토스트 매장에서 4년째 일하는...",
+    "source_url": "https://www.mk.co.kr/article/12234708",
+    "link": "https://www.mk.co.kr/article/12234708",
+    "published": "2026-12-15T15:54:00+09:00",
+    "press_id": "mk",
+    "source_name": "매일경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:25+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "channel_term",
+        "terms": [
+          "김어준의 겸손은힘들다 뉴스공장",
+          "겸손은힘들다 뉴스공장"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "겸손은힘들다 뉴스공장"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "김어준의 겸손은힘들다 뉴스공장"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "7251afd7fa435e417c5d8902",
+    "title": "[똑똑한유통] KT알파 쇼핑, NS홈쇼핑, GS샵, CJ온스타일, 세븐일레븐, BG...",
+    "summary": "이동형 편의점을 통한 지역 주민 지원과 취약계층·시니어·장애인의 자립을 돕는 '새싹가게', '이음가게', '함께가게' 등을 운영 중이다. 물류센터 잔여 재고 기부 사업을 통해서는 발달장애인 고용 인원이 3년 새 2.3배...",
+    "source_url": "https://www.ekn.kr/web/view.php?key=20261215029043541",
+    "link": "https://www.ekn.kr/web/view.php?key=20261215029043541",
+    "published": "2026-12-15T15:48:00+09:00",
+    "press_id": "ekn",
+    "source_name": "에너지경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:35+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "d2fa080ac1aa7d02efcc8421",
+    "title": "[부산소식]동남권원자력의학원, 간호·간병평가 S등급 등",
+    "summary": "이번 활동에는 김용민 부산변호사회 회장과 이덕욱 봉사단 단장 등 40여 명이 참여해 연탄 1600장을 배달했다. 또 부산변호사회와 봉사단은 부산연탄은행에 각각 1000만원씩 총 2000만원을 후원했다. 2012년부터...",
+    "source_url": "https://www.newsis.com/view/NISX20261215_0003909929",
+    "link": "https://www.newsis.com/view/NISX20261215_0003909929",
+    "published": "2026-12-15T15:35:00+09:00",
+    "press_id": "newsis",
+    "source_name": "뉴시스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:40+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "420a8ef18aab997bbf5c8a04",
+    "title": "이동형TV 5종 비교해보니…가격 3.7배, 배터리 사용시간 2.3배 차이",
+    "summary": "시중에 판매되는 이동형TV의 가격이 최대 3.7배 차이 나는 것으로 조사됐다. 삼성전자와 LG전자 제품은... 한국소비자원은 15일 공정거래위원회에서 이동형TV 5개 제품의 품질·안전성 시험평가 결과를 공개했다. 평가...",
+    "source_url": "https://www.etnews.com/20261215000325",
+    "link": "https://www.etnews.com/20261215000325",
+    "published": "2026-12-15T15:33:00+09:00",
+    "press_id": "etnews",
+    "source_name": "전자신문",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:35+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "channel_term",
+        "terms": [
+          "이동형TV"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      },
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      }
+    ],
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-16T04:40:30+09:00",
+      "state": "not_verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-16T04:40:30+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "unavailable"
+    }
+  },
+  {
+    "id": "e0664807437c9b14445fe08c",
+    "title": "BGF리테일, 기업혁신대상 '대통령상' 수상",
+    "summary": "소매점이 없는 지역에 이동형 편의점을 보내 회당 최대 50명이 생필품을 구매할 수 있도록 지원했다. 또한 취약계층의 경제적 자립을 지원하는 편의점 기반 창업 모델인 '새싹가게', 시니어의 경험과 역량을 바탕으로...",
+    "source_url": "https://www.mt.co.kr/living/2026/12/15/2026121515092080236",
+    "link": "https://www.mt.co.kr/living/2026/12/15/2026121515092080236",
+    "published": "2026-12-15T15:20:00+09:00",
+    "press_id": "mt",
+    "source_name": "머니투데이",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:35+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "제목 변경",
+    "dup_of": "e8ab48c5d55480f44f485401"
+  },
+  {
+    "id": "3f12e66675f60690ef994ff3",
+    "title": "[KBS 열린토론] 이승훈 “행안부 장관을 통해 대통령 재판을 관리? 불가...",
+    "summary": "저는 그 뒤에 나온 한준호 후보자의 메시지보다는, 당내에서 정청래, 김용민 이분들이 청해부대와 관련해서 사실 엉뚱한 이야기들을 하고 있는데, 이분들에 대한 수사의 칼날이 들어올 수 있을 것이라고 생각합니다....",
+    "source_url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739260&ref=A",
+    "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8739260&ref=A",
+    "published": "2026-12-15T15:14:00+09:00",
+    "press_id": "kbs",
+    "source_name": "KBS",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:40+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "a6802399f6cde89949b57e64",
+    "title": "\"실종 골든타임 지킨다\"…권영진, 위치측위·제도 개선 토론회",
+    "summary": "조영수 한국전자통신연구원(ETRI) AI항법통신연구실장은 △3차원 복합측위 △기압·수치표고모델(DEM) 기반 수직측위 △이동형 Wi-Fi 정밀탐색 기술 △공공 인프라 연계 방안을 설명했다. 토론에서는 현장 적용성과 제도...",
+    "source_url": "https://www.nocutnews.co.kr/news/6622047?utm_source=naver&utm_medium=article&utm_campaign=20261215151114",
+    "link": "https://www.nocutnews.co.kr/news/6622047?utm_source=naver&utm_medium=article&utm_campaign=20261215151114",
+    "published": "2026-12-15T15:12:00+09:00",
+    "press_id": "nocutnews",
+    "source_name": "노컷뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:35+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "cf0a895b05d22920c5067d43",
+    "title": "어려운 이웃 생필품 나누고 주유 불편 덜고… 천안시, 생활밀착 복지행...",
+    "summary": "시는 앞으로 이동형 서비스와 야간 운영을 추진해 이용 접근성을 높이고 읍면동 복지상담 및 민간자원 연계를 강화할 계획이다. 희망주유소는 차량 승하차나 주유기 조작이 어려운 장애인 운전자를 돕는 사업이다. 시는...",
+    "source_url": "https://www.segye.com/newsView/20261215512547?OutUrl=naver",
+    "link": "https://www.segye.com/newsView/20261215512547?OutUrl=naver",
+    "published": "2026-12-15T15:07:00+09:00",
+    "press_id": "segye",
+    "source_name": "세계일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:35+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "869550a0a6221d404b72a2f5",
+    "title": "부산 돌려차기 피해자도 시국선언…\"조희대 탄핵, 국민 위한 건가\"",
+    "summary": "지난 8월 김용민 더불어민주당 의원이 형사소송법 개정안을 노무현 전 대통령 영전에 올렸다는 내용의 게시물을 SNS에 올리자 김씨는 “지옥에나 가세요”라는 댓글을 남기기도 했다.",
+    "source_url": "https://www.hankyung.com/article/202612151152H",
+    "link": "https://www.hankyung.com/article/202612151152H",
+    "published": "2026-12-15T14:37:00+09:00",
+    "press_id": "hankyung",
+    "source_name": "한국경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:40+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "e241e475135a79850919326b",
+    "title": "[패트롤] 장성군-영광군-신안군",
+    "summary": "섬 지역의 지리적 여건을 고려한 이동형 먹거리 지원과 복지상담이 성과로 이어졌다. 보건복지부와 행정안전부가 지난 8일 발표한 우수 지방정부 선정 결과에 따르면 전국 100개 지방자치단체가 사업 운영과 위기가구...",
+    "source_url": "https://www.ekn.kr/web/view.php?key=20261215026123355",
+    "link": "https://www.ekn.kr/web/view.php?key=20261215026123355",
+    "published": "2026-12-15T14:30:00+09:00",
+    "press_id": "ekn",
+    "source_name": "에너지경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:35+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "d24dd5d173940a5c81826e0b",
+    "title": "이동형 TV 가격 최대 3.7배 차이⋯ 영상·음향 품질도 제각각",
+    "summary": "이동형 TV의 가격과 주요 성능이 제품별로 차이를 보이는 것으로 나타났다. 영상 품질은 삼성전자와 LG전자 제품이, 음향 품질은 더함과 와이드뷰 제품이 상대적으로 우수했다. 한국소비자원은 시중에 판매되는 이동형...",
+    "source_url": "https://www.viva100.com/article/20261215500861",
+    "link": "https://www.viva100.com/article/20261215500861",
+    "published": "2026-12-15T14:28:00+09:00",
+    "press_id": "viva100",
+    "source_name": "브릿지경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:35+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "channel_term",
+        "terms": [
+          "이동형TV"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      },
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      }
+    ],
+    "dup_type": "같은 사건"
+  },
+  {
+    "id": "3c67bbf9335dd9b921508031",
+    "title": "BGF리테일, 기업혁신대상 대통령상 수상…AI 유통혁신·ESG 경영 인정",
+    "summary": "소매점이 없는 지역에는 이동형 편의점을 보낸다. '새싹가게' '이음가게' '함께가게'를 통해서는 취약계층과 시니어, 장애인의 자립과 일자리를 지원한다. 이동 약자를 위해 전국 점포 외부에 '도움벨 QR'을 도입했다....",
+    "source_url": "https://www.etnews.com/20261215000260",
+    "link": "https://www.etnews.com/20261215000260",
+    "published": "2026-12-15T14:19:00+09:00",
+    "press_id": "etnews",
+    "source_name": "전자신문",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:35+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "같은 사건"
+  },
+  {
+    "id": "abe8b9a3f7cc1ed7214b8015",
+    "title": "한은 \"물가 정점 낮아도 고물가 장기화…수요압력 선제 대응 필요\"",
+    "summary": "송병호 한국은행 조사국 물가동향팀장은 전날 백브리핑에서 \"원가가 뛰었지만 일정 수준의 구매력이 뒷받침되면서 기업들이 원가 상승분을 가격에 반영할 수 있었던 것으로 평가된다\"고 설명했다. 수요 여건이 양호한...",
+    "source_url": "https://www.newspim.com/news/view/20261214000466",
+    "link": "https://www.newspim.com/news/view/20261214000466",
+    "published": "2026-12-15T14:00:00+09:00",
+    "press_id": "newspim",
+    "source_name": "뉴스핌",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:02+09:00",
+    "candidate_matches": {
+      "UCjwnrb7cwSnTBmIxK9EpLyQ": {
+        "kind": "channel_term",
+        "terms": [
+          "백브리핑"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      },
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "b69741a36cdd82372c024663",
+    "title": "김재원 \"한준호 흉흉한 소문, 그만 들어가라\"…한 \"허위사실 책임 묻겠...",
+    "summary": "지난 14일 YTN 라디오 '이동형의 뉴스정면승부'에 출연한 김 최고위원은 한 장관을 둘러싼 소문이 드러날 경우 가족들에게 \"씻을 수 없는 그런 상처를 줄 가능성도 있다\"며 \"그만 들어가라. 그만해라\"고 말했다. 같은 날 CBS...",
+    "source_url": "https://www.newsis.com/view/NISX20261215_0003909398",
+    "link": "https://www.newsis.com/view/NISX20261215_0003909398",
+    "published": "2026-12-15T14:00:00+09:00",
+    "press_id": "newsis",
+    "source_name": "뉴시스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:35+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "c0f7d55b5e72532381685663",
+    "title": "\"이동형TV 뭐 살까\"…화질은 삼성·LG, 가성비는 와이드뷰",
+    "summary": "개인화하면서 이동형TV에 대한 관심이 높아지고 있다. 다만 제품별로 가격은 물론 화질과 음향, 배터리... 한국소비자원은 시중에 판매되는 이동형TV 5개 제품의 품질과 안전성 등을 시험평가한 결과 이같이 나타났다고...",
+    "source_url": "https://www.newsis.com/view/NISX20261215_0003909596",
+    "link": "https://www.newsis.com/view/NISX20261215_0003909596",
+    "published": "2026-12-15T13:59:00+09:00",
+    "press_id": "newsis",
+    "source_name": "뉴시스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:35+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "channel_term",
+        "terms": [
+          "이동형TV"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      },
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      }
+    ],
+    "dup_type": "같은 사건"
+  },
+  {
+    "id": "ba718d51cffeda99bf0be0ab",
+    "title": "첫 기일 잡은 헌재, 대리인 선임한 曺…국회 대리인단은 '감감'",
+    "summary": "실제로 탄핵소추단 간사인 박주민 의원은 이날 유튜브 방송 '김어준의 겸손은 힘들다 뉴스공장'에 출연해 대리인을 구하는 데 어려움이 있다고 토로했다. 박 의원은 \"사실 법조계만큼 인적 네트워크가 강하게 작용하는...",
+    "source_url": "https://www.news1.kr/society/court-prosecution/6387290",
+    "link": "https://www.news1.kr/society/court-prosecution/6387290",
+    "published": "2026-12-15T13:56:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:25+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "channel_term",
+        "terms": [
+          "김어준의 겸손은힘들다 뉴스공장",
+          "겸손은힘들다 뉴스공장"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "겸손은힘들다 뉴스공장"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "김어준의 겸손은힘들다 뉴스공장"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "5b6b4866e2a5cd75bd224b23",
+    "title": "광주 우치동물원, 전국 동물복지 평가 1위…장관상 수상",
+    "summary": "올해 총 34회에 걸쳐 187마리의 동물에게 진료를 지원했으며, 이동형 초음파와 엑스레이 등 전문 의료장비를 활용한 현장 진료도 진행했다. 도마뱀 장폐색 수술과 조류 범블풋 수술 등 전문적인 내원 진료를 통해 지역...",
+    "source_url": "https://www.econovill.com/news/articleView.html?idxno=760892",
+    "link": "https://www.econovill.com/news/articleView.html?idxno=760892",
+    "published": "2026-12-15T13:36:00+09:00",
+    "press_id": "econovill",
+    "source_name": "이코노믹리뷰",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:35+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "b6560b0446852481589464b7",
+    "title": "엄홍길휴먼재단, 네팔 대학병원에 소아용 초음파 진단기 기증",
+    "summary": "이 장비는 삼성메디슨의 이동형 초음파 진단기(HM70 EVO)로, 소아과 병동과 응급실, 신생아중환자실(NICU) 등에서 활용할 수 있다. 1986년 개원한 트리부반대학교 티칭병원은 의료인력 양성과 저소득층 진료를 맡고 있는...",
+    "source_url": "https://www.yna.co.kr/view/AKR20261215103000371?input=1195m",
+    "link": "https://www.yna.co.kr/view/AKR20261215103000371?input=1195m",
+    "published": "2026-12-15T13:33:00+09:00",
+    "press_id": "yna",
+    "source_name": "연합뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:35+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "199b52131c84d9ab2cb809b0",
+    "title": "'큰 기대 안 했지만 또 B등급'…금감원 직원들 허탈한 이유 [금융당국 백...",
+    "summary": "금융당국 백브리핑은 금융위원회, 금융감독원 등 금융당국 안팎에서 벌어지는 이야기를 생생하게 전하는 코너입니다. 공식 발표로는 보이지 않는 정책 배경과 시장 반응, 내부 분위기까지 더 가까이에서...",
+    "source_url": "https://www.hankyung.com/article/202612150491i",
+    "link": "https://www.hankyung.com/article/202612150491i",
+    "published": "2026-12-15T13:28:00+09:00",
+    "press_id": "hankyung",
+    "source_name": "한국경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:02+09:00",
+    "candidate_matches": {
+      "UCjwnrb7cwSnTBmIxK9EpLyQ": {
+        "kind": "channel_term",
+        "terms": [
+          "백브리핑"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      },
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "caea59e4dbca1e35b43a27cc",
+    "title": "'논란 속 임명' 한준호 취임 첫날...\"더 겸허하게\" [시사정각]",
+    "summary": "김어준 씨는 이런 목소리를 냈습니다. 들어보시죠. 같은 여론조사를 두고 여러 분석이 있는 건데요. 리얼미터 일간 지지율을 놓고 김어준 씨 같은 경우에는 11일날 20%대를 기록했는데 10일날 공교롭게도 겹쳤죠. 한준호...",
+    "source_url": "https://www.ytn.co.kr/_ln/0101_202612151303147617",
+    "link": "https://www.ytn.co.kr/_ln/0101_202612151303147617",
+    "published": "2026-12-15T13:03:00+09:00",
+    "press_id": "ytn",
+    "source_name": "YTN",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:38+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      },
+      {
+        "channel_id": "UCuCECsh_wb-C4loI4xboWVw",
+        "kind": "channel",
+        "query": "젊은시각"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "da4a39fc434239c782a9e723",
+    "title": "김어준 딴지그룹, 마포 땅 145억원에 샀다⋯현찰 매입한 듯",
+    "summary": "방송인 김어준씨가 대표로 있는 딴지그룹이 서울 마포구 아현동 토지를 145억원에 매입했다. 등기부등본상 근저당권이 설정돼 있지 않아 전액 현금으로 사들인 것으로 보인다. 15일 국토교통부 실거래가...",
+    "source_url": "https://www.inews24.com/view/2037517",
+    "link": "http://www.inews24.com/view/2037517",
+    "published": "2026-12-15T12:45:00+09:00",
+    "press_id": "inews24",
+    "source_name": "아이뉴스24",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:38+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "3143205be6c5c45b8080246d",
+    "title": "이동형TV, 영상은 삼성·LG⋯음향은 더함·와이드뷰 '우수'",
+    "summary": "가장 비싼 이동형TV가 배터리는 가장 짧고 무게는 가장 무거운 것으로 나타났다. 들고 다니며 보는 제품이지만 가격이 이동성을 보장하지는 않는 셈이다. 한국소비자원은 시중에 판매되는 이동형TV 5개 제품의...",
+    "source_url": "https://www.inews24.com/view/2037518",
+    "link": "http://www.inews24.com/view/2037518",
+    "published": "2026-12-15T12:43:00+09:00",
+    "press_id": "inews24",
+    "source_name": "아이뉴스24",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:36+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "channel_term",
+        "terms": [
+          "이동형TV"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      },
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      }
+    ],
+    "dup_type": "같은 사건",
+    "original_review": {
+      "checked_at": "2026-12-16T04:40:22+09:00",
+      "state": "not_verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-16T04:40:22+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "unavailable"
+    }
+  },
+  {
+    "id": "b6c68b16e428cb91364340bf",
+    "title": "인텔리빅스, SKT와 피지컬 AI 실증 성공…산업안전 시장 공략",
+    "summary": "순찰로봇과 이동형 폐쇄회로(CC)TV가 촬영한 영상을 실시간으로 분석해 화재·연기·작업자 이상 징후 등을 감지한다. 특히 이동형 CCTV에서 이상 상황을 감지하면 발생 위치를 지도 좌표로 변환하고 순찰로봇을...",
+    "source_url": "https://www.etnews.com/20261215000207",
+    "link": "https://www.etnews.com/20261215000207",
+    "published": "2026-12-15T12:38:00+09:00",
+    "press_id": "etnews",
+    "source_name": "전자신문",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:36+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      },
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "3aee6aa36a9523885106f969",
+    "title": "이동형TV 비교해보니…화질 삼성·LG 우수, 배터리는 와이드뷰 최장",
+    "summary": "이동형TV의 화질과 배터리 성능 등이 제품별로 큰 차이를 보이는 것으로 나타났다. 삼성전자와 LG전자 제품은 화질과 편의기능에서 강점을 보였고 상대적으로 저렴한 더함과 와이드뷰 제품은 음향품질에서 우수한...",
+    "source_url": "https://www.edaily.co.kr/News/Read?newsId=02938886645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "link": "https://www.edaily.co.kr/News/Read?newsId=02938886645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "published": "2026-12-15T12:04:00+09:00",
+    "press_id": "edaily",
+    "source_name": "이데일리",
+    "channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "verified",
+    "collected_at": "2026-12-16T04:39:36+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "channel_term",
+        "terms": [
+          "이동형TV"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      },
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      }
+    ],
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-16T04:40:24+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-16T04:40:24+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCd4BxCKyMHG2J0X1SerTPaQ"
+      ],
+      "original_body_sha256": "ed0c11959f47e07d8e64e533ab3d0c39ba6600c1dd81933b36d4e225ff2ca57f"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-16T04:40:24+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "ed0c11959f47e07d8e64e533ab3d0c39ba6600c1dd81933b36d4e225ff2ca57f",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
+  },
+  {
+    "id": "29e6dc0c2e4c06c47cdc492d",
+    "title": "김어준, 이삭토스트 알바생에 \"저것보다 못하면 잘려야\"… 폄하 논란",
+    "summary": "김씨는 14일 유튜브 채널 '김어준의 겸손은 힘들다 뉴스공장'의 '트렌드를 읽어주마' 코너에서 4년째 이삭토스트에서 일하고 있는 유튜버 '이순채'에 대해 \"4년이나 했으면 저것보다 잘해야 하는 것 아니냐\"고 말했다....",
+    "source_url": "https://www.hankookilbo.com/news/article/A2026121510520000996?did=NA",
+    "link": "https://www.hankookilbo.com/news/article/A2026121510520000996?did=NA",
+    "published": "2026-12-15T12:03:00+09:00",
+    "press_id": "hankookilbo",
+    "source_name": "한국일보",
+    "channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "verified",
+    "collected_at": "2026-12-16T04:38:25+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "channel_term",
+        "terms": [
+          "김어준의 겸손은힘들다 뉴스공장",
+          "겸손은힘들다 뉴스공장"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "겸손은힘들다 뉴스공장"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "김어준의 겸손은힘들다 뉴스공장"
+      }
+    ],
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-16T04:40:20+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-16T04:40:20+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCAAvO0ehWox1bbym3rXKBZw"
+      ],
+      "original_body_sha256": "c44c37c7cac56ebc92316ad3cbac8ebd644dbb654bf9a8a408728470793eb950"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-16T04:40:20+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "c44c37c7cac56ebc92316ad3cbac8ebd644dbb654bf9a8a408728470793eb950",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
+  },
+  {
+    "id": "f111632743ee125ed479d76f",
+    "title": "이동형 TV 제품별 성능 엇갈려…배터리 사용시간 최대 2.3배 차이",
+    "summary": "집 안 곳곳에서 영상 콘텐츠를 즐길 수 있는 이동형 TV에 대한 관심이 높아지는 가운데 제품별로 화질과 배터리 성능 등에 상당한 차이가 있는 것으로 나타났다. 일부 저가 제품은 고가 제품보다 음향 품질과 배터리...",
+    "source_url": "https://www.sedaily.com/article/20126817?ref=naver",
+    "link": "https://www.sedaily.com/article/20126817?ref=naver",
+    "published": "2026-12-15T12:02:00+09:00",
+    "press_id": "sedaily",
+    "source_name": "서울경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:36+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "channel_term",
+        "terms": [
+          "이동형TV"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      },
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "9603127b7f2c97a75d6c4b96",
+    "title": "이동형 TV, 40만원짜리 보급형이 배터리는 더 오래 갔다",
+    "summary": "시중에 판매되는 이동형 TV의 배터리 사용 시간이 제품별로 최대 2.3배 차이 나는 것으로 나타났다. 100만 원이 넘는 제품들이 화질 면에서 우수했고, 배터리 사용 시간은 40만 원 대 제품이 길었다. 한국소비자원은...",
+    "source_url": "https://www.donga.com/news/Economy/article/all/20261215/135202387/1",
+    "link": "https://www.donga.com/news/Economy/article/all/20261215/135202387/1",
+    "published": "2026-12-15T12:02:00+09:00",
+    "press_id": "donga",
+    "source_name": "동아일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:36+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "channel_term",
+        "terms": [
+          "이동형TV"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      },
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "4397fce53649b945c28b2757",
+    "title": "'이동형 TV 비교해보니'",
+    "summary": "한국소비자원은 15일 세종시 공정거래위원회에서 시중에 유통·판매되는 이동형 TV의 성능과 안전성 등 품질비교 결과를 공개했다. 사진은 소비자원 관계자가 비교 대상 제품인 이동형 TV를 살펴보는 모습. 2026.12.15",
+    "source_url": "https://www.yna.co.kr/view/PYH20261215082000013?input=1196m",
+    "link": "https://www.yna.co.kr/view/PYH20261215082000013?input=1196m",
+    "published": "2026-12-15T12:00:00+09:00",
+    "press_id": "yna",
+    "source_name": "연합뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:36+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "channel_term",
+        "terms": [
+          "이동형TV"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      },
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "ec9edae9241da352c5d26776",
+    "title": "한국소비자원, 이동형 TV 품질 및 안전성 시험·평가 발표",
+    "summary": "한국소비자원 관계자가 15일 세종시 정부세종청사 공정거래위원회에서 시중에 유통·판매되는 이동형 TV 5개 제품의 품질, 안전성 등을 시험·평가한 내용을 설명하고 있다. 2026.12.15/뉴스1",
+    "source_url": "https://www.news1.kr/photos/8264084",
+    "link": "https://www.news1.kr/photos/8264084",
+    "published": "2026-12-15T12:00:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:36+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "channel_term",
+        "terms": [
+          "이동형TV"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      },
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "210e767ffc85cc3e4f2c980c",
+    "title": "이동형 TV 5종 품질 비교정보 발표",
+    "summary": "백승일 한국소비자원 디지털정보통신 팀장이 15일 오전 세종시 정부세종청사에서 이동형 TV 5종 품질 비교정보를 발표하고 있다. 2026.12.15. dahora83@newsis.com",
+    "source_url": "https://www.newsis.com/view/NISI20261215_0021568750",
+    "link": "https://www.newsis.com/view/NISI20261215_0021568750",
+    "published": "2026-12-15T12:00:00+09:00",
+    "press_id": "newsis",
+    "source_name": "뉴시스",
+    "channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "verified",
+    "collected_at": "2026-12-16T04:39:36+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "channel_term",
+        "terms": [
+          "이동형TV"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      },
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      }
+    ],
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-16T04:40:17+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-16T04:40:17+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCd4BxCKyMHG2J0X1SerTPaQ"
+      ],
+      "original_body_sha256": "a522466048674a4fb43fcfcefa65b2e032c56b9c4247b11f7d6be74fa493916b"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-16T04:40:17+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "a522466048674a4fb43fcfcefa65b2e032c56b9c4247b11f7d6be74fa493916b",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
+  },
+  {
+    "id": "4b01835a7d912e046ba4b4be",
+    "title": "한국소비자원, 이동형 TV 품질 및 안전성 시험·평가 발표",
+    "summary": "백승일 한국소비자원 디지털정보통신 팀장이 15일 세종시 정부세종청사 공정거래위원회에서 시중에 유통·판매되는 이동형 TV 5개 제품의 품질, 안전성 등을 시험·평가한 내용을 설명하고 있다. 2026.12.15/뉴스1",
+    "source_url": "https://www.news1.kr/photos/8264085",
+    "link": "https://www.news1.kr/photos/8264085",
+    "published": "2026-12-15T12:00:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:36+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "channel_term",
+        "terms": [
+          "이동형TV"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      },
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      }
+    ],
+    "dup_type": "재수집",
+    "dup_of": "ec9edae9241da352c5d26776"
+  },
+  {
+    "id": "ca40a40336054c199bf2cdf6",
+    "title": "'이동형 TV 비교해보니'",
+    "summary": "한국소비자원은 15일 세종시 공정거래위원회에서 시중에 유통·판매되는 이동형 TV의 성능과 안전성 등 품질비교 결과를 공개했다. 사진은 소비자원 관계자가 비교 대상 제품인 이동형 TV를 살펴보는 모습. 2026.12.15",
+    "source_url": "https://www.yna.co.kr/view/PYH20261215082200013?input=1196m",
+    "link": "https://www.yna.co.kr/view/PYH20261215082200013?input=1196m",
+    "published": "2026-12-15T12:00:00+09:00",
+    "press_id": "yna",
+    "source_name": "연합뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:36+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "channel_term",
+        "terms": [
+          "이동형TV"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      },
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      }
+    ],
+    "dup_type": "재수집",
+    "dup_of": "4397fce53649b945c28b2757"
+  },
+  {
+    "id": "a63700e8745f96e4dc2e80e1",
+    "title": "한국소비자원, 이동형 TV 품질 및 안전성 시험·평가 발표",
+    "summary": "한국소비자원 관계자가 15일 세종시 정부세종청사 공정거래위원회에서 시중에 유통·판매되는 이동형 TV 5개 제품의 품질, 안전성 등을 시험·평가한 내용을 설명하고 있다. 2026.12.15/뉴스1",
+    "source_url": "https://www.news1.kr/photos/8264087",
+    "link": "https://www.news1.kr/photos/8264087",
+    "published": "2026-12-15T12:00:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:36+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "channel_term",
+        "terms": [
+          "이동형TV"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      },
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      }
+    ],
+    "dup_type": "재수집",
+    "dup_of": "ec9edae9241da352c5d26776"
+  },
+  {
+    "id": "88e1fad6610f278021458fcb",
+    "title": "'이동형 TV 비교해보니'",
+    "summary": "한국소비자원은 15일 세종시 공정거래위원회에서 시중에 유통·판매되는 이동형 TV의 성능과 안전성 등 품질비교 결과를 공개했다. 사진은 소비자원 관계자가 비교 대상 제품인 이동형 TV를 살펴보는 모습. 2026.12.15",
+    "source_url": "https://www.yna.co.kr/view/PYH20261215082100013?input=1196m",
+    "link": "https://www.yna.co.kr/view/PYH20261215082100013?input=1196m",
+    "published": "2026-12-15T12:00:00+09:00",
+    "press_id": "yna",
+    "source_name": "연합뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:36+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "channel_term",
+        "terms": [
+          "이동형TV"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      },
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      }
+    ],
+    "dup_type": "재수집",
+    "dup_of": "4397fce53649b945c28b2757"
+  },
+  {
+    "id": "da4c0db8cea6d9663fafeaa9",
+    "title": "'이동형 TV 비교해보니'",
+    "summary": "한국소비자원은 15일 세종시 공정거래위원회에서 시중에 유통·판매되는 이동형 TV의 성능과 안전성 등 품질비교 결과를 공개했다. 사진은 소비자원 관계자가 비교 대상 제품인 이동형 TV를 살펴보는 모습. 2026.12.15",
+    "source_url": "https://www.yna.co.kr/view/PYH20261215082300013?input=1196m",
+    "link": "https://www.yna.co.kr/view/PYH20261215082300013?input=1196m",
+    "published": "2026-12-15T12:00:00+09:00",
+    "press_id": "yna",
+    "source_name": "연합뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:36+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "channel_term",
+        "terms": [
+          "이동형TV"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      },
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      }
+    ],
+    "dup_type": "재수집",
+    "dup_of": "4397fce53649b945c28b2757"
+  },
+  {
+    "id": "70794b040827641d5696e405",
+    "title": "화질은 삼성·LG, 가성비는 와이드뷰…이동형TV 5종 비교해보니",
+    "summary": "시중에 판매되는 이동형TV의 품질을 비교한 결과 화질과 편의기능 등 전반적인 성능은 삼성전자와 LG전자 등 대기업 제품이 우수했다. 다만 가격이 대기업 제품의 3분의 1 수준인 중소기업 제품이 음향품질에선...",
+    "source_url": "https://www.joongang.co.kr/article/25487656",
+    "link": "https://www.joongang.co.kr/article/25487656",
+    "published": "2026-12-15T12:00:00+09:00",
+    "press_id": "joongang",
+    "source_name": "중앙일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:36+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "channel_term",
+        "terms": [
+          "이동형TV"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      },
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "822b48aea3e55425bd303dc1",
+    "title": "한국소비자원, 이동형 TV 품질 및 안전성 시험·평가 발표",
+    "summary": "한국소비자원 관계자가 15일 세종시 정부세종청사 공정거래위원회에서 시중에 유통·판매되는 이동형 TV 5개 제품의 품질, 안전성 등을 시험·평가한 내용을 설명하고 있다. 2026.12.15/뉴스1",
+    "source_url": "https://www.news1.kr/photos/8264086",
+    "link": "https://www.news1.kr/photos/8264086",
+    "published": "2026-12-15T12:00:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:36+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "channel_term",
+        "terms": [
+          "이동형TV"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      },
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      }
+    ],
+    "dup_type": "재수집",
+    "dup_of": "ec9edae9241da352c5d26776"
+  },
+  {
+    "id": "23bc824bddda533702e8507e",
+    "title": "소비자원, 이동형 TV 5종 품질 비교정보 발표",
+    "summary": "백승일 한국소비자원 디지털정보통신 팀장이 15일 오전 세종시 정부세종청사에서 이동형 TV 5종 품질 비교정보를 발표하고 있다. 2026.12.15. dahora83@newsis.com",
+    "source_url": "https://www.newsis.com/view/NISI20261215_0021568752",
+    "link": "https://www.newsis.com/view/NISI20261215_0021568752",
+    "published": "2026-12-15T12:00:00+09:00",
+    "press_id": "newsis",
+    "source_name": "뉴시스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:36+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "channel_term",
+        "terms": [
+          "이동형TV"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      },
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      }
+    ],
+    "dup_type": "수정·업데이트",
+    "dup_of": "210e767ffc85cc3e4f2c980c"
+  },
+  {
+    "id": "27b4da6e09973fc7b6b5ec69",
+    "title": "소비자원, 이동형 TV 5종 품질 비교정보 발표",
+    "summary": "백승일 한국소비자원 디지털정보통신 팀장이 15일 오전 세종시 정부세종청사에서 이동형 TV 5종 품질 비교정보를 발표하고 있다. 2026.12.15. dahora83@newsis.com",
+    "source_url": "https://www.newsis.com/view/NISI20261215_0021568751",
+    "link": "https://www.newsis.com/view/NISI20261215_0021568751",
+    "published": "2026-12-15T12:00:00+09:00",
+    "press_id": "newsis",
+    "source_name": "뉴시스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:36+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "channel_term",
+        "terms": [
+          "이동형TV"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      },
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      }
+    ],
+    "dup_type": "수정·업데이트",
+    "dup_of": "210e767ffc85cc3e4f2c980c"
+  },
+  {
+    "id": "7dee4dcebf99ba10ade36375",
+    "title": "이동형 TV 5종 품질 비교정보 발표",
+    "summary": "백승일 한국소비자원 디지털정보통신 팀장이 15일 오전 세종시 정부세종청사에서 이동형 TV 5종 품질 비교정보를 발표하고 있다. 2026.12.15. dahora83@newsis.com",
+    "source_url": "https://www.newsis.com/view/NISI20261215_0021568749",
+    "link": "https://www.newsis.com/view/NISI20261215_0021568749",
+    "published": "2026-12-15T12:00:00+09:00",
+    "press_id": "newsis",
+    "source_name": "뉴시스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:36+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "channel_term",
+        "terms": [
+          "이동형TV"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      },
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      }
+    ],
+    "dup_type": "재수집",
+    "dup_of": "210e767ffc85cc3e4f2c980c"
+  },
+  {
+    "id": "cd788bfb537139210135131a",
+    "title": "품질 비교 대상 이동형 TV 시연",
+    "summary": "한국소비자원 직원이 15일 오전 세종시 정부세종청사에서 품질 비교 대상 이동형 TV 시연을 하고 있다. 2026.12.15. dahora83@newsis.com",
+    "source_url": "https://www.newsis.com/view/NISI20261215_0021568746",
+    "link": "https://www.newsis.com/view/NISI20261215_0021568746",
+    "published": "2026-12-15T12:00:00+09:00",
+    "press_id": "newsis",
+    "source_name": "뉴시스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:36+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "channel_term",
+        "terms": [
+          "이동형TV"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      },
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "8fe5789eb7b918ca72b52652",
+    "title": "한국소비자원, 이동형 TV 품질 및 안전성 시험·평가 발표",
+    "summary": "한국소비자원 관계자가 15일 세종시 정부세종청사 공정거래위원회에서 시중에 유통·판매되는 이동형 TV 5개 제품의 품질, 안전성 등을 시험·평가한 내용을 설명하고 있다. 2026.12.15/뉴스1",
+    "source_url": "https://www.news1.kr/photos/8264088",
+    "link": "https://www.news1.kr/photos/8264088",
+    "published": "2026-12-15T12:00:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:36+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "channel_term",
+        "terms": [
+          "이동형TV"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      },
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      }
+    ],
+    "dup_type": "재수집",
+    "dup_of": "ec9edae9241da352c5d26776"
+  },
+  {
+    "id": "975c51b416c793e014299890",
+    "title": "소비자원, 품질 비교 대상 이동형 TV 시연",
+    "summary": "한국소비자원 직원이 15일 오전 세종시 정부세종청사에서 품질 비교 대상 이동형 TV 시연을 하고 있다. 2026.12.15. dahora83@newsis.com",
+    "source_url": "https://www.newsis.com/view/NISI20261215_0021568754",
+    "link": "https://www.newsis.com/view/NISI20261215_0021568754",
+    "published": "2026-12-15T12:00:00+09:00",
+    "press_id": "newsis",
+    "source_name": "뉴시스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:36+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "channel_term",
+        "terms": [
+          "이동형TV"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      },
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      }
+    ],
+    "dup_type": "수정·업데이트",
+    "dup_of": "cd788bfb537139210135131a"
+  },
+  {
+    "id": "71356a2a0bf1da949b7718c3",
+    "title": "품질 비교 대상 이동형 TV 시연",
+    "summary": "한국소비자원 직원이 15일 오전 세종시 정부세종청사에서 품질 비교 대상 이동형 TV 시연을 하고 있다. 2026.12.15. dahora83@newsis.com",
+    "source_url": "https://www.newsis.com/view/NISI20261215_0021568748",
+    "link": "https://www.newsis.com/view/NISI20261215_0021568748",
+    "published": "2026-12-15T12:00:00+09:00",
+    "press_id": "newsis",
+    "source_name": "뉴시스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:36+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "channel_term",
+        "terms": [
+          "이동형TV"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      },
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      }
+    ],
+    "dup_type": "재수집",
+    "dup_of": "cd788bfb537139210135131a"
+  },
+  {
+    "id": "7468cee9047fa54d10f51955",
+    "title": "'이동형 TV 비교해보니'",
+    "summary": "한국소비자원은 15일 세종시 공정거래위원회에서 시중에 유통·판매되는 이동형 TV의 성능과 안전성 등 품질비교 결과를 공개했다. 사진은 소비자원 관계자가 비교 대상 제품인 이동형 TV를 살펴보는 모습. 2026.12.15",
+    "source_url": "https://www.yna.co.kr/view/PYH20261215082400013?input=1196m",
+    "link": "https://www.yna.co.kr/view/PYH20261215082400013?input=1196m",
+    "published": "2026-12-15T12:00:00+09:00",
+    "press_id": "yna",
+    "source_name": "연합뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:36+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "channel_term",
+        "terms": [
+          "이동형TV"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      },
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      }
+    ],
+    "dup_type": "재수집",
+    "dup_of": "4397fce53649b945c28b2757"
+  },
+  {
+    "id": "de0835be7a26be457829b662",
+    "title": "이동형TV 가격 최대 3.7배 차이…화질·배터리 성능도 제각각",
+    "summary": "이동형TV의 가격이 제품별로 최대 3.7배 차이가 나는 것으로 나타났다. 영상품질과 음향품질, 배터리 사용시간 등 주요 성능과 편의기능에서도 제품별로 차이를 보였다. 한국소비자원은 이동형TV 5개 제품을...",
+    "source_url": "https://www.newspim.com/news/view/20261215000457",
+    "link": "https://www.newspim.com/news/view/20261215000457",
+    "published": "2026-12-15T12:00:00+09:00",
+    "press_id": "newspim",
+    "source_name": "뉴스핌",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:36+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "channel_term",
+        "terms": [
+          "이동형TV"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      },
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "a3112e66f4508cd741c185a1",
+    "title": "이동형TV, 가장 싼 제품 배터리가 최장…화질은 삼성·LG 우수",
+    "summary": "시중에 판매되는 이동형TV 5개 제품을 비교한 결과 가장 저렴한 와이드뷰 제품의 배터리 사용시간이 가장 긴 것으로 나타났다. 화질은 삼성전자와 LG전자, 음향은 더함과 와이드뷰 제품이 상대적으로 우수했다....",
+    "source_url": "https://www.news1.kr/economy/trend/6387054",
+    "link": "https://www.news1.kr/economy/trend/6387054",
+    "published": "2026-12-15T12:00:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:36+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "channel_term",
+        "terms": [
+          "이동형TV"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      },
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "b5a655be2813f3c3d6eadc17",
+    "title": "삼성·LG 이동형TV, 화질 나란히 ‘우수’⋯배터리는 LG 우세",
+    "summary": "이투데이=세종=조아라 기자 | 삼성 배터리 2시간 45분 ‘최단’, 기능은 가장 다양 삼성전자와 LG전자 이동형TV가 화질에서 나란히 가장 높은 평가를 받았지만, 배터리는 LG전자 제품이 더 오래갔고 가격도 더 저렴했다....",
+    "source_url": "https://www.etoday.co.kr/news/view/2660936",
+    "link": "https://www.etoday.co.kr/news/view/2660936",
+    "published": "2026-12-15T12:00:00+09:00",
+    "press_id": "etoday",
+    "source_name": "이투데이",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:36+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "channel_term",
+        "terms": [
+          "이동형TV"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      },
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "e2ec4447275dddac945f5a8d",
+    "title": "소비자원, 품질 비교 대상 이동형 TV 시연",
+    "summary": "한국소비자원 직원이 15일 오전 세종시 정부세종청사에서 품질 비교 대상 이동형 TV 시연을 하고 있다. 2026.12.15. dahora83@newsis.com",
+    "source_url": "https://www.newsis.com/view/NISI20261215_0021568753",
+    "link": "https://www.newsis.com/view/NISI20261215_0021568753",
+    "published": "2026-12-15T12:00:00+09:00",
+    "press_id": "newsis",
+    "source_name": "뉴시스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:36+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "channel_term",
+        "terms": [
+          "이동형TV"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      },
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      }
+    ],
+    "dup_type": "수정·업데이트",
+    "dup_of": "cd788bfb537139210135131a"
+  },
+  {
+    "id": "3d73f51567252443a746b4a8",
+    "title": "\"이동형TV, 영상품질은 삼성·LG, 음향은 더함·와이드뷰 우수\"",
+    "summary": "한국소비자원 분석…가격 약 40만∼149만원으로 최대 3.7배 격차 이동형 TV 가운데 영상 품질은 삼성전자와 LG전자 제품이, 음향은 더함과 와이드뷰 제품이 우수하다는 조사 결과가 나왔다. 한국소비자원은 더함, 삼성전자...",
+    "source_url": "https://www.yna.co.kr/view/AKR20261214108200030?input=1195m",
+    "link": "https://www.yna.co.kr/view/AKR20261214108200030?input=1195m",
+    "published": "2026-12-15T12:00:00+09:00",
+    "press_id": "yna",
+    "source_name": "연합뉴스",
+    "channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "verified",
+    "collected_at": "2026-12-16T04:39:36+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "channel_term",
+        "terms": [
+          "이동형TV"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      },
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      }
+    ],
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-16T04:40:28+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-16T04:40:28+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCd4BxCKyMHG2J0X1SerTPaQ"
+      ],
+      "original_body_sha256": "fa255010ff3056aae698faa8d0176e3d917b92ec3cb8ba025b0b47836f5525a5"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-16T04:40:28+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "fa255010ff3056aae698faa8d0176e3d917b92ec3cb8ba025b0b47836f5525a5",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
+  },
+  {
+    "id": "22dab53ba4dea2a6fe759b35",
+    "title": "품질 비교 대상 이동형 TV 시연",
+    "summary": "한국소비자원 직원이 15일 오전 세종시 정부세종청사에서 품질 비교 대상 이동형 TV 시연을 하고 있다. 2026.12.15. dahora83@newsis.com",
+    "source_url": "https://www.newsis.com/view/NISI20261215_0021568747",
+    "link": "https://www.newsis.com/view/NISI20261215_0021568747",
+    "published": "2026-12-15T12:00:00+09:00",
+    "press_id": "newsis",
+    "source_name": "뉴시스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:36+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "channel_term",
+        "terms": [
+          "이동형TV"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      },
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      }
+    ],
+    "dup_type": "재수집",
+    "dup_of": "cd788bfb537139210135131a"
+  },
+  {
+    "id": "e7272f2ca0e6d501f4086be8",
+    "title": "이동형TV, 39만원 vs. 149만원...배터리 시간은 '반전'",
+    "summary": "한국소비자원은 오늘(15일) 이동형TV 품질 비교 시험평가'을 발표하고 '배터리 사용시간'을 확인한 결과 약 39만원의 외장배터리 타입의 와이드뷰(GTWV320FHDQDC) 제품이 6시간 27분으로 가장 길다고 밝혔습니다....",
+    "source_url": "https://biz.sbs.co.kr/article_hub/20000352818?division=NAVER",
+    "link": "https://biz.sbs.co.kr/article_hub/20000352818?division=NAVER",
+    "published": "2026-12-15T12:00:00+09:00",
+    "press_id": "sbsbiz",
+    "source_name": "SBS비즈",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:36+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "channel_term",
+        "terms": [
+          "이동형TV"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      },
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "b3456ce78af7184984ee400e",
+    "title": "'조희대·한준호' 출구전략 고심…與, 청년 중심 부정여론 대응 주력",
+    "summary": "방송인 김어준 씨는 이날 오전 자신의 유튜브 '김어준의 겸손은힘들다 뉴스공장'에서 \"'(한 장관 임명) 결정은 지지 못해'라고 하는 민주 진영 지지층이 이번엔 적지 않을 수 있다\"며 \"그렇다고 그분들에게 반이재명(반명)...",
+    "source_url": "https://www.news1.kr/politics/assembly/6387230",
+    "link": "https://www.news1.kr/politics/assembly/6387230",
+    "published": "2026-12-15T11:41:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:25+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "channel_term",
+        "terms": [
+          "김어준의 겸손은힘들다 뉴스공장",
+          "겸손은힘들다 뉴스공장"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "겸손은힘들다 뉴스공장"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "김어준의 겸손은힘들다 뉴스공장"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "4363d7cfb002e43553159cab",
+    "title": "김어준 “토스트 알바 4년 했는데 그 정도도 못하면”…“청년 노동 비...",
+    "summary": "김씨는 14일 자신의 유튜브 방송 ‘김어준의 겸손은 힘들다 뉴스공장’에서 이삭토스트 아르바이트생 A씨의 영상이 화두로 떠오르자 “그 정도의 숙련도는 내가 했던 아르바이트에 비하면 아무것도 아니라는 생각이...",
+    "source_url": "https://www.seoul.co.kr/news/society/2026/12/15/20261215500065?wlog_tag3=naver",
+    "link": "https://www.seoul.co.kr/news/society/2026/12/15/20261215500065?wlog_tag3=naver",
+    "published": "2026-12-15T11:21:00+09:00",
+    "press_id": "seoul",
+    "source_name": "서울신문",
+    "channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "verified",
+    "collected_at": "2026-12-16T04:38:25+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "channel_term",
+        "terms": [
+          "김어준의 겸손은힘들다 뉴스공장",
+          "겸손은힘들다 뉴스공장"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "겸손은힘들다 뉴스공장"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "김어준의 겸손은힘들다 뉴스공장"
+      }
+    ],
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-16T04:40:50+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-16T04:40:50+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCAAvO0ehWox1bbym3rXKBZw"
+      ],
+      "original_body_sha256": "3888bac8edda77cd6c5e02b6abb88a860efa1742efffca9fcc663ff337c25555"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-16T04:40:50+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "3888bac8edda77cd6c5e02b6abb88a860efa1742efffca9fcc663ff337c25555",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
+  },
+  {
+    "id": "96c4f692f08a1150c75f00f7",
+    "title": "[취재파일] '9:1 극단적 성비'…기후변화로 번식 위기에 놓인 바다거북",
+    "summary": "data for predicting the effects of climate change on marine turtle sex ratios\", Marine Ecology Progress Series (2013) 488, pages 267–274, doi.org/10.3354/meps10419 해당 취재는 세명대 저널리즘연구소 기후아고라의 지원을 받았습니다.",
+    "source_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892301&plink=ORI&cooper=NAVER",
+    "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892301&plink=ORI&cooper=NAVER",
+    "published": "2026-12-15T11:20:00+09:00",
+    "press_id": "sbs",
+    "source_name": "SBS",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCavKamt3zRQ0hyoj9ClbnKw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:39:24+09:00",
+    "candidate_matches": {
+      "UCavKamt3zRQ0hyoj9ClbnKw": {
+        "kind": "channel_term",
+        "terms": [
+          "아고라"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCavKamt3zRQ0hyoj9ClbnKw",
+        "kind": "channel",
+        "query": "아고라"
+      },
+      {
+        "channel_id": "UCavKamt3zRQ0hyoj9ClbnKw",
+        "kind": "channel",
+        "query": "아고라"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "2d1d7d00cc39f2c9580e746a",
+    "title": "김건모, 10년 만의 자작곡 베일 벗는다…담백한 위트로 채운 현재[N이슈...",
+    "summary": "그는 지난 2019년 유튜브 채널 가로세로연구소가 제기한 성폭력 의혹에 휘말리며 긴 공백기를 가졌다. 이후 2022년 검찰로부터 무혐의 처분을 받으며 누명을 벗었으나, 이 과정에서 이혼의 아픔을 겪고 사이버 레커 피해...",
+    "source_url": "https://www.news1.kr/entertain/music/6387008",
+    "link": "https://www.news1.kr/entertain/music/6387008",
+    "published": "2026-12-15T11:11:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:21+09:00",
+    "candidate_matches": {
+      "UC0M-_02RJqMlGTKUjF1WhJg": {
+        "kind": "channel_term",
+        "terms": [
+          "가로세로연구소"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      },
+      {
+        "channel_id": "UC0M-_02RJqMlGTKUjF1WhJg",
+        "kind": "channel",
+        "query": "가로세로연구소"
+      }
+    ],
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-16T04:40:22+09:00",
+      "state": "not_verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-16T04:40:22+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "unavailable"
+    }
+  },
+  {
+    "id": "ee874d66f23f35b06d18747a",
+    "title": "AI가 못 만드는 감동…‘이순채’ 3500만뷰 영상이 알린 노동의 가치",
+    "summary": "지난 14일 김어준의 ‘겸손은힘들다 뉴스공장’에서도 영상의 인기 요인을 놓고 다양한 해석이 나왔다. 출연자들은 노동의 아름다움과 숙련도, 1인칭 시점이 주는 대리 경험 등을 인기 요인으로 꼽았다. 특히 전문적인...",
+    "source_url": "https://www.segye.com/newsView/20261215506157?OutUrl=naver",
+    "link": "https://www.segye.com/newsView/20261215506157?OutUrl=naver",
+    "published": "2026-12-15T10:41:00+09:00",
+    "press_id": "segye",
+    "source_name": "세계일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:25+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "channel_term",
+        "terms": [
+          "겸손은힘들다 뉴스공장"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "겸손은힘들다 뉴스공장"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "김어준의 겸손은힘들다 뉴스공장"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "364e24553364af02f6310488",
+    "title": "아현동 땅 145억에 산 김어준, 토스트 알바생엔 “뭐가 대단하냐”",
+    "summary": "두고 김어준 씨가 “4년이나 했으면 저것보다 잘해야 하는 것 아니냐”고 말해 논란이 일고 있다. 이런 가운데 김어준씨가 대표로 있는 딴지그룹은 최근 서울 마포구 아현동 토지를 145억원에 매입한 것으로 확인됐다....",
+    "source_url": "https://www.chosun.com/politics/assembly/2026/12/15/4UCKZTDM6JCWRGLBGAZUQG7UOY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+    "link": "https://www.chosun.com/politics/assembly/2026/12/15/4UCKZTDM6JCWRGLBGAZUQG7UOY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+    "published": "2026-12-15T10:34:00+09:00",
+    "press_id": "chosun",
+    "source_name": "조선일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:38+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "d7d6dc75c7ec7894a2612861",
+    "title": "김어준 '딴지그룹', 145억짜리 아현동 땅 샀다...'전액 현금' 매입?",
+    "summary": "김 씨는 지난달 19일 자신이 진행하는 유튜브 방송 '김어준의 겸손은 힘들다 뉴스공장'에서 현 사옥이 재개발 사업으로 수용돼 2~3년 안에 옮겨야 한다고 밝힌 바 있습니다. 김 씨는 방송국 운영에 맞는 건물을 찾기...",
+    "source_url": "https://www.yonhapnewstv.co.kr/news/AKR20261215102941hc9",
+    "link": "http://www.yonhapnewstv.co.kr/news/AKR20261215102941hc9",
+    "published": "2026-12-15T10:30:00+09:00",
+    "press_id": "yonhapnewstv",
+    "source_name": "연합뉴스TV",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:25+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "channel_term",
+        "terms": [
+          "김어준의 겸손은힘들다 뉴스공장",
+          "겸손은힘들다 뉴스공장"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "겸손은힘들다 뉴스공장"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "김어준의 겸손은힘들다 뉴스공장"
+      },
+      {
+        "channel_id": "UCxvU6bRtYhNLvZleAIGa-FQ",
+        "kind": "channel",
+        "query": "딴지방송국"
+      }
+    ],
+    "dup_type": "같은 사건"
+  },
+  {
+    "id": "22ca5845812bcbb04f6ca342",
+    "title": "\"이번엔 2라운드 시작될 수도\"…김어준, 한준호 임명에 쓴소리",
+    "summary": "김 씨는 이날 자신의 유튜브 방송 '김어준의 겸손은힘들다 뉴스공장'에서 \"나는 이 결정은 지지 못해, 이런 민주진영 지지층이 이번엔 적지 않을 수 있다\"며 \"그렇지만 (반발하는 이들에게 반명이라는) 딱지를 붙이는 식으로...",
+    "source_url": "https://www.hankyung.com/article/202612150120i",
+    "link": "https://www.hankyung.com/article/202612150120i",
+    "published": "2026-12-15T10:26:00+09:00",
+    "press_id": "hankyung",
+    "source_name": "한국경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:25+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "channel_term",
+        "terms": [
+          "김어준의 겸손은힘들다 뉴스공장",
+          "겸손은힘들다 뉴스공장"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "겸손은힘들다 뉴스공장"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "김어준의 겸손은힘들다 뉴스공장"
+      }
+    ],
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-16T04:40:18+09:00",
+      "state": "not_verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-16T04:40:18+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "unavailable"
+    }
+  },
+  {
+    "id": "a86b74d4eff1922b5b4078ad",
+    "title": "굿즈 팔아 대박 나더니…'145억 땅' 현금으로 산 김어준 회사",
+    "summary": "방송인 김어준 씨가 대표로 있는 딴지그룹이 서울 마포구 아현동에 145억원 규모의 신사옥 부지를 매입했다. 3년 전 충정로 사옥을 매입할 당시 70억원가량을 금융권에서 빌렸던 것과 달리 이번에는 전액 현금으로...",
+    "source_url": "https://www.hankyung.com/article/202612150380i",
+    "link": "https://www.hankyung.com/article/202612150380i",
+    "published": "2026-12-15T10:22:00+09:00",
+    "press_id": "hankyung",
+    "source_name": "한국경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:38+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      },
+      {
+        "channel_id": "UCxvU6bRtYhNLvZleAIGa-FQ",
+        "kind": "channel",
+        "query": "딴지방송국"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "3b1fe5acb22b81e8c46b6329",
+    "title": "‘이삭 알바생’ 영상 본 김어준 반응…“뭐가 대단? 저 정도도 못하면...",
+    "summary": "김 씨는 지난 14일 자신의 유튜브 채널 ‘김어준의 겸손은 힘들다 뉴스공장’의 ‘트렌드를 읽어주마’ 코너에서 이삭토스트 아르바이트생의 작업 영상을 언급했다. 이날 방송에서 구정우 성균관대 사회학과 교수는...",
+    "source_url": "https://www.sedaily.com/article/20126755?ref=naver",
+    "link": "https://www.sedaily.com/article/20126755?ref=naver",
+    "published": "2026-12-15T10:20:00+09:00",
+    "press_id": "sedaily",
+    "source_name": "서울경제",
+    "channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "verified",
+    "collected_at": "2026-12-16T04:38:25+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "channel_term",
+        "terms": [
+          "김어준의 겸손은힘들다 뉴스공장",
+          "겸손은힘들다 뉴스공장"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "겸손은힘들다 뉴스공장"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "김어준의 겸손은힘들다 뉴스공장"
+      }
+    ],
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-16T04:40:26+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-16T04:40:26+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCAAvO0ehWox1bbym3rXKBZw"
+      ],
+      "original_body_sha256": "4bbddf8da671dbf0611cdb8f8d397c1d3a6aaf88522e05a5b1a3a6e32fe02ab7"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-16T04:40:26+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "4bbddf8da671dbf0611cdb8f8d397c1d3a6aaf88522e05a5b1a3a6e32fe02ab7",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
+  },
+  {
+    "id": "5989065467b741ba99b702d2",
+    "title": "김어준 딴지그룹, 마포 아현동 땅 145억원에 매입… 사옥 매입 3년 만",
+    "summary": "김씨는 지난달 19일 자신이 진행하는 유튜브 방송 ‘김어준의 겸손은 힘들다 뉴스공장’에서 현 사옥이 재개발 사업으로 수용돼 2~3년 안에 이전해야 한다는 취지로 말했다. 딴지그룹의 지난해 매출액은 약...",
+    "source_url": "https://biz.chosun.com/topics/topics_social/2026/12/15/KJVMK2FUHFBAVDAVDTPZBRNDHE/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+    "link": "https://biz.chosun.com/topics/topics_social/2026/12/15/KJVMK2FUHFBAVDAVDTPZBRNDHE/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+    "published": "2026-12-15T10:05:00+09:00",
+    "press_id": "chosunbiz",
+    "source_name": "조선비즈",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:25+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "channel_term",
+        "terms": [
+          "김어준의 겸손은힘들다 뉴스공장",
+          "겸손은힘들다 뉴스공장"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "겸손은힘들다 뉴스공장"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "김어준의 겸손은힘들다 뉴스공장"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "7e5cb70e5659c9b40fde3264",
+    "title": "\"저건 아무것도 아냐\"…이삭 알바 영상에 김어준 반응",
+    "summary": "(사진=유튜브 채널 '김어준의 겸손은 힘들다 뉴스공장'·'이순채' 캡처) 김씨는 지난 14일 자신의 유튜브 채널 ‘김어준의 겸손은 힘들다 뉴스공장’의 ‘트렌드를 읽어주마’ 코너에서 최근 화제를 모은 이삭토스트...",
+    "source_url": "https://www.edaily.co.kr/News/Read?newsId=02315686645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "link": "https://www.edaily.co.kr/News/Read?newsId=02315686645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "published": "2026-12-15T09:54:00+09:00",
+    "press_id": "edaily",
+    "source_name": "이데일리",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:25+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "channel_term",
+        "terms": [
+          "김어준의 겸손은힘들다 뉴스공장",
+          "겸손은힘들다 뉴스공장"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "겸손은힘들다 뉴스공장"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "김어준의 겸손은힘들다 뉴스공장"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "aa977953d4cb8d1542c0f411",
+    "title": "김어준 \"4년 했으면 저것보다 잘해야\" \"시스템 개발했어야\"…알바생 영...",
+    "summary": "지난 14일 김씨의 유튜브 '김어준의 겸손은 힘들다 뉴스공장'에서는 이삭토스트에서 4년째 근무 중인 아르바이트생 '이순채'씨의 이야기를 다뤘다. 패널로 출연한 구정우 성균관대 사회학과 교수는 \"노동하는 아름다움...",
+    "source_url": "https://news.tvchosun.com/site/data/html_dir/2026/12/15/2026121590075.html",
+    "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/15/2026121590075.html",
+    "published": "2026-12-15T09:44:00+09:00",
+    "press_id": "tvchosun",
+    "source_name": "TV조선",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:25+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "channel_term",
+        "terms": [
+          "김어준의 겸손은힘들다 뉴스공장",
+          "겸손은힘들다 뉴스공장"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "겸손은힘들다 뉴스공장"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "김어준의 겸손은힘들다 뉴스공장"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "988c074fd96d6095e3ee7bad",
+    "title": "\"저것보다 못하면 잘려야\"...김어준, 3500만뷰 '이삭 알바' 영상 지적",
+    "summary": "김 씨는 지난 14일 자신의 유튜브 채널 '김어준의 겸손은 힘들다 뉴스공장'에서 최근 누적 조회수 3500만회를 넘어선 유튜버 '이순채'의 영상을 언급했다. 그는 영상 전체를 보지 않았다고 전제하면서도 \"어떤 포인트에...",
+    "source_url": "https://www.mt.co.kr/society/2026/12/15/2026121508054121033",
+    "link": "https://www.mt.co.kr/society/2026/12/15/2026121508054121033",
+    "published": "2026-12-15T09:38:00+09:00",
+    "press_id": "mt",
+    "source_name": "머니투데이",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:25+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "channel_term",
+        "terms": [
+          "김어준의 겸손은힘들다 뉴스공장",
+          "겸손은힘들다 뉴스공장"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "겸손은힘들다 뉴스공장"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "김어준의 겸손은힘들다 뉴스공장"
+      }
+    ],
+    "dup_type": "같은 사건"
+  },
+  {
+    "id": "70fb1e7accaf1deca5fc0fd7",
+    "title": "김어준 '딴지그룹', 아현동 토지 매입…145억 전액 현금 추정",
+    "summary": "딴지그룹은 매입한 토지에 새 사옥을 건립할 것으로 보인다. 김씨는 방송국 운영에 적합한 건물을 구하기 어렵다는 점을 언급하며 새 사옥 부지를 확보한 이유를 설명했다. 김씨는 지난달 19일 유튜브 방송을 통해...",
+    "source_url": "https://www.fnnews.com/news/202612150921576704",
+    "link": "https://www.fnnews.com/news/202612150921576704",
+    "published": "2026-12-15T09:35:00+09:00",
+    "press_id": "fnnews",
+    "source_name": "파이낸셜뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:54+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCxvU6bRtYhNLvZleAIGa-FQ",
+        "kind": "channel",
+        "query": "딴지방송국"
+      },
+      {
+        "channel_id": "UCxvU6bRtYhNLvZleAIGa-FQ",
+        "kind": "channel",
+        "query": "딴지방송국"
+      }
+    ],
+    "dup_type": "같은 사건"
+  },
+  {
+    "id": "e5763c1c0d3c19dc38d23b4c",
+    "title": "김어준, 이삭토스트 알바생 영상에 “4년 했으면 더 잘해야”",
+    "summary": "김씨는 지난 14일 유튜브 채널 ‘김어준의 겸손은 힘들다 뉴스공장’에서 유튜브 채널 ‘이순채’에 올라온 이삭토스트 아르바이트 영상을 언급했다. 김씨는 해당 영상 전체를 보지는 않았다면서 “어떤 포인트에...",
+    "source_url": "https://biz.chosun.com/topics/topics_social/2026/12/15/J5KQV3DKJRBK3DJRTJ6BQYD7ZM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+    "link": "https://biz.chosun.com/topics/topics_social/2026/12/15/J5KQV3DKJRBK3DJRTJ6BQYD7ZM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+    "published": "2026-12-15T09:14:00+09:00",
+    "press_id": "chosunbiz",
+    "source_name": "조선비즈",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:25+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "channel_term",
+        "terms": [
+          "김어준의 겸손은힘들다 뉴스공장",
+          "겸손은힘들다 뉴스공장"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "겸손은힘들다 뉴스공장"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "김어준의 겸손은힘들다 뉴스공장"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "0c9566218925d7b347d6734c",
+    "title": "김어준, '이순채' 영상에 \"저게 왜 대단하지\"…'라떼는' 소환",
+    "summary": "김 씨는 어제(14일) 유튜브 '김어준의 겸손은힘들다 뉴스공장'의 '트렌드를 읽어주마' 코너에서 유튜브 채널 '이순채'에 올라온 영상을 소개했습니다. 이삭토스트에서 4년째 일하고 있는 아르바이트생의 근무 모습을 담은...",
+    "source_url": "https://www.yonhapnewstv.co.kr/news/AKR20261215091047NXa",
+    "link": "http://www.yonhapnewstv.co.kr/news/AKR20261215091047NXa",
+    "published": "2026-12-15T09:11:00+09:00",
+    "press_id": "yonhapnewstv",
+    "source_name": "연합뉴스TV",
+    "channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "verified",
+    "collected_at": "2026-12-16T04:38:25+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "channel_term",
+        "terms": [
+          "김어준의 겸손은힘들다 뉴스공장",
+          "겸손은힘들다 뉴스공장"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "겸손은힘들다 뉴스공장"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "김어준의 겸손은힘들다 뉴스공장"
+      }
+    ],
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-16T04:40:16+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-16T04:40:16+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCAAvO0ehWox1bbym3rXKBZw"
+      ],
+      "original_body_sha256": "e8504fd4ea9f912b72f344a8bfbf19285c95d02db0b1cd8b9ab4fe1b88bddcb7"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-16T04:40:16+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "e8504fd4ea9f912b72f344a8bfbf19285c95d02db0b1cd8b9ab4fe1b88bddcb7",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
+  },
+  {
+    "id": "9bf3c05d646dd44f1f8a7ec3",
+    "title": "연매출 455억 찍더니…김어준, 145억 땅 '전액 현금' 매입했나",
+    "summary": "(사진=유튜브 채널 '김어준의 겸손은힘들다 뉴스공장' 캡처) 15일 국토교통부 실거래가 공개시스템 등에 따르면 딴지그룹은 지난 10월 20일 아현동 804-2번지 토지 812.3㎡(약 246평)를 145억원에 사들였다. 3.3㎡당...",
+    "source_url": "https://www.edaily.co.kr/News/Read?newsId=02004086645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "link": "https://www.edaily.co.kr/News/Read?newsId=02004086645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "published": "2026-12-15T08:52:00+09:00",
+    "press_id": "edaily",
+    "source_name": "이데일리",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:25+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "channel_term",
+        "terms": [
+          "김어준의 겸손은힘들다 뉴스공장",
+          "겸손은힘들다 뉴스공장"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "겸손은힘들다 뉴스공장"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "김어준의 겸손은힘들다 뉴스공장"
+      },
+      {
+        "channel_id": "UCxvU6bRtYhNLvZleAIGa-FQ",
+        "kind": "channel",
+        "query": "딴지방송국"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "347edef949319a4872ee1ccc",
+    "title": "김어준, 이삭 알바생 영상에 \"뭐가 대단하냐\" 발언 '뭇매'",
+    "summary": "14일 김 씨는 유튜브 채널 '김어준의 겸손은 힘들다 뉴스공장'에서 해당 화제 영상을 언급하며 \"어떤 포인트에 감동했는지는 잘 모르겠지만 저는 안 봤는데 만약에 저 장면이 계속 그냥 반복되는 거라면 아, 알바를 좀 길게...",
+    "source_url": "https://www.ytn.co.kr/_ln/0103_202612150818580629",
+    "link": "https://www.ytn.co.kr/_ln/0103_202612150818580629",
+    "published": "2026-12-15T08:18:00+09:00",
+    "press_id": "ytn",
+    "source_name": "YTN",
+    "channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "verified",
+    "collected_at": "2026-12-16T04:38:25+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "channel_term",
+        "terms": [
+          "김어준의 겸손은힘들다 뉴스공장",
+          "겸손은힘들다 뉴스공장"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "겸손은힘들다 뉴스공장"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "김어준의 겸손은힘들다 뉴스공장"
+      }
+    ],
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-16T04:40:23+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-16T04:40:23+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCAAvO0ehWox1bbym3rXKBZw"
+      ],
+      "original_body_sha256": "ff2b6c00ce8b1ab05d8601ad32fe745bad30a217396bbc71997629e90d50c69a"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-16T04:40:23+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "ff2b6c00ce8b1ab05d8601ad32fe745bad30a217396bbc71997629e90d50c69a",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
+  },
+  {
+    "id": "4049a5472a380d6e3cec8c7a",
+    "title": "김어준 \"3500만뷰 이삭 알바 뭐가 대단해, 못하면 잘려야\"…청년들 '분노...",
+    "summary": "김 씨는 지난 14일 자신의 유튜브 방송 '김어준의 겸손은 힘들다 뉴스공장'에서 최근 전국적인 이삭토스트 열풍을 일으킨 아르바이트생의 영상이 인기를 끄는 이유를 전혀 이해할 수 없다는 반응을 보였다. 김 씨는 \"어떤...",
+    "source_url": "https://www.news1.kr/society/general-society/6386732",
+    "link": "https://www.news1.kr/society/general-society/6386732",
+    "published": "2026-12-15T08:16:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:25+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "channel_term",
+        "terms": [
+          "김어준의 겸손은힘들다 뉴스공장",
+          "겸손은힘들다 뉴스공장"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "겸손은힘들다 뉴스공장"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "김어준의 겸손은힘들다 뉴스공장"
+      }
+    ],
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-16T04:40:29+09:00",
+      "state": "not_verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-16T04:40:29+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "unavailable"
+    }
+  },
+  {
+    "id": "4af5ed9b6785ce4c4a775ba0",
+    "title": "[키워드 NOW] 노동 안한 세대",
+    "summary": "김어준 / 유튜브 '김어준의 겸손은 힘들다 뉴스공장' \"노동을 안 해본 세대가 더 그런 거 아닌가? 예를 들어 저는 대학교 때 예를 들어서 수많은 아르바이트나 아니면 노가다 현장에 가거나 저런 단순 작업을 할 수밖에...",
+    "source_url": "https://news.tvchosun.com/site/data/html_dir/2026/12/15/2026121590025.html",
+    "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/15/2026121590025.html",
+    "published": "2026-12-15T08:08:00+09:00",
+    "press_id": "tvchosun",
+    "source_name": "TV조선",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:25+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "channel_term",
+        "terms": [
+          "김어준의 겸손은힘들다 뉴스공장",
+          "겸손은힘들다 뉴스공장"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "겸손은힘들다 뉴스공장"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "김어준의 겸손은힘들다 뉴스공장"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "5942903817491341f33e3b30",
+    "title": "사옥 마련한 지 3년 만에 또…김어준 회사, 145억짜리 땅 샀다",
+    "summary": "김 씨는 지난달 19일 자신이 진행하는 유튜브 방송 '김어준의 겸손은 힘들다 뉴스공장'에서 현 사옥이 재개발사업으로 수용돼 2~3년 이내에 이전해야 한다고 언급했다. 당시 그는 방송국 운영에 적합한 건물을 찾기...",
+    "source_url": "https://www.hankyung.com/article/2026121598367",
+    "link": "https://www.hankyung.com/article/2026121598367",
+    "published": "2026-12-15T08:06:00+09:00",
+    "press_id": "hankyung",
+    "source_name": "한국경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:25+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "channel_term",
+        "terms": [
+          "김어준의 겸손은힘들다 뉴스공장",
+          "겸손은힘들다 뉴스공장"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "겸손은힘들다 뉴스공장"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "김어준의 겸손은힘들다 뉴스공장"
+      },
+      {
+        "channel_id": "UCxvU6bRtYhNLvZleAIGa-FQ",
+        "kind": "channel",
+        "query": "딴지방송국"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "2382549d2f3ce860da911702",
+    "title": "김어준 ‘딴지그룹’, 145억 아현동 땅 샀다…“전액 현금 추정”",
+    "summary": "김씨는 지난달 19일 자신이 진행하는 유튜브 방송 ‘김어준의 겸손은 힘들다 뉴스공장’에서 현 사옥이 재개발사업으로 수용돼 2~3년 이내에 이전해야 한다고 밝혔다. 이어 방송국 운영에 적합한 건물을 찾기...",
+    "source_url": "https://www.joongang.co.kr/article/25487590",
+    "link": "https://www.joongang.co.kr/article/25487590",
+    "published": "2026-12-15T08:00:00+09:00",
+    "press_id": "joongang",
+    "source_name": "중앙일보",
+    "channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "verified",
+    "collected_at": "2026-12-16T04:38:25+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "channel_term",
+        "terms": [
+          "김어준의 겸손은힘들다 뉴스공장",
+          "겸손은힘들다 뉴스공장"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "겸손은힘들다 뉴스공장"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "김어준의 겸손은힘들다 뉴스공장"
+      },
+      {
+        "channel_id": "UCxvU6bRtYhNLvZleAIGa-FQ",
+        "kind": "channel",
+        "query": "딴지방송국"
+      }
+    ],
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-16T04:40:18+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-16T04:40:18+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCAAvO0ehWox1bbym3rXKBZw"
+      ],
+      "original_body_sha256": "1117b1f83e1b69c85f9b2e751cc1f4837e508b47f54ba97c8401888324c3ea15"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-16T04:40:18+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "1117b1f83e1b69c85f9b2e751cc1f4837e508b47f54ba97c8401888324c3ea15",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
+  },
+  {
+    "id": "487ccc54f79be67ce641d224",
+    "title": "김어준, 145억 전액 현찰 질렀다…딴지그룹 아현동 땅 매입 사옥 짓기로",
+    "summary": "당시 김어준은 방송국 운영에 적합한 건물을 구하기 어렵다는 점을 언급하며 \"조그마한 땅을 찾고 그 땅에 올리자는 쪽으로 의견을 모았다\"고 설명했다. 서울 서대문구 충정로3가에 위치한 딴지그룹의 현 사옥은...",
+    "source_url": "https://www.news1.kr/realestate/general/6386706",
+    "link": "https://www.news1.kr/realestate/general/6386706",
+    "published": "2026-12-15T07:50:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:54+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCxvU6bRtYhNLvZleAIGa-FQ",
+        "kind": "channel",
+        "query": "딴지방송국"
+      },
+      {
+        "channel_id": "UCxvU6bRtYhNLvZleAIGa-FQ",
+        "kind": "channel",
+        "query": "딴지방송국"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "99b65c0f7ef39c3fdcbe76b0",
+    "title": "서정욱 \"李 전격임명 한준호, 추가 폭로 나올 것...35일 버티기 어려울...",
+    "summary": "◆ 김종혁 : 비판하는 거 보면 최고위원, 김재원 의원 얘기하셨지만 김재원 의원이 아니라 사실은 이종원 씨니, 매불쇼니 이런 데 보면은 어떠한 야당 채널들보다 더 강력하게 비판하고 있잖아요. 그리고 대놓고 \"우리, 너...",
+    "source_url": "https://www.ytn.co.kr/_ln/0101_202612150749203833",
+    "link": "https://www.ytn.co.kr/_ln/0101_202612150749203833",
+    "published": "2026-12-15T07:49:00+09:00",
+    "press_id": "ytn",
+    "source_name": "YTN",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A",
+      "UCNzWZmsJ2QmBss30LeZZTdg"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:55+09:00",
+    "candidate_matches": {
+      "UCMYhq9OyGI5UEz_NTAoHY7A": {
+        "kind": "channel_term",
+        "terms": [
+          "매불쇼"
+        ]
+      },
+      "UCNzWZmsJ2QmBss30LeZZTdg": {
+        "kind": "host_only",
+        "terms": [
+          "서정욱"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "매불쇼"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "046f2144faa456f3f2d13ff9",
+    "title": "김어준, ‘이순채’ 영상에 “저것보다 못하는 알바 있나…4년 했으면 ...",
+    "summary": "김씨는 지난 14일 자신의 유튜브 채널 ‘김어준의 겸손은 힘들다 뉴스공장’에서 최근 누적 조회수 3500만회에 육박한 유튜브 채널 ‘이순채’의 영상을 언급했다. 김씨는 짧은 편집본만 봤을 뿐 영상 전체를 보지...",
+    "source_url": "https://www.kmib.co.kr/article/20261215500036",
+    "link": "https://www.kmib.co.kr/article/20261215500036",
+    "published": "2026-12-15T07:42:00+09:00",
+    "press_id": "kmib",
+    "source_name": "국민일보",
+    "channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "verified",
+    "collected_at": "2026-12-16T04:38:25+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "channel_term",
+        "terms": [
+          "김어준의 겸손은힘들다 뉴스공장",
+          "겸손은힘들다 뉴스공장"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "겸손은힘들다 뉴스공장"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "김어준의 겸손은힘들다 뉴스공장"
+      }
+    ],
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-16T04:40:15+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-16T04:40:15+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCAAvO0ehWox1bbym3rXKBZw"
+      ],
+      "original_body_sha256": "450e1fbb30ab6a14b4fd48af0a752c2d21005e2898a2364014ae4c6038a6bf02"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-16T04:40:15+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "450e1fbb30ab6a14b4fd48af0a752c2d21005e2898a2364014ae4c6038a6bf02",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
+  },
+  {
+    "id": "3f293d721ce6cc28130a55e7",
+    "title": "김어준, 3500만뷰 '이삭토스트 알바생'에 \"뭐가 대단하냐\"",
+    "summary": "김 씨는 지난 14일 자신의 유튜브 채널 '김어준의 겸손은 힘들다 뉴스공장'의 '트렌드를 읽어주마' 코너에서 최근 누적 조회수 3500만 회에 육박한 유튜브 채널 '이순채'의 영상을 언급했다. 김 씨는 영상 전체를 보지...",
+    "source_url": "https://www.newsis.com/view/NISX20261215_0003908792",
+    "link": "https://www.newsis.com/view/NISX20261215_0003908792",
+    "published": "2026-12-15T07:25:00+09:00",
+    "press_id": "newsis",
+    "source_name": "뉴시스",
+    "channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "verified",
+    "collected_at": "2026-12-16T04:38:25+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "channel_term",
+        "terms": [
+          "김어준의 겸손은힘들다 뉴스공장",
+          "겸손은힘들다 뉴스공장"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "겸손은힘들다 뉴스공장"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "김어준의 겸손은힘들다 뉴스공장"
+      }
+    ],
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-16T04:40:29+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-16T04:40:29+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCAAvO0ehWox1bbym3rXKBZw"
+      ],
+      "original_body_sha256": "5c54012ce21a23e3b3ee6da5188766e93363023d93d2a10b8e96fba7db07524a"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-16T04:40:29+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "5c54012ce21a23e3b3ee6da5188766e93363023d93d2a10b8e96fba7db07524a",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
+  },
+  {
+    "id": "8aed6e3081fa7c487bcfe11c",
+    "title": "김어준, '이순채 알바' 영상에…\"저것보다 못하면 잘려야\"",
+    "summary": "김어준 \"어떤 포인트에서 감동한거지?\" 반응 김씨는 14일 유튜브 채널 '김어준의 겸손은 힘들다 뉴스공장'에서 최근 이삭토스트 열풍을 일으킨 유튜버 '이순채'의 영상을 언급하며 \"만약에 저 장면이 계속 그냥 반복되는...",
+    "source_url": "https://www.fnnews.com/news/202612150635164741",
+    "link": "https://www.fnnews.com/news/202612150635164741",
+    "published": "2026-12-15T07:04:00+09:00",
+    "press_id": "fnnews",
+    "source_name": "파이낸셜뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:25+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "channel_term",
+        "terms": [
+          "김어준의 겸손은힘들다 뉴스공장",
+          "겸손은힘들다 뉴스공장"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "겸손은힘들다 뉴스공장"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "김어준의 겸손은힘들다 뉴스공장"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "a445339866affe0ceee797f0",
+    "title": "73억 사옥 ‘70억 대출’ 끼던 김어준의 ‘딴지’, 3년 만에 145억 땅 ‘...",
+    "summary": "당시 매입가의 상당 부분을 대출에 기댔던 것과 달리, 이번에는 그 두 배 가까운 145억원대 부지를 빚 없이 매입한 것으로 파악되면서 딴지그룹의 달라진 자금력과 향후 신축될 새 방송국의 규모에 관심이 모아진다.",
+    "source_url": "https://www.seoul.co.kr/news/society/accident/2026/12/15/20261215500007?wlog_tag3=naver",
+    "link": "https://www.seoul.co.kr/news/society/accident/2026/12/15/20261215500007?wlog_tag3=naver",
+    "published": "2026-12-15T06:56:00+09:00",
+    "press_id": "seoul",
+    "source_name": "서울신문",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:54+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCxvU6bRtYhNLvZleAIGa-FQ",
+        "kind": "channel",
+        "query": "딴지방송국"
+      },
+      {
+        "channel_id": "UCxvU6bRtYhNLvZleAIGa-FQ",
+        "kind": "channel",
+        "query": "딴지방송국"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "521abb7d06a75af5e3ffcdd9",
+    "title": "김어준 '딴지그룹', 아현동 토지 145억 매입…\"전액 현금인 듯\"",
+    "summary": "이어 방송국 운영에 적합한 건물을 찾기 어려워 \"조그마한 땅을 찾고 그 땅에 (건물을) 올리자는 쪽으로 의견을 모았다\"고 설명했다. 실제 서울 서대문구 충정로3가에 있는 딴지그룹 현 사옥은 마포로5구역 제2지구...",
+    "source_url": "https://www.mt.co.kr/society/2026/12/15/2026121505544649784",
+    "link": "https://www.mt.co.kr/society/2026/12/15/2026121505544649784",
+    "published": "2026-12-15T06:08:00+09:00",
+    "press_id": "mt",
+    "source_name": "머니투데이",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:54+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCxvU6bRtYhNLvZleAIGa-FQ",
+        "kind": "channel",
+        "query": "딴지방송국"
+      },
+      {
+        "channel_id": "UCxvU6bRtYhNLvZleAIGa-FQ",
+        "kind": "channel",
+        "query": "딴지방송국"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "8afe3920ab378321bb9c4ed2",
+    "title": "[오늘의 정치일정] 12월 15일(화)",
+    "summary": "SBS라디오 출연 09:30 의원총회(본관 224호) 10:30 겨울 수급채소 가격 안정을 위한 정책토론회(국회의원회관 제10간담회의실) -김준형 원내대표 09:30 의원총회(본관 224호) 16:00 유튜브 매불쇼 출연",
+    "source_url": "https://www.newspim.com/news/view/20261215000008",
+    "link": "https://www.newspim.com/news/view/20261215000008",
+    "published": "2026-12-15T06:05:00+09:00",
+    "press_id": "newspim",
+    "source_name": "뉴스핌",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:55+09:00",
+    "candidate_matches": {
+      "UCMYhq9OyGI5UEz_NTAoHY7A": {
+        "kind": "channel_term",
+        "terms": [
+          "매불쇼"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "매불쇼"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "688d8f57235eb9cf5f41c2f3",
+    "title": "“저것보다 못하면 잘려야” 김어준, 3400만뷰 이삭 알바생에 한말",
+    "summary": "지난 14일 김씨의 유튜브 채널 ‘김어준의 겸손은 힘들다 뉴스공장’의 ‘트렌드를 읽어주마’ 코너에서는 이삭토스트에서 4년째 근무 중인 아르바이트생 A씨의 영상과 인기 비결을 다뤘다. 구정우 성균관대 사회학과...",
+    "source_url": "https://www.joongang.co.kr/article/25487575",
+    "link": "https://www.joongang.co.kr/article/25487575",
+    "published": "2026-12-15T05:56:00+09:00",
+    "press_id": "joongang",
+    "source_name": "중앙일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:25+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "channel_term",
+        "terms": [
+          "김어준의 겸손은힘들다 뉴스공장",
+          "겸손은힘들다 뉴스공장"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "겸손은힘들다 뉴스공장"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "김어준의 겸손은힘들다 뉴스공장"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "796d0f01b18ed81cf2573a16",
+    "title": "李, 한준호 장관 임명… 4시간 만에 속전속결",
+    "summary": "신장식 조국혁신당 대표는 유튜브 ‘최욱의 매불쇼’에서 “국민이 신뢰하기 어려운 상황이 됐다”며 우려를 표명했다. 한 장관 임명이 향후 지지율 흐름에 어떤 영향을 미칠지도 주목된다. 리얼미터가 이날 공개한 조사...",
+    "source_url": "https://www.seoul.co.kr/news/politics/2026/12/15/20261215001006?wlog_tag3=naver",
+    "link": "https://www.seoul.co.kr/news/politics/2026/12/15/20261215001006?wlog_tag3=naver",
+    "published": "2026-12-15T05:03:00+09:00",
+    "press_id": "seoul",
+    "source_name": "서울신문",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:55+09:00",
+    "candidate_matches": {
+      "UCMYhq9OyGI5UEz_NTAoHY7A": {
+        "kind": "channel_term",
+        "terms": [
+          "최욱의 매불쇼",
+          "매불쇼"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "매불쇼"
+      },
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "host",
+        "query": "최욱"
+      },
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "최욱의 매불쇼"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "f893d2670dacf4d61538ebb6",
+    "title": "장고 접고 속도전…靑 만찬 뒤 달라진 김민석",
+    "summary": "김용민 의원 등 법사위 소속 의원들은 처리 지연을 이유로 반발했다. 이튿날 의총을 다시 열고 결론을 내기로... 청해부대 파견 연장 동의안을 두고 '우회 파병' 가능성을 제기한 정 전 대표와 김용민 의원 등을 겨눈...",
+    "source_url": "https://www.nocutnews.co.kr/news/6621545?utm_source=naver&utm_medium=article&utm_campaign=20261215070810",
+    "link": "https://www.nocutnews.co.kr/news/6621545?utm_source=naver&utm_medium=article&utm_campaign=20261215070810",
+    "published": "2026-12-15T05:02:00+09:00",
+    "press_id": "nocutnews",
+    "source_name": "노컷뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:40+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "2aff763666c51fa5bce4b700",
+    "title": "한준호 임명에…“민주당, 뭘 위해 존재하나” 여권서도 회의감",
+    "summary": "최강욱 전 민주당 의원도 김어준씨 유튜브 ‘겸손은 힘들다 뉴스공장’에 출연해 “민주당이 무엇을 위해 존재하는 정당이었고, 무엇을 위해 집권하는 정당인가에 대한 근본적 회의를 품는 사람들이 늘 것 같다”고...",
+    "source_url": "https://www.joongang.co.kr/article/25487571",
+    "link": "https://www.joongang.co.kr/article/25487571",
+    "published": "2026-12-15T05:00:00+09:00",
+    "press_id": "joongang",
+    "source_name": "중앙일보",
+    "channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw",
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "verified",
+    "collected_at": "2026-12-16T04:38:25+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "channel_term",
+        "terms": [
+          "겸손은힘들다 뉴스공장"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "겸손은힘들다 뉴스공장"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "김어준의 겸손은힘들다 뉴스공장"
+      },
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "매불쇼"
+      },
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "host",
+        "query": "최욱"
+      },
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "최욱의 매불쇼"
+      }
+    ],
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-16T04:40:20+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-16T04:40:20+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "UCAAvO0ehWox1bbym3rXKBZw"
+      ],
+      "original_body_sha256": "66c9e32e5af37c65a028c2244ac831b4f9f99cfd24ac9ae5fabd41eacd48bf30"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-16T04:40:20+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "66c9e32e5af37c65a028c2244ac831b4f9f99cfd24ac9ae5fabd41eacd48bf30",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
+  },
+  {
+    "id": "0de77e70ede75fece649f5ce",
+    "title": "[오늘의 국회일정] 국회의장·상임위·세미나·기자회견·주요 정당 - 12...",
+    "summary": "원내대표 09:30 의원총회 / 본관 224호 16:00 유튜브 매불쇼 출연 ◆개혁신당 *이기인 비상대책위원장 단식 회복 *천하람 원내대표 08:30 KBSR 목포 전화인터뷰 18:20 여수MBC 전화인터뷰",
+    "source_url": "https://www.newspim.com/news/view/20261214001327",
+    "link": "https://www.newspim.com/news/view/20261214001327",
+    "published": "2026-12-15T05:00:00+09:00",
+    "press_id": "newspim",
+    "source_name": "뉴스핌",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:55+09:00",
+    "candidate_matches": {
+      "UCMYhq9OyGI5UEz_NTAoHY7A": {
+        "kind": "channel_term",
+        "terms": [
+          "매불쇼"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "매불쇼"
+      }
+    ],
+    "dup_type": "재수집",
+    "dup_of": "a9f0942b08bc9058e1810852"
+  },
+  {
+    "id": "912ca74a75fbb3e00029852d",
+    "title": "[오늘의 주요일정]정치(12월15일 화요일)",
+    "summary": "유튜브 매불쇼 출연 ◇개혁신당【비상대책위원장】 단식 회복 【원내대표】 08:30 KBSR 목포 전화인터뷰 18:20 여수MBC 전화인터뷰 ◇진보당【당대표】 17:00 KBS광주 라디오...",
+    "source_url": "https://www.newsis.com/view/NISX20261214_0003908682",
+    "link": "https://www.newsis.com/view/NISX20261214_0003908682",
+    "published": "2026-12-15T05:00:00+09:00",
+    "press_id": "newsis",
+    "source_name": "뉴시스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:55+09:00",
+    "candidate_matches": {
+      "UCMYhq9OyGI5UEz_NTAoHY7A": {
+        "kind": "channel_term",
+        "terms": [
+          "매불쇼"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "매불쇼"
+      }
+    ],
+    "dup_type": "재수집",
+    "dup_of": "4c6c08d306a9179e39294e80"
+  },
+  {
+    "id": "cd189a339e552f2e100523f9",
+    "title": "[오늘의 주요일정] 정치·정부 (15일, 화)",
+    "summary": "유튜브 매불쇼 출연 ◇진보당 -당대표 17:00 KBS광주 라디오 전화 인터뷰 19:00 주권회복과 한반도 평화를 위한 전작권환수 시민행진 (동화면세점 앞) -원내대표 통상업무 ◇개혁신당 -비상대책위원장 단식 회복...",
+    "source_url": "https://www.news1.kr/politics/president/6386605",
+    "link": "https://www.news1.kr/politics/president/6386605",
+    "published": "2026-12-15T05:00:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-16T04:38:55+09:00",
+    "candidate_matches": {
+      "UCMYhq9OyGI5UEz_NTAoHY7A": {
+        "kind": "channel_term",
+        "terms": [
+          "매불쇼"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "매불쇼"
+      }
+    ],
+    "dup_type": "재수집",
+    "dup_of": "ccefa83323c86bbc79514b44"
+  },
+  {
     "id": "6018f0dc95444b590370d155",
     "title": "조회수 3500만 터진 '이삭 알바생'…김어준 \"뭐가 대단하냐\"",
     "summary": "김씨는 14일 자신의 유튜브 방송 '김어준의 겸손은 힘들다 뉴스공장'에서 최근 이삭토스트 열풍을 일으킨 아르바이트생의 영상이 인기를 끄는 이유를 모르겠다는 반응을 보였다. 그는 \"어떤 포인트에 감동했는지는 잘...",
