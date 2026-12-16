@@ -1609,7 +1609,7 @@
       "UCzQJmmpZjqzJe96CwlrwlHQ"
     ],
     "review_complete": false,
-    "pending_articles": 41,
+    "pending_articles": 22,
     "channel_article_ids": {
       "UCAAvO0ehWox1bbym3rXKBZw": [
         "046f2144faa456f3f2d13ff9",
@@ -1621,17 +1621,34 @@
         "3aa574757374140b46fe028c",
         "3b1fe5acb22b81e8c46b6329",
         "3f293d721ce6cc28130a55e7",
-        "4363d7cfb002e43553159cab"
+        "4363d7cfb002e43553159cab",
+        "4af5ed9b6785ce4c4a775ba0",
+        "5942903817491341f33e3b30",
+        "5989065467b741ba99b702d2",
+        "688d8f57235eb9cf5f41c2f3",
+        "7da451fc69fc997a9203341a",
+        "7e5cb70e5659c9b40fde3264",
+        "8aed6e3081fa7c487bcfe11c",
+        "988c074fd96d6095e3ee7bad",
+        "9bf3c05d646dd44f1f8a7ec3",
+        "aa977953d4cb8d1542c0f411",
+        "b19d7546dff43007410684d2"
       ],
       "UCMYhq9OyGI5UEz_NTAoHY7A": [
-        "2aff763666c51fa5bce4b700"
+        "2aff763666c51fa5bce4b700",
+        "5b87ed3acca5ede99945daf0",
+        "796d0f01b18ed81cf2573a16"
       ],
       "UCd4BxCKyMHG2J0X1SerTPaQ": [
         "210e767ffc85cc3e4f2c980c",
         "35a3eea96e0ee78c84ab5612",
         "3aee6aa36a9523885106f969",
         "3d0e16e042f48f41af24f26b",
-        "3d73f51567252443a746b4a8"
+        "3d73f51567252443a746b4a8",
+        "4397fce53649b945c28b2757",
+        "45e4a5214bea85ebdd6ba81d",
+        "70794b040827641d5696e405",
+        "88c8a68ee23d4e6ad257fd2d"
       ]
     }
   }
