@@ -1,5 +1,154 @@
 [
   {
+    "id": "4188180753e63b9ffb4869fc",
+    "title": "LG유플러스, 공간 제약 없앤 'U+tv 스탠드' 출시",
+    "summary": "있는 이동형 제품을 선보이며 고객의 시청 편의성을 높인다. LG유플러스가 'U+tv 스탠드'와 무선 연결을 지원하는 초소형 셋톱박스 'UHD5'를 출시했다고 17일 밝혔다. 온라인동영상서비스(OTT) 중심의 기존 이동형...",
+    "source_url": "https://www.econovill.com/news/articleView.html?idxno=761295",
+    "link": "https://www.econovill.com/news/articleView.html?idxno=761295",
+    "published": "2026-12-17T14:58:00+09:00",
+    "press_id": "econovill",
+    "source_name": "이코노믹리뷰",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-17T15:01:55+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      },
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "channel",
+        "query": "이동형TV"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "ac9cf09466ec07f453019f44",
+    "title": "양부남, 정청래 겨냥 \"당 단합 위한 탄핵? 상상도 해본 적 없어\"",
+    "summary": "앞서 정 전 대표는 지난 16일 유튜브 '최욱의 매불쇼'에 출연해 \"조희대 탄핵'이 헌법재판소에 가서 인용돼야 된다고 생각하지만 그렇지 않을 경우라도 같이 무언가를 함께 한다는 의미에서 당의 분위기를 일소하고...",
+    "source_url": "https://www.newsis.com/view/NISX20261217_0003913399",
+    "link": "https://www.newsis.com/view/NISX20261217_0003913399",
+    "published": "2026-12-17T14:40:00+09:00",
+    "press_id": "newsis",
+    "source_name": "뉴시스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-17T15:01:08+09:00",
+    "candidate_matches": {
+      "UCMYhq9OyGI5UEz_NTAoHY7A": {
+        "kind": "channel_term",
+        "terms": [
+          "최욱의 매불쇼",
+          "매불쇼"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "매불쇼"
+      },
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "host",
+        "query": "최욱"
+      },
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "최욱의 매불쇼"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "7744b3339fe7ab33130ff554",
+    "title": "與윤심원, '전대 허위응답 유도' 친청 유튜버에 23일 출석 통보",
+    "summary": "뉴스1이 이날 입수한 민주당 서울특별시당 윤리심판원의 '징계청원 접수 통지 및 소명절차 안내'에 따르면 시당 윤리심판원은 유튜브 채널 '시사타파TV' 운영자인 이 씨에게 23일 오후 2시 30분 출석해 소명할 것을...",
+    "source_url": "https://www.news1.kr/politics/assembly/6390292",
+    "link": "https://www.news1.kr/politics/assembly/6390292",
+    "published": "2026-12-17T14:38:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCzQJmmpZjqzJe96CwlrwlHQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-17T15:01:37+09:00",
+    "candidate_matches": {
+      "UCzQJmmpZjqzJe96CwlrwlHQ": {
+        "kind": "channel_term",
+        "terms": [
+          "시사타파TV"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCzQJmmpZjqzJe96CwlrwlHQ",
+        "kind": "channel",
+        "query": "시사타파TV"
+      },
+      {
+        "channel_id": "UCzQJmmpZjqzJe96CwlrwlHQ",
+        "kind": "channel",
+        "query": "시사타파TV"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "774b1357c0316ebb98df7389",
+    "title": "한민수 \"단결해도 모자랄 판인데, 성찰해야\"…정청래 직격한 김민석 겨...",
+    "summary": "앞서 정 전 대표는 지난 16일 유튜브 방송 '매불쇼'에서 조 대법원장 탄핵과 관련해 \"헌재에 가서 인용돼야 된다고 생각하지만 그렇지 않을 경우라도 같이 무언가를 함께한다는 의미에서 당의 분위기를 일소하고 일신하는...",
+    "source_url": "https://www.news1.kr/politics/assembly/6390190",
+    "link": "https://www.news1.kr/politics/assembly/6390190",
+    "published": "2026-12-17T14:15:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-17T15:01:08+09:00",
+    "candidate_matches": {
+      "UCMYhq9OyGI5UEz_NTAoHY7A": {
+        "kind": "channel_term",
+        "terms": [
+          "매불쇼"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "kind": "channel",
+        "query": "매불쇼"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
     "id": "3bcb285e113dbafc29924834",
     "title": "지슨, '이그잼케어' 출시…시험 부정행위 잡는 전파탐지기",
     "summary": "2013년에는 이동형(휴대형) 전파 탐지기를, 2018년에는 상시형 무선도청 탐지 시스템을 출시했다. 서버에 몰래 심은 무선 스파이칩을 찾아내는 무선백도어 해킹 탐지 시스템은 국내에서 가장 먼저 상용화했다. 이어 지난...",
@@ -3102,11 +3251,14 @@
     "published": "2026-12-16T22:28:00+09:00",
     "press_id": "edaily",
     "source_name": "이데일리",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A",
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
     "candidate_channel_ids": [
       "UCu1FzjrHosuKGvgIx8oBi8w"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-17T14:01:11+09:00",
     "candidate_matches": {
       "UCu1FzjrHosuKGvgIx8oBi8w": {
@@ -3133,7 +3285,27 @@
         "query": "최욱의 매불쇼"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-17T15:02:57+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-17T15:02:57+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCMYhq9OyGI5UEz_NTAoHY7A",
+        "UCu1FzjrHosuKGvgIx8oBi8w"
+      ],
+      "original_body_sha256": "04fa579f086f0ed3e202c0115b777256da0feb73d5acdaa1343048393280a572"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-17T15:02:57+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "04fa579f086f0ed3e202c0115b777256da0feb73d5acdaa1343048393280a572",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
   },
   {
     "id": "454dd9e40b30cf7a943c1f97",
@@ -3350,11 +3522,13 @@
     "published": "2026-12-16T21:05:00+09:00",
     "press_id": "kbs",
     "source_name": "KBS",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
     "candidate_channel_ids": [
       "UCMYhq9OyGI5UEz_NTAoHY7A"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-17T14:02:14+09:00",
     "candidate_matches": {
       "UCMYhq9OyGI5UEz_NTAoHY7A": {
@@ -3377,7 +3551,26 @@
         "query": "최욱의 매불쇼"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-17T15:03:10+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-17T15:03:10+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCMYhq9OyGI5UEz_NTAoHY7A"
+      ],
+      "original_body_sha256": "dcafc363a4e4c3e69c588281a84435adc996520d3a806ea686123eb020d35643"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-17T15:03:10+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "dcafc363a4e4c3e69c588281a84435adc996520d3a806ea686123eb020d35643",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
   },
   {
     "id": "e109c8f76481d4d9d64649e9",
@@ -3388,11 +3581,13 @@
     "published": "2026-12-16T20:52:00+09:00",
     "press_id": "edaily",
     "source_name": "이데일리",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
     "candidate_channel_ids": [
       "UCu1FzjrHosuKGvgIx8oBi8w"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-17T14:01:11+09:00",
     "candidate_matches": {
       "UCu1FzjrHosuKGvgIx8oBi8w": {
@@ -3409,7 +3604,26 @@
         "query": "새날"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-17T15:03:05+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-17T15:03:05+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCu1FzjrHosuKGvgIx8oBi8w"
+      ],
+      "original_body_sha256": "a81f3172f5f161468ab59274504b3bc4eb6684c6d49edd30dae0ba90b85e0a8e"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-17T15:03:05+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "a81f3172f5f161468ab59274504b3bc4eb6684c6d49edd30dae0ba90b85e0a8e",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
   },
   {
     "id": "99052f5bccc1ec71fae80d04",
@@ -3499,11 +3713,13 @@
     "published": "2026-12-16T20:32:00+09:00",
     "press_id": "segye",
     "source_name": "세계일보",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
     "candidate_channel_ids": [
       "UCMYhq9OyGI5UEz_NTAoHY7A"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-16T20:49:03+09:00",
     "candidate_matches": {
       "UCMYhq9OyGI5UEz_NTAoHY7A": {
@@ -3531,7 +3747,26 @@
         "query": "최욱의 매불쇼"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-17T15:02:46+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-17T15:02:46+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCMYhq9OyGI5UEz_NTAoHY7A"
+      ],
+      "original_body_sha256": "01e3af26811e64d370350e5888fcea390dd757475a237a3df85dc003c7815621"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-17T15:02:46+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "01e3af26811e64d370350e5888fcea390dd757475a237a3df85dc003c7815621",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
   },
   {
     "id": "383870d84d49dc7f6412a08a",
@@ -3777,11 +4012,13 @@
     "published": "2026-12-16T20:09:00+09:00",
     "press_id": "hankyung",
     "source_name": "한국경제",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
     "candidate_channel_ids": [
       "UCMYhq9OyGI5UEz_NTAoHY7A"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-16T20:49:03+09:00",
     "candidate_matches": {
       "UCMYhq9OyGI5UEz_NTAoHY7A": {
@@ -3809,7 +4046,26 @@
         "query": "최욱의 매불쇼"
       }
     ],
-    "dup_type": "같은 사건"
+    "dup_type": "같은 사건",
+    "original_review": {
+      "checked_at": "2026-12-17T15:02:48+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-17T15:02:48+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCMYhq9OyGI5UEz_NTAoHY7A"
+      ],
+      "original_body_sha256": "5cd53ff27b4fd47968e6bf20ffec5a3f9cadb504445a323af4175322e8588c05"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-17T15:02:48+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "5cd53ff27b4fd47968e6bf20ffec5a3f9cadb504445a323af4175322e8588c05",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
   },
   {
     "id": "49e3de50da611bac914ba46a",
@@ -4076,11 +4332,13 @@
     "published": "2026-12-16T19:45:00+09:00",
     "press_id": "seoul",
     "source_name": "서울신문",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
     "candidate_channel_ids": [
       "UCMYhq9OyGI5UEz_NTAoHY7A"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-16T20:49:03+09:00",
     "candidate_matches": {
       "UCMYhq9OyGI5UEz_NTAoHY7A": {
@@ -4108,7 +4366,26 @@
         "query": "최욱의 매불쇼"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-17T15:03:08+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-17T15:03:08+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCMYhq9OyGI5UEz_NTAoHY7A"
+      ],
+      "original_body_sha256": "d6343b26c27fd6989c8bf794dfdedc4ac4749bdf5c388fb3b45a813aaa504e41"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-17T15:03:08+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "d6343b26c27fd6989c8bf794dfdedc4ac4749bdf5c388fb3b45a813aaa504e41",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
   },
   {
     "id": "8ea12bf04a09ce8be4f0e4ab",
@@ -4215,7 +4492,16 @@
         "query": "최욱의 매불쇼"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-17T15:02:48+09:00",
+      "state": "not_verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-17T15:02:48+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "unavailable"
+    }
   },
   {
     "id": "3532e8b451830950076f0a01",
@@ -4379,11 +4665,13 @@
     "published": "2026-12-16T18:58:00+09:00",
     "press_id": "sbs",
     "source_name": "SBS",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
     "candidate_channel_ids": [
       "UCMYhq9OyGI5UEz_NTAoHY7A"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-16T20:49:03+09:00",
     "candidate_matches": {
       "UCMYhq9OyGI5UEz_NTAoHY7A": {
@@ -4411,7 +4699,26 @@
         "query": "최욱의 매불쇼"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-17T15:02:55+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-17T15:02:55+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCMYhq9OyGI5UEz_NTAoHY7A"
+      ],
+      "original_body_sha256": "ec23f71d664d6bcc555f9223d6bf5dbca1c54ba7a4d859363b6863f0fa2a92a9"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-17T15:02:55+09:00",
+    "review_method": "jsonld_article_body",
+    "original_body_sha256": "ec23f71d664d6bcc555f9223d6bf5dbca1c54ba7a4d859363b6863f0fa2a92a9",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
   },
   {
     "id": "e4300b2ea9329fd05a9d860a",
@@ -4422,11 +4729,13 @@
     "published": "2026-12-16T18:44:00+09:00",
     "press_id": "sbs",
     "source_name": "SBS",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
     "candidate_channel_ids": [
       "UCMYhq9OyGI5UEz_NTAoHY7A"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-16T20:49:03+09:00",
     "candidate_matches": {
       "UCMYhq9OyGI5UEz_NTAoHY7A": {
@@ -4454,7 +4763,26 @@
         "query": "최욱의 매불쇼"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-17T15:03:08+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-17T15:03:08+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCMYhq9OyGI5UEz_NTAoHY7A"
+      ],
+      "original_body_sha256": "88403fa5a7a5d3796547a55f4640c63b479ecf5c66f0615867f9b4965dc360e0"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-17T15:03:08+09:00",
+    "review_method": "jsonld_article_body",
+    "original_body_sha256": "88403fa5a7a5d3796547a55f4640c63b479ecf5c66f0615867f9b4965dc360e0",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
   },
   {
     "id": "2c74200042d56cf8e66b6587",
@@ -4529,11 +4857,13 @@
     "published": "2026-12-16T18:30:00+09:00",
     "press_id": "edaily",
     "source_name": "이데일리",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
     "candidate_channel_ids": [
       "UCMYhq9OyGI5UEz_NTAoHY7A"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-16T20:49:03+09:00",
     "candidate_matches": {
       "UCMYhq9OyGI5UEz_NTAoHY7A": {
@@ -4561,7 +4891,26 @@
         "query": "최욱의 매불쇼"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-17T15:03:02+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-17T15:03:02+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCMYhq9OyGI5UEz_NTAoHY7A"
+      ],
+      "original_body_sha256": "1c554e5465bfd4ddfa42fe1d22d49143c8ac0d355f0c3a6ef093427b2fa653a5"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-17T15:03:02+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "1c554e5465bfd4ddfa42fe1d22d49143c8ac0d355f0c3a6ef093427b2fa653a5",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
   },
   {
     "id": "98c381ed369eaf0744dff044",
@@ -4781,7 +5130,16 @@
         "query": "최욱의 매불쇼"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-17T15:02:42+09:00",
+      "state": "not_verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-17T15:02:42+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "unavailable"
+    }
   },
   {
     "id": "b9436d8250bc47c562a67b7d",
@@ -4792,11 +5150,13 @@
     "published": "2026-12-16T17:58:00+09:00",
     "press_id": "newsis",
     "source_name": "뉴시스",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
     "candidate_channel_ids": [
       "UCMYhq9OyGI5UEz_NTAoHY7A"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-16T20:49:03+09:00",
     "candidate_matches": {
       "UCMYhq9OyGI5UEz_NTAoHY7A": {
@@ -4824,7 +5184,26 @@
         "query": "최욱의 매불쇼"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-17T15:02:48+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-17T15:02:48+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCMYhq9OyGI5UEz_NTAoHY7A"
+      ],
+      "original_body_sha256": "f3322a7ede8eec0fadedaf01c0da89502d6f2c2c7c402dd5a1b12db53cad9bea"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-17T15:02:48+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "f3322a7ede8eec0fadedaf01c0da89502d6f2c2c7c402dd5a1b12db53cad9bea",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
   },
   {
     "id": "776d43a5f792f5078203d249",
@@ -5044,11 +5423,13 @@
     "published": "2026-12-16T17:31:00+09:00",
     "press_id": "yonhapnewstv",
     "source_name": "연합뉴스TV",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
     "candidate_channel_ids": [
       "UCMYhq9OyGI5UEz_NTAoHY7A"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-16T20:49:03+09:00",
     "candidate_matches": {
       "UCMYhq9OyGI5UEz_NTAoHY7A": {
@@ -5076,7 +5457,26 @@
         "query": "최욱의 매불쇼"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-17T15:02:56+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-17T15:02:56+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCMYhq9OyGI5UEz_NTAoHY7A"
+      ],
+      "original_body_sha256": "999b84802e7a53c85caf79b1ce10e478321a94cc246b07568ebddf73f17e929a"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-17T15:02:56+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "999b84802e7a53c85caf79b1ce10e478321a94cc246b07568ebddf73f17e929a",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
   },
   {
     "id": "7b011c9727c590351637c184",
@@ -5183,11 +5583,13 @@
     "published": "2026-12-16T17:21:00+09:00",
     "press_id": "chosunbiz",
     "source_name": "조선비즈",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
     "candidate_channel_ids": [
       "UCMYhq9OyGI5UEz_NTAoHY7A"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-16T20:49:03+09:00",
     "candidate_matches": {
       "UCMYhq9OyGI5UEz_NTAoHY7A": {
@@ -5215,7 +5617,26 @@
         "query": "최욱의 매불쇼"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-17T15:03:11+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-17T15:03:11+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCMYhq9OyGI5UEz_NTAoHY7A"
+      ],
+      "original_body_sha256": "0990b0ff3b3b5f91aeee21d0132d74b60ad2226115eefeb8af9cf57b568ae944"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-17T15:03:11+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "0990b0ff3b3b5f91aeee21d0132d74b60ad2226115eefeb8af9cf57b568ae944",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
   },
   {
     "id": "e4b80704edf2c1e010e4c082",
@@ -5391,11 +5812,13 @@
     "published": "2026-12-16T16:26:00+09:00",
     "press_id": "kbs",
     "source_name": "KBS",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
     "candidate_channel_ids": [
       "UCMYhq9OyGI5UEz_NTAoHY7A"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-16T20:49:03+09:00",
     "candidate_matches": {
       "UCMYhq9OyGI5UEz_NTAoHY7A": {
@@ -5423,7 +5846,26 @@
         "query": "최욱의 매불쇼"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-17T15:03:01+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-17T15:03:01+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCMYhq9OyGI5UEz_NTAoHY7A"
+      ],
+      "original_body_sha256": "7c8857fcb81ae11e8f43e9f0568a2ab9ee131637cd2beb7d7518859a1cd06a16"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-17T15:03:01+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "7c8857fcb81ae11e8f43e9f0568a2ab9ee131637cd2beb7d7518859a1cd06a16",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
   },
   {
     "id": "4a47f03ae76472acd696154c",
@@ -5550,11 +5992,13 @@
     "published": "2026-12-16T16:03:00+09:00",
     "press_id": "newsis",
     "source_name": "뉴시스",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
     "candidate_channel_ids": [
       "UCAAvO0ehWox1bbym3rXKBZw"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-16T20:48:28+09:00",
     "candidate_matches": {
       "UCAAvO0ehWox1bbym3rXKBZw": {
@@ -5582,7 +6026,26 @@
         "query": "김어준의 겸손은힘들다 뉴스공장"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-17T15:02:51+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-17T15:02:51+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCAAvO0ehWox1bbym3rXKBZw"
+      ],
+      "original_body_sha256": "d868196b7128e77c878770a53f287f0e3eb2e2ab43b469b6985dcebe1b36783a"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-17T15:02:51+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "d868196b7128e77c878770a53f287f0e3eb2e2ab43b469b6985dcebe1b36783a",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
   },
   {
     "id": "7ee58834c3c3f138dc684197",
@@ -5726,12 +6189,15 @@
     "published": "2026-12-16T15:26:00+09:00",
     "press_id": "ekn",
     "source_name": "에너지경제",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCIMv9bOOGWGIfg6wPcRLItQ",
+      "UCu1FzjrHosuKGvgIx8oBi8w"
+    ],
     "candidate_channel_ids": [
       "UCu1FzjrHosuKGvgIx8oBi8w",
       "UCIMv9bOOGWGIfg6wPcRLItQ"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-16T20:49:06+09:00",
     "candidate_matches": {
       "UCu1FzjrHosuKGvgIx8oBi8w": {
@@ -5764,7 +6230,27 @@
         "query": "새날"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-17T15:02:49+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-17T15:02:49+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCu1FzjrHosuKGvgIx8oBi8w",
+        "UCIMv9bOOGWGIfg6wPcRLItQ"
+      ],
+      "original_body_sha256": "1a62fbb136a274958bed1a99f087bd46cda0cae25955bb82b93b9e1cc772a449"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-17T15:02:49+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "1a62fbb136a274958bed1a99f087bd46cda0cae25955bb82b93b9e1cc772a449",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
   },
   {
     "id": "ea84a487fe39e30885c95971",
@@ -5839,11 +6325,13 @@
     "published": "2026-12-16T15:14:00+09:00",
     "press_id": "mbc",
     "source_name": "MBC",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
     "candidate_channel_ids": [
       "UCAAvO0ehWox1bbym3rXKBZw"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-16T20:48:28+09:00",
     "candidate_matches": {
       "UCAAvO0ehWox1bbym3rXKBZw": {
@@ -5875,7 +6363,26 @@
         "query": "젊은시각"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-17T15:02:53+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-17T15:02:53+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCAAvO0ehWox1bbym3rXKBZw"
+      ],
+      "original_body_sha256": "cdb5cf16c253143652b64b50538ddb2316ab2bf56c07679d86138ae44fb1d2ea"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-17T15:02:53+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "cdb5cf16c253143652b64b50538ddb2316ab2bf56c07679d86138ae44fb1d2ea",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
   },
   {
     "id": "de633b0b94db750f210e1f6b",
@@ -7187,7 +7694,16 @@
         "query": "대안뉴스"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-17T15:02:45+09:00",
+      "state": "not_verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-17T15:02:45+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "unavailable"
+    }
   },
   {
     "id": "b83c703d07b608fc98524fab",
@@ -7262,12 +7778,15 @@
     "published": "2026-12-16T09:39:00+09:00",
     "press_id": "tvchosun",
     "source_name": "TV조선",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw",
+      "UCuU65KInHrp9fUC4mS4ad5g"
+    ],
     "candidate_channel_ids": [
       "UCMYhq9OyGI5UEz_NTAoHY7A",
       "UCAAvO0ehWox1bbym3rXKBZw"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-16T20:48:28+09:00",
     "candidate_matches": {
       "UCMYhq9OyGI5UEz_NTAoHY7A": {
@@ -7311,7 +7830,27 @@
         "query": "매불쇼"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-17T15:03:00+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-17T15:03:00+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCAAvO0ehWox1bbym3rXKBZw",
+        "UCuU65KInHrp9fUC4mS4ad5g"
+      ],
+      "original_body_sha256": "3f0666165ddafe609661141f63ab2162b72e0a20a8308171fd2a4b4f79f3626b"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-17T15:03:00+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "3f0666165ddafe609661141f63ab2162b72e0a20a8308171fd2a4b4f79f3626b",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
   },
   {
     "id": "306623495202a4395f8b72db",
