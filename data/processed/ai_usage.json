@@ -3623,5 +3623,83 @@
     "http_status": 200,
     "input_tokens": 5522,
     "output_tokens": 1406
+  },
+  {
+    "at": "2026-12-20T14:16:09+09:00",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "purpose": "live",
+    "cases": 8,
+    "reserved_usd": 0.0167635,
+    "actual_usd": 0.0064301,
+    "state": "completed",
+    "http_status": 200,
+    "input_tokens": 6367,
+    "output_tokens": 1808
+  },
+  {
+    "at": "2026-12-20T14:16:13+09:00",
+    "provider": "openai",
+    "model": "gpt-5.4-nano",
+    "purpose": "live",
+    "cases": 8,
+    "reserved_usd": 0.009509,
+    "actual_usd": 0.00307055,
+    "state": "completed",
+    "http_status": 200,
+    "input_tokens": 6434,
+    "output_tokens": 1427
+  },
+  {
+    "at": "2026-12-20T14:16:22+09:00",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "purpose": "live",
+    "cases": 5,
+    "reserved_usd": 0.010739799999999999,
+    "actual_usd": 0.0069762,
+    "state": "completed",
+    "http_status": 200,
+    "input_tokens": 4404,
+    "output_tokens": 2262
+  },
+  {
+    "at": "2026-12-20T14:16:26+09:00",
+    "provider": "openai",
+    "model": "gpt-5.4-nano",
+    "purpose": "live",
+    "cases": 5,
+    "reserved_usd": 0.006118200000000001,
+    "actual_usd": 0.00259385,
+    "state": "completed",
+    "http_status": 200,
+    "input_tokens": 4463,
+    "output_tokens": 1361
+  },
+  {
+    "at": "2026-12-20T14:17:20+09:00",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "purpose": "live",
+    "cases": 10,
+    "reserved_usd": 0.020143400000000002,
+    "actual_usd": 0.0085648,
+    "state": "completed",
+    "http_status": 200,
+    "input_tokens": 7341,
+    "output_tokens": 2545
+  },
+  {
+    "at": "2026-12-20T14:17:25+09:00",
+    "provider": "openai",
+    "model": "gpt-5.4-nano",
+    "purpose": "live",
+    "cases": 10,
+    "reserved_usd": 0.0113456,
+    "actual_usd": 0.0035738000000000002,
+    "state": "completed",
+    "http_status": 200,
+    "input_tokens": 7294,
+    "output_tokens": 1692
   }
 ]
