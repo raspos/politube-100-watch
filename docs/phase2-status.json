@@ -1,7 +1,7 @@
 {
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-21",
   "youtube_as_of": "2026-12-20",
-  "built_at": "2026-12-20T14:17:58+09:00",
+  "built_at": "2026-12-21T12:13:53+09:00",
   "channels": 100,
   "target": 100,
   "orientations": {
@@ -40,7 +40,7 @@
       "unusable_source_url": 0
     },
     "note": "검색 제목·요약 후보의 검토 상태 · 원문 직접 인용 후보 미확인은 현 규칙의 대조 결과",
-    "checked_at": "2026-12-20T14:17:57+09:00"
+    "checked_at": "2026-12-21T12:13:53+09:00"
   },
   "quote_holdout": {
     "evaluated_at": "2026-12-07T00:38:58+09:00",
@@ -762,22 +762,22 @@
   "weekly": {
     "status": "awaiting_observations",
     "period": {
-      "start": "2026-12-07",
-      "end": "2026-12-13",
+      "start": "2026-12-14",
+      "end": "2026-12-20",
       "timezone": "Asia/Seoul",
-      "measurement_end_date": "2026-12-14"
+      "measurement_end_date": "2026-12-21"
     },
     "coverage": {
       "channels": 100,
-      "view_channels": 99,
-      "subscriber_channels": 100,
-      "news_days": 2
+      "view_channels": 0,
+      "subscriber_channels": 0,
+      "news_days": 1
     }
   },
   "news": {
     "daily": 0,
-    "days7": 126,
-    "days30": 283,
+    "days7": 111,
+    "days30": 282,
     "change30": null,
     "outlets30": 28,
     "direct_citations30": 28,
@@ -786,8 +786,8 @@
     "groups": {
       "progressive": {
         "daily": 0,
-        "days7": 125,
-        "days30": 245,
+        "days7": 110,
+        "days30": 244,
         "change30": null,
         "outlets30": 28,
         "direct_citations30": 24,
@@ -845,10 +845,10 @@
     "end": "2026-12-19T09:58:00+09:00"
   },
   "api_calls_today": {
-    "youtube": 203,
-    "news": 114,
-    "news_review": 20,
-    "ai_quotes": 6
+    "youtube": 0,
+    "news": 0,
+    "news_review": 0,
+    "ai_quotes": 0
   },
   "monthly_requests_projection": {
     "news": 3420,
@@ -938,8 +938,8 @@
     },
     "complete_recent30": false,
     "complete_recent14": false,
-    "recent_start": "2026-12-13",
-    "recent_end": "2026-12-19",
+    "recent_start": "2026-12-14",
+    "recent_end": "2026-12-20",
     "method": "최근 종료 7일 검증 기사 일평균 / 최초 정상 수집 30일 일평균 × 100",
     "missing_policy": "실패·미검증일 제외 · 수집 범위 변경 시 새 기준 기간 축적",
     "health": {
@@ -983,13 +983,6 @@
       ],
       "recent_days": [
         {
-          "date": "2026-12-13",
-          "state": "normal",
-          "candidates": 2,
-          "pending": 0,
-          "verified": 2
-        },
-        {
           "date": "2026-12-14",
           "state": "missing",
           "candidates": null,
@@ -1030,17 +1023,24 @@
           "candidates": 1,
           "pending": 0,
           "verified": 1
+        },
+        {
+          "date": "2026-12-20",
+          "state": "missing",
+          "candidates": null,
+          "pending": null,
+          "verified": null
         }
       ],
       "collection_coverage": {
-        "successful_days": 6,
+        "successful_days": 5,
         "window_days": 7,
-        "rate": 0.8571428571428571
+        "rate": 0.7142857142857143
       },
       "review_coverage": {
-        "resolved_candidates": 119,
-        "candidates": 170,
-        "rate": 0.7
+        "resolved_candidates": 117,
+        "candidates": 168,
+        "rate": 0.6964285714285714
       },
       "pending_days": 9,
       "pending_articles": 67,
@@ -1123,8 +1123,8 @@
     "quotes": {
       "state": "ok",
       "message": "공개 검증 35건 · 검색 발언 후보 2154건 · 검토 대기 2012건",
-      "checked_at": "2026-12-20T14:17:58+09:00",
-      "last_success_at": "2026-12-20T14:17:58+09:00"
+      "checked_at": "2026-12-21T12:13:53+09:00",
+      "last_success_at": "2026-12-21T12:13:53+09:00"
     },
     "news_review": {
       "state": "partial",
@@ -1141,8 +1141,8 @@
   },
   "site_url": "https://politube.databrew.co.kr/",
   "history_since_2024_available": false,
-  "source_commit": "79209b966729f857dd05f32b42f93a25b0f5a2ba",
-  "workflow_run_url": "https://github.com/raspos/politube-100-watch/actions/runs/50584501994",
+  "source_commit": "77a634d399d3b95393b95c7708d9062cfd2c341c",
+  "workflow_run_url": "https://github.com/raspos/politube-100-watch/actions/runs/50719653049",
   "youtube_collection": {
     "checked_at": "2026-12-20T14:10:34+09:00",
     "authentication_verified": true,
