@@ -8,6 +8,10 @@ on:
         type: boolean
         default: true
         description: 실제 API 수집 실행
+      skip_ai:
+        type: boolean
+        default: false
+        description: "이번 수동 수집에서 유료 발언 검증을 생략하고 기존 검증 결과 유지"
       repair_youtube:
         type: boolean
         default: false
@@ -53,7 +57,7 @@ jobs:
           NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          POLITUBE_AI_LIVE_ENABLED: ${{ vars.POLITUBE_AI_LIVE_ENABLED }}
+          POLITUBE_AI_LIVE_ENABLED: ${{ github.event_name == 'workflow_dispatch' && inputs.skip_ai && 'false' || vars.POLITUBE_AI_LIVE_ENABLED }}
           DO_COLLECT: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.collect) }}
           REPAIR_YOUTUBE: ${{ github.event_name == 'workflow_dispatch' && inputs.repair_youtube }}
         run: |
