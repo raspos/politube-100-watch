@@ -1,5 +1,1165 @@
 [
   {
+    "id": "79bca81c74549c9c56ea82f6",
+    "title": "한동훈, 與 사법부 회의록 요구에 “나쁜 자들이 무식하기까지…최악이...",
+    "summary": "심판정 밖에서 증거를 일방적으로 요구하는 데 대한 문제 제기다. 김용민 민주당 의원은 이날 12·3 비상계엄 당시 간부회의 참석자 명단과 회의록, 녹음파일, 공표하려다 보류했다는 강경 성명서 원본 파일 등을 요구했다.",
+    "source_url": "https://www.joongang.co.kr/article/25489427",
+    "link": "https://www.joongang.co.kr/article/25489427",
+    "published": "2026-12-21T14:47:00+09:00",
+    "press_id": "joongang",
+    "source_name": "중앙일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-21T14:50:02+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "같은 사건"
+  },
+  {
+    "id": "39372f9da1339488000cf154",
+    "title": "與·법원행정처 정면충돌…\"曺는 범죄자\"·\"자료요구 직권남용\"(종합)",
+    "summary": "국회 법사위서 '계엄날 성명' 쟁점…행정처장 요구불응에 김용민 \"어디 감히\" 국힘은 회의 불참…'재판관... 자료 제출을 요구한 김용민 의원에게 노 처장은 당시 회의 자료는 없다며, \"모든 것은 탄핵 심판 절차에서...",
+    "source_url": "https://www.yna.co.kr/view/AKR20261221077251001?input=1195m",
+    "link": "https://www.yna.co.kr/view/AKR20261221077251001?input=1195m",
+    "published": "2026-12-21T14:44:00+09:00",
+    "press_id": "yna",
+    "source_name": "연합뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-21T14:50:02+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "같은 사건"
+  },
+  {
+    "id": "2160b02d9fb2202e0d4ad7ef",
+    "title": "재심 앞둔 최민희 \"與 윤리심판원, 명백한 제도적 하자\"",
+    "summary": "이밖에 민주당 내 소위 '문조털래유'(문재인·조국·김어준·정청래·유시민) 또는 '조추털래유'(조국·추미애·김어준·정청래·유시민) 등 멸칭이 사용되는 것에 대해 \"과거 우리가 그토록 비판했던 행태들이 우리 내부에서...",
+    "source_url": "https://www.inews24.com/view/9990404",
+    "link": "http://www.inews24.com/view/9990404",
+    "published": "2026-12-21T14:42:00+09:00",
+    "press_id": "inews24",
+    "source_name": "아이뉴스24",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-21T14:49:59+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "0cdf57258c68c92a797685ca",
+    "title": "조희대 탄핵 자료 내놓으라는 민주당…노경필 \"직권남용\"",
+    "summary": "김용민 더불어민주당 의원은 21일 국회 법사위 현안 질의에서 12·3 비상계엄 당시 조 대법원장이 준비했다는 성명서와 대법원 간부회의 관련 자료 제출을 요구했다. 김용민 더불어민주당 의원은 21일 국회 법사위 현안...",
+    "source_url": "https://www.hankyung.com/article/202612212706H",
+    "link": "https://www.hankyung.com/article/202612212706H",
+    "published": "2026-12-21T14:42:00+09:00",
+    "press_id": "hankyung",
+    "source_name": "한국경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-21T14:50:02+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "296e7ec2e5262763e2dc2d55",
+    "title": "與 \"계엄날 회의 자료 제출하라\"…법원행정처장 \"직권남용\"",
+    "summary": "아울러 민주당 김용민 의원이 요구한 자료와 관련해 \"제가 알기로는 (관련 자료가) 없다\"고 했다. 이에 같은 당 박지원 의원도 \"조 대법원장이 준비했다는 성명을 보자 것\"이라며 \"그 요구를 직권 남용이라는 것은 국회를...",
+    "source_url": "https://www.nocutnews.co.kr/news/6624918?utm_source=naver&utm_medium=article&utm_campaign=20261221144039",
+    "link": "https://www.nocutnews.co.kr/news/6624918?utm_source=naver&utm_medium=article&utm_campaign=20261221144039",
+    "published": "2026-12-21T14:41:00+09:00",
+    "press_id": "nocutnews",
+    "source_name": "노컷뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-21T14:50:02+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "같은 사건"
+  },
+  {
+    "id": "e372147aa4086d9ccd0195c9",
+    "title": "노경필 “12·3 자료 요구는 직권남용”…與, 조희대 고발 의결",
+    "summary": "김용민 민주당 의원은 당시 회의 참석자 명단과 회의록, 녹음 파일 제출을 요구하며 “성명서는 당시 작성한... 김용민 의원이 사과를 요구하자 노 처장은 “제 표현이 과했다면 사과를 드리겠다”고 답했다. 다만 노...",
+    "source_url": "https://www.sedaily.com/article/20129255?ref=naver",
+    "link": "https://www.sedaily.com/article/20129255?ref=naver",
+    "published": "2026-12-21T14:32:00+09:00",
+    "press_id": "sedaily",
+    "source_name": "서울경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-21T14:50:02+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "da0d0255b97bfc586581f9a6",
+    "title": "김어준, 李 지지율 하락에 \"드디어 2자 찍어\"",
+    "summary": "김씨는 21일 자신의 유튜브 방송 '김어준의 겸손은 힘들다 뉴스공장'에서 \"좋은 소식이 나올 구석이 없다\"며 이같이 말했다. 이날 발표된 '여론조사꽃'의 조사 중 전화면접 결과에서도 이 대통령의 국정수행...",
+    "source_url": "https://news.tvchosun.com/site/data/html_dir/2026/12/21/2026122190170.html",
+    "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/21/2026122190170.html",
+    "published": "2026-12-21T14:31:00+09:00",
+    "press_id": "tvchosun",
+    "source_name": "TV조선",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-21T14:49:44+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "channel_term",
+        "terms": [
+          "김어준의 겸손은힘들다 뉴스공장",
+          "겸손은힘들다 뉴스공장"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "겸손은힘들다 뉴스공장"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "김어준의 겸손은힘들다 뉴스공장"
+      }
+    ],
+    "dup_type": "같은 사건"
+  },
+  {
+    "id": "cb1b3e423f0de4e1664fe06a",
+    "title": "한동훈 \"나쁜 자들이 무식하기까지\"…與 사법부 회의록 요구 비판",
+    "summary": "앞서 김용민 더불어민주당 의원은 이날 오전 국회 법제사법위원회 전체회의에서 12·3 비상계엄 당시 간부회의 참석자 명단과 회의록, 녹음파일, 공표하려다 보류했다는 강경 성명서 원본 파일 등을 요구했다. 이에 노경필...",
+    "source_url": "https://www.newsis.com/view/NISX20261221_0003917622",
+    "link": "https://www.newsis.com/view/NISX20261221_0003917622",
+    "published": "2026-12-21T14:30:00+09:00",
+    "press_id": "newsis",
+    "source_name": "뉴시스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-21T14:50:02+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "f864fc728cb93df78afb13d4",
+    "title": "[바로이뉴스] 재심 당일 또 지도부 직격…최민희 \"국민이 민주당을 버리...",
+    "summary": "이런 가운데, 최 최고위원은 오늘 오후 기자회견을 열고 \"국민들이 민주당을 버리고 있다\"며 지도부를 또 한 번 직격했습니다. 기자회견문 발표부터 백브리핑 질의응답까지, 자세한 내용은 영상으로 전하겠습니다.",
+    "source_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008902654&plink=ORI&cooper=NAVER",
+    "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008902654&plink=ORI&cooper=NAVER",
+    "published": "2026-12-21T14:27:00+09:00",
+    "press_id": "sbs",
+    "source_name": "SBS",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-21T14:50:27+09:00",
+    "candidate_matches": {
+      "UCjwnrb7cwSnTBmIxK9EpLyQ": {
+        "kind": "channel_term",
+        "terms": [
+          "백브리핑"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      },
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "abae3c5346ebade42e3016d3",
+    "title": "재심 앞둔 최민희 “김민석 지지 안 하면 징계…민주당에 민주·정의·공...",
+    "summary": "이어진 백브리핑에서도 “주말 동안 지역구를 돌았는데 한 장관 임명에 대한 이야기를 가장 많이 들었다”며 “갤럽 조사에서도 부정평가 1위가 인사였다”고 강조했다. 다만 한 장관의 사퇴 필요성을 묻는 질문에는...",
+    "source_url": "https://www.donga.com/news/Politics/article/all/20261221/135238336/1",
+    "link": "https://www.donga.com/news/Politics/article/all/20261221/135238336/1",
+    "published": "2026-12-21T14:26:00+09:00",
+    "press_id": "donga",
+    "source_name": "동아일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCjwnrb7cwSnTBmIxK9EpLyQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-21T14:50:27+09:00",
+    "candidate_matches": {
+      "UCjwnrb7cwSnTBmIxK9EpLyQ": {
+        "kind": "channel_term",
+        "terms": [
+          "백브리핑"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      },
+      {
+        "channel_id": "UCjwnrb7cwSnTBmIxK9EpLyQ",
+        "kind": "channel",
+        "query": "백브리핑"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "2c8c06092e71a1328f9ab101",
+    "title": "법원행정처장, ‘계엄 당일 녹취록 달라’는 與에 “권력 남용” 반발",
+    "summary": "노 법원행정처장은 21일 국회 법제사법위원회 전체회의에서 김용민 더불어민주당 의원이 12·3 비상계엄 당시 대법원 간부회의 참석자 명단과 회의록 등의 제출을 요구하자 “탄핵 심판정이 아닌 곳에서 국회가 자료 제출을...",
+    "source_url": "https://biz.chosun.com/topics/law_firm/2026/12/21/A7FFNVHZVRCRTLZ43ZLNQTVGGY/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+    "link": "https://biz.chosun.com/topics/law_firm/2026/12/21/A7FFNVHZVRCRTLZ43ZLNQTVGGY/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+    "published": "2026-12-21T14:18:00+09:00",
+    "press_id": "chosunbiz",
+    "source_name": "조선비즈",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-21T14:50:02+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "bc1326cccb1273ef5eb02513",
+    "title": "김어준 \"98% 찬성? 현혹돼선 안돼\"…고대생 \"총회 기능 묵살하는 행위\"",
+    "summary": "앞서 김씨는 지난 18일 자신의 유튜브 채널 '김어준의 겸손은 힘들다 뉴스공장'에서 고려대 학생총회 결과를 두고 \"2200명가량 모였는데 반대표는 9표뿐이었다. 잘못 투표한 것 아니냐\"며 \"반대하는 학생들이라면 굳이...",
+    "source_url": "https://www.newsis.com/view/NISX20261221_0003917612",
+    "link": "https://www.newsis.com/view/NISX20261221_0003917612",
+    "published": "2026-12-21T14:16:00+09:00",
+    "press_id": "newsis",
+    "source_name": "뉴시스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-21T14:49:44+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "channel_term",
+        "terms": [
+          "김어준의 겸손은힘들다 뉴스공장",
+          "겸손은힘들다 뉴스공장"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "겸손은힘들다 뉴스공장"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "김어준의 겸손은힘들다 뉴스공장"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "711211bc7cfb5640901678a6",
+    "title": "노경필 법원행정처장 \"국회는 탄핵심판 당사자...자료 요구는 직권남용...",
+    "summary": "노 처장은 21일 국회 법제사법위원회 전체회의에서 김용민 더불어민주당 의원의 자료 제출 요구에 \"저는 직권남용이라고 생각한다\"고 밝혔다. 탄핵심판에서 국회는 심판을 청구한 당사자이고, 법사위원장은 소추위원을...",
+    "source_url": "https://www.fnnews.com/news/202612211406100809",
+    "link": "https://www.fnnews.com/news/202612211406100809",
+    "published": "2026-12-21T14:15:00+09:00",
+    "press_id": "fnnews",
+    "source_name": "파이낸셜뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-21T14:50:02+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "68cea1e253c40b400eaa33ad",
+    "title": "노경필 “탄핵사유 자료제출요구 권력남용”…與 서류제출 요구 의결",
+    "summary": "김용민 민주당 의원은 “국회 증감법에 따라서 법원은 자료 제출 요구에 거부할 명분이 없다”며 “당연히 국회가 의결해서 요구하면 제출해야 하기 때문에 절차적으로는 의결해서 제출받는 게 바람직하다”고 주장했다....",
+    "source_url": "https://www.seoul.co.kr/news/politics/2026/12/21/20261221500142?wlog_tag3=naver",
+    "link": "https://www.seoul.co.kr/news/politics/2026/12/21/20261221500142?wlog_tag3=naver",
+    "published": "2026-12-21T14:12:00+09:00",
+    "press_id": "seoul",
+    "source_name": "서울신문",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-21T14:50:02+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "26cd61ee44ea57e9330d2b31",
+    "title": "법사위, '헌법재판관 비법조인 3명 포함 의무화'법 상정…국힘 불참",
+    "summary": "김용민 민주당 의원이 대표발의한 헌재법 개정안도 함께 소위로 회부됐다. 이 법은 탄핵결정에 의해 파면된 공직자가 선고일로부터 5년 이내에 피선거권을 가지지 못하도록 규정했다. 김용민 의원은 \"탄핵 사유가되는 헌법...",
+    "source_url": "https://www.newsis.com/view/NISX20261221_0003917484",
+    "link": "https://www.newsis.com/view/NISX20261221_0003917484",
+    "published": "2026-12-21T14:08:00+09:00",
+    "press_id": "newsis",
+    "source_name": "뉴시스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-21T14:50:02+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "0169051b58b9bf9b95eeb2c1",
+    "title": "\"조희대 행적 자료 내야\"‥\"국회의 권력 남용\"",
+    "summary": "[노경필/법원행정처장] \"탄핵 심판정이 아닌 곳에서 이렇게 국회 권력에 의해서 자료 제출을 요구하는 것은 권력 남용이라고 생각…\" [김용민/더불어민주당 의원] \"어딜 감히 직권 남용이라고 함부로 그렇게 평가합니까?...",
+    "source_url": "https://imnews.imbc.com/replay/2026/nw1400/article/10002068_36974.html",
+    "link": "https://imnews.imbc.com/replay/2026/nw1400/article/10002068_36974.html",
+    "published": "2026-12-21T14:05:00+09:00",
+    "press_id": "mbc",
+    "source_name": "MBC",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-21T14:50:02+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "재수집",
+    "dup_of": "fa486a642013740156526659"
+  },
+  {
+    "id": "eb6aebdfd16721f21c3708d9",
+    "title": "與, '曺탄핵 반발여론' 고심…野, 규탄 총력전",
+    "summary": "김용민 의원이 관련 대법원 회의자료를 요구하자, 노경필 처장은 \"탄핵심판이 시작돼 응할 수 없다\"며 '직권남용'이라 생각한다고 밝혔는데요. 이에 김 의원이 \"어디서 직권남용을 함부로 얘기하냐\"고 맞받으며 고성이...",
+    "source_url": "https://www.yonhapnewstv.co.kr/news/MYH20261221135915e6o",
+    "link": "http://www.yonhapnewstv.co.kr/news/MYH20261221135915e6o",
+    "published": "2026-12-21T14:00:00+09:00",
+    "press_id": "yonhapnewstv",
+    "source_name": "연합뉴스TV",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-21T14:50:02+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "eb1e0ccbcfe1c952984c615a",
+    "title": "법사위, 與주도로 ‘국감 선서 거부’ 조희대 대법원장 고발",
+    "summary": "이 과정에서 노 처장이 “국회 권력에 의해서 자료 제출을 요구하는 것은 권력 남용”이라며 “직권남용이라고 생각한다”고 하자 김용민 민주당 의원은 “어디 감히 직권남용을 함부로 얘기하느냐”고 맞받았다. 같은 당...",
+    "source_url": "https://www.joongang.co.kr/article/25489399",
+    "link": "https://www.joongang.co.kr/article/25489399",
+    "published": "2026-12-21T13:58:00+09:00",
+    "press_id": "joongang",
+    "source_name": "중앙일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-21T14:50:02+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "5ad4442ab5d1860beab66a04",
+    "title": "경남교육청, AI시대 비판적 사고력 함양 '독서토론 대전환' 선포",
+    "summary": "이와 함께 매일 10분 책 읽는 '10분의 기적' 교실에서 시작해 '1학급 1 독서토론동아리', 내년 시범 운영하는 '독서토론 배틀리그'를 거쳐 도 단위 '경남학생 독서토론 아고라'로 이어지는 전국 최초의 4단계 지원 체계도...",
+    "source_url": "https://www.yna.co.kr/view/AKR20261221092400052?input=1195m",
+    "link": "https://www.yna.co.kr/view/AKR20261221092400052?input=1195m",
+    "published": "2026-12-21T13:58:00+09:00",
+    "press_id": "yna",
+    "source_name": "연합뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCavKamt3zRQ0hyoj9ClbnKw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-21T14:50:54+09:00",
+    "candidate_matches": {
+      "UCavKamt3zRQ0hyoj9ClbnKw": {
+        "kind": "channel_term",
+        "terms": [
+          "아고라"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCavKamt3zRQ0hyoj9ClbnKw",
+        "kind": "channel",
+        "query": "아고라"
+      },
+      {
+        "channel_id": "UCavKamt3zRQ0hyoj9ClbnKw",
+        "kind": "channel",
+        "query": "아고라"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "6ef3212ec05b074474e438bd",
+    "title": "법사위, 범여권 주도 '曺 선서 거부' 고발…계엄 당시 대법 회의 자료 제...",
+    "summary": "김용민 민주당 의원은 이날 오전 국회에서 열린 법사위 현안질의 중 노 처장에게 \"(12·3 비상계엄 당시... 이 가운데 김용민 의원은 \"국회도 자료 제출을 요구할 헌법적 근거가 있다. 어딜 감히 직권남용이라고 함부로 (말을)...",
+    "source_url": "https://www.newsis.com/view/NISX20261221_0003917511",
+    "link": "https://www.newsis.com/view/NISX20261221_0003917511",
+    "published": "2026-12-21T13:49:00+09:00",
+    "press_id": "newsis",
+    "source_name": "뉴시스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-21T14:50:02+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "87428abebaa6ac4ec377149c",
+    "title": "대학생들 반발 심상치 않다...김민석 '성장통' 발언 후폭풍 [이슈톺]",
+    "summary": "유튜브 '김어준의 겸손은힘들다 뉴스공장') : 고려대 지금 재학생하고 휴학생 합치면 3만명이에요. 자정까지 2000명 안 모이면 끝내야 되는데 모일 때까지 기다리겠다고 해서 1시 30분까지 기다려서 한 2,150명 정도 왔는데 그...",
+    "source_url": "https://www.ytn.co.kr/_ln/0134_202612211348440943",
+    "link": "https://www.ytn.co.kr/_ln/0134_202612211348440943",
+    "published": "2026-12-21T13:48:00+09:00",
+    "press_id": "ytn",
+    "source_name": "YTN",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-21T14:49:44+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "channel_term",
+        "terms": [
+          "김어준의 겸손은힘들다 뉴스공장",
+          "겸손은힘들다 뉴스공장"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "겸손은힘들다 뉴스공장"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "김어준의 겸손은힘들다 뉴스공장"
+      },
+      {
+        "channel_id": "UCuCECsh_wb-C4loI4xboWVw",
+        "kind": "channel",
+        "query": "젊은시각"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "ceb531c1995ee0aaa61790ff",
+    "title": "[기고]국민의 공감과 신뢰, 과학자본을 만드는 출연연 홍보의 역할",
+    "summary": "과학체험 프로그램, 이동형 전시, 찾아가는 과학문화 행사, 연구시설 개방 등을 통해 과학기술을 일상과 연결해야 한다. 특히 어린이와 청소년에게는 과학에 대한 호기심과 미래의 꿈을 심어주고, 일반 국민에게는...",
+    "source_url": "https://www.etnews.com/20261221000252",
+    "link": "https://www.etnews.com/20261221000252",
+    "published": "2026-12-21T13:42:00+09:00",
+    "press_id": "etnews",
+    "source_name": "전자신문",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-21T14:51:07+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "ddb6bc6b0a59646999bb3902",
+    "title": "“드디어 2자 찍어”…李 지지율 추락에 김어준의 말",
+    "summary": "김씨는 21일 자신의 유튜브 방송 ‘김어준의 겸손은힘들다 뉴스공장’에서 이날 발표된 리얼미터의 여론조사 결과를 언급하며 “드디어 2자를 찍어버렸다”라며 이같이 말했다. 여론조사 전문기관 리얼미터가...",
+    "source_url": "https://www.edaily.co.kr/News/Read?newsId=02430486645680816&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "link": "https://www.edaily.co.kr/News/Read?newsId=02430486645680816&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "published": "2026-12-21T13:37:00+09:00",
+    "press_id": "edaily",
+    "source_name": "이데일리",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-21T14:49:44+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "channel_term",
+        "terms": [
+          "김어준의 겸손은힘들다 뉴스공장",
+          "겸손은힘들다 뉴스공장"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "겸손은힘들다 뉴스공장"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "김어준의 겸손은힘들다 뉴스공장"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "81fbf38c694549e83ca8283f",
+    "title": "'曺 탄핵 규탄' 총회 이끈 고대 21학번, 김어준에 \"공론장 폄훼 말라\"",
+    "summary": "방송인 김어준씨의 '98% 찬성률 과대표' 발언에 대해 \"허무맹랑한 발언, 설명할 필요도 없다\"고 21일 반박했다.... 98.4％의 높은 찬성률에 대해 \"고대생 98%가 아니라 그날 모인 사람들 98%\"라고 평가절하한 김어준씨에...",
+    "source_url": "https://www.hankookilbo.com/news/article/A2026122111550003275?did=NA",
+    "link": "https://www.hankookilbo.com/news/article/A2026122111550003275?did=NA",
+    "published": "2026-12-21T13:34:00+09:00",
+    "press_id": "hankookilbo",
+    "source_name": "한국일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-21T14:49:59+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "46c48ffc4be9279f5b3b1d14",
+    "title": "與 주도 법사위, 조희대 고발 의결…법원행정처장과도 정면충돌",
+    "summary": "노 처장이 \"국회 권력에 의해서 자료 제출을 요구하는 것은 권력 남용\"이라며 \"직권남용이라고 생각한다\"고 하자 김용민 민주당 의원은 \"어디 감히 직권남용을 함부로 얘기하느냐\"고 맞받았다. 같은 당 박지원 의원도...",
+    "source_url": "https://www.fnnews.com/news/202612211330007824",
+    "link": "https://www.fnnews.com/news/202612211330007824",
+    "published": "2026-12-21T13:32:00+09:00",
+    "press_id": "fnnews",
+    "source_name": "파이낸셜뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-21T14:50:02+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "4cd7721af262fb2e4a99adc7",
+    "title": "민주당 “계엄날 회의록 제출하라”…법원행정처장 “직권남용”",
+    "summary": "민주당 김용민 의원은 오늘(21일) 국회 법제사법위원회 전체회의에서 \"국회 증언감정법에 따라 법원은 자료 제출 요구에 거부할 명분이 없다\"면서, 12·3 비상계엄 당시 열린 긴급 간부회의 회의록과 녹음 파일 등을...",
+    "source_url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8744157&ref=A",
+    "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8744157&ref=A",
+    "published": "2026-12-21T13:17:00+09:00",
+    "press_id": "kbs",
+    "source_name": "KBS",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-21T14:50:02+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "같은 사건"
+  },
+  {
+    "id": "477cee4f63329a18702998b8",
+    "title": "법사위, '증인선서 거부' 조희대 고발…계엄 당시 간부회의 자료도 요구",
+    "summary": "법사위는 이날 12·3 비상계엄 당시 대법원 간부회의 관련 자료 제출 요구의 건도 의결했다. 김용민 민주당 의원이 의사일정 변경 동의서를 제출했으며 법사위는 대법원에 오는 28일까지 관련 자료를 제출하도록 했다.",
+    "source_url": "https://www.mt.co.kr/politics/2026/12/21/2026122113110360503",
+    "link": "https://www.mt.co.kr/politics/2026/12/21/2026122113110360503",
+    "published": "2026-12-21T13:13:00+09:00",
+    "press_id": "mt",
+    "source_name": "머니투데이",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-21T14:50:02+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "82fd6a7146f7cb89b2b06515",
+    "title": "[뉴스분석] '대법원장 탄핵 반대' 여론 아랑곳 않는 與 강경파...추가 법...",
+    "summary": "21일 정치권에 따르면 김용민 민주당 의원은 지난 18일 국회에서 기자회견을 열고 법원조직법·법관징계법... [사진 = 뉴스핌DB] ◆반발 확산에도 강경파는 '사법개혁'…법원행정처 폐지 추진 21일 정치권에 따르면 김용민...",
+    "source_url": "https://www.newspim.com/news/view/20261221000620",
+    "link": "https://www.newspim.com/news/view/20261221000620",
+    "published": "2026-12-21T13:00:00+09:00",
+    "press_id": "newspim",
+    "source_name": "뉴스핌",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-21T14:50:02+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "2834e68819686ce6275984a4",
+    "title": "대학생들, 23일 신촌서 국회로 거리행진...김민석 \"민주주의 성장통\" [시...",
+    "summary": "14:53 대학생 비하 발언 파문…김동아·김어준 향한 비판 22:31 김남희 의원 공개 사과…민주당 내부 기류... 김어준 씨나 기자나 민주당 당원은 아니에요. 하지만 진보 진영에서 빅스피커로 진영 내의 지지층과 호흡하면서...",
+    "source_url": "https://www.ytn.co.kr/_ln/0101_202612211259584294",
+    "link": "https://www.ytn.co.kr/_ln/0101_202612211259584294",
+    "published": "2026-12-21T12:59:00+09:00",
+    "press_id": "ytn",
+    "source_name": "YTN",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-21T14:49:59+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      },
+      {
+        "channel_id": "UCuCECsh_wb-C4loI4xboWVw",
+        "kind": "channel",
+        "query": "젊은시각"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "32ae1e9549b249caf3334df5",
+    "title": "법사위 탄핵 신경전...노경필 \"자료요구는 직권남용\"",
+    "summary": "이에 서영교 법사위원장과 민주당 김용민 의원 등은 의결을 통해 자료요구 절차를 밟겠다고 경고했는데, 노 처장은 자료제출은 탄핵심판 절차에 의해 이뤄져야 하고, 국회 권력으로 요구하는 건 직권남용이자...",
+    "source_url": "https://www.ytn.co.kr/_ln/0101_202612211246577483",
+    "link": "https://www.ytn.co.kr/_ln/0101_202612211246577483",
+    "published": "2026-12-21T12:46:00+09:00",
+    "press_id": "ytn",
+    "source_name": "YTN",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-21T14:50:02+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "37ad2d80905e7dd099329669",
+    "title": "노경필 법원행정처장 \"국회의 탄핵 관련 자료제출 요구, 직권남용\"(종합...",
+    "summary": "노 처장은 이날 국회 법제사법위원회 전체회의에서 김용민 더불어민주당 의원의 자료 제출 요구에 대해 \"탄핵심판 절차에서 진행되고 탄핵심판 절차에 의해서 자료제출이 돼야 한다고 생각한다\"며 이같이 말했다. 김...",
+    "source_url": "https://www.news1.kr/society/court-prosecution/6393647",
+    "link": "https://www.news1.kr/society/court-prosecution/6393647",
+    "published": "2026-12-21T12:34:00+09:00",
+    "press_id": "news1",
+    "source_name": "뉴스1",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-21T14:50:02+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "재수집",
+    "dup_of": "8f1c4033473aeddd7146e376"
+  },
+  {
+    "id": "0e3905407a943f4d1108be41",
+    "title": "與 \"曺는 범죄자\" 자료압박에 법원행정처 \"직권남용\"…정면충돌",
+    "summary": "자료 제출을 요구한 김용민 의원에게 노 처장은 당시 회의 자료는 없다며, 탄핵심판이 시작된 이상 소추의 한 당사자인 법사위의 증거 수집에는 응할 수 없다고 했다. 이 과정에서 노 처장이 \"국회 권력에 의해서 자료...",
+    "source_url": "https://www.yna.co.kr/view/AKR20261221077200001?input=1195m",
+    "link": "https://www.yna.co.kr/view/AKR20261221077200001?input=1195m",
+    "published": "2026-12-21T12:31:00+09:00",
+    "press_id": "yna",
+    "source_name": "연합뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-21T14:50:02+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "dc966acc573480906f5f8b0d",
+    "title": "與, 법사위서 \"12·3 대법원 회의록 제출하라\"…법원행정처장 \"직권남용...",
+    "summary": "김용민 민주당 의원은 이날 오전 국회에서 열린 법사위 현안질의 도중 노 처장에게 \"(12·3 비상계엄 당시... 이 가운데 김용민 의원은 \"국회도 자료 제출을 요구할 헌법적 근거가 있다. 어딜 감히 직권남용이라고 함부로...",
+    "source_url": "https://www.newsis.com/view/NISX20261221_0003917445",
+    "link": "https://www.newsis.com/view/NISX20261221_0003917445",
+    "published": "2026-12-21T12:27:00+09:00",
+    "press_id": "newsis",
+    "source_name": "뉴시스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-21T14:50:02+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "1a791b96a83ba5988b79cb00",
+    "title": "노경필 법원행정처장 \"국회 탄핵 관련 자료제출 요구, 직권남용\"",
+    "summary": "노 처장은 21일 국회 법제사법위원회 전체회의에서 김용민 더불어민주당 의원의 자료 제출 요구에 \"탄핵심판의 한 당사자가 탄핵심판 절차에 의하지 아니하고 탄핵심판정이 아닌 곳에서 이렇게 국회 권력에 의해서...",
+    "source_url": "https://www.newspim.com/news/view/20261221000705",
+    "link": "https://www.newspim.com/news/view/20261221000705",
+    "published": "2026-12-21T12:23:00+09:00",
+    "press_id": "newspim",
+    "source_name": "뉴스핌",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCljnbFCt-4doBr7wtEIIbbw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-21T14:50:02+09:00",
+    "candidate_matches": {
+      "UCljnbFCt-4doBr7wtEIIbbw": {
+        "kind": "host_only",
+        "terms": [
+          "김용민"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCljnbFCt-4doBr7wtEIIbbw",
+        "kind": "host",
+        "query": "김용민"
+      }
+    ],
+    "dup_type": "통신사 전재",
+    "dup_of": "8f1c4033473aeddd7146e376"
+  },
+  {
     "id": "2a70b1b664382cf9d0586117",
     "title": "노경필 법원행정처장, ‘曺 탄핵’ 관련 회의자료 요구에 “직권남용”...",
     "summary": "노 처장은 이날 국회 법사위 전체회의에 출석해 12·3 비상계엄 당시 사법부의 회의록 자료 제출을 요구하는 김용민 민주당 의원의 질의에 “직권남용이라 생각한다”고 답했다. 앞서 김 의원은 이날 회의에서 조희대...",
@@ -1374,6 +2534,43 @@
         "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
         "kind": "host",
         "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "cce8a4ba10697629c9d565de",
+    "title": "박상수 \"'흙탕물 못 넣어'? 고립된 장동혁이 당내 따로국밥...신당 차리...",
+    "summary": "저는 다 의미가 있을 수 있지만 현 시국에서는 아까 노영희 변호사님 말씀하셨지만 여러 가지 보는 시각이... 오히려 당을 만들어서 차라리 젊은 피, 젊은 정치를 내세우고 차라리 본인을 지지하는 세력이 있는 곳을...",
+    "source_url": "https://www.ytn.co.kr/_ln/0101_202612210740354367",
+    "link": "https://www.ytn.co.kr/_ln/0101_202612210740354367",
+    "published": "2026-12-21T07:40:00+09:00",
+    "press_id": "ytn",
+    "source_name": "YTN",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCfOOXJ19YkLbegZIepsIR6g"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-21T14:51:22+09:00",
+    "candidate_matches": {
+      "UCfOOXJ19YkLbegZIepsIR6g": {
+        "kind": "host_only",
+        "terms": [
+          "노영희"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCuCECsh_wb-C4loI4xboWVw",
+        "kind": "channel",
+        "query": "젊은시각"
+      },
+      {
+        "channel_id": "UCuCECsh_wb-C4loI4xboWVw",
+        "kind": "channel",
+        "query": "젊은시각"
       }
     ],
     "dup_type": "독립 보도"
@@ -8133,11 +9330,13 @@
     "published": "2026-12-17T20:32:00+09:00",
     "press_id": "ytn",
     "source_name": "YTN",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
     "candidate_channel_ids": [
       "UCMYhq9OyGI5UEz_NTAoHY7A"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-18T14:31:58+09:00",
     "candidate_matches": {
       "UCMYhq9OyGI5UEz_NTAoHY7A": {
@@ -8165,7 +9364,26 @@
         "query": "최욱의 매불쇼"
       }
     ],
-    "dup_type": "같은 사건"
+    "dup_type": "같은 사건",
+    "original_review": {
+      "checked_at": "2026-12-21T14:52:06+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-21T14:52:06+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCMYhq9OyGI5UEz_NTAoHY7A"
+      ],
+      "original_body_sha256": "ed131809d80c693c72e60dabfbabc4c8976e41f4ef91bc0c400f787186c6fae1"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-21T14:52:06+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "ed131809d80c693c72e60dabfbabc4c8976e41f4ef91bc0c400f787186c6fae1",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
   },
   {
     "id": "4670207484f6ccd54c1e6d76",
@@ -8336,7 +9554,18 @@
         "query": "최욱의 매불쇼"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-21T14:51:59+09:00",
+      "state": "not_verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-21T14:51:59+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "no_match",
+      "channel_ids": [],
+      "original_body_sha256": "4f230574d4d939413328447b92bc1a588f6f48803451ac03377f7014da5f346d"
+    }
   },
   {
     "id": "5f53b770e566709097bc1eb3",
@@ -9232,11 +10461,13 @@
     "published": "2026-12-17T16:15:00+09:00",
     "press_id": "ytn",
     "source_name": "YTN",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
     "candidate_channel_ids": [
       "UCAAvO0ehWox1bbym3rXKBZw"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-18T14:31:26+09:00",
     "candidate_matches": {
       "UCAAvO0ehWox1bbym3rXKBZw": {
@@ -9264,7 +10495,26 @@
         "query": "김어준의 겸손은힘들다 뉴스공장"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-21T14:51:55+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-21T14:51:55+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCAAvO0ehWox1bbym3rXKBZw"
+      ],
+      "original_body_sha256": "963dcbe65d691ef74b85c96f621816b637688623328f177042808d943d95d91e"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-21T14:51:55+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "963dcbe65d691ef74b85c96f621816b637688623328f177042808d943d95d91e",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
   },
   {
     "id": "57b4b10c6e7350708ffe7b68",
@@ -9403,7 +10653,16 @@
         "query": "최욱의 매불쇼"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-21T14:52:01+09:00",
+      "state": "not_verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-21T14:52:01+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "unavailable"
+    }
   },
   {
     "id": "f1bff89e4e5583ccc46ab6a7",
@@ -9414,11 +10673,13 @@
     "published": "2026-12-17T15:39:00+09:00",
     "press_id": "newsis",
     "source_name": "뉴시스",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
     "candidate_channel_ids": [
       "UCMYhq9OyGI5UEz_NTAoHY7A"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-18T14:33:08+09:00",
     "candidate_matches": {
       "UCMYhq9OyGI5UEz_NTAoHY7A": {
@@ -9441,7 +10702,26 @@
         "query": "최욱의 매불쇼"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-21T14:52:08+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-21T14:52:08+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCMYhq9OyGI5UEz_NTAoHY7A"
+      ],
+      "original_body_sha256": "ed02e866e1262f145b53092750cf130746b3958f901140eef58ec734e172e77b"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-21T14:52:08+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "ed02e866e1262f145b53092750cf130746b3958f901140eef58ec734e172e77b",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
   },
   {
     "id": "160d0b90f7d936ecb30766ee",
@@ -9623,11 +10903,13 @@
     "published": "2026-12-17T14:59:00+09:00",
     "press_id": "mbc",
     "source_name": "MBC",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
     "candidate_channel_ids": [
       "UCMYhq9OyGI5UEz_NTAoHY7A"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-18T14:31:20+09:00",
     "candidate_matches": {
       "UCMYhq9OyGI5UEz_NTAoHY7A": {
@@ -9661,7 +10943,26 @@
         "query": "최욱의 매불쇼"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-21T14:52:04+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-21T14:52:04+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCMYhq9OyGI5UEz_NTAoHY7A"
+      ],
+      "original_body_sha256": "32daca62ad5f0b485cd479e49f223966e97e9da76d3ef14341938bab86c41b79"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-21T14:52:04+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "32daca62ad5f0b485cd479e49f223966e97e9da76d3ef14341938bab86c41b79",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
   },
   {
     "id": "4188180753e63b9ffb4869fc",
@@ -11894,11 +13195,13 @@
     "published": "2026-12-17T09:24:00+09:00",
     "press_id": "etoday",
     "source_name": "이투데이",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
     "candidate_channel_ids": [
       "UCd4BxCKyMHG2J0X1SerTPaQ"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-17T14:01:41+09:00",
     "candidate_matches": {
       "UCd4BxCKyMHG2J0X1SerTPaQ": {
@@ -11920,7 +13223,26 @@
         "query": "이동형TV"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-21T14:51:55+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-21T14:51:55+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCd4BxCKyMHG2J0X1SerTPaQ"
+      ],
+      "original_body_sha256": "ed5f4b634f109f6b84e761945c9bc8994838708d2f4583617b46b257398a9f16"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-21T14:51:55+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "ed5f4b634f109f6b84e761945c9bc8994838708d2f4583617b46b257398a9f16",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
   },
   {
     "id": "f56f77192865756f1bd5d45a",
@@ -11931,11 +13253,13 @@
     "published": "2026-12-17T09:14:00+09:00",
     "press_id": "sedaily",
     "source_name": "서울경제",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
     "candidate_channel_ids": [
       "UCAAvO0ehWox1bbym3rXKBZw"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-17T14:00:24+09:00",
     "candidate_matches": {
       "UCAAvO0ehWox1bbym3rXKBZw": {
@@ -11963,7 +13287,26 @@
         "query": "김어준의 겸손은힘들다 뉴스공장"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-21T14:52:10+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-21T14:52:10+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCAAvO0ehWox1bbym3rXKBZw"
+      ],
+      "original_body_sha256": "8308afdc60a18b3fddb916c4f9deddccd263902951dc7aff551c26086da6302e"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-21T14:52:10+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "8308afdc60a18b3fddb916c4f9deddccd263902951dc7aff551c26086da6302e",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
   },
   {
     "id": "cc7580a0c99a8aa0b39955eb",
@@ -12060,7 +13403,18 @@
         "query": "매불쇼"
       }
     ],
-    "dup_type": "같은 사건"
+    "dup_type": "같은 사건",
+    "original_review": {
+      "checked_at": "2026-12-21T14:51:56+09:00",
+      "state": "not_verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-21T14:51:56+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "no_match",
+      "channel_ids": [],
+      "original_body_sha256": "95806739059bbbbd661e0b5624eea606e36799348fa961caaad7038748bacfe5"
+    }
   },
   {
     "id": "891f3a0df3959a54f7d4e3f2",
@@ -13115,11 +14469,13 @@
     "published": "2026-12-17T06:31:00+09:00",
     "press_id": "sbs",
     "source_name": "SBS",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
     "candidate_channel_ids": [
       "UCMYhq9OyGI5UEz_NTAoHY7A"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-17T14:00:57+09:00",
     "candidate_matches": {
       "UCMYhq9OyGI5UEz_NTAoHY7A": {
@@ -13147,7 +14503,26 @@
         "query": "최욱의 매불쇼"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-21T14:52:07+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-21T14:52:07+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCMYhq9OyGI5UEz_NTAoHY7A"
+      ],
+      "original_body_sha256": "01e86eee7918306aba214241aaa7922ee45ec7d7ab6dae7b2cf1a99702bf8f1b"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-21T14:52:07+09:00",
+    "review_method": "jsonld_article_body",
+    "original_body_sha256": "01e86eee7918306aba214241aaa7922ee45ec7d7ab6dae7b2cf1a99702bf8f1b",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
   },
   {
     "id": "e08876b0650c15457fe51f5c",
@@ -13158,11 +14533,13 @@
     "published": "2026-12-17T06:13:00+09:00",
     "press_id": "kbs",
     "source_name": "KBS",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCMYhq9OyGI5UEz_NTAoHY7A"
+    ],
     "candidate_channel_ids": [
       "UCMYhq9OyGI5UEz_NTAoHY7A"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-17T14:02:14+09:00",
     "candidate_matches": {
       "UCMYhq9OyGI5UEz_NTAoHY7A": {
@@ -13185,7 +14562,26 @@
         "query": "최욱의 매불쇼"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-21T14:52:07+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-21T14:52:07+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCMYhq9OyGI5UEz_NTAoHY7A"
+      ],
+      "original_body_sha256": "c3576e5190fc81574ab131b1c1487ce4db8a62cddfe609ecfbfb4f3d666fd7ca"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-21T14:52:07+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "c3576e5190fc81574ab131b1c1487ce4db8a62cddfe609ecfbfb4f3d666fd7ca",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
   },
   {
     "id": "33a32ddc7ce6c95511e6d2df",
@@ -13601,11 +14997,11 @@
     ],
     "dup_type": "독립 보도",
     "original_review": {
-      "checked_at": "2026-12-17T14:02:33+09:00",
+      "checked_at": "2026-12-21T14:52:12+09:00",
       "state": "not_verified"
     },
     "volume_original_review": {
-      "checked_at": "2026-12-17T14:02:33+09:00",
+      "checked_at": "2026-12-21T14:52:12+09:00",
       "method": "search-literal-program-original-v1",
       "state": "unavailable"
     }
@@ -14745,11 +16141,11 @@
     ],
     "dup_type": "독립 보도",
     "original_review": {
-      "checked_at": "2026-12-17T15:02:48+09:00",
+      "checked_at": "2026-12-21T14:52:38+09:00",
       "state": "not_verified"
     },
     "volume_original_review": {
-      "checked_at": "2026-12-17T15:02:48+09:00",
+      "checked_at": "2026-12-21T14:52:38+09:00",
       "method": "search-literal-program-original-v1",
       "state": "unavailable"
     }
@@ -15383,11 +16779,11 @@
     ],
     "dup_type": "독립 보도",
     "original_review": {
-      "checked_at": "2026-12-17T15:02:42+09:00",
+      "checked_at": "2026-12-21T14:52:36+09:00",
       "state": "not_verified"
     },
     "volume_original_review": {
-      "checked_at": "2026-12-17T15:02:42+09:00",
+      "checked_at": "2026-12-21T14:52:36+09:00",
       "method": "search-literal-program-original-v1",
       "state": "unavailable"
     }
@@ -17338,11 +18734,11 @@
     ],
     "dup_type": "독립 보도",
     "original_review": {
-      "checked_at": "2026-12-17T14:03:06+09:00",
+      "checked_at": "2026-12-21T14:52:35+09:00",
       "state": "not_verified"
     },
     "volume_original_review": {
-      "checked_at": "2026-12-17T14:03:06+09:00",
+      "checked_at": "2026-12-21T14:52:35+09:00",
       "method": "search-literal-program-original-v1",
       "state": "unavailable"
     }
@@ -17947,11 +19343,11 @@
     ],
     "dup_type": "독립 보도",
     "original_review": {
-      "checked_at": "2026-12-17T15:02:45+09:00",
+      "checked_at": "2026-12-21T14:52:37+09:00",
       "state": "not_verified"
     },
     "volume_original_review": {
-      "checked_at": "2026-12-17T15:02:45+09:00",
+      "checked_at": "2026-12-21T14:52:37+09:00",
       "method": "search-literal-program-original-v1",
       "state": "unavailable"
     }
@@ -19259,11 +20655,11 @@
     ],
     "dup_type": "독립 보도",
     "original_review": {
-      "checked_at": "2026-12-17T14:02:59+09:00",
+      "checked_at": "2026-12-21T14:52:35+09:00",
       "state": "not_verified"
     },
     "volume_original_review": {
-      "checked_at": "2026-12-17T14:02:59+09:00",
+      "checked_at": "2026-12-21T14:52:35+09:00",
       "method": "search-literal-program-original-v1",
       "state": "unavailable"
     }
@@ -22099,11 +23495,11 @@
     ],
     "dup_type": "같은 사건",
     "original_review": {
-      "checked_at": "2026-12-16T04:40:22+09:00",
+      "checked_at": "2026-12-21T14:52:40+09:00",
       "state": "not_verified"
     },
     "volume_original_review": {
-      "checked_at": "2026-12-16T04:40:22+09:00",
+      "checked_at": "2026-12-21T14:52:40+09:00",
       "method": "search-literal-program-original-v1",
       "state": "unavailable"
     }
@@ -23568,11 +24964,11 @@
     ],
     "dup_type": "독립 보도",
     "original_review": {
-      "checked_at": "2026-12-16T04:40:22+09:00",
+      "checked_at": "2026-12-21T14:52:39+09:00",
       "state": "not_verified"
     },
     "volume_original_review": {
-      "checked_at": "2026-12-16T04:40:22+09:00",
+      "checked_at": "2026-12-21T14:52:39+09:00",
       "method": "search-literal-program-original-v1",
       "state": "unavailable"
     }
@@ -23708,11 +25104,13 @@
     "published": "2026-12-15T10:26:00+09:00",
     "press_id": "hankyung",
     "source_name": "한국경제",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
     "candidate_channel_ids": [
       "UCAAvO0ehWox1bbym3rXKBZw"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-16T04:38:25+09:00",
     "candidate_matches": {
       "UCAAvO0ehWox1bbym3rXKBZw": {
@@ -23742,14 +25140,24 @@
     ],
     "dup_type": "독립 보도",
     "original_review": {
-      "checked_at": "2026-12-16T04:40:18+09:00",
-      "state": "not_verified"
+      "checked_at": "2026-12-21T14:52:38+09:00",
+      "state": "verified"
     },
     "volume_original_review": {
-      "checked_at": "2026-12-16T04:40:18+09:00",
+      "checked_at": "2026-12-21T14:52:38+09:00",
       "method": "search-literal-program-original-v1",
-      "state": "unavailable"
-    }
+      "state": "verified",
+      "channel_ids": [
+        "UCAAvO0ehWox1bbym3rXKBZw"
+      ],
+      "original_body_sha256": "7564dce8d40f2c5775f36cb464da3d9e49d5596ceec7228ab5550b8f6bcc544f"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-21T14:52:38+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "7564dce8d40f2c5775f36cb464da3d9e49d5596ceec7228ab5550b8f6bcc544f",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
   },
   {
     "id": "a86b74d4eff1922b5b4078ad",
