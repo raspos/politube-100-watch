@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23T15:08:35+09:00",
+  "checked_at": "2026-12-24T15:15:00+09:00",
   "authentication_verified": true,
   "scope": "full_collection",
   "channels_requested": 100,
@@ -15,17 +15,17 @@
   "unfilled_sample_channels": [
     "UCksyDD1Gv6wmpyXJezZkVXw"
   ],
-  "requests": 203,
-  "quota_units": 203,
+  "requests": 202,
+  "quota_units": 202,
   "requests_by_resource": {
     "channels": 2,
     "playlistItems": 100,
-    "videos": 100,
+    "videos": 99,
     "search": 1
   },
-  "error_count": 0,
+  "error_count": 1,
   "quota_buckets_requested": {
-    "general": 202,
+    "general": 201,
     "search": 1
   },
   "default_daily_quota_buckets": {
