@@ -1,7 +1,7 @@
 {
   "as_of": "2026-12-25",
   "youtube_as_of": "2026-12-25",
-  "built_at": "2026-12-25T15:18:55+09:00",
+  "built_at": "2026-12-25T20:08:07+09:00",
   "channels": 100,
   "target": 100,
   "orientations": {
@@ -40,7 +40,7 @@
       "unusable_source_url": 0
     },
     "note": "검색 제목·요약 후보의 검토 상태 · 원문 직접 인용 후보 미확인은 현 규칙의 대조 결과",
-    "checked_at": "2026-12-25T15:18:54+09:00"
+    "checked_at": "2026-12-25T20:08:06+09:00"
   },
   "quote_holdout": {
     "evaluated_at": "2026-12-07T00:38:58+09:00",
@@ -1218,8 +1218,8 @@
     "quotes": {
       "state": "ok",
       "message": "공개 검증 35건 · 검색 발언 후보 2688건 · 검토 대기 2506건",
-      "checked_at": "2026-12-25T15:18:54+09:00",
-      "last_success_at": "2026-12-25T15:18:54+09:00"
+      "checked_at": "2026-12-25T20:08:06+09:00",
+      "last_success_at": "2026-12-25T20:08:06+09:00"
     },
     "news_review": {
       "state": "partial",
@@ -1236,8 +1236,8 @@
   },
   "site_url": "https://politube.databrew.co.kr/",
   "history_since_2024_available": false,
-  "source_commit": "3e56e1168864bf9e9255441c5c5109d256b0cb2a",
-  "workflow_run_url": "https://github.com/raspos/politube-100-watch/actions/runs/51737633959",
+  "source_commit": "9ef79b8b7f3d43f3ca528abe61754b787b0378c1",
+  "workflow_run_url": "https://github.com/raspos/politube-100-watch/actions/runs/51775342099",
   "youtube_collection": {
     "checked_at": "2026-12-25T15:12:56+09:00",
     "authentication_verified": true,
