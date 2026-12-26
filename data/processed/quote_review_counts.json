@@ -1,24 +1,24 @@
 {
   "schema_version": 3,
   "scope": "naver_title_summary_candidates",
-  "total_candidates": 2688,
-  "article_count": 1854,
+  "total_candidates": 2725,
+  "article_count": 1881,
   "archive_published": 35,
-  "pending": 2506,
+  "pending": 2540,
   "states": {
     "published_verified": 14,
-    "duplicate_noncanonical_source": 150,
+    "duplicate_noncanonical_source": 153,
     "review_excluded": 18,
-    "source_unavailable": 68,
-    "original_direct_report_not_found": 134,
-    "model_checked_awaiting_verification": 55,
+    "source_unavailable": 74,
+    "original_direct_report_not_found": 138,
+    "model_checked_awaiting_verification": 58,
     "original_awaiting_model": 26,
-    "original_unreviewed": 2223
+    "original_unreviewed": 2244
   },
   "exclusions": {
-    "duplicate_source": 150,
+    "duplicate_source": 153,
     "unusable_source_url": 0
   },
   "note": "검색 제목·요약 후보의 검토 상태 · 원문 직접 인용 후보 미확인은 현 규칙의 대조 결과",
-  "checked_at": "2026-12-25T20:08:06+09:00"
+  "checked_at": "2026-12-26T15:07:40+09:00"
 }
