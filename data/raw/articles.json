@@ -1,19 +1,604 @@
 [
   {
-    "id": "1516ebc5838fb06d044dd709",
-    "title": "\"광주는, 전남대는 그러면 안 되는 거였다\"…류근, 조희대 지키겠다는 ...",
-    "summary": "노래 '너무 아픈 사랑은 사랑이 아니었음을'의 작사가로도 알려져 있다. 최근에는 유튜브 방송 '김어준의 겸손은 힘들다 뉴스공장'의 '더 살롱' 코너에 고정 패널로 출연하며 문학과 사회 현안에 대한 이야기를 전하고 있다.",
-    "source_url": "https://www.fnnews.com/news/202612261047329695",
-    "link": "https://www.fnnews.com/news/202612261047329695",
-    "published": "2026-12-26T14:00:00+09:00",
-    "press_id": "fnnews",
-    "source_name": "파이낸셜뉴스",
+    "id": "6391594687de11ae5197b6dc",
+    "title": "국민의힘 \"조희대 탄핵 취소 결의안 상정하면 필리버스터 철회한다\"",
+    "summary": "유튜버 김어준 씨는 '윤어게인' 논리 운운하며 학생들을 폄훼하기 급급했다\"며 \"민주당이 정말 청년과 소통할 의지가 있다면 김민웅, 김어준 등 사회 암적인 존재들과 절연부터 선언해야 한다. 학생들은 국민의힘 편이...",
+    "source_url": "https://www.mt.co.kr/politics/2026/12/27/2026122713581729144",
+    "link": "https://www.mt.co.kr/politics/2026/12/27/2026122713581729144",
+    "published": "2026-12-27T14:47:00+09:00",
+    "press_id": "mt",
+    "source_name": "머니투데이",
     "channel_ids": [],
     "candidate_channel_ids": [
       "UCAAvO0ehWox1bbym3rXKBZw"
     ],
     "verification_status": "pending",
-    "collected_at": "2026-12-26T15:02:04+09:00",
+    "collected_at": "2026-12-27T14:55:04+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      },
+      {
+        "channel_id": "UC8xHNXhilYE5P954901h_QA",
+        "kind": "channel",
+        "query": "촛불청년"
+      }
+    ],
+    "dup_type": "같은 사건"
+  },
+  {
+    "id": "56b383a39ca8b970347a44c2",
+    "title": "한은 \"내년 물가·성장·금융안정 종합 고려해 기준금리 결정\"",
+    "summary": "이와 함께 국가 간 지급결제 개선을 위한 프로젝트 아고라와 국채 토큰화 사업을 추진하고, 인공지능(AI)을 활용한 사이버공격 등에 대비해 핵심 지급결제 인프라의 안전성을 강화할 계획입니다.",
+    "source_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911237&plink=ORI&cooper=NAVER",
+    "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911237&plink=ORI&cooper=NAVER",
+    "published": "2026-12-27T14:43:00+09:00",
+    "press_id": "sbs",
+    "source_name": "SBS",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCavKamt3zRQ0hyoj9ClbnKw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-27T14:55:57+09:00",
+    "candidate_matches": {
+      "UCavKamt3zRQ0hyoj9ClbnKw": {
+        "kind": "channel_term",
+        "terms": [
+          "아고라"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCavKamt3zRQ0hyoj9ClbnKw",
+        "kind": "channel",
+        "query": "아고라"
+      },
+      {
+        "channel_id": "UCavKamt3zRQ0hyoj9ClbnKw",
+        "kind": "channel",
+        "query": "아고라"
+      }
+    ],
+    "dup_type": "통신사 전재",
+    "dup_of": "b5a6a84556c564fce0a11e2f"
+  },
+  {
+    "id": "cac5e3d5a1523e7bc498c316",
+    "title": "정점식 \"與, 曺탄핵 취소 결의안 상정하면 필리버스터 철회\"",
+    "summary": "\"청년과 소통의지 있다면 김민웅·김어준 등 암적존재들과 절연부터\" 국민의힘 정점식 원내대표는... 유튜버 김어준 씨는 '윤어게인' 논리 운운하며 학생들을 폄훼하기 급급했다\"고 비판했습니다. 그러면서 \"민주당이 정말...",
+    "source_url": "https://www.yonhapnewstv.co.kr/news/AKR20261227144006lo6",
+    "link": "http://www.yonhapnewstv.co.kr/news/AKR20261227144006lo6",
+    "published": "2026-12-27T14:40:00+09:00",
+    "press_id": "yonhapnewstv",
+    "source_name": "연합뉴스TV",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-27T14:55:04+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      },
+      {
+        "channel_id": "UC8xHNXhilYE5P954901h_QA",
+        "kind": "channel",
+        "query": "촛불청년"
+      }
+    ],
+    "dup_type": "통신사 전재",
+    "dup_of": "26fa86bfd8fc7079ee38fefd"
+  },
+  {
+    "id": "89225d731ccd7878df2ae733",
+    "title": "정점식 \"민생 미룬 건 민주당…曺 탄핵 취소안 상정 땐 필버 철회\"",
+    "summary": "대학생들의 탄핵 규탄 움직임을 비판한 김민석 민주당 대표의 친형 김민웅 촛불행동 상임대표와 방송인 김어준 씨를 겨냥해서는 “민주당이 정말 청년들과 소통할 의지가 있다면 이들과의 절연부터 선언해야 한다”며...",
+    "source_url": "https://www.edaily.co.kr/News/Read?newsId=01603926645682784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "link": "https://www.edaily.co.kr/News/Read?newsId=01603926645682784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "published": "2026-12-27T14:37:00+09:00",
+    "press_id": "edaily",
+    "source_name": "이데일리",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-27T14:55:04+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      },
+      {
+        "channel_id": "UC8xHNXhilYE5P954901h_QA",
+        "kind": "channel",
+        "query": "촛불청년"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "5243ca278cfe8f69ee11c64e",
+    "title": "중고교생까지 거리로...여야 여론전 치열",
+    "summary": "밝혔습니다 김어준씨 방송에서 맞장구를 치는 과정에서 이같은 발언을 한 것인데요 결국 이에대해 맞장구를... 했고요 김어준 씨 경우는 청년이라고 저절로 귀 기울임을 받을 권리가 있는 것은 아니라거나 대학생들이...",
+    "source_url": "https://www.ytn.co.kr/_ln/0103_202612271433576968",
+    "link": "https://www.ytn.co.kr/_ln/0103_202612271433576968",
+    "published": "2026-12-27T14:33:00+09:00",
+    "press_id": "ytn",
+    "source_name": "YTN",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-27T14:55:04+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      },
+      {
+        "channel_id": "UC8xHNXhilYE5P954901h_QA",
+        "kind": "channel",
+        "query": "촛불청년"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "26fa86bfd8fc7079ee38fefd",
+    "title": "정점식 \"與, 曺탄핵 취소 결의안 상정하면 필리버스터 철회\"",
+    "summary": "\"전원 자유투표 보장해야…일몰법안 처리 못하면 민주당 책임\" \"청년과 소통의지 있다면 김민웅·김어준 등... 유튜버 김어준 씨는 '윤어게인' 논리 운운하며 학생들을 폄훼하기 급급했다\"고 비판했다. 이어 \"민주당이 정말...",
+    "source_url": "https://www.yna.co.kr/view/AKR20261227036100001?input=1195m",
+    "link": "https://www.yna.co.kr/view/AKR20261227036100001?input=1195m",
+    "published": "2026-12-27T14:27:00+09:00",
+    "press_id": "yna",
+    "source_name": "연합뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-27T14:55:04+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      },
+      {
+        "channel_id": "UC8xHNXhilYE5P954901h_QA",
+        "kind": "channel",
+        "query": "촛불청년"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "7515e24b7edc6cb8987dd4da",
+    "title": "정점식 “李, 18일째 비겁한 침묵…49.4% 득표로 절대권력 착각 말라”",
+    "summary": "또한 김민웅 촛불행동 상임대표와 유튜버 김어준 씨가 학생 시위를 폄훼하고 음모론을 제기했다고 지적하며 “민주당이 정말 청년과 소통할 의지가 있다면 김민웅·김어준 등 우리 사회 암적 존재들과의 절연부터...",
+    "source_url": "https://www.donga.com/news/Politics/article/all/20261227/135270971/1",
+    "link": "https://www.donga.com/news/Politics/article/all/20261227/135270971/1",
+    "published": "2026-12-27T14:27:00+09:00",
+    "press_id": "donga",
+    "source_name": "동아일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-27T14:55:04+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      },
+      {
+        "channel_id": "UC8xHNXhilYE5P954901h_QA",
+        "kind": "channel",
+        "query": "촛불청년"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "7676ced2ddca4ecde35ef08b",
+    "title": "정점식 \"국회의장, 탄핵소추 취소결의안 본회의 상정해야\" [현장영상+]",
+    "summary": "유투버 김어준 씨는 끼리끼리 나온 것, 윤어게인의 논리를 운운하며 학생들을 폄훼하기에 급급했습니다.... 민주당이 정말 청년들과 소통할 의지가 있다면 김민우, 김어준 등등 우리 사회의 암적 존재들과의 절연부터...",
+    "source_url": "https://www.ytn.co.kr/_ln/0101_202612271408448346",
+    "link": "https://www.ytn.co.kr/_ln/0101_202612271408448346",
+    "published": "2026-12-27T14:08:00+09:00",
+    "press_id": "ytn",
+    "source_name": "YTN",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-27T14:55:04+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      },
+      {
+        "channel_id": "UC8xHNXhilYE5P954901h_QA",
+        "kind": "channel",
+        "query": "촛불청년"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "93860216f712a17b67f450c0",
+    "title": "한은 \"내년 물가·성장·금융안정 종합 고려해 기준금리 결정\"",
+    "summary": "이와 함께 국가 간 지급결제 개선을 위한 프로젝트 아고라와 국채 토큰화 사업을 추진하고, 인공지능(AI)을 활용한 사이버공격 등에 대비해 핵심 지급결제 인프라의 안전성을 강화할 계획입니다.",
+    "source_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911174&plink=ORI&cooper=NAVER",
+    "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911174&plink=ORI&cooper=NAVER",
+    "published": "2026-12-27T14:06:00+09:00",
+    "press_id": "sbs",
+    "source_name": "SBS",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCavKamt3zRQ0hyoj9ClbnKw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-27T14:55:57+09:00",
+    "candidate_matches": {
+      "UCavKamt3zRQ0hyoj9ClbnKw": {
+        "kind": "channel_term",
+        "terms": [
+          "아고라"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCavKamt3zRQ0hyoj9ClbnKw",
+        "kind": "channel",
+        "query": "아고라"
+      },
+      {
+        "channel_id": "UCavKamt3zRQ0hyoj9ClbnKw",
+        "kind": "channel",
+        "query": "아고라"
+      }
+    ],
+    "dup_type": "통신사 전재",
+    "dup_of": "b5a6a84556c564fce0a11e2f"
+  },
+  {
+    "id": "67373d891643fda40dabfc1b",
+    "title": "크리스마스의 '기적'…16시간을 달려 고양이 주인 품으로",
+    "summary": "엘모어/고양이 주인 : 정말 기적 같아요. 정말 기적이에요. 그리고 감사합니다.] 엘비스는 히긴스빌의 집으로 돌아와 다시 일상에 적응하고 있습니다. (취재: 최재영, 영상편집: 나홍희, 디자인: 이정주, 제작: 디지털뉴스부)",
+    "source_url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911101&plink=ORI&cooper=NAVER",
+    "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911101&plink=ORI&cooper=NAVER",
+    "published": "2026-12-27T13:20:00+09:00",
+    "press_id": "sbs",
+    "source_name": "SBS",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCIvwdx6nCpysQto1gzVm4Rw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-27T14:54:54+09:00",
+    "candidate_matches": {
+      "UCIvwdx6nCpysQto1gzVm4Rw": {
+        "kind": "host_only",
+        "terms": [
+          "이정주"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCuU65KInHrp9fUC4mS4ad5g",
+        "kind": "channel",
+        "query": "고양이뉴스"
+      },
+      {
+        "channel_id": "UCuU65KInHrp9fUC4mS4ad5g",
+        "kind": "channel",
+        "query": "고양이뉴스"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "aaa255932d55ec118bf07919",
+    "title": "[경남 온디바이스 AI 실증·확산 사업] 국산 AI 반도체 탑재한 드론·CCT...",
+    "summary": "하이브리드 드론 4기와 이동형 관제 차량 3대를 제작했다. 산불 등 재난 발생 시 CCTV와 드론을 통해 불꽃과... 경남도는 고정형 CCTV와 이동형 드론, AI 영상 분석 및 GIS 기반 재난 예측 시스템이 상호 연계되는 지능형...",
+    "source_url": "https://www.etnews.com/20261224000086",
+    "link": "https://www.etnews.com/20261224000086",
+    "published": "2026-12-27T13:01:00+09:00",
+    "press_id": "etnews",
+    "source_name": "전자신문",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-27T14:56:10+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "0abedd3b9bb1ba3e06a892a2",
+    "title": "[부산소식]롯데百 앞 코리아그랜드세일 이동형 팝업 운영 등",
+    "summary": "롯데백화점은 오는 28~31일 부산진구 부산본점 앞에서 외국인 관광객을 위한 '2027 코리아그랜드세일' 이동형 팝업이 문을 연다고 27일 밝혔다. 화물칸 양쪽이 날개처럼 열리는 윙바디 트럭을 개조한 이동형 팝업은 이...",
+    "source_url": "https://www.newsis.com/view/NISX20261227_0003924732",
+    "link": "https://www.newsis.com/view/NISX20261227_0003924732",
+    "published": "2026-12-27T12:55:00+09:00",
+    "press_id": "newsis",
+    "source_name": "뉴시스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-27T14:56:10+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "85f09e7a4b95e37cbef7b41f",
+    "title": "물가 높은데…한은, 내년 금리 운용방향서 '추가 인상' 뺐다",
+    "summary": "한은은 국고금 집행 시범사업을 단계적으로 확대하고, 국채 등 자산의 토큰화와 국가 간 지급 개선 사업인 ‘프로젝트 아고라’도 이어갈 계획이다. 올해 운영방향에 있던 스테이블코인 입법 논의 참여와 가상자산...",
+    "source_url": "https://www.edaily.co.kr/News/Read?newsId=01466166645682784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "link": "https://www.edaily.co.kr/News/Read?newsId=01466166645682784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "published": "2026-12-27T12:02:00+09:00",
+    "press_id": "edaily",
+    "source_name": "이데일리",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCavKamt3zRQ0hyoj9ClbnKw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-27T14:55:57+09:00",
+    "candidate_matches": {
+      "UCavKamt3zRQ0hyoj9ClbnKw": {
+        "kind": "channel_term",
+        "terms": [
+          "아고라"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCavKamt3zRQ0hyoj9ClbnKw",
+        "kind": "channel",
+        "query": "아고라"
+      },
+      {
+        "channel_id": "UCavKamt3zRQ0hyoj9ClbnKw",
+        "kind": "channel",
+        "query": "아고라"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "7ae69bc19228fe0e1619c6ee",
+    "title": "물가 뛰고 성장세 견조…한은, 내년 통화정책 무게추 옮기나",
+    "summary": "국가간 지급 개선('프로젝트 아고라'), 자산(국채) 토큰화 등을 위한 주요 사업들도 차질 없이 진행한다. AI를 활용한 사이버공격의 지능화·다양화 등에 대응해 핵심 지급결제 인프라의 안전성 강화 노력을 지속한다....",
+    "source_url": "https://www.joseilbo.com/news/news_read.php?uid=582640&class=18&grp=",
+    "link": "http://www.joseilbo.com/news/news_read.php?uid=582640&class=18&grp=",
+    "published": "2026-12-27T12:01:00+09:00",
+    "press_id": "joseilbo",
+    "source_name": "조세일보",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCavKamt3zRQ0hyoj9ClbnKw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-27T14:55:57+09:00",
+    "candidate_matches": {
+      "UCavKamt3zRQ0hyoj9ClbnKw": {
+        "kind": "channel_term",
+        "terms": [
+          "아고라"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCavKamt3zRQ0hyoj9ClbnKw",
+        "kind": "channel",
+        "query": "아고라"
+      },
+      {
+        "channel_id": "UCavKamt3zRQ0hyoj9ClbnKw",
+        "kind": "channel",
+        "query": "아고라"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "7ac82b4bea7c156b28a7fe6d",
+    "title": "\"물가 상당기간 목표 웃돌 듯\"⋯한은, 내년 통화정책 '신중 모드'",
+    "summary": "예금 토큰 및 기관용 디지털화폐 도입 기반을 조성한다. 국가 간 지급 개선(프로젝트 아고라)과 국채 토큰화 사업을 추진하는 한편, AI 활용 사이버공격에 대비해 핵심 인프라 IT 다중화 등 복원력도 강화할 예정이다.",
+    "source_url": "https://www.etoday.co.kr/news/view/2665464",
+    "link": "https://www.etoday.co.kr/news/view/2665464",
+    "published": "2026-12-27T12:00:00+09:00",
+    "press_id": "etoday",
+    "source_name": "이투데이",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCavKamt3zRQ0hyoj9ClbnKw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-27T14:55:57+09:00",
+    "candidate_matches": {
+      "UCavKamt3zRQ0hyoj9ClbnKw": {
+        "kind": "channel_term",
+        "terms": [
+          "아고라"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCavKamt3zRQ0hyoj9ClbnKw",
+        "kind": "channel",
+        "query": "아고라"
+      },
+      {
+        "channel_id": "UCavKamt3zRQ0hyoj9ClbnKw",
+        "kind": "channel",
+        "query": "아고라"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "b5a6a84556c564fce0a11e2f",
+    "title": "한은 \"내년 물가·성장·금융안정 종합 고려해 기준금리 결정\"",
+    "summary": "이와 함께 국가 간 지급결제 개선을 위한 프로젝트 아고라와 국채 토큰화 사업을 추진하고, 인공지능(AI)을 활용한 사이버공격 등에 대비해 핵심 지급결제 인프라의 안전성을 강화할 계획이다.",
+    "source_url": "https://www.yna.co.kr/view/AKR20261226048700002?input=1195m",
+    "link": "https://www.yna.co.kr/view/AKR20261226048700002?input=1195m",
+    "published": "2026-12-27T12:00:00+09:00",
+    "press_id": "yna",
+    "source_name": "연합뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCavKamt3zRQ0hyoj9ClbnKw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-27T14:55:57+09:00",
+    "candidate_matches": {
+      "UCavKamt3zRQ0hyoj9ClbnKw": {
+        "kind": "channel_term",
+        "terms": [
+          "아고라"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCavKamt3zRQ0hyoj9ClbnKw",
+        "kind": "channel",
+        "query": "아고라"
+      },
+      {
+        "channel_id": "UCavKamt3zRQ0hyoj9ClbnKw",
+        "kind": "channel",
+        "query": "아고라"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "d855642ae94df9e00d292fd7",
+    "title": "“오늘 점심은 토스트?”…알바생 덕에 이삭토스트 매출 72% 뛰며 역주행",
+    "summary": "이 영상의 인기에 방송인 김어준씨는 지난 14일 유튜브 채널 ‘김어준의 겸손은 힘들다 뉴스공장’에서 “저것보다 못하는 알바가 있나? 그럼 잘려야 되는 것 아닌가. 저건 아무것도 아니지 않냐”라고 평가하며 해당...",
+    "source_url": "https://www.mk.co.kr/article/12243458",
+    "link": "https://www.mk.co.kr/article/12243458",
+    "published": "2026-12-27T09:55:00+09:00",
+    "press_id": "mk",
+    "source_name": "매일경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-27T14:54:49+09:00",
     "candidate_matches": {
       "UCAAvO0ehWox1bbym3rXKBZw": {
         "kind": "channel_term",
@@ -41,6 +626,374 @@
       }
     ],
     "dup_type": "독립 보도"
+  },
+  {
+    "id": "159490dc59e27276171c6ed6",
+    "title": "삼성·LG·현대, CES 2027서 휴머노이드 격돌",
+    "summary": "모바일 휴머노이드는 사람처럼 움직이는 상체를 바퀴 달린 이동형 플랫폼에 결합해 이동 안정성과 작업 효율을 높인 로봇이다. M.AX 얼라이언스는 산업통상부가 주도해 기업·대학·연구기관이 제조 현장의 AI...",
+    "source_url": "https://zdnet.co.kr/view/?no=20261226193224",
+    "link": "https://zdnet.co.kr/view/?no=20261226193224",
+    "published": "2026-12-27T09:07:00+09:00",
+    "press_id": "zdnet",
+    "source_name": "ZD넷코리아",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-27T14:56:10+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "bf5ab2bf1bc8f5db44ffe8f2",
+    "title": "롯데백화점 부산본점 앞에서 '코리아그랜드세일' 이동형 팝업",
+    "summary": "코리아그랜드세일' 이동형 팝업이 열린다. 문화체육관광부가 주최하고 한국방문의해위원회가 주관하는... 전국 7개 주요 관광 거점을 순회하는 이번 이동형 팝업은 서울 명동에 이어 두 번째로 부산 서면을 찾는다....",
+    "source_url": "https://www.fnnews.com/news/202612270824438054",
+    "link": "https://www.fnnews.com/news/202612270824438054",
+    "published": "2026-12-27T08:30:00+09:00",
+    "press_id": "fnnews",
+    "source_name": "파이낸셜뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-27T14:56:10+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "통신사 전재",
+    "dup_of": "25c330b73e5d6c56728926c6"
+  },
+  {
+    "id": "25c330b73e5d6c56728926c6",
+    "title": "롯데백화점 부산본점 앞에 코리아 그랜드세일 이동형 팝업",
+    "summary": "코리아그랜드세일' 이동형 팝업이 문을 연다. 문화체육관광부가 주최하고 한국방문의 해 위원회가... 전국 7개 주요 관광 거점을 순회하는 이번 이동형 팝업은 서울 명동에 이어 두 번째로 부산을 찾는다. 화물칸 양쪽이...",
+    "source_url": "https://www.yna.co.kr/view/AKR20261224090600051?input=1195m",
+    "link": "https://www.yna.co.kr/view/AKR20261224090600051?input=1195m",
+    "published": "2026-12-27T08:00:00+09:00",
+    "press_id": "yna",
+    "source_name": "연합뉴스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-27T14:56:10+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "892230a7c5d14e24e311b07a",
+    "title": "曺탄핵규탄 결의 '전체 학생' 뜻 맞나…\"정족수 충족했다면 '대표성' 인...",
+    "summary": "방송인 김어준씨는 지난 18일 자신의 유튜브 방송에서 고려대 학생총회의 탄핵소추 규탄 결의안이 98.4%의 찬성률로 가결된 것을 두고 전체 고려대생의 98%가 아닌 총회 참석자의 98%라는 취지로 지적하며 \"이 숫자에 속으면...",
+    "source_url": "https://www.newsis.com/view/NISX20261224_0003923218",
+    "link": "https://www.newsis.com/view/NISX20261224_0003923218",
+    "published": "2026-12-27T07:00:00+09:00",
+    "press_id": "newsis",
+    "source_name": "뉴시스",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-27T14:55:04+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      },
+      {
+        "channel_id": "UCgOLQwRv1r2m9mhE1tfsn3Q",
+        "kind": "channel",
+        "query": "신의한수"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "784cd94b0e753ce03cf5ffb1",
+    "title": "[조희대 탄핵 규탄] 대학가 목소리 모음... “민주주의는 그런 것이 아닙...",
+    "summary": "우리가 탄핵안을 규탄하는 이유 중 하나도 충분한 숙의를 거치지 못했다는 점 아니냐” - 경영학과 21학번 최인호씨= “우리 사회가 서로의 의견을 경청하는 아고라가 아니라 서로를 끌어내리고 싸우게 만드는...",
+    "source_url": "https://www.g-enews.com/view.php?ud=20261226193805467420ae620e86_1",
+    "link": "https://www.g-enews.com/view.php?ud=20261226193805467420ae620e86_1",
+    "published": "2026-12-27T06:30:00+09:00",
+    "press_id": "genews",
+    "source_name": "글로벌이코노믹",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCavKamt3zRQ0hyoj9ClbnKw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-27T14:55:57+09:00",
+    "candidate_matches": {
+      "UCavKamt3zRQ0hyoj9ClbnKw": {
+        "kind": "channel_term",
+        "terms": [
+          "아고라"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCavKamt3zRQ0hyoj9ClbnKw",
+        "kind": "channel",
+        "query": "아고라"
+      },
+      {
+        "channel_id": "UCavKamt3zRQ0hyoj9ClbnKw",
+        "kind": "channel",
+        "query": "아고라"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "fde11bf2e75ba1e800099ad4",
+    "title": "'연말 코스닥 강세' 공식⋯산타랠리 주도주 '로봇·소부장'",
+    "summary": "양승윤 유진투자증권 연구원은 \"미국 연방통신위원회(FCC)가 지난 23일 공고를 통해 레인보우로보틱스의 이동형 양팔로봇(RB-Y1)에 조건부 승인을 발표했다\"며 \"회사는 내년 CES에서 해당 로봇과 사족보행로봇(RBQ)을...",
+    "source_url": "https://www.inews24.com/view/9991902",
+    "link": "http://www.inews24.com/view/9991902",
+    "published": "2026-12-27T06:00:00+09:00",
+    "press_id": "inews24",
+    "source_name": "아이뉴스24",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCd4BxCKyMHG2J0X1SerTPaQ"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-27T14:56:10+09:00",
+    "candidate_matches": {
+      "UCd4BxCKyMHG2J0X1SerTPaQ": {
+        "kind": "host_only",
+        "terms": [
+          "이동형"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCd4BxCKyMHG2J0X1SerTPaQ",
+        "kind": "host",
+        "query": "이동형"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "135058bdd01131aa27ed5e85",
+    "title": "\"무슨 짓을 하는거야\"…'이삭토스트' 이어 대학생 때린 김어준",
+    "summary": "\"김어준은 의도가 분명하다.\" 박원석 전 정의당 의원이 25일 CBS라디오에서 방송인 김어준 씨를 겨냥해 한 말이다. 그는 김씨가 시위 학생들을 미숙한 집단으로 그리면서 \"배후에서 조종하고 부추기는 세력이 있다는...",
+    "source_url": "https://www.hankyung.com/article/2026122633017",
+    "link": "https://www.hankyung.com/article/2026122633017",
+    "published": "2026-12-26T22:47:00+09:00",
+    "press_id": "hankyung",
+    "source_name": "한국경제",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-27T14:55:04+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "99c28ce126221365470432ef",
+    "title": "중고교생까지 거리로...'탄핵 침묵' 대통령 의중은?",
+    "summary": "99%, 말도 안 되는 소리인데 자기들끼리 박수를 친다, 김어준 씨의 이런 발언이 연일 논란이 되고 있는데요. [김만흠] 바로 제가 학생들한테 미성숙, 무지 이런 얘기하고 있는데요. 오히려 그런 비판을 하고 있는 사람들이...",
+    "source_url": "https://www.ytn.co.kr/_ln/0103_202612262231314182",
+    "link": "https://www.ytn.co.kr/_ln/0103_202612262231314182",
+    "published": "2026-12-26T22:31:00+09:00",
+    "press_id": "ytn",
+    "source_name": "YTN",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-27T14:55:04+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      },
+      {
+        "channel_id": "UC8xHNXhilYE5P954901h_QA",
+        "kind": "channel",
+        "query": "촛불청년"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "19733daa7048af357d3f4ad2",
+    "title": "[뉴스더] 위기의 김민석 리더십…'운명의 한 주'",
+    "summary": "정청래 / 전 민주당 대표 \"사람들이 그건(탄핵은) 됐고 한준호를 어떻게 할 거냐고 얘기하는 거예요, 다 지금.\" 공교롭게도 방송인 김어준 씨가 운영하는 여론조사 업체의 자료다보니, 친명계에선 정치적 의도를 의심하는...",
+    "source_url": "https://news.tvchosun.com/site/data/html_dir/2026/12/26/2026122690108.html",
+    "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/26/2026122690108.html",
+    "published": "2026-12-26T19:21:00+09:00",
+    "press_id": "tvchosun",
+    "source_name": "TV조선",
+    "channel_ids": [],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "pending",
+    "collected_at": "2026-12-27T14:55:04+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "host_only",
+        "terms": [
+          "김어준"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      }
+    ],
+    "dup_type": "독립 보도"
+  },
+  {
+    "id": "1516ebc5838fb06d044dd709",
+    "title": "\"광주는, 전남대는 그러면 안 되는 거였다\"…류근, 조희대 지키겠다는 ...",
+    "summary": "노래 '너무 아픈 사랑은 사랑이 아니었음을'의 작사가로도 알려져 있다. 최근에는 유튜브 방송 '김어준의 겸손은 힘들다 뉴스공장'의 '더 살롱' 코너에 고정 패널로 출연하며 문학과 사회 현안에 대한 이야기를 전하고 있다.",
+    "source_url": "https://www.fnnews.com/news/202612261047329695",
+    "link": "https://www.fnnews.com/news/202612261047329695",
+    "published": "2026-12-26T14:00:00+09:00",
+    "press_id": "fnnews",
+    "source_name": "파이낸셜뉴스",
+    "channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "candidate_channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
+    "verification_status": "verified",
+    "collected_at": "2026-12-26T15:02:04+09:00",
+    "candidate_matches": {
+      "UCAAvO0ehWox1bbym3rXKBZw": {
+        "kind": "channel_term",
+        "terms": [
+          "김어준의 겸손은힘들다 뉴스공장",
+          "겸손은힘들다 뉴스공장"
+        ]
+      }
+    },
+    "retrieved_queries": [
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "겸손은힘들다 뉴스공장"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "host",
+        "query": "김어준"
+      },
+      {
+        "channel_id": "UCAAvO0ehWox1bbym3rXKBZw",
+        "kind": "channel",
+        "query": "김어준의 겸손은힘들다 뉴스공장"
+      }
+    ],
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-27T14:56:57+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-27T14:56:57+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCAAvO0ehWox1bbym3rXKBZw"
+      ],
+      "original_body_sha256": "34b4302384dae3fd06e01f062a32d48fd1994b379e168e5cda5e91c1fca5e181"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-27T14:56:57+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "34b4302384dae3fd06e01f062a32d48fd1994b379e168e5cda5e91c1fca5e181",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
   },
   {
     "id": "70e42ed6232af63c75fac8a4",
@@ -121,11 +1074,13 @@
     "published": "2026-12-26T11:14:00+09:00",
     "press_id": "edaily",
     "source_name": "이데일리",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
     "candidate_channel_ids": [
       "UCAAvO0ehWox1bbym3rXKBZw"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-26T15:02:04+09:00",
     "candidate_matches": {
       "UCAAvO0ehWox1bbym3rXKBZw": {
@@ -153,7 +1108,26 @@
         "query": "김어준의 겸손은힘들다 뉴스공장"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-27T14:57:02+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-27T14:57:02+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCAAvO0ehWox1bbym3rXKBZw"
+      ],
+      "original_body_sha256": "6cb5a64d2ebd35142b76c77655d89159162912ea1ed92f9911be45fd4f61183a"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-27T14:57:02+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "6cb5a64d2ebd35142b76c77655d89159162912ea1ed92f9911be45fd4f61183a",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
   },
   {
     "id": "398a933605333c161ba1b0d2",
@@ -358,7 +1332,18 @@
         "query": "최욱의 매불쇼"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-27T14:56:58+09:00",
+      "state": "not_verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-27T14:56:58+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "no_match",
+      "channel_ids": [],
+      "original_body_sha256": "96869ef64a12e88b429b805df84b93f51b1797d203557181fcafdd7111e45fe8"
+    }
   },
   {
     "id": "d6837c0697707ebf389190b8",
@@ -1116,11 +2101,11 @@
     ],
     "dup_type": "독립 보도",
     "original_review": {
-      "checked_at": "2026-12-26T15:04:35+09:00",
+      "checked_at": "2026-12-27T14:57:06+09:00",
       "state": "not_verified"
     },
     "volume_original_review": {
-      "checked_at": "2026-12-26T15:04:35+09:00",
+      "checked_at": "2026-12-27T14:57:06+09:00",
       "method": "search-literal-program-original-v1",
       "state": "unavailable"
     }
@@ -2091,7 +3076,18 @@
         "query": "김어준의 겸손은힘들다 뉴스공장"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-27T14:57:17+09:00",
+      "state": "not_verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-27T14:57:17+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "no_match",
+      "channel_ids": [],
+      "original_body_sha256": "02152250422635607f23988c7f9856ea7f861b4337071da6e5cc2028ad1e238c"
+    }
   },
   {
     "id": "d7eb9ee1bfd05f3ccd78efca",
@@ -2285,11 +3281,11 @@
     ],
     "dup_type": "독립 보도",
     "original_review": {
-      "checked_at": "2026-12-26T15:04:19+09:00",
+      "checked_at": "2026-12-27T14:57:03+09:00",
       "state": "not_verified"
     },
     "volume_original_review": {
-      "checked_at": "2026-12-26T15:04:19+09:00",
+      "checked_at": "2026-12-27T14:57:03+09:00",
       "method": "search-literal-program-original-v1",
       "state": "unavailable"
     }
@@ -2407,11 +3403,11 @@
     ],
     "dup_type": "독립 보도",
     "original_review": {
-      "checked_at": "2026-12-26T15:04:59+09:00",
+      "checked_at": "2026-12-27T14:57:14+09:00",
       "state": "not_verified"
     },
     "volume_original_review": {
-      "checked_at": "2026-12-26T15:04:59+09:00",
+      "checked_at": "2026-12-27T14:57:14+09:00",
       "method": "search-literal-program-original-v1",
       "state": "unavailable"
     }
@@ -2610,11 +3606,11 @@
     ],
     "dup_type": "독립 보도",
     "original_review": {
-      "checked_at": "2026-12-26T15:04:31+09:00",
+      "checked_at": "2026-12-27T14:57:05+09:00",
       "state": "not_verified"
     },
     "volume_original_review": {
-      "checked_at": "2026-12-26T15:04:31+09:00",
+      "checked_at": "2026-12-27T14:57:05+09:00",
       "method": "search-literal-program-original-v1",
       "state": "unavailable"
     }
@@ -3424,11 +4420,13 @@
     "published": "2026-12-24T20:32:00+09:00",
     "press_id": "newsis",
     "source_name": "뉴시스",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
     "candidate_channel_ids": [
       "UCAAvO0ehWox1bbym3rXKBZw"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-25T15:14:37+09:00",
     "candidate_matches": {
       "UCAAvO0ehWox1bbym3rXKBZw": {
@@ -3456,7 +4454,26 @@
         "query": "김어준의 겸손은힘들다 뉴스공장"
       }
     ],
-    "dup_type": "독립 보도"
+    "dup_type": "독립 보도",
+    "original_review": {
+      "checked_at": "2026-12-27T14:57:25+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-27T14:57:25+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCAAvO0ehWox1bbym3rXKBZw"
+      ],
+      "original_body_sha256": "6cc2d83b5dd4e3dccd6e1b4f5feab1666d7dbd51002de244b181b05afb749c05"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-27T14:57:25+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "6cc2d83b5dd4e3dccd6e1b4f5feab1666d7dbd51002de244b181b05afb749c05",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
   },
   {
     "id": "1ee6e7f9c1072455e804fddd",
@@ -3985,11 +5002,11 @@
     ],
     "dup_type": "같은 사건",
     "original_review": {
-      "checked_at": "2026-12-25T15:17:05+09:00",
+      "checked_at": "2026-12-27T14:57:23+09:00",
       "state": "not_verified"
     },
     "volume_original_review": {
-      "checked_at": "2026-12-25T15:17:05+09:00",
+      "checked_at": "2026-12-27T14:57:23+09:00",
       "method": "search-literal-program-original-v1",
       "state": "unavailable"
     }
@@ -4769,11 +5786,13 @@
     "published": "2026-12-24T16:23:00+09:00",
     "press_id": "yna",
     "source_name": "연합뉴스",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
     "candidate_channel_ids": [
       "UCAAvO0ehWox1bbym3rXKBZw"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-25T15:14:37+09:00",
     "candidate_matches": {
       "UCAAvO0ehWox1bbym3rXKBZw": {
@@ -4801,7 +5820,26 @@
         "query": "김어준의 겸손은힘들다 뉴스공장"
       }
     ],
-    "dup_type": "같은 사건"
+    "dup_type": "같은 사건",
+    "original_review": {
+      "checked_at": "2026-12-27T14:57:24+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-27T14:57:24+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCAAvO0ehWox1bbym3rXKBZw"
+      ],
+      "original_body_sha256": "1c22d61f5eca1481ee62dc97b429e067451de5ae486536c7c6f7fde795421fae"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-27T14:57:24+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "1c22d61f5eca1481ee62dc97b429e067451de5ae486536c7c6f7fde795421fae",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
   },
   {
     "id": "83f14f8987362b04a4429c60",
@@ -5221,11 +6259,13 @@
     "published": "2026-12-24T16:01:00+09:00",
     "press_id": "newspim",
     "source_name": "뉴스핌",
-    "channel_ids": [],
+    "channel_ids": [
+      "UC0M-_02RJqMlGTKUjF1WhJg"
+    ],
     "candidate_channel_ids": [
       "UC0M-_02RJqMlGTKUjF1WhJg"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-25T15:14:33+09:00",
     "candidate_matches": {
       "UC0M-_02RJqMlGTKUjF1WhJg": {
@@ -5247,7 +6287,26 @@
         "query": "가로세로연구소"
       }
     ],
-    "dup_type": "같은 사건"
+    "dup_type": "같은 사건",
+    "original_review": {
+      "checked_at": "2026-12-27T14:57:29+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-27T14:57:29+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UC0M-_02RJqMlGTKUjF1WhJg"
+      ],
+      "original_body_sha256": "1a4e0883aea641b57faeeb06cb84fadf2b7c078c0dfbe7110ba77771bf5a8da7"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-27T14:57:29+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "1a4e0883aea641b57faeeb06cb84fadf2b7c078c0dfbe7110ba77771bf5a8da7",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
   },
   {
     "id": "22f6ee332e1a085c73b41b9a",
@@ -5533,11 +6592,11 @@
     ],
     "dup_type": "같은 사건",
     "original_review": {
-      "checked_at": "2026-12-25T15:16:52+09:00",
+      "checked_at": "2026-12-27T14:57:19+09:00",
       "state": "not_verified"
     },
     "volume_original_review": {
-      "checked_at": "2026-12-25T15:16:52+09:00",
+      "checked_at": "2026-12-27T14:57:19+09:00",
       "method": "search-literal-program-original-v1",
       "state": "unavailable"
     }
@@ -5583,7 +6642,16 @@
         "query": "김어준의 겸손은힘들다 뉴스공장"
       }
     ],
-    "dup_type": "같은 사건"
+    "dup_type": "같은 사건",
+    "original_review": {
+      "checked_at": "2026-12-27T14:57:26+09:00",
+      "state": "not_verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-27T14:57:26+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "unavailable"
+    }
   },
   {
     "id": "213dd10404ebd1e82f81b0e8",
@@ -5888,7 +6956,18 @@
         "query": "김어준의 겸손은힘들다 뉴스공장"
       }
     ],
-    "dup_type": "같은 사건"
+    "dup_type": "같은 사건",
+    "original_review": {
+      "checked_at": "2026-12-27T14:57:26+09:00",
+      "state": "not_verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-27T14:57:26+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "no_match",
+      "channel_ids": [],
+      "original_body_sha256": "498967ec9fbfdf2325abc01af772c3b3a41d29167c5b5d0f4bc602b72c6a445c"
+    }
   },
   {
     "id": "b3afc292c60eb07845fd11ab",
@@ -6172,11 +7251,13 @@
     "published": "2026-12-24T13:29:00+09:00",
     "press_id": "newsis",
     "source_name": "뉴시스",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
     "candidate_channel_ids": [
       "UCAAvO0ehWox1bbym3rXKBZw"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-24T15:16:47+09:00",
     "candidate_matches": {
       "UCAAvO0ehWox1bbym3rXKBZw": {
@@ -6204,7 +7285,26 @@
         "query": "김어준의 겸손은힘들다 뉴스공장"
       }
     ],
-    "dup_type": "같은 사건"
+    "dup_type": "같은 사건",
+    "original_review": {
+      "checked_at": "2026-12-27T14:57:29+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-27T14:57:29+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCAAvO0ehWox1bbym3rXKBZw"
+      ],
+      "original_body_sha256": "d11c94ed9ff85bb0df54cf83ec7a2bb27fea6dbc28997adb65ba84387e042f00"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-27T14:57:29+09:00",
+    "review_method": "semantic_article_body",
+    "original_body_sha256": "d11c94ed9ff85bb0df54cf83ec7a2bb27fea6dbc28997adb65ba84387e042f00",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
   },
   {
     "id": "a0bbe0c0c98afb08ade589bb",
@@ -6258,11 +7358,13 @@
     "published": "2026-12-24T13:17:00+09:00",
     "press_id": "chosunbiz",
     "source_name": "조선비즈",
-    "channel_ids": [],
+    "channel_ids": [
+      "UCAAvO0ehWox1bbym3rXKBZw"
+    ],
     "candidate_channel_ids": [
       "UCAAvO0ehWox1bbym3rXKBZw"
     ],
-    "verification_status": "pending",
+    "verification_status": "verified",
     "collected_at": "2026-12-24T15:16:47+09:00",
     "candidate_matches": {
       "UCAAvO0ehWox1bbym3rXKBZw": {
@@ -6290,7 +7392,26 @@
         "query": "김어준의 겸손은힘들다 뉴스공장"
       }
     ],
-    "dup_type": "같은 사건"
+    "dup_type": "같은 사건",
+    "original_review": {
+      "checked_at": "2026-12-27T14:57:31+09:00",
+      "state": "verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-27T14:57:31+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "verified",
+      "channel_ids": [
+        "UCAAvO0ehWox1bbym3rXKBZw"
+      ],
+      "original_body_sha256": "9786dfc2d1de8bcf7d8f9d392d013219606bd8435cac9ef28527fc6fbf7c8b01"
+    },
+    "reviewed_by": "pipeline/original-body-channel-literal-v2",
+    "reviewed_at": "2026-12-27T14:57:31+09:00",
+    "review_method": "explicit_article_body_v2",
+    "original_body_sha256": "9786dfc2d1de8bcf7d8f9d392d013219606bd8435cac9ef28527fc6fbf7c8b01",
+    "mention_kind": "channel_name",
+    "review_note": "기사 본문에서 공식 채널명·검토된 별칭 직접 대조"
   },
   {
     "id": "4f85b210c9aa77833793be89",
@@ -6425,11 +7546,11 @@
     ],
     "dup_type": "독립 보도",
     "original_review": {
-      "checked_at": "2026-12-25T15:16:51+09:00",
+      "checked_at": "2026-12-27T14:57:18+09:00",
       "state": "not_verified"
     },
     "volume_original_review": {
-      "checked_at": "2026-12-25T15:16:51+09:00",
+      "checked_at": "2026-12-27T14:57:18+09:00",
       "method": "search-literal-program-original-v1",
       "state": "unavailable"
     }
@@ -6722,7 +7843,16 @@
         "query": "김어준의 겸손은힘들다 뉴스공장"
       }
     ],
-    "dup_type": "같은 사건"
+    "dup_type": "같은 사건",
+    "original_review": {
+      "checked_at": "2026-12-27T14:57:23+09:00",
+      "state": "not_verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-27T14:57:23+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "unavailable"
+    }
   },
   {
     "id": "80434d5b9cb5fd2eca151189",
@@ -6808,7 +7938,18 @@
         "query": "김어준의 겸손은힘들다 뉴스공장"
       }
     ],
-    "dup_type": "같은 사건"
+    "dup_type": "같은 사건",
+    "original_review": {
+      "checked_at": "2026-12-27T14:57:28+09:00",
+      "state": "not_verified"
+    },
+    "volume_original_review": {
+      "checked_at": "2026-12-27T14:57:28+09:00",
+      "method": "search-literal-program-original-v1",
+      "state": "no_match",
+      "channel_ids": [],
+      "original_body_sha256": "46f5bad99bdda35265281476bfe76675d2e52ff6b3441299de6f155946c825e1"
+    }
   },
   {
     "id": "1c74f58972155317604950f5",
