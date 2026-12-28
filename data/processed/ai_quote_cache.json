@@ -2269,14 +2269,14 @@
     "pending_promotion_hashes": []
   },
   "f6d8b1eb026420d94235a5a1": {
-    "day": "2026-12-22",
+    "day": "2026-12-28",
     "article_fingerprint": "ca79bd83b80916651a47efd2",
     "extractor_version": "literal-news-quote-v3",
     "lane": "historical",
     "state": "source_unavailable"
   },
   "bd6900d47acf8f5f969857fd": {
-    "day": "2026-12-22",
+    "day": "2026-12-28",
     "article_fingerprint": "d89359966becf930d0addc3b",
     "extractor_version": "literal-news-quote-v3",
     "lane": "historical",
@@ -7756,5 +7756,179 @@
       "134a67810c335a1fed58637b",
       "540d90fa2f7a0fcae2b7fa65"
     ]
+  },
+  "8ca8240e232f8212b55c2b1a": {
+    "day": "2026-12-28",
+    "article_fingerprint": "da170c65256a1a16e1c98e76",
+    "extractor_version": "literal-news-quote-v3",
+    "lane": "daily",
+    "original_body_sha256": "7517410a5815f23296d12b735c2b04ee1e5940a8785a61f944a480895d772c83",
+    "body_candidate_hashes": [
+      "28474e094dc589baff14402d",
+      "38efcd4f77378bc0c783866f",
+      "4d3d074dc903e234604fb8d0",
+      "6dc752182fef4976eaa26fc4",
+      "6fbda67293b88ff90a7c006b",
+      "c262abccca25d118a52e3520",
+      "d2339904f88b200da75b824a",
+      "ea0052e898aed907125431c9",
+      "ff913673a7a29c0fc28d2f92"
+    ],
+    "state": "complete",
+    "reviewed_case_ids": [
+      "02026694fbfeada3ff38f17c",
+      "0aebc0a32935fee8a2916767",
+      "166d1abfd4d556b3f897d1ab",
+      "2dba3fb282dd418a97d7ad20",
+      "a736e20b3e02d3a69d35a905",
+      "b4bf9f6e26bc7c4a5cdd93ab",
+      "de68225ad2101a08a942e6a3",
+      "f132fd12c0cec347b3129f34",
+      "f2f12a144445a2729dfe0011"
+    ],
+    "reviewed_candidate_hashes": [
+      "28474e094dc589baff14402d",
+      "38efcd4f77378bc0c783866f",
+      "4d3d074dc903e234604fb8d0",
+      "6dc752182fef4976eaa26fc4",
+      "6fbda67293b88ff90a7c006b",
+      "c262abccca25d118a52e3520",
+      "d2339904f88b200da75b824a",
+      "ea0052e898aed907125431c9",
+      "ff913673a7a29c0fc28d2f92"
+    ],
+    "pending_promotion_hashes": []
+  },
+  "200d9de140f3d403de10d433": {
+    "day": "2026-12-28",
+    "article_fingerprint": "0428f3c5c1138fad9904e52f",
+    "extractor_version": "literal-news-quote-v3",
+    "lane": "daily",
+    "original_body_sha256": "f0d20e837af94b8443eea2dafe9ee49dc283fb14029e7112ddcf359673631844",
+    "body_candidate_hashes": [
+      "48d829b063317d299d8ebea3",
+      "c262abccca25d118a52e3520",
+      "da0abefcb53a5ff264607b3b"
+    ],
+    "state": "complete",
+    "reviewed_case_ids": [
+      "0028fc037f3a43ee68231f65",
+      "4a56d4c75e256cedbcea563d",
+      "d021e88555de5697af660ace"
+    ],
+    "reviewed_candidate_hashes": [
+      "48d829b063317d299d8ebea3",
+      "c262abccca25d118a52e3520",
+      "da0abefcb53a5ff264607b3b"
+    ],
+    "pending_promotion_hashes": [
+      "da0abefcb53a5ff264607b3b"
+    ]
+  },
+  "b106ddb9313107d571904c13": {
+    "day": "2026-12-28",
+    "article_fingerprint": "d1c40a3b70bf7665d5035ced",
+    "extractor_version": "literal-news-quote-v3",
+    "lane": "daily",
+    "state": "source_unavailable"
+  },
+  "76f0ce25a30a1a8a9edd6e9e": {
+    "day": "2026-12-28",
+    "article_fingerprint": "c62ec1512593cc6f7996aec1",
+    "extractor_version": "literal-news-quote-v3",
+    "lane": "daily",
+    "original_body_sha256": "abbf0b2e26afee765e5148f2ec62a892bc34e6308adf7c7560caf6cc1fa7b4cb",
+    "body_candidate_hashes": [
+      "4bf7c94eb8f96e942eb1c21d",
+      "4d3d074dc903e234604fb8d0",
+      "507dc1023d16c87b208c19dd",
+      "770040971ba52f6f01a639de",
+      "850b6da20af5f9cd220cc2f7",
+      "a5b2551c6a6f290dd98e8155",
+      "b243d861b893ef2ae84ecd34",
+      "c262abccca25d118a52e3520",
+      "c40bca020e4470db151c1d0f",
+      "ea34141133dbec110e39d846",
+      "ef472ab9fd8d73235216de1f"
+    ],
+    "state": "complete",
+    "reviewed_case_ids": [
+      "0119f4d050f049aa40daa9af",
+      "08adae6facf2cf2e1906e25b",
+      "1b7a9c2869f2152940d17c18",
+      "2053547f9956255582799ead",
+      "33c19d5014829a5fb2ba1a65",
+      "63a3631f68e4f3b8be88f614",
+      "6670b1a1e2575e279d1e4dea",
+      "b9b727afa5483530751dddec",
+      "c5f53c33ad3c027e9307ea91",
+      "e9790dc1f592d76ecb1ec833",
+      "f377207568e4ca0eba7290f0"
+    ],
+    "reviewed_candidate_hashes": [
+      "4bf7c94eb8f96e942eb1c21d",
+      "4d3d074dc903e234604fb8d0",
+      "507dc1023d16c87b208c19dd",
+      "770040971ba52f6f01a639de",
+      "850b6da20af5f9cd220cc2f7",
+      "a5b2551c6a6f290dd98e8155",
+      "b243d861b893ef2ae84ecd34",
+      "c262abccca25d118a52e3520",
+      "c40bca020e4470db151c1d0f",
+      "ea34141133dbec110e39d846",
+      "ef472ab9fd8d73235216de1f"
+    ],
+    "pending_promotion_hashes": []
+  },
+  "09dfa132155b6085ce8ca7cc": {
+    "day": "2026-12-28",
+    "article_fingerprint": "9eb54fc214e8399bceb3c801",
+    "extractor_version": "literal-news-quote-v3",
+    "lane": "daily",
+    "original_body_sha256": "27177f413b87dbfdcbd92beaf0f18a7a91157fae5522fbe7c2a40edd74967bfb",
+    "body_candidate_hashes": [
+      "0b5e033ddd0cd945e5f66afa",
+      "4b5a6c2a37f0fd43567f4cbc",
+      "4bf7c94eb8f96e942eb1c21d",
+      "507dc1023d16c87b208c19dd",
+      "64c8a1325abf8a6505a49fba",
+      "770040971ba52f6f01a639de",
+      "8dc9c9599a67611f1d030f21",
+      "b243d861b893ef2ae84ecd34",
+      "c40bca020e4470db151c1d0f",
+      "c46b8ed871444b2bf1d52b6b",
+      "d230c01a43e72f28e6b7375d",
+      "ea34141133dbec110e39d846"
+    ],
+    "state": "complete",
+    "reviewed_case_ids": [
+      "00dbe868ae150456d6baacb1",
+      "18efb17008db61f1e2b1a616",
+      "32cf443c106bf2424f1341bd",
+      "52d99b5e4b966eb353f2238c",
+      "5b902cb4b15cea5a26174d3a",
+      "a4ba05626fcfb5f49c5bfbbe",
+      "c914915eefc293e7feb766ef",
+      "ca802a51c907eeed020db0d1",
+      "e5200af6b91ca96c0dec3a60",
+      "e881229a6e0162db195357bb",
+      "e94e25886588d12befc160fd",
+      "ee6d5680d039e81e93a6c208"
+    ],
+    "reviewed_candidate_hashes": [
+      "0b5e033ddd0cd945e5f66afa",
+      "4b5a6c2a37f0fd43567f4cbc",
+      "4bf7c94eb8f96e942eb1c21d",
+      "507dc1023d16c87b208c19dd",
+      "64c8a1325abf8a6505a49fba",
+      "770040971ba52f6f01a639de",
+      "8dc9c9599a67611f1d030f21",
+      "b243d861b893ef2ae84ecd34",
+      "c40bca020e4470db151c1d0f",
+      "c46b8ed871444b2bf1d52b6b",
+      "d230c01a43e72f28e6b7375d",
+      "ea34141133dbec110e39d846"
+    ],
+    "pending_promotion_hashes": []
   }
 }
