@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-28T15:54:51+09:00",
+  "checked_at": "2026-12-29T16:20:36+09:00",
   "requests": 20,
-  "verified_articles": 6,
-  "network_errors": 3,
-  "body_unavailable": 10,
+  "verified_articles": 14,
+  "network_errors": 2,
+  "body_unavailable": 4,
   "method": "original-body-channel-literal-v2",
   "quotes_auto_published": 0
 }
