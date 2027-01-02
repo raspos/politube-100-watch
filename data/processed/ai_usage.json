@@ -5230,5 +5230,101 @@
     "http_status": 200,
     "input_tokens": 11299,
     "output_tokens": 2405
+  },
+  {
+    "at": "2027-01-02T15:38:06+09:00",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "purpose": "live",
+    "cases": 16,
+    "reserved_usd": 0.031922599999999995,
+    "actual_usd": 0.0131067,
+    "state": "completed",
+    "http_status": 200,
+    "input_tokens": 11464,
+    "output_tokens": 3867
+  },
+  {
+    "at": "2027-01-02T15:38:12+09:00",
+    "provider": "openai",
+    "model": "gpt-5.4-nano",
+    "purpose": "live",
+    "cases": 16,
+    "reserved_usd": 0.0179484,
+    "actual_usd": 0,
+    "state": "rejected",
+    "http_status": 429
+  },
+  {
+    "at": "2027-01-02T15:38:15+09:00",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "purpose": "live",
+    "cases": 11,
+    "reserved_usd": 0.0214342,
+    "actual_usd": 0.008202899999999999,
+    "state": "completed",
+    "http_status": 200,
+    "input_tokens": 7518,
+    "output_tokens": 2379
+  },
+  {
+    "at": "2027-01-02T15:38:19+09:00",
+    "provider": "openai",
+    "model": "gpt-5.4-nano",
+    "purpose": "live",
+    "cases": 11,
+    "reserved_usd": 0.0119978,
+    "actual_usd": 0,
+    "state": "rejected",
+    "http_status": 429
+  },
+  {
+    "at": "2027-01-02T15:38:22+09:00",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "purpose": "live",
+    "cases": 8,
+    "reserved_usd": 0.016327599999999998,
+    "actual_usd": 0.0073076,
+    "state": "completed",
+    "http_status": 200,
+    "input_tokens": 5667,
+    "output_tokens": 2243
+  },
+  {
+    "at": "2027-01-02T15:38:26+09:00",
+    "provider": "openai",
+    "model": "gpt-5.4-nano",
+    "purpose": "live",
+    "cases": 8,
+    "reserved_usd": 0.009218400000000002,
+    "actual_usd": 0,
+    "state": "rejected",
+    "http_status": 429
+  },
+  {
+    "at": "2027-01-02T15:38:29+09:00",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "purpose": "live",
+    "cases": 4,
+    "reserved_usd": 0.0079838,
+    "actual_usd": 0.0032928000000000002,
+    "state": "completed",
+    "http_status": 200,
+    "input_tokens": 2576,
+    "output_tokens": 1008
+  },
+  {
+    "at": "2027-01-02T15:38:31+09:00",
+    "provider": "openai",
+    "model": "gpt-5.4-nano",
+    "purpose": "live",
+    "cases": 4,
+    "reserved_usd": 0.0044892,
+    "actual_usd": 0,
+    "state": "rejected",
+    "http_status": 429
   }
 ]
